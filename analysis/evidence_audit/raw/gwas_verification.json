@@ -1,0 +1,53 @@
+{
+  "evidence_label": "primary_catalog_verification",
+  "accession": "GCST90179162",
+  "trait": "QRS duration",
+  "initial_sample_size": "212,199 European ancestry individuals",
+  "discovery_ancestry": [
+    "212199 European (NR)"
+  ],
+  "full_summary_stats_available": false,
+  "association": {
+    "riskAllele": [
+      {
+        "key": "rs58255304",
+        "label": "rs58255304-T"
+      }
+    ],
+    "riskFrequency": "0.4881",
+    "pValueExponent": -12,
+    "pValue": 2,
+    "beta": "0.0267 unit increase",
+    "ci": "[0.019-0.034]",
+    "mappedGenes": [
+      "SRL"
+    ],
+    "traitName": [
+      "QRS duration"
+    ],
+    "efoTraits": [
+      {
+        "key": "OBA_1001086",
+        "label": "QRS duration"
+      }
+    ],
+    "locations": [
+      "16:4206755"
+    ],
+    "author": "Young WJ",
+    "publicationDate": "2022-09-01",
+    "accessionId": "GCST90179162",
+    "riskAlleleSep": " x ",
+    "pubmedId": "36050321",
+    "_links": {
+      "self": {
+        "href": "https://www.ebi.ac.uk/gwas/api/v2/publications"
+      }
+    }
+  },
+  "interpretation": [
+    "The catalog reports 212,199 European-ancestry participants; the Conjecture page reports 142,414. The discrepancy must be reconciled before quoting the latter as the study N.",
+    "The catalog reports +0.0267 units per deletion allele, not a millisecond effect. Do not substitute units without the GWAS analysis scale.",
+    "The 2026 correction (10.1038/s41467-026-80240-1) changes an author name, not the reported genetic results."
+  ]
+}

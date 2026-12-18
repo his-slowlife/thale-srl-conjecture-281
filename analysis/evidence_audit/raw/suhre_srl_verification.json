@@ -1,0 +1,112 @@
+{
+  "evidence_label": "primary_supplement_verification",
+  "publication": "Suhre et al. 2025, Nature Genetics",
+  "doi": "10.1038/s41588-025-02413-w",
+  "pmid": "41310232",
+  "supplement": "41588_2025_2413_MOESM10_ESM.xlsx",
+  "variant": {
+    "rsid": "rs9924822",
+    "GRCh37": "16:4257286:T:C",
+    "GRCh38": "16:4207285:T:C",
+    "effect_allele": "T",
+    "relation_to_rs58255304": "linked missense marker; not the frameshift itself"
+  },
+  "protein_association": {
+    "N": 1200,
+    "beta": -0.4502,
+    "SE": null,
+    "P": 9.526e-31
+  },
+  "ALYADTAPQDK_peptide_association": {
+    "N": 1187,
+    "beta": -0.465252,
+    "P": 1.894787e-32,
+    "conjecture_rounding": "0.47 SD and 2e-32"
+  },
+  "second_cohort_protein_association": {
+    "cohort": "QMDiab",
+    "N": 303,
+    "beta": -0.4029,
+    "SE": 0.07406249999999999,
+    "P": 1.103e-07
+  },
+  "all_detected_SRL_peptides": [
+    {
+      "row": 794,
+      "SORT Mapping ": 46,
+      "PID.NP": "PROT006802_NP2",
+      "gene_name": "SRL",
+      "description": "sarcalumenin [Source:HGNC Symbol;Acc:11295]",
+      "peptide": "ALYADTAPQDKKpc2_NP2",
+      "Tarkin.protein.protein_ids": "I3L4D6",
+      "Tarkin.N.protein": 1200,
+      "Tarkin.mean.protein": 6859.673,
+      "Tarkin.sd.protein": 5183.749,
+      "QMDiab.protein.protein_ids": "I3L4D6",
+      "QMDiab.N.protein": 303,
+      "QMDiab.mean.protein": 7377.945,
+      "QMDiab.sd.protein": 3065.909,
+      "Tarkin.peptide.protein_ids": "I3L4D6",
+      "Tarkin.N.peptide": 12,
+      "Tarkin.mean.peptide": 845.1293,
+      "Tarkin.sd.peptide": 446.9623,
+      "QMDiab.peptide.protein_ids": "not detected",
+      "QMDiab.N.peptide": 0,
+      "QMDiab.mean.peptide": 0,
+      "QMDiab.sd.peptide": 0
+    },
+    {
+      "row": 795,
+      "SORT Mapping ": 46,
+      "PID.NP": "PROT006802_NP2",
+      "gene_name": "SRL",
+      "description": "sarcalumenin [Source:HGNC Symbol;Acc:11295]",
+      "peptide": "ALYADTAPQDKpc2_NP2",
+      "Tarkin.protein.protein_ids": "I3L4D6",
+      "Tarkin.N.protein": 1200,
+      "Tarkin.mean.protein": 6859.673,
+      "Tarkin.sd.protein": 5183.749,
+      "QMDiab.protein.protein_ids": "I3L4D6",
+      "QMDiab.N.protein": 303,
+      "QMDiab.mean.protein": 7377.945,
+      "QMDiab.sd.protein": 3065.909,
+      "Tarkin.peptide.protein_ids": "I3L4D6",
+      "Tarkin.N.peptide": 1187,
+      "Tarkin.mean.peptide": 6898.025,
+      "Tarkin.sd.peptide": 5194.896,
+      "QMDiab.peptide.protein_ids": "I3L4D6",
+      "QMDiab.N.peptide": 303,
+      "QMDiab.mean.peptide": 7377.945,
+      "QMDiab.sd.peptide": 3065.909
+    },
+    {
+      "row": 796,
+      "SORT Mapping ": 46,
+      "PID.NP": "PROT006802_NP2",
+      "gene_name": "SRL",
+      "description": "sarcalumenin [Source:HGNC Symbol;Acc:11295]",
+      "peptide": "LLLHYPDGRpc2_NP2",
+      "Tarkin.protein.protein_ids": "I3L4D6",
+      "Tarkin.N.protein": 1200,
+      "Tarkin.mean.protein": 6859.673,
+      "Tarkin.sd.protein": 5183.749,
+      "QMDiab.protein.protein_ids": "I3L4D6",
+      "QMDiab.N.protein": 303,
+      "QMDiab.mean.protein": 7377.945,
+      "QMDiab.sd.protein": 3065.909,
+      "Tarkin.peptide.protein_ids": "I3L4D6",
+      "Tarkin.N.peptide": 426,
+      "Tarkin.mean.peptide": 2873.068,
+      "Tarkin.sd.peptide": 1420.521,
+      "QMDiab.peptide.protein_ids": "I3L4D6",
+      "QMDiab.N.peptide": 93,
+      "QMDiab.mean.peptide": 3464.222,
+      "QMDiab.sd.peptide": 1390.77
+    }
+  ],
+  "limitations": [
+    "The association is for rs9924822, not a causal test of rs58255304.",
+    "ALYADTAPQDK is upstream of the competing splice sites and does not distinguish 932-aa from 857-aa protein.",
+    "Plasma abundance is not cardiac proteoform abundance or SERCA2a stability."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "source": "https://conjectures.claude.com/genome-gazing/281",
+  "accessed": "2026-12-18",
+  "source_html_sha256": "14f7e19c74850c1651f97e0372dcae178008193ad92d0505fb3cf51f49060d37",
+  "source_build_id": "2d697277ea36f01ad3347c46be3f45e489535b61",
+  "normalization": "Compact transcription of quantitative claims used by the audit; the dynamic HTML is not committed.",
+  "claims": {
+    "reference_homozygotes_genomes": {"count": 17298, "denominator": 75984, "percent_displayed": 22.8},
+    "long_exon_reference_to_deletion_read_ratio": {"estimate": 0.39, "interval_95": [0.35, 0.44], "heterozygotes": 58},
+    "control_exon_allelic_ratios": [1.04, 1.08],
+    "full_exon_reads": {"reference": 45, "deletion": 3649},
+    "upstream_route_reads": {"reference": 665, "deletion": 143, "allele_assignable_fraction": 0.31},
+    "full_exon_allele_assignable_fraction": 0.79,
+    "in_frame_long_form_percent": {"skeletal_muscle_INS_INS": 6, "skeletal_muscle_DEL_DEL": 16, "ventricle_INS_INS": 13, "ventricle_DEL_DEL": 32},
+    "adult_long_reads": {"shortened_reference_assigned": 695, "total_reference_assigned": 759, "percent_displayed": 92},
+    "primate_spacing_concordance": {"concordant": 125, "total": 126},
+    "plasma_peptide": {"variant": "rs9924822", "beta_per_reference_allele_SD": -0.47, "P_displayed": 2e-32},
+    "qrs": {"variant": "rs58255304", "ms_per_reference_allele": -0.21, "P_displayed": 2.5e-12, "participants_on_page": 142414},
+    "qrs_lv_exon_colocalization_H4_displayed": 0.996,
+    "gtex_qtl_donors": {"left_ventricle": 382, "skeletal_muscle": 702},
+    "public_short_read_projects": ["SRP602591", "SRP526608", "SRP439857", "SRP614107"],
+    "public_short_read_samples_after_conjecture_filtering": 140,
+    "exploratory_elements": ["10% heterozygote cutoff", "upstream splice-site analysis"]
+  }
+}

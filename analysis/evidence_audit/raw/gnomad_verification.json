@@ -1,0 +1,176 @@
+{
+  "evidence_label": "computational_reproducibility",
+  "source": "gnomAD v4.1.1 public sites VCF",
+  "urls": {
+    "genomes": "https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1.1/vcf/genomes/gnomad.genomes.v4.1.1.sites.chr16.vcf.bgz",
+    "exomes": "https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1.1/vcf/exomes/gnomad.exomes.v4.1.1.sites.chr16.vcf.bgz"
+  },
+  "variant": "chr16:4206754 TC>T (GRCh38)",
+  "genomes": {
+    "all": {
+      "N": 75984,
+      "AC_deletion": 82788,
+      "AN": 151968,
+      "hom_deletion": 24102,
+      "het": 34584,
+      "hom_reference": 17298,
+      "hom_reference_percent": 22.765319014529375,
+      "deletion_AF": 0.544772583701832,
+      "reference_AF": 0.455227416298168,
+      "hwe_expected_hom_reference_het_hom_deletion": [
+        15746.31632975363,
+        37687.36734049274,
+        22550.316329753634
+      ],
+      "hwe_chi2_1df": 515.224992272185,
+      "hwe_p_approx": 4.6282540409943804e-114
+    },
+    "afr": {
+      "N": 20727,
+      "AC_deletion": 31304,
+      "AN": 41454,
+      "hom_deletion": 11859,
+      "het": 7586,
+      "hom_reference": 1282,
+      "hom_reference_percent": 6.185169103102234,
+      "deletion_AF": 0.7551502870651807,
+      "reference_AF": 0.24484971293481927,
+      "hwe_expected_hom_reference_het_hom_deletion": [
+        1242.6122931442076,
+        7664.775413711583,
+        11819.61229314421
+      ],
+      "hwe_chi2_1df": 2.189369000652402,
+      "hwe_p_approx": 0.13896623543307135
+    },
+    "nfe": {
+      "N": 33957,
+      "AC_deletion": 33046,
+      "AN": 67914,
+      "hom_deletion": 8078,
+      "het": 16890,
+      "hom_reference": 8989,
+      "hom_reference_percent": 26.471714226816268,
+      "deletion_AF": 0.48658597638189477,
+      "reference_AF": 0.5134140236181053,
+      "hwe_expected_hom_reference_het_hom_deletion": [
+        8950.860087758048,
+        16966.279824483907,
+        8039.860087758048
+      ],
+      "hwe_chi2_1df": 0.686397090160209,
+      "hwe_p_approx": 0.40739257414700736
+    },
+    "sas": {
+      "N": 2410,
+      "AC_deletion": 1831,
+      "AN": 4820,
+      "hom_deletion": 371,
+      "het": 1089,
+      "hom_reference": 950,
+      "hom_reference_percent": 39.41908713692946,
+      "deletion_AF": 0.37987551867219915,
+      "reference_AF": 0.6201244813278008,
+      "hwe_expected_hom_reference_het_hom_deletion": [
+        926.7760373443983,
+        1135.4479253112033,
+        347.7760373443983
+      ],
+      "hwe_chi2_1df": 4.032879452649102,
+      "hwe_p_approx": 0.04462172003546179
+    },
+    "eas": {
+      "N": 2581,
+      "AC_deletion": 1439,
+      "AN": 5162,
+      "hom_deletion": 207,
+      "het": 1025,
+      "hom_reference": 1349,
+      "hom_reference_percent": 52.266563347539716,
+      "deletion_AF": 0.278767919411081,
+      "reference_AF": 0.721232080588919,
+      "hwe_expected_hom_reference_het_hom_deletion": [
+        1342.5735180162726,
+        1037.8529639674543,
+        200.57351801627274
+      ],
+      "hwe_chi2_1df": 0.39584295927623037,
+      "hwe_p_approx": 0.5292439729536743
+    }
+  },
+  "exomes": {
+    "all": {
+      "N": 152292,
+      "AC_deletion": 139271,
+      "AN": 304584,
+      "hom_deletion": 33044,
+      "het": 73183,
+      "hom_reference": 46065,
+      "hom_reference_percent": 30.247813411078717,
+      "deletion_AF": 0.4572498883723374,
+      "reference_AF": 0.5427501116276626,
+      "hwe_expected_hom_reference_het_hom_deletion": [
+        44861.82460175189,
+        75589.3507964962,
+        31840.8246017519
+      ],
+      "hwe_chi2_1df": 154.33830879189458,
+      "hwe_p_approx": 1.9534195971886056e-35
+    }
+  },
+  "other_records": {
+    "genomes": [
+      {
+        "id": "rs9924822",
+        "pos": 4207285,
+        "ref": "T",
+        "alts": [
+          "C"
+        ],
+        "AC": 82519,
+        "AN": 151860,
+        "AF": 0.5433890223503113,
+        "nhomalt": 23918
+      },
+      {
+        "id": "rs201805957",
+        "pos": 4207640,
+        "ref": "G",
+        "alts": [
+          "A"
+        ],
+        "AC": 202,
+        "AN": 152310,
+        "AF": 0.0013262400170788169,
+        "nhomalt": 7
+      }
+    ],
+    "exomes": [
+      {
+        "id": "rs9924822",
+        "pos": 4207285,
+        "ref": "T",
+        "alts": [
+          "C"
+        ],
+        "AC": 139219,
+        "AN": 304564,
+        "AF": 0.4571090042591095,
+        "nhomalt": 33030
+      },
+      {
+        "id": "rs201805957",
+        "pos": 4207640,
+        "ref": "G",
+        "alts": [
+          "A"
+        ],
+        "AC": 1962,
+        "AN": 287026,
+        "AF": 0.006835619919002056,
+        "nhomalt": 56
+      }
+    ]
+  },
+  "rs201805957_homozygotes_genomes_plus_exomes": 63
+}

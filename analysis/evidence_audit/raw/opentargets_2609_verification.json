@@ -1,0 +1,93 @@
+{
+  "evidence_label": "computational_reproducibility",
+  "source": "Open Targets Platform 26.09 legacy GraphQL API",
+  "endpoint": "https://api.platform.opentargets.org/api/v4/graphql",
+  "qrs": {
+    "studyId": "GCST90179162",
+    "trait": "QRS duration",
+    "nSamples": 212199,
+    "initialSampleSize": "212,199 European ancestry individuals",
+    "leadVariant": {
+      "id": "16_4206754_TC_T",
+      "rsIds": [
+        "rs58255304"
+      ]
+    },
+    "beta_for_deletion_allele": 0.0267,
+    "standardError": 0.0037955876597465955,
+    "pValueMantissa": 2,
+    "pValueExponent": -12,
+    "rs58255304_posteriorProbability": 0.24006392786424513
+  },
+  "lv_exon_qtl": {
+    "studyLocusId": "16c52d8911df92f9d93dd85747ee8810",
+    "studyId": "gtex-v10_exon_heart_left_ventricle_ensg00000185739_13_16_4206727_4208104",
+    "studyType": "eqtl",
+    "leadVariant": {
+      "id": "16_4206754_TC_T",
+      "rsIds": [
+        "rs58255304"
+      ]
+    },
+    "pValueMantissa": 1.9889999628067017,
+    "pValueExponent": -52,
+    "beta_for_alternate_allele": 0.432024,
+    "standardError": 0.0242327,
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104",
+    "projectId": "GTEx-v10",
+    "target": "SRL",
+    "biosample": "left ventricle myocardium",
+    "nSamples": 481
+  },
+  "qrs_lv_exon_colocalisation": {
+    "h3": 0.0036664670779046177,
+    "h4": 0.9963335329220955,
+    "clpp": 0.20378223219875422,
+    "colocalisationMethod": "COLOC_PIP_ECAVIAR",
+    "numberColocalisingVariants": 2,
+    "betaRatioSignAverage": 1,
+    "otherStudyLocus": {
+      "studyLocusId": "16c52d8911df92f9d93dd85747ee8810",
+      "studyId": "gtex-v10_exon_heart_left_ventricle_ensg00000185739_13_16_4206727_4208104",
+      "studyType": "eqtl",
+      "variant": {
+        "id": "16_4206754_TC_T",
+        "rsIds": [
+          "rs58255304"
+        ]
+      },
+      "study": {
+        "traitFromSource": "ENSG00000185739.13_16_4206727_4208104",
+        "projectId": "GTEx-v10",
+        "target": {
+          "approvedSymbol": "SRL"
+        },
+        "biosample": {
+          "biosampleName": "left ventricle myocardium"
+        }
+      }
+    }
+  },
+  "skeletal_muscle_upstream_junction_qtl": {
+    "studyLocusId": "5f8a8d344f228b4a47747786a979d0e0",
+    "studyId": "fusion_leafcutter_muscle_naive_16_4204634_4206953_clu_2522_-",
+    "studyType": "sqtl",
+    "leadVariant": {
+      "id": "16_4207285_T_C",
+      "rsIds": [
+        "rs9924822"
+      ]
+    },
+    "pValueMantissa": 7.544000148773193,
+    "pValueExponent": -28,
+    "beta_for_alternate_allele": -0.798262,
+    "standardError": 0.0650719,
+    "traitFromSource": "16:4204634:4206953:clu_2522_-",
+    "projectId": "FUSION",
+    "target": "SRL",
+    "biosample": "skeletal muscle tissue",
+    "nSamples": 288
+  },
+  "coordinate_note": "FUSION Leafcutter reports 4206953; the locked 1-based junction notation uses 4206952 as the last exonic base. These are coordinate-convention equivalents, not two biological sites.",
+  "interpretation": "High H4 supports a shared locus signal. It does not identify rs58255304 as causal; report PIP and CLPP alongside H4."
+}

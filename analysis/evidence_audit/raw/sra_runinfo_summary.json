@@ -1,0 +1,81 @@
+{
+  "evidence_label": "source_inventory_only",
+  "note": "RunInfo verifies project scale, not the conjecture's 140-sample selection or allele-specific estimates.",
+  "projects": {
+    "SRP602591": {
+      "runs": 58,
+      "samples": 58,
+      "biosamples": 58,
+      "library_strategies": [
+        "RNA-Seq"
+      ],
+      "library_sources": [
+        "TRANSCRIPTOMIC"
+      ],
+      "organisms": [
+        "Homo sapiens"
+      ],
+      "size_MB": 168259,
+      "bases": 576189673150,
+      "sha256": "4b90f9934bce73a913bf31e52736e2471cc4db0ece14f5910c9a3448026f5440"
+    },
+    "SRP526608": {
+      "runs": 48,
+      "samples": 48,
+      "biosamples": 48,
+      "library_strategies": [
+        "RNA-Seq"
+      ],
+      "library_sources": [
+        "TRANSCRIPTOMIC"
+      ],
+      "organisms": [
+        "Homo sapiens"
+      ],
+      "size_MB": 104461,
+      "bases": 345497705700,
+      "sha256": "fe91fe3a8d3366350c7cf2b1e7dd1e6386d0945147b1bc3a1c757156744897ca"
+    },
+    "SRP439857": {
+      "runs": 41,
+      "samples": 35,
+      "biosamples": 35,
+      "library_strategies": [
+        "RNA-Seq"
+      ],
+      "library_sources": [
+        "TRANSCRIPTOMIC",
+        "TRANSCRIPTOMIC SINGLE CELL"
+      ],
+      "organisms": [
+        "Homo sapiens"
+      ],
+      "size_MB": 288354,
+      "bases": 872635897694,
+      "sha256": "8856d2fbe4d17ea062e6b5fd65283a4ce43699f14393fad7516a69b82e850a4c"
+    },
+    "SRP614107": {
+      "runs": 43,
+      "samples": 43,
+      "biosamples": 43,
+      "library_strategies": [
+        "RNA-Seq"
+      ],
+      "library_sources": [
+        "TRANSCRIPTOMIC"
+      ],
+      "organisms": [
+        "Homo sapiens"
+      ],
+      "size_MB": 245544,
+      "bases": 816005506500,
+      "sha256": "dd44c58d25e2ef91f5c2edea967d2621c7763de00906bf182ebc7cdf0987a655"
+    }
+  },
+  "total": {
+    "runs": 190,
+    "unique_biosamples_across_projects": 184,
+    "size_MB": 806618,
+    "bases": 2610328783044
+  }
+}
