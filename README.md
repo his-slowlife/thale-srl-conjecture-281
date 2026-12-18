@@ -4,7 +4,7 @@
 
 ## Status
 
-**Protocol version 1.2.** The repository contains the scientific protocol, offline sequence snapshots, checksum manifests, full hierarchical power simulations, consistency tests, and scientific narrative for an Anthropic Exploration Grant. **No new biological results are reported.** A separate supplementary report contains exploratory AlphaGenome 2 predictions; these are not confirmatory evidence and are not incorporated into H1–H4.
+**Protocol version 1.2.** The repository contains the scientific protocol, offline sequence snapshots, checksum manifests, full hierarchical power simulations, consistency tests, and scientific narrative for an Anthropic Exploration Grant. **No new biological results are reported.** Separate supplementary reports contain exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice predictions; these are not confirmatory evidence and are not incorporated into H1–H4.
 
 This is a **preregistered experimental protocol / Stage 1 Registered Report proposal**, not a formally accepted Registered Report. Formal Stage 1 status requires journal peer review before confirmatory results are known.
 
@@ -52,6 +52,17 @@ The [exploratory AlphaGenome report](analysis/model_predictions/alphagenome_resu
 
 These outputs are supplementary model predictions, not independent replication, and do not alter the protocol.
 
+## Supplementary splice-prediction triangulation
+
+The [SpliceAI/Pangolin/MMSplice report](analysis/model_predictions/splice_triangulation/splice_triangulation.md) uses the same REF-verified deletion and locked annotations. Raw outputs, exact model versions, checksums, reproduction scripts, and a cross-model table are included.
+
+- At the alternative exon start `chr16:4206953`, SpliceAI donor probability changes from **0.443341 REF to 0.301954 DEL**; Pangolin heart P(splice) changes from **0.160918 to 0.120462**. The target direction is negative in all four Pangolin tissue outputs.
+- Both sequence models also predict strengthening of the full-exon donor at `chr16:4206727`; the effect is larger in Pangolin than SpliceAI.
+- MMSplice gives a near-zero exon-inclusion `delta_logit_psi = +0.0266048`, which is not a direct test of the upstream junction.
+- Raw rather than masked scores are primary for this alternative-splicing question. Indel-padding artifacts and the cross-tissue nature of the standard Pangolin CLI are explicitly documented.
+
+The directional convergence strengthens the rationale for direct junction assays, but remains exploratory model output. It is not independent biological replication, and matched one-base-deletion controls are still required.
+
 ## Experimental design summary
 
 - Two donor backgrounds and reciprocal one-base editing; prime editing preferred subject to host validation.
@@ -86,11 +97,11 @@ If intact-protein validation fails, the protein endpoint is **not evaluable**; R
 python3 analysis/consistency_tests.py
 ```
 
-The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, current power summaries, and an actual hierarchical mixed-model fit. An optional `--word` argument checks the DOCX against key Markdown/YAML values.
+The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, current power summaries, exploratory splice-output consistency, and an actual hierarchical mixed-model fit. An optional `--word` argument checks the DOCX against key Markdown/YAML values.
 
 ## Exploratory models
 
-AlphaGenome 2 uses the locked VCF `chr16:4206754 TC>T` and requires an API key. SimpleFold2 input generation uses sequence-locked SRL products and SERCA2a `P16615-2` (997 aa), not SERCA2b. SimpleFold2 has not been run. Structural outputs would be hypotheses about interfaces, not evidence of binding, affinity, or physiological function. Neither model can alter H1–H4 or the registered decision rules.
+AlphaGenome 2 uses the locked VCF `chr16:4206754 TC>T` and requires an API key. SpliceAI 1.3.1, Pangolin 1.0.2, and MMSplice 2.3.0 have been run locally as exploratory predictors. SimpleFold2 input generation uses sequence-locked SRL products and SERCA2a `P16615-2` (997 aa), not SERCA2b. SimpleFold2 has not been run. Structural outputs would be hypotheses about interfaces, not evidence of binding, affinity, or physiological function. No model can alter H1–H4 or the registered decision rules.
 
 ## Open-science policy
 
