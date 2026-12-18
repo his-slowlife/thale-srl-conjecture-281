@@ -1,9 +1,10 @@
 protocol:
   title: "Preregistered causal test of a common human SRL frameshift"
-  version: "1.1"
+  version: "1.2"
   date: "2026-12-18"
   status: "preregistered_experimental_protocol_proposal_no_results"
-  terminology: "Stage 1 Registered Report proposal only until journal peer review and acceptance"
+  narrative_source: "paper/preregistered_protocol.md"
+  yaml_role: "machine-readable summary, not the sole preregistration source"
   conjecture:
     catalog: "Genome Gazing"
     id: 281
@@ -14,28 +15,33 @@ variant:
   rsid: "rs58255304"
   reference_build: "GRCh38"
   strand: "minus"
+  vcf: {chromosome: "chr16", position: 4206754, reference_bases: "TC", alternate_bases: "T"}
   ensembl_mapping: "16:4206755-4206759 CCCCC/CCC/CCCC on plus strand"
   one_base_del_hgvsg: "NC_000016.10:g.4206759del"
   one_base_del_hgvsc: "ENST00000572111.1:c.1411del"
   one_base_del_hgvsp: "ENSP00000461179.1:p.Glu471ArgfsTer463"
-  allele_labels:
-    INS: "Five-G coding-run reference state; frame-disrupting long-form annotation"
-    DEL: "Four-G coding-run one-base deletion state; frame-restoring full-length annotation"
   sequence_audit: "analysis/sequence_audit.md"
+  offline_manifest: "reference/manifest.json"
+  independent_hgvs_checks: ["Ensembl Variant Recoder snapshot", "NCBI RefSNP snapshot"]
 
 products:
   full_long:
     residues: 932
     derivation: "ENST00000572111.1:c.1411del"
+    fasta: "reference/derived/SRL_932.fasta"
   upstream_splice_long:
     residues: 857
-    derivation: "Remove cDNA 1221-1446; exact match to NM_001435440.1 / NP_001422369.1"
+    derivation: "Remove cDNA 1221-1446; exact match to NP_001422369.1"
+    fasta: "reference/derived/SRL_857.fasta"
   reference_nmd:
     residues: 486
-    derivation: "ENST00000572111.1 reference translation"
+    derivation: "ENST00000572111.1 reference translation from annotated CDS start"
+    fasta: "reference/derived/SRL_486.fasta"
   short:
     residues: 473
     derivation: "ENST00000399609.7 / UniProt Q86TD4"
+    fasta: "reference/derived/SRL_473.fasta"
+  interpretation: "Sequences are unambiguous relative to locked reference records; expression and stability remain unknown"
   haplotype_rule: "Sequence every donor and construct; GRCh38-derived 932 differs from UniProt Q86TD4-1 at residues 294 and 296"
 
 hypotheses:
@@ -47,25 +53,39 @@ hypotheses:
 model:
   system: "human induced pluripotent stem cell-derived cardiomyocytes"
   backgrounds: 2
+  genotypes_per_background: 2
   background_model: "fixed effect plus genotype-by-background interaction"
   editing: "prime editing preferred; host-specific validated one-base editing strategy required"
-  minimum_clones_per_genotype_per_background: 3
-  maximum_clones_per_genotype_per_background_after_blinded_variance_review: 4
+  minimum_clones_per_background_genotype_cell: 3
+  maximum_clones_per_background_genotype_cell_after_blinded_variance_review: 4
   minimum_independent_differentiations_per_clone: 2
   maximum_independent_differentiations_per_clone_after_blinded_variance_review: 3
-  minimum_batches_per_genotype: 12
-  maximum_batches_per_genotype: 24
+  technical_measurements_per_batch: 2
+  minimum_batches_per_background_genotype_cell: 6
+  minimum_batches_per_genotype_across_two_backgrounds: 12
+  minimum_total_batches_across_four_cells: 24
   genetic_replication_unit: "independently edited clone in a donor background"
   experimental_unit: "independent differentiation batch nested within clone unless batches are shared by design"
-  technical_replicates: "averaged within batch before inference"
+  technical_replicates: "generated explicitly in simulation; averaged or modeled at measurement level in the real analysis"
+
+estimand:
+  primary: "equal-weight arithmetic mean of the two background-specific genotype effects on the log scale"
+  formula: "beta_genotype + 0.5 * beta_genotype_by_background in the reference-coded factorial model"
+  weighting: "equal 50/50 by scientific design, never weighted by observed precision or outcome"
+  material_heterogeneity: "absolute background-effect difference at least abs(log(0.8)) or opposite directions; always report interaction and background-specific intervals"
+  sign_reversal_rule: "Opposite directions preclude a unified cross-background claim regardless of the average effect"
 
 power:
-  method: "simulation-based hierarchical planning plus blinded technical-pilot variance bounds"
-  minimum_effect: "20 percent reduction on the ratio scale, subject to analytical-precision and biological justification"
-  planning_assumptions: "log effect abs(log(0.8)); clone SD 0.10; batch SD 0.10"
-  planning_result: "3 clones and 2 batches per clone give approximately 80 percent power in the conservative clone-level scenario"
-  warning: "Power is not guaranteed; higher variance requires more clones or makes the protocol insufficiently sensitive"
+  method: "full hierarchy: background, genotype, clone, batch, technical measurement; fitted with the planned mixed-effects model"
   code: "analysis/power_planning.py"
+  scenario_results: "analysis/power_scenario_results.json"
+  minimum_effect: "20 percent reduction on the ratio scale, conditional on analytical precision and biological justification"
+  planning_assumptions: "3 clones, 2 batches, 2 technical measurements; clone SD 0.10, batch SD 0.10, technical SD 0.05"
+  homogeneous_20_percent_scenario_power: 0.8514
+  null_scenario_false_positive_rate: 0.072
+  null_scenario_coverage_95: 0.928
+  interpretation: "Preliminary scenarios only; null behavior is slightly anti-conservative and requires sensitivity analysis and pilot-based recalibration"
+  final_requirement: "Blinded variance estimates, convergence audit, null calibration, and final simulation report before submission"
 
 conditions:
   basal:
@@ -73,26 +93,21 @@ conditions:
   chronic_tachycardic_stress:
     target_pacing_hz: 3
     duration_hours: 72
-    interpretation: "chronic electrical pacing or tachycardic stress, not an exercise model"
-    required_parameters:
-      - "pulse duration"
-      - "voltage or current"
-      - "waveform"
-      - "capture efficiency over time"
-      - "viability"
-      - "apoptosis"
-      - "general cellular-stress markers"
+    interpretation: "chronic electrical pacing or tachycardic stress, not an exercise or aging model"
+    required_parameters: ["pulse duration", "voltage or current", "waveform", "capture efficiency", "viability", "apoptosis", "general cellular-stress markers"]
     calibration_rule: "Calibrate blinded to genotype; no successful 3 Hz claim without sustained capture and acceptable nonspecific injury"
   functional_recording: "common acute measurement rate after chronic exposure"
 
 primary_endpoint:
   name: "Orthogonally confirmed full-length long SRL abundance normalized to total SRL"
-  contrast: "INS/INS versus DEL/DEL under basal conditions"
-  sequence_evidence: "At least two concordant diagnostic 932-aa peptides: AEEPEEGHQGR and ESPIIVAQEETEDANEEAPLR"
-  integrity_evidence: "Immunopurification plus intact, top-down, middle-down, or equivalently validated intact-size analysis"
-  quantification: "Heavy-standard targeted mass spectrometry after analytical validation"
-  estimand: "geometric mean ratio"
+  contrast: "INS/INS versus DEL/DEL under basal conditions using the equal-weight background estimand"
+  sequence_evidence: "Two sequence-specific peptide readouts: AEEPEEGHQGR and ESPIIVAQEETEDANEEAPLR; two peptides from one digest are not independent methods"
+  integrity_evidence: "Separate immunopurification and intact, top-down, middle-down, or equivalently validated size-resolved analysis"
+  analytical_replication: "Independent biological samples and technical standards estimate sample-preparation, digestion, recovery, and instrument variance"
+  estimand_scale: "log geometric mean ratio"
   minimum_clear_effect_percent: 20
+  technical_precision_target: "technical SD no greater than 0.10 on the log scale unless the final power analysis supports a different threshold"
+  confidence_rule: "Two-sided normal mixed-model contrast interval with clone-level small-sample sensitivity; discordance makes refutation inconclusive"
   failure_rule: "If intact-protein validation fails, the protein endpoint is not evaluable; RNA cannot be substituted silently"
 
 secondary_endpoints:
@@ -111,38 +126,42 @@ secondary_endpoints:
 
 analysis:
   primary_model: "linear mixed-effects model"
-  fixed_effects:
-    - "genotype"
-    - "donor background"
-    - "genotype-by-background interaction"
-  random_effects:
-    - "clone within background and genotype"
-    - "differentiation batch nested within clone unless a shared batch design is documented"
-  stress_model_additional_fixed_effects:
-    - "chronic tachycardic stress"
-    - "genotype-by-stress interaction"
+  fixed_effects: ["genotype", "donor background", "genotype-by-background interaction"]
+  random_effects: ["clone within background and genotype", "differentiation batch nested within clone unless shared by design"]
+  residual: "technical measurement error when measurement-level data are analyzed"
   multiplicity:
     primary: "single endpoint; no adjustment"
-    molecular_secondary_family: "shortened 857 fraction, 486 product, and registered RNA outcomes; Holm procedure"
-    mechanistic_family: "SERCA2a abundance, half-life, calcium decay, SR calcium, and genotype-by-stress interaction; Holm procedure"
-    rescue_family: "full-length versus shortened construct on registered molecular and functional outcomes; Holm procedure"
-  confidence_rule: "Refutation requires the 95 percent interval to exclude the minimum effect; non-significance alone is insufficient"
+    molecular_secondary_family: "857 fraction, 486 product, and registered RNA outcomes; Holm procedure"
+    mechanistic_family: "SERCA2a abundance, half-life, calcium decay, SR calcium, genotype-by-stress; Holm procedure"
+    rescue_family: "registered molecular and functional rescue contrasts; Holm procedure"
+  confidence_rule: "Refutation requires the interval to exclude the minimum effect; non-significance alone is insufficient"
   missing_data: "no imputation in the primary analysis"
   blinding: "sample labels concealed during acquisition and primary analysis"
-  internal_pilot: "variance-only review; clone count may increase to four and batches to three per clone within the registered cap"
-  clone_sensitivity: "leave-one-clone-out and background-specific estimates are mandatory"
+  clone_sensitivity: "leave-one-clone-out, background-specific estimates, and clone-level small-sample intervals are mandatory"
+
+exploratory_models:
+  alphagenome:
+    path: "analysis/model_predictions/alphagenome_srl.py"
+    status: "not_run_requires_api_key"
+    role: "exploratory RNA and splicing predictions only"
+  simplefold:
+    path: "analysis/model_predictions/make_simplefold_inputs.py"
+    status: "sequence_locked_inputs_only_no_predictions"
+    role: "exploratory structural hypotheses only; not binding or affinity evidence"
+  rule: "No model output can change H1-H4, primary endpoints, or decision rules"
 
 open_science:
   preregistration: "public immutable timestamp before experimental unblinding"
-  release: "protocol, sequence manifests, deviations, code, metadata, and nonidentifying raw-to-summary data"
+  release: "protocol, offline reference manifests, deviations, code, metadata, and nonidentifying raw-to-summary data"
   null_results: "required"
   controlled_human_data: "cite accession; never redistribute"
   preliminary_release: "public technical or preliminary progress by month 6 if funded; full study may extend to month 9"
 
 submission_blockers:
   - "Confirmed academic or nonprofit PI and host laboratory"
-  - "Empirical diagnostic-peptide and intact-protein assay validation"
-  - "Blinded variance estimates and final simulation-based power report"
+  - "Empirical diagnostic-peptide, intact-protein, and 857-junction assay validation"
+  - "Blinded variance estimates and final calibrated mixed-model power report"
   - "Calibrated pacing parameters, capture, viability, and nonspecific-injury thresholds"
   - "Host-specific editing strategy and structural on-target QC"
   - "Laboratory quotations and critical-path review"
+  - "Confirmation that the conjecture remains open for applications"
