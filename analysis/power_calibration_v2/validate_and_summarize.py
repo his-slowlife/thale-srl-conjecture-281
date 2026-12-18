@@ -63,7 +63,7 @@ def main():
         "bootstrap_outer", "bootstrap_inner", "bootstrap_rejection", "bootstrap_coverage",
     ]
     with open(ROOT / "calibration_summary.csv", "w", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         for key in sorted(data):
             result = data[key]

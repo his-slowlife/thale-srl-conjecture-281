@@ -13,8 +13,8 @@
   },
   "code_sha256": {
     "calibrate_power.py": "9846bb78795453d155ce719cc8a198d21cfcdd25e295eaf43fbb81c5050cc6c9",
-    "validate_and_summarize.py": "4e36af94519937be32ddd300f0ef8b52cd7001535c22d3ce15e3cd3a497e9d2e"
+    "validate_and_summarize.py": "705acb398984d5321555f15a652fdf5e2554a35f7079844b404148760af358c2"
   },
-  "summary_sha256": "e63d0ae5539b90cf6c0f1947c1b08e0d26c69731ead1f7a603a49db8cfeff256",
+  "summary_sha256": "80a6ae3362d3a877d49ae47d4a5c25685f5fcdeaa42381f05c0df0f9a7fc3eb4",
   "validation": "All numerical and design assertions passed; self_test confirms mixed/clone point-estimate identity and df=8."
 }
