@@ -18,6 +18,14 @@ The sequence audit is fully offline and version-locked. Saved Ensembl and RefSeq
 
 The power simulator now generates the complete hierarchy of background, genotype, clone, differentiation batch, and technical measurement and analyzes each experiment using the planned mixed model. Under three clones per cell, two batches per clone, two technical measurements, and SDs of 0.10/0.10/0.05, the homogeneous 20% reduction scenario gives **85% power** among valid fits. This remains a preliminary planning scenario. The null scenario produced a **7.2% false-positive rate** and **92.8% interval coverage**, so the final design requires blinded pilot variances, null calibration, and clone-level small-sample sensitivity analysis.
 
+## Public evidence audit and related work
+
+The [systematic evidence audit](../analysis/evidence_audit/conjecture_281_evidence_audit.md) verifies the principal population-genetic and proteomic source values while preserving the causal gap. gnomAD v4.1.1 counts reproduce 22.7653% INS/INS among genotyped genome participants. Suhre et al. 2025 supplementary data reproduce the plasma SRL peptide association at linked rs9924822, but the measured peptide does not distinguish 932-aa from 857-aa protein.
+
+Open Targets 26.09 reproduces strong QRS/left-ventricle exon colocalization (H4 = 0.9963335), yet rs58255304 has PIP = 0.2400639 and CLPP = 0.2037822. We therefore use colocalization to justify a causal experiment, not to declare the frameshift causal. The conjecture-specific 0.39 allele-specific RNA estimate, splice-read counts, and long-read classifications remain subject to a frozen-manifest/read-level reproduction.
+
+The SRL–SERCA2a rationale is supported by Yoshida et al. 2005 and Shimura et al. 2008, and by the 30% SERCA2a decrease after endurance training in SRL-knockout mice versus a 59% increase in WT reported by Jiao et al. 2009. Jiao et al. 2012 (DOI [10.1016/j.ceca.2011.10.003](https://doi.org/10.1016/j.ceca.2011.10.003)) additionally links SRL loss to age-related SERCA2a decline and cardiac dysfunction in senescent mice. These studies motivate the stress and geroscience questions but do not establish human 932/857 proteoform-specific effects or geroprotection.
+
 ## How the conjecture will be tested
 
 Reciprocal precision editing will be performed in two donor hiPSC backgrounds, with prime editing preferred subject to host validation. Structural on-target QC will detect unintended indels, large deletions, allele loss, and rearrangements.

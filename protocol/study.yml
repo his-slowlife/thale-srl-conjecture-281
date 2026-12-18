@@ -159,6 +159,16 @@ exploratory_models:
     role: "exploratory structural hypotheses only; not binding or affinity evidence"
   rule: "No model output can change H1-H4, primary endpoints, or decision rules"
 
+evidence_audit:
+  path: "analysis/evidence_audit/conjecture_281_evidence_audit.md"
+  matrix: "analysis/evidence_audit/claim_evidence_matrix.csv"
+  manifest: "analysis/evidence_audit/source_manifest.json"
+  status: "completed_computational_reproducibility"
+  scope: "gnomAD, GTEx/Open Targets summaries, GWAS Catalog, plasma proteomics, public RNA-seq inventory, and mechanistic literature"
+  causal_limit: "QRS/exon H4 does not identify rs58255304 as causal; PIP and CLPP must be reported"
+  unresolved: "The 0.39 allele-specific RNA estimate, splice-read counts, homozygote percentages, and long-read classifications require a frozen sample manifest and read-level code"
+  rule: "Evidence-audit results do not modify H1-H4, endpoints, or decision rules"
+
 open_science:
   preregistration: "public immutable timestamp before experimental unblinding"
   release: "protocol, offline reference manifests, deviations, code, metadata, and nonidentifying raw-to-summary data"

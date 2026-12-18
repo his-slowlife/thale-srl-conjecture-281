@@ -4,7 +4,7 @@
 
 ## Status
 
-**Protocol version 1.2.** The repository contains the scientific protocol, offline sequence snapshots, checksum manifests, full hierarchical power simulations, consistency tests, and scientific narrative for an Anthropic Exploration Grant. **No new biological results are reported.** Separate supplementary reports contain exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice predictions; these are not confirmatory evidence and are not incorporated into H1–H4.
+**Protocol version 1.2.** The repository contains the scientific protocol, offline sequence snapshots, checksum manifests, full hierarchical power simulations, consistency tests, and scientific narrative for an Anthropic Exploration Grant. **No new biological results are reported.** Separate supplementary reports contain exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice predictions; these are not confirmatory evidence and are not incorporated into H1–H4. A systematic public-evidence audit separates verified source values, computational reproducibility, and unresolved claims.
 
 This is a **preregistered experimental protocol / Stage 1 Registered Report proposal**, not a formally accepted Registered Report. Formal Stage 1 status requires journal peer review before confirmatory results are known.
 
@@ -40,6 +40,18 @@ python3 analysis/power_planning.py --simulations 500 --output results/power.json
 ```
 
 Under the planning scenario of three clones per background-genotype cell, two batches per clone, two technical measurements per batch, and clone/batch/technical SDs of 0.10/0.10/0.05, the homogeneous 20% reduction scenario gives **85% power** among valid fits. This is a preliminary scenario, not an empirical guarantee. The null scenario gave a **7.2% false-positive rate** and **92.8% coverage**, indicating slightly anti-conservative uncertainty estimates. Final power requires blinded pilot variances, convergence auditing, and null calibration.
+
+## Systematic evidence audit
+
+The [Conjecture 281 evidence audit](analysis/evidence_audit/conjecture_281_evidence_audit.md) and its [35-row claim matrix](analysis/evidence_audit/claim_evidence_matrix.csv) distinguish source verification from causal inference.
+
+- gnomAD v4.1.1 genotype counts were recomputed from public VCFs: **17,298/75,984 = 22.7653% INS/INS** in genomes and **46,065/152,292 = 30.2478%** in exomes.
+- Suhre et al. supplementary data verify the rs9924822-T plasma peptide association (**−0.465252 SD**, p = **1.894787×10⁻³²**, n = **1,187**) and a second-cohort protein association. This is neither a causal rs58255304 test nor a 932-versus-857-aa measurement.
+- Open Targets 26.09 verifies QRS/LV-exon **H4 = 0.9963335**, but rs58255304 has **PIP = 0.2400639** and **CLPP = 0.2037822**. Colocalization does not identify the causal variant.
+- The GWAS Catalog reports **212,199** European-ancestry participants for `GCST90179162`, whereas the conjecture page reports 142,414; this discrepancy is logged rather than silently resolved.
+- The 0.39 allele-specific RNA estimate, splice-read counts, homozygote percentages, and long-read classifications remain **not independently recomputed** pending exact sample manifests and read-level code.
+
+The audit adds Jiao et al. 2012 as direct aging-related SRL/SERCA2a literature while retaining the distinction between whole-gene knockout mice and human proteoform-specific effects.
 
 ## Supplementary AlphaGenome 2 analysis
 
@@ -82,6 +94,7 @@ If intact-protein validation fails, the protein endpoint is **not evaluable**; R
 - [`paper/preregistered_protocol.md`](paper/preregistered_protocol.md) — current narrative protocol v1.2.
 - [`protocol/study.yml`](protocol/study.yml) — machine-readable summary, not the sole preregistration source.
 - [`analysis/sequence_audit.md`](analysis/sequence_audit.md) — sequence and proteoform audit.
+- [`analysis/evidence_audit/`](analysis/evidence_audit/) — systematic public-evidence audit, claim matrix, raw source snapshots, and verification scripts.
 - [`analysis/derive_srl_products.py`](analysis/derive_srl_products.py) — offline reference reproduction.
 - [`analysis/power_planning.py`](analysis/power_planning.py) — full hierarchical mixed-model scenarios.
 - [`analysis/power_scenario_results.json`](analysis/power_scenario_results.json) — 500-simulation scenario results.
@@ -89,7 +102,7 @@ If intact-protein validation fails, the protein endpoint is **not evaluable**; R
 - [`analysis/model_predictions/`](analysis/model_predictions/) — exploratory model pipelines and supplementary results.
 - [`reference/`](reference/) — locked input and derived sequences with checksums.
 - [`grant/anthropic_application.md`](grant/anthropic_application.md) — scientific grant narrative and submission blockers.
-- [`data/datasets.yml`](data/datasets.yml) — data resources and provenance rules.
+- [`data/datasets.yml`](data/datasets.yml) — data resources, audit statuses, and provenance rules.
 
 ## Consistency checks
 
@@ -97,7 +110,7 @@ If intact-protein validation fails, the protein endpoint is **not evaluable**; R
 python3 analysis/consistency_tests.py
 ```
 
-The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, current power summaries, exploratory splice-output consistency, and an actual hierarchical mixed-model fit. An optional `--word` argument checks the DOCX against key Markdown/YAML values.
+The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, current power summaries, exploratory splice-output consistency, evidence-audit checksums and key values, and an actual hierarchical mixed-model fit. An optional `--word` argument checks the DOCX against key Markdown/YAML values.
 
 ## Exploratory models
 

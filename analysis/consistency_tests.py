@@ -102,6 +102,32 @@ def main():
     assert study["exploratory_models"]["splice_triangulation"]["status"] == "completed_exploratory"
     print("PASS splice checksums, model directions, MMSplice scale, and exploratory statuses")
 
+    evidence_root = ROOT / "analysis/evidence_audit"
+    evidence_manifest = json.loads((evidence_root / "source_manifest.json").read_text())
+    for relative, expected in evidence_manifest["raw_sha256"].items():
+        actual = hashlib.sha256((evidence_root / relative).read_bytes()).hexdigest()
+        assert actual == expected, f"Evidence artifact checksum mismatch: {relative}"
+    with open(evidence_root / "claim_evidence_matrix.csv", newline="") as handle:
+        claims = list(csv.DictReader(handle))
+    assert len(claims) == 35
+    assert len({row["claim_id"] for row in claims}) == 35
+    gnomad = json.loads((evidence_root / "raw/gnomad_verification.json").read_text())
+    assert gnomad["genomes"]["all"]["hom_reference"] == 17298
+    assert abs(gnomad["genomes"]["all"]["hom_reference_percent"] - 22.765319014529375) < 1e-12
+    assert gnomad["rs201805957_homozygotes_genomes_plus_exomes"] == 63
+    ot = json.loads((evidence_root / "raw/opentargets_2609_verification.json").read_text())
+    assert abs(ot["qrs"]["rs58255304_posteriorProbability"] - 0.24006392786424513) < 1e-15
+    assert abs(ot["qrs_lv_exon_colocalisation"]["h4"] - 0.9963335329220955) < 1e-15
+    assert abs(ot["qrs_lv_exon_colocalisation"]["clpp"] - 0.20378223219875422) < 1e-15
+    suhre = json.loads((evidence_root / "raw/suhre_srl_verification.json").read_text())
+    assert suhre["ALYADTAPQDK_peptide_association"]["N"] == 1187
+    assert suhre["ALYADTAPQDK_peptide_association"]["beta"] == -0.465252
+    gwas = json.loads((evidence_root / "raw/gwas_verification.json").read_text())
+    assert gwas["initial_sample_size"] == "212,199 European ancestry individuals"
+    assert gwas["association"]["beta"] == "0.0267 unit increase"
+    assert study["evidence_audit"]["status"] == "completed_computational_reproducibility"
+    print("PASS evidence checksums, 35-claim matrix, primary-source values, and causal-claim limits")
+
     power_module = load_module("power", "analysis/power_planning.py")
     scenario = power_module.default_scenarios(.10, .10, .05)[0]
     data = power_module.simulate_experiment(np.random.default_rng(281), scenario, 3, 2, 2)

@@ -30,6 +30,20 @@ python3 analysis/derive_srl_products.py --output derived_with_proteome \
 
 The dynamic UniProt response must match the locked SHA-256. A changed response is a new reference version, not a silent update.
 
+## Systematic public-evidence audit
+
+[`evidence_audit/conjecture_281_evidence_audit.md`](evidence_audit/conjecture_281_evidence_audit.md) audits Conjecture 281 claim by claim. The package includes a 35-row evidence matrix, source snapshots, SHA-256 locks, and scripts for gnomAD v4.1.1, Open Targets 26.09, GWAS Catalog, SRA RunInfo, and the Suhre et al. proteomics supplement.
+
+Key distinctions:
+
+- gnomAD genotype counts and the published plasma associations are reproduced, but remain associations in the same underlying datasets;
+- QRS/LV-exon H4 = 0.9963335 is reported together with rs58255304 PIP = 0.2400639 and CLPP = 0.2037822, so variant-level causality is not inferred;
+- the plasma peptide `ALYADTAPQDK` does not distinguish 932-aa from 857-aa protein;
+- the conjecture-specific allele-specific RNA and long-read estimates remain not independently recomputed until exact sample manifests and read-level code are available;
+- the QRS sample-size discrepancy (142,414 on the conjecture page versus 212,199 in the current GWAS Catalog) is explicit.
+
+Reproduction commands and source limitations are documented in the audit. These analyses do not modify PREREG v1.2 or H1–H4.
+
 ## Full hierarchical power analysis
 
 ```bash
@@ -50,7 +64,7 @@ python3 analysis/consistency_tests.py
 python3 analysis/consistency_tests.py --word /path/to/protocol.docx
 ```
 
-The tests cover checksum manifests, YAML/FASTA product lengths, design arithmetic, independent variant locks, diagnostic-peptide positions, current power summaries, and an actual hierarchical mixed-model fit. The optional DOCX mode checks key values against Markdown and YAML.
+The tests cover checksum manifests, YAML/FASTA product lengths, design arithmetic, independent variant locks, diagnostic-peptide positions, current power summaries, exploratory splice outputs, evidence-audit source checksums and causal-claim limits, and an actual hierarchical mixed-model fit. The optional DOCX mode checks key values against Markdown and YAML.
 
 ## Public-data analysis rules
 
@@ -62,4 +76,4 @@ Key analyses require independent implementation from raw data and locked biologi
 
 ## Exploratory models
 
-See `analysis/model_predictions/README.md`. AlphaGenome requires an API key and has not been run. SimpleFold2 files are sequence-locked inputs only. Structural predictions do not demonstrate binding, affinity, stability, or physiological function.
+See `analysis/model_predictions/README.md`. AlphaGenome 2 and SpliceAI/Pangolin/MMSplice have been run as exploratory analyses with committed reports and outputs. SimpleFold2 files are sequence-locked inputs only; SimpleFold2 has not been run. Structural predictions do not demonstrate binding, affinity, stability, or physiological function.

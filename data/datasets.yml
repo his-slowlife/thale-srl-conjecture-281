@@ -1,6 +1,7 @@
-version: "1.1"
+version: "1.2"
 as_of: "2026-12-18"
 source_conjecture: "https://conjectures.claude.com/genome-gazing/281"
+evidence_audit: "analysis/evidence_audit/conjecture_281_evidence_audit.md"
 note: "These resources are identified for computational reproducibility. Inclusion does not imply independent replication or current access authorization."
 
 variant_lock:
@@ -19,6 +20,8 @@ resources:
     access: "public_summary"
     scope: ["rs58255304", "rs201805957", "rs9924822"]
     planned_use: "Reproduce allele and homozygote counts; inspect other rare variants in the long-form exon"
+    status: "rs58255304 genotype counts and rs201805957 combined homozygote count recomputed from public VCFs"
+    output: "analysis/evidence_audit/raw/gnomad_verification.json"
     evidence_label: "computational_reproducibility"
 
   - id: "GTEx_v10"
@@ -26,6 +29,7 @@ resources:
     access: "mixed_public_and_controlled"
     tissues: ["heart_left_ventricle", "skeletal_muscle"]
     planned_use: "Reproduce junction and splicing-QTL summaries using public tables"
+    status: "LV exon-QTL summary verified through Open Targets; raw junction and allele-specific reanalysis pending"
     restriction: "Do not redistribute controlled individual-level data"
     evidence_label: "computational_reproducibility"
 
@@ -33,6 +37,8 @@ resources:
     type: "QTL_GWAS_colocalization"
     access: "public"
     planned_use: "Reproduce locus annotations and colocalization reported by the conjecture"
+    status: "26.09 QRS/LV-exon H4, CLPP, lead-variant PIP, and upstream-junction summary verified"
+    output: "analysis/evidence_audit/raw/opentargets_2609_verification.json"
     evidence_label: "computational_reproducibility"
 
   - id: "GCST90179162"
@@ -40,31 +46,45 @@ resources:
     access: "public"
     source: "GWAS Catalog"
     planned_use: "Reproduce the SRL locus association and annotation-sensitive summaries"
+    status: "Catalog association verified; 142414 versus 212199 sample-size discrepancy remains unresolved"
+    output: "analysis/evidence_audit/raw/gwas_verification.json"
     evidence_label: "computational_reproducibility"
+
+  - id: "Suhre_2025_PMID_41310232"
+    type: "plasma_mass_spectrometry_proteomics"
+    access: "public_supplement"
+    planned_use: "Verify SRL protein and peptide associations"
+    status: "rs9924822-T associations verified in ST1/ST2/ST14/ST15; not a causal rs58255304 or proteoform-specific test"
+    output: "analysis/evidence_audit/raw/suhre_srl_verification.json"
+    evidence_label: "primary_supplement_verification"
 
   - id: "SRP602591"
     type: "heart_or_muscle_RNA_seq"
     access: "public_raw_reads"
     planned_use: "Allele-specific and splice-junction reproduction"
-    evidence_label: "computational_reproducibility"
+    status: "RunInfo inventory only; exact conjecture sample selection not available"
+    evidence_label: "source_inventory_only"
 
   - id: "SRP526608"
     type: "heart_or_muscle_RNA_seq"
     access: "public_raw_reads"
     planned_use: "Allele-specific and splice-junction reproduction"
-    evidence_label: "computational_reproducibility"
+    status: "RunInfo inventory only; exact conjecture sample selection not available"
+    evidence_label: "source_inventory_only"
 
   - id: "SRP439857"
     type: "heart_or_muscle_RNA_seq"
     access: "public_raw_reads"
     planned_use: "Allele-specific and splice-junction reproduction"
-    evidence_label: "computational_reproducibility"
+    status: "RunInfo inventory only; exact conjecture sample selection not available"
+    evidence_label: "source_inventory_only"
 
   - id: "SRP614107"
     type: "heart_or_muscle_RNA_seq"
     access: "public_raw_reads"
     planned_use: "Allele-specific and splice-junction reproduction"
-    evidence_label: "computational_reproducibility"
+    status: "RunInfo inventory only; exact conjecture sample selection not available"
+    evidence_label: "source_inventory_only"
 
 reference_records:
   - "ENST00000572111.1 and ENSP00000461179.1: reference NMD transcript and 486-aa product"
