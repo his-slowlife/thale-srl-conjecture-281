@@ -46,8 +46,9 @@ resources:
     access: "public"
     source: "GWAS Catalog"
     planned_use: "Reproduce the SRL locus association and annotation-sensitive summaries"
-    status: "Catalog association verified; 142414 versus 212199 sample-size discrepancy remains unresolved"
+    status: "Catalog association and Young Data 8 verified; 142414 multi-ancestry variant N, 172518 European variant N, 171334 conditional-table N, and 212199 study-wide European maximum are distinguished"
     output: "analysis/evidence_audit/raw/gwas_verification.json"
+    supplement_output: "analysis/evidence_audit/raw/young_qrs_supplement_verification.json"
     evidence_label: "computational_reproducibility"
 
   - id: "Suhre_2025_PMID_41310232"

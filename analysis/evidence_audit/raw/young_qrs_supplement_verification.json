@@ -1,0 +1,52 @@
+{
+  "evidence_label": "primary_supplement_verification",
+  "publication": {
+    "authors": "Young et al.",
+    "year": 2022,
+    "doi": "10.1038/s41467-022-32821-z",
+    "pmid": "36050321",
+    "pmcid": "PMC9436946"
+  },
+  "source": {
+    "workbook": "41467_2022_32821_MOESM4_ESM.xlsx",
+    "download": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-32821-z/MediaObjects/41467_2022_32821_MOESM4_ESM.xlsx",
+    "sha256": "367cfe9c1cd5624470ef659298c6cf07e628fa836bf53924842d8d7f0e516051",
+    "workbook_committed": false
+  },
+  "variant": {
+    "rsid": "rs58255304",
+    "grch37_identifier": "16:4256755:T:TC",
+    "effect_allele": "T",
+    "other_allele": "TC",
+    "effect_allele_interpretation": "one-base deletion (DEL); TC is INS/reference in this table",
+    "effect_allele_frequency": 0.4881
+  },
+  "multi_ancestry_qrs": {
+    "sheet": "Data 8",
+    "row": 139,
+    "beta_inverse_normal_transformed_sd": 0.0267,
+    "se": 0.0038,
+    "p_value": 2.487e-12,
+    "beta_untransformed_ms": 0.2097,
+    "heterogeneity_i2_percent": 12,
+    "variant_specific_sample_size": 142414,
+    "european_p_value": 8.795e-11,
+    "european_variant_specific_sample_size": 172518
+  },
+  "european_conditional_table": {
+    "sheet": "Data 6",
+    "row": 243,
+    "effect_allele_code": "D",
+    "beta_inverse_normal_transformed_sd": 0.0267,
+    "se": 0.0038,
+    "p_value": 2.487e-12,
+    "sample_size": 171334
+  },
+  "study_wide_maximum": {
+    "european_sample_size": 212199,
+    "source": "Main article Table 1 and GWAS Catalog GCST90179162",
+    "interpretation": "Maximum European meta-analysis size, not the rs58255304-specific denominator"
+  },
+  "scale_rule": "The publication analyzed both raw millisecond phenotypes and rank-based inverse-normal-transformed phenotypes. Beta=0.0267 is on the SD scale; Beta(ms)=0.2097 is the separately meta-analyzed untransformed effect. Neither value is obtained by converting the other.",
+  "resolved_wording": "In Young et al. 2022 Supplementary Data 8, rs58255304 DEL was associated with +0.0267 SD and +0.2097 ms QRS duration in the multi-ancestry variant-specific analysis (N=142,414; P=2.487e-12). Thus INS/reference corresponds to approximately -0.2097 ms per allele. The European variant-specific analysis had N=172,518 and P=8.795e-11; Supplementary Data 6 lists N=171,334 in the European conditional-analysis table. The study-wide European maximum N=212,199 is not a contradictory rs58255304-specific denominator."
+}

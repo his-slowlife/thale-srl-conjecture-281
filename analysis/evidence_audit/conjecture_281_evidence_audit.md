@@ -17,7 +17,7 @@ The conjecture is scientifically credible as a **human-genetic and molecular hyp
 3. **Biologically supported but not proteoform-specific:** sarcalumenin knockout and aging studies support an SRL–SERCA2a stress/aging axis, but they do not show that the 932-aa and 857-aa human proteoforms differ in function.
 4. **Not independently recomputed here:** the 0.39 allele-specific exon ratio, the allele-assigned splice-read counts, the 6%/16% and 13%/32% in-frame RNA percentages, and the long-read 695/759 result. The public projects are identifiable, but the exact 140-sample manifest, donor deduplication, allele-assignment code, and long-read source manifest are not supplied on the conjecture page.
 5. **Causality remains unresolved:** the QRS/left-ventricle exon colocalization has H4 = 0.9963335, but rs58255304 itself has posterior probability 0.2400639 and CLPP = 0.2037822. High H4 is not variant-level causal identification.
-6. **Metadata discrepancy:** the conjecture page reports 142,414 QRS participants, whereas the current GWAS Catalog study `GCST90179162` reports **212,199 European-ancestry participants**. These may describe different analysis subsets, but the discrepancy must be resolved before citing 142,414 as the study sample size.
+6. **QRS denominators and scale resolved in the primary supplement:** Young et al. Supplementary Data 8 reports **142,414** as the rs58255304 multi-ancestry variant-specific N, **172,518** as its European variant-specific N, and separate raw-ms and inverse-normalized effects. The GWAS Catalog's **212,199** is the study-wide European maximum, not a contradictory variant-specific denominator.
 
 The experimental contribution of Thale therefore remains well defined: reciprocal editing can test causality at the frameshift while directly measuring RNA amount, splice-route choice, proteoform abundance, SERCA2a stability, and calcium handling as distinct outcomes.
 
@@ -81,7 +81,7 @@ A nominal chi-square Hardy–Weinberg check gives p = 0.0446 in the South Asian 
 
 The page itself states that the 10% heterozygote cutoff and upstream-splice analysis were exploratory. These results are therefore hypothesis-generating, not preregistered effect estimates. The alternative 4–5% calling threshold yielded 61 heterozygotes and should be reported alongside the primary 58-donor result when the analysis is reproduced.
 
-The four named short-read projects currently contain **190 runs and 184 unique BioSamples**, totaling **806,618 MB** and **2.610 trillion bases** before the conjecture’s tissue/donor filtering. `inventory_sra.py` and the committed RunInfo snapshots document this scale. They do not validate the selected 140 samples. A reproducible rerun needs a frozen `run_id → BioSample → donor → tissue → genotype → inclusion/exclusion` table before outcome analysis.
+The four named short-read projects currently contain **190 runs and 184 unique BioSamples**, totaling **806,618 MB** and **2.610 trillion bases** before the conjecture’s tissue/donor filtering. `inventory_sra.py` and the committed RunInfo summary document this scale. They do not validate the selected 140 samples. A reproducible rerun needs a frozen `run_id → BioSample → donor → tissue → genotype → inclusion/exclusion` table before outcome analysis.
 
 ### 3.2 Public QTL summaries verified in Open Targets 26.09
 
@@ -119,9 +119,22 @@ The tissue-peptide claims from 44 muscle samples/12 donors, 12 ventricles, and 7
 
 ### 5.1 Direct GWAS Catalog verification
 
-For `GCST90179162`, the GWAS Catalog currently reports **212,199 European-ancestry participants**, QRS duration, and an rs58255304 association of **+0.0267 units per deletion allele**, 95% interval **[0.019, 0.034]**, p = **2 × 10⁻¹²**. The conjecture’s direction—shorter QRS per INS/reference allele—is compatible with this positive DEL effect.
+For `GCST90179162`, the GWAS Catalog reports **212,199 European-ancestry participants**, QRS duration, and an rs58255304 association of **+0.0267 units per deletion allele**, 95% interval **[0.019, 0.034]**, p = **2 × 10⁻¹²**. The primary Young et al. supplement now resolves both the scale and the denominators.
 
-The catalog value is in analysis units, not milliseconds. The page’s **−0.21 ms per INS allele** was not independently verified from a primary millisecond-scale table and must not be substituted for the catalog estimate without the GWAS scaling convention. The conjecture’s 142,414-participant statement likewise requires reconciliation with the catalog’s 212,199.
+`verify_young_qrs.py` checks the exact rs58255304 rows in Supplementary Data 8 and Data 6 from workbook `41467_2022_32821_MOESM4_ESM.xlsx` (SHA-256 `367cfe9c1cd5624470ef659298c6cf07e628fa836bf53924842d8d7f0e516051`). Supplementary Data 8, row 139, reports effect allele **T (DEL)**, other allele **TC (INS/reference)**, EAF 0.4881, **β = +0.0267 SD**, SE 0.0038, p = **2.487 × 10⁻¹²**, and **β = +0.2097 ms** in the separate untransformed meta-analysis. Thus INS/reference corresponds to approximately **−0.2097 ms per allele**, verifying the conjecture’s direction and rounded millisecond value.
+
+The publication analyzed both raw millisecond phenotypes and rank-based inverse-normal-transformed phenotypes. The SD and ms estimates are separate meta-analyses; one is not arithmetically converted from the other.
+
+The sample sizes refer to different analysis levels:
+
+| Quantity | N | Interpretation |
+|---|---:|---|
+| Multi-ancestry rs58255304 result, Data 8 | 142,414 | Correct denominator for the displayed multi-ancestry DEL effects |
+| European rs58255304 result, Data 8 | 172,518 | Variant-specific European denominator; p = 8.795 × 10⁻¹¹ |
+| European conditional table, Data 6 | 171,334 | Separate conditional-analysis table denominator; do not mix with Data 8 |
+| Study-wide European maximum, main Table 1/GWAS Catalog | 212,199 | Maximum meta-analysis size, not the rs58255304-specific denominator |
+
+The original 142,414-versus-212,199 discrepancy is therefore resolved as **variant-specific multi-ancestry N versus study-wide European maximum**, not silently averaged or treated as equivalent.
 
 The 3 December 2026 [author correction](https://doi.org/10.1038/s41467-026-80240-1) changes “Morten Salling Olesen” to “Morten S. Olesen.” It does **not** alter the QRS results.
 
@@ -200,6 +213,11 @@ python3 analysis/evidence_audit/verify_opentargets.py \
 # Direct GWAS Catalog study and association records.
 python3 analysis/evidence_audit/verify_gwas.py \
   --output-dir analysis/evidence_audit/raw
+
+# Requires the 1.1-MB Young supplementary workbook, not committed.
+python3 analysis/evidence_audit/verify_young_qrs.py \
+  --xlsx 41467_2022_32821_MOESM4_ESM.xlsx \
+  --output analysis/evidence_audit/raw/young_qrs_supplement_verification.json
 
 # Public SRA RunInfo inventory; does not download RNA reads.
 python3 analysis/evidence_audit/inventory_sra.py \

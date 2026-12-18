@@ -56,6 +56,18 @@
       ]
     },
     {
+      "id": "Young_2022_QRS_supplement",
+      "version": "Supplementary Data workbook 41467_2022_32821_MOESM4_ESM.xlsx",
+      "publication": "https://doi.org/10.1038/s41467-022-32821-z",
+      "download": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-32821-z/MediaObjects/41467_2022_32821_MOESM4_ESM.xlsx",
+      "accessed": "2026-12-18",
+      "source_xlsx_sha256": "367cfe9c1cd5624470ef659298c6cf07e628fa836bf53924842d8d7f0e516051",
+      "source_xlsx_committed": false,
+      "artifact": "raw/young_qrs_supplement_verification.json",
+      "sha256": "316450b62df63119ec2dcc6ab4bf78e8425ab20426cee569a0cb7a797fae0589",
+      "note": "Data 8 row 139 resolves raw-ms/INT scales and variant-specific ancestry denominators; Data 6 row 243 is retained separately."
+    },
+    {
       "id": "Suhre_2025_proteomics",
       "version": "Supplementary workbook 41588_2025_2413_MOESM10_ESM.xlsx",
       "publication": "https://doi.org/10.1038/s41588-025-02413-w",
@@ -137,6 +149,7 @@
     "raw/conjecture_281_claims.json": "9e61b5c8f3b5e0549fab528c7e16d03c968a249f4fdf82faa5f9d5a4dfe5e349",
     "raw/gnomad_verification.json": "cb8032a52481484f48fa65f9b6ade60a4c230536e0539f73c0a95089c8a3e8a1",
     "raw/gwas_verification.json": "7101701789fd231421f3a3cd0bccb3bb187c527494f8c399928b013e7eb7d442",
+    "raw/young_qrs_supplement_verification.json": "316450b62df63119ec2dcc6ab4bf78e8425ab20426cee569a0cb7a797fae0589",
     "raw/opentargets_2609_verification.json": "d0dfee3adcb2f82279e3f897cf948173f7a90ce17902265600ec0575f7b61f18",
     "raw/sra_runinfo_summary.json": "0470b9d0865db9f1d2b26c63834233e3102e7f228ba8f12cc57827963ffc156d",
     "raw/suhre_srl_verification.json": "7ef71631046139aa3369f2ddbfe3c1013766c79832f77e841f8920cb894c6946"
