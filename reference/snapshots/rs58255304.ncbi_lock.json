@@ -1,0 +1,20 @@
+{
+  "refsnp_id": 58255304,
+  "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/58255304",
+  "retrieved": "2026-12-18",
+  "source_last_update_date": "2024-11-1T18:26Z",
+  "assembly": "GRCh38.p14",
+  "assembly_accession": "GCF_000001405.40",
+  "seq_id": "NC_000016.10",
+  "allele": {
+    "allele": {
+      "spdi": {
+        "seq_id": "NC_000016.10",
+        "position": 4206754,
+        "deleted_sequence": "CCCCC",
+        "inserted_sequence": "CCCC"
+      }
+    },
+    "hgvs": "NC_000016.10:g.4206759del"
+  }
+}
