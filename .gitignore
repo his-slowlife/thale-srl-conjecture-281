@@ -5,6 +5,8 @@
 # Analysis outputs
 /results/
 /work/
+/derived/
+.cache/
 *.tmp
 *.log
 

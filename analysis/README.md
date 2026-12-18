@@ -1,8 +1,26 @@
-# Computational reproducibility plan
+# Computational reproducibility plan — protocol v1.1
 
 ## Purpose
 
-The computational component reproduces the evidence structure behind Claude Conjecture 281 and tests the robustness of its definitions. It does not replace the prospective laboratory experiment.
+The computational component reproduces the evidence structure behind Claude Conjecture 281, locks sequence-level definitions, and tests robustness. It does not replace the prospective laboratory experiment.
+
+## Sequence-level reproduction
+
+Run:
+
+```bash
+python3 analysis/derive_srl_products.py --cache .cache/srl --output derived
+```
+
+The script downloads public Ensembl and RefSeq records, reconstructs the 932-, 857-, 486-, and 473-aa products, verifies their lengths and junctions, and checks the 857-aa product against the RefSeq translation. Optional `--proteome` accepts a local FASTA for exact peptide-substring checks.
+
+The audit fixes the one-base DEL as:
+
+- `NC_000016.10:g.4206759del`
+- `ENST00000572111.1:c.1411del`
+- `ENSP00000461179.1:p.Glu471ArgfsTer463`
+
+All analysis files must declare coordinate type and strand. Plus-strand C-run and minus-strand G-run notation are not interchangeable.
 
 ## Evidence labels
 
@@ -18,45 +36,53 @@ Reusing GTEx, gnomAD, or public RNA-seq samples analyzed by Anthropic is not ind
 
 ### 1. Reference and variant annotation
 
-- Freeze reference build, transcript accessions, exon boundaries, and variant representation.
+- Freeze reference build, transcript accessions, exon boundaries, variant representation, and protein products.
 - Record GRCh38 and transcript-strand transformations explicitly.
-- Validate the rs58255304 representation against an independent reference source.
-- Report all annotation-sensitive differences rather than selecting a favorable transcript model.
+- Use the normalized HGVS in `analysis/sequence_audit.md`.
+- Validate local donor haplotypes rather than assuming the GRCh38 or UniProt sequence is universal.
+- Report annotation-sensitive differences rather than selecting a favorable transcript model.
 
 ### 2. RNA-junction reproduction
 
-- Reimplement full-exon and upstream-splice junction definitions.
+- Reimplement full-exon and upstream-splice junction definitions from locked sequences.
 - Quantify long-form and shared SRL reads using versioned references.
 - Test exact-match and splice-aware mapping sensitivity.
-- Report ambiguous and multi-mapping reads.
+- Report ambiguous, multi-mapping, and repeat-region reads.
 - Preserve sample inclusion and exclusion manifests.
 
 ### 3. Allele-specific and linked-variant analysis
 
 - Separate allele-specific expression from total transcript abundance.
-- Evaluate the linked marker rs9924822 without assuming it is mechanistically interchangeable with rs58255304.
+- Evaluate linked marker rs9924822 without assuming it is mechanistically interchangeable with rs58255304.
 - Treat association and colocalization as motivation, not causal identification.
 - Do not infer individual-level causality from public summary statistics.
 
 ### 4. External replication assessment
 
-A dataset qualifies as external molecular replication only if all conditions hold:
-
-1. Its samples and measurements did not contribute to the conjecture.
-2. Inclusion criteria and outcome definitions are fixed before genotype-outcome inspection.
-3. Genotype and isoform measurements meet prespecified quality requirements.
-4. The analysis is reported regardless of direction.
+A dataset qualifies as external molecular replication only if its samples and measurements did not contribute to the conjecture, inclusion and outcomes are fixed before genotype-outcome inspection, genotype and isoform measurements pass quality requirements, and the analysis is reported regardless of direction.
 
 If no dataset meets these conditions, the final paper must state that independent evidence comes from the new laboratory experiment alone.
 
-## Reproducibility requirements
+## Data provenance
 
-- Pin software and reference versions.
-- Store accession-level manifests and checksums where available.
-- Generate raw-to-summary outputs through scripts without manual table editing.
-- Use immutable analysis releases for the final manuscript.
-- Publish the deviations log alongside results.
-- Never redistribute controlled-access human data.
+Every dataset record includes accession, download date, version, checksum where available, inclusion criteria, preprocessing, and exclusions. Reference downloads are cached locally and should be assigned SHA-256 checksums in the released manifest. Controlled-access human data are never redistributed.
+
+## Independent implementation
+
+Key analyses should be independently reimplemented from the raw data and locked biological definitions. Replaying existing code alone is insufficient. At least one alternative mapping or summarization implementation must test whether the central RNA result depends on a particular algorithmic choice.
+
+## Alternative explanations
+
+The analysis plan explicitly addresses linked variants, mapping bias, transcript-annotation sensitivity, allele assignment, NMD, tissue composition, and batch effects. Bulk RNA-seq interpretations must not assume identical tissue composition across genotypes or studies.
+
+## Power planning
+
+```bash
+python3 -m pip install -r analysis/requirements.txt
+python3 analysis/power_planning.py --clone-sd 0.10 --batch-sd 0.10
+```
+
+The simulation uses conservative clone-level summaries with fixed background and genotype-by-background terms. It demonstrates planning scenarios only. Final power requires blinded variance estimates from the actual assay and differentiation workflow.
 
 ## Statistical scope
 
@@ -64,9 +90,10 @@ No genome-wide candidate search may be folded into the confirmatory analysis. Ne
 
 ## Planned outputs
 
-- Reference and annotation manifest.
-- Accession-level sample manifest.
+- Sequence, transcript, protein, and diagnostic-peptide manifests.
+- Accession-level sample manifest with provenance and checksums.
 - Junction-count and allele-specific summary tables.
 - Robustness report for mapping and annotation choices.
-- Reproducibility figures with batch/sample counts and uncertainty.
+- Simulation-based power report using blinded variance estimates.
+- Reproducibility figures with sample counts and uncertainty.
 - A clear statement of which evidence is independent and which is not.

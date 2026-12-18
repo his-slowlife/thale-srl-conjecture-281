@@ -1,25 +1,30 @@
-version: "1.0"
+version: "1.1"
 as_of: "2026-12-18"
 source_conjecture: "https://conjectures.claude.com/genome-gazing/281"
 note: "These resources are identified for computational reproducibility. Inclusion does not imply independent replication or current access authorization."
+
+variant_lock:
+  rsid: "rs58255304"
+  assembly: "GRCh38"
+  strand: "SRL minus strand"
+  conjecture_shorthand: "chr16:4206754 TC>T"
+  ensembl_mapping: "16:4206755-4206759 CCCCC/CCC/CCCC on plus strand"
+  hgvsg_one_base_del: "NC_000016.10:g.4206759del"
+  hgvsc_one_base_del: "ENST00000572111.1:c.1411del"
+  audit: "analysis/sequence_audit.md"
 
 resources:
   - id: "gnomAD_v4.1.1"
     type: "population_genotypes"
     access: "public_summary"
-    scope:
-      - "rs58255304"
-      - "rs201805957"
-      - "rs9924822"
+    scope: ["rs58255304", "rs201805957", "rs9924822"]
     planned_use: "Reproduce allele and homozygote counts; inspect other rare variants in the long-form exon"
     evidence_label: "computational_reproducibility"
 
   - id: "GTEx_v10"
     type: "RNA_junctions_and_splicing_QTL"
     access: "mixed_public_and_controlled"
-    tissues:
-      - "heart_left_ventricle"
-      - "skeletal_muscle"
+    tissues: ["heart_left_ventricle", "skeletal_muscle"]
     planned_use: "Reproduce junction and splicing-QTL summaries using public tables"
     restriction: "Do not redistribute controlled individual-level data"
     evidence_label: "computational_reproducibility"
@@ -62,12 +67,21 @@ resources:
     evidence_label: "computational_reproducibility"
 
 reference_records:
+  - "ENST00000572111.1 and ENSP00000461179.1: reference NMD transcript and 486-aa product"
+  - "ENST00000399609.7: canonical 473-aa short product"
+  - "NM_001435440.1 and NP_001422369.1: 857-aa upstream-splice product"
+  - "UniProt Q86TD4 and reviewed isoforms, including Q86TD4-1"
   - "GENCODE 44 and 50 SRL transcript annotations"
-  - "RefSeq NM_001435440"
-  - "UniProt Q86TD4 human sarcalumenin"
-  - "UniProt P13666 rabbit sarcalumenin"
-  - "UniProt Q7TQ48 mouse sarcalumenin"
-  - "GRCh38 chr16:4206727-4208104, minus strand"
+  - "GRCh38 SRL long-form exon, minus strand"
+
+provenance_fields_required:
+  - "accession"
+  - "download_date"
+  - "version"
+  - "checksum_if_available"
+  - "inclusion_criteria"
+  - "preprocessing"
+  - "sample_exclusions"
 
 release_policy:
   public_data: "Release manifests, code, derived nonrestricted summaries, and checksums"
