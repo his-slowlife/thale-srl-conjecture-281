@@ -142,8 +142,17 @@ analysis:
 exploratory_models:
   alphagenome:
     path: "analysis/model_predictions/alphagenome_srl.py"
-    status: "not_run_requires_api_key"
+    status: "completed_exploratory"
+    report: "analysis/model_predictions/alphagenome_results.md"
     role: "exploratory RNA and splicing predictions only"
+  splice_triangulation:
+    path: "analysis/model_predictions/splice_triangulation"
+    status: "completed_exploratory"
+    models: ["SpliceAI 1.3.1", "Pangolin 1.0.2", "MMSplice 2.3.0"]
+    report: "analysis/model_predictions/splice_triangulation/splice_triangulation.md"
+    comparison: "analysis/model_predictions/splice_triangulation/splice_prediction_comparison.csv"
+    role: "exploratory donor-site and exon-inclusion predictions only; not independent biological replication"
+    controls_required: "length-matched one-base deletions, local negative controls, and known splice-positive controls"
   simplefold:
     path: "analysis/model_predictions/make_simplefold_inputs.py"
     status: "sequence_locked_inputs_only_no_predictions"
