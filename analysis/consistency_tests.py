@@ -2,6 +2,7 @@
 """Cross-artifact consistency tests for the SRL protocol and computational package."""
 import argparse
 import csv
+import hashlib
 import importlib.util
 import json
 import sys
@@ -81,6 +82,25 @@ def main():
         assert "85%" in text, f"Current hierarchical power summary missing in {relative}"
         assert "approximately 80%" not in text, f"Outdated power wording in {relative}"
     print("PASS current power summaries and null-calibration disclosure")
+
+    splice_root = ROOT / "analysis/model_predictions/splice_triangulation"
+    provenance = json.loads((splice_root / "splice_provenance.json").read_text())
+    for relative, expected in provenance["sha256"].items():
+        actual = hashlib.sha256((splice_root / relative).read_bytes()).hexdigest()
+        assert actual == expected, f"Splice artifact checksum mismatch: {relative}"
+    with open(splice_root / "splice_prediction_comparison.csv", newline="") as handle:
+        splice = list(csv.DictReader(handle))
+    assert len(splice) == 14
+    sa_target = next(x for x in splice if x["model"] == "SpliceAI" and x["feature"] == "upstream_donor")
+    assert sa_target["coordinate"] == "chr16:4206953"
+    assert abs(float(sa_target["effect_value"]) + 0.14138683676719666) < 1e-12
+    pangolin_target = [x for x in splice if x["model"] == "Pangolin" and x["feature"] == "upstream_donor"]
+    assert len(pangolin_target) == 4 and all(float(x["effect_value"]) < 0 for x in pangolin_target)
+    mm = next(x for x in splice if x["model"] == "MMSplice")
+    assert abs(float(mm["effect_value"])) < 0.03
+    assert study["exploratory_models"]["alphagenome"]["status"] == "completed_exploratory"
+    assert study["exploratory_models"]["splice_triangulation"]["status"] == "completed_exploratory"
+    print("PASS splice checksums, model directions, MMSplice scale, and exploratory statuses")
 
     power_module = load_module("power", "analysis/power_planning.py")
     scenario = power_module.default_scenarios(.10, .10, .05)[0]
