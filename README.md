@@ -2,6 +2,18 @@
 
 **Preregistered experimental protocol for a causal test of a common human SRL frameshift affecting sarcalumenin isoforms and cardiac calcium handling.**
 
+## For prospective academic lab partners — start here
+
+**Goal:** a reciprocal isogenic test of SRL RNA processing and 932/857/486-aa proteoforms, followed by conditional SERCA2a/calcium analysis under chronic tachycardic stress.
+
+- **[Collaboration brief](grant/collaboration_brief.md)** — concise entry point for a Lead PI and host institution.
+- **[Stage-Gate application](grant/anthropic_application.md)** — scope, decision gates, timeline, risk register, and budget.
+- **[Exploratory triangulation](analysis/model_predictions/splice_triangulation/splice_triangulation.md)** — completed SpliceAI/Pangolin/MMSplice analysis, with AlphaGenome 2 linked separately.
+- **Planning envelope:** $120,000 cash plus $100,000 Claude credits, subject to eligibility and competitive review.
+- **Host role:** eligible PI/institution, donor hiPSC lines, precision editing and structural QC, maturing hiPSC-CMs, orthogonal proteomics, and paired pacing/calcium imaging.
+
+![SRL locus and four sequence-locked proteoforms](analysis/figures/srl_locus_proteoforms.svg)
+
 ## Status
 
 **Protocol version 1.2.** The repository contains the scientific protocol, offline sequence snapshots, checksum manifests, full hierarchical power simulations, consistency tests, and scientific narrative for an Anthropic Exploration Grant. **No new biological results are reported.** Separate supplementary reports contain exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice predictions; these are not confirmatory evidence and are not incorporated into H1–H4. A systematic public-evidence audit separates verified source values, computational reproducibility, and unresolved claims.
@@ -16,6 +28,7 @@ PREREG v1.2 remains immutable at Git blob SHA-1 `c7109b913c9294ac8b27ae7d123817f
 |---|---|---|
 | AlphaGenome 2 “has not been run” | [AlphaGenome 2 report](analysis/model_predictions/alphagenome_results.md), 18 December 2026 | Completed exploratory predictions; no H1–H4 change and no biological replication |
 | Original 500-simulation, normal-reference power summary | [Power calibration v2](analysis/power_calibration_v2/power_calibration_v2.md) | Completed exploratory calibration; original 85% scenario is historical, not final calibrated power |
+| Single low-variance planning point | [Power sensitivity v3](analysis/power_sensitivity_v3/power_sensitivity_v3.md) | Completed 64-scenario effect/variance grid and paired-H3 analysis; no design-rule change |
 | Normal mixed-model contrast as primary inference | [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_v1_0.md) | Clone-level Student t inference is proposed, **not active**, pending prospective approval and final-layout calibration |
 | Broad H1–H4 experimental narrative | [Stage-Gate grant plan](grant/anthropic_application.md) | H1/H2 form the base molecular test; H3 is conditional; H4 is a separately resourced stretch aim |
 
@@ -57,6 +70,8 @@ Under the planning scenario of three clones per background-genotype cell, two ba
 The completed [power calibration v2](analysis/power_calibration_v2/power_calibration_v2.md) provides 5,000 actual REML fits per primary scenario and 10,000 clone-level simulations. It confirms anti-conservative normal inference: **8.00% null rejection and 92.00% coverage** for three clones. Balanced clone-level t(8) inference gave **5.10% null rejection**, **94.90% coverage**, and **77.84% power** for the homogeneous 20% reduction. Four clones gave **90.23% clone-level power** under the same hypothetical variances, but this does not alter the frozen blinded-review expansion rule. Shared-batch scenarios and parametric-bootstrap sensitivity are reported separately; Kenward–Roger external validation remains pending.
 
 The completed [power sensitivity v3](analysis/power_sensitivity_v3/power_sensitivity_v3.md) adds **64 scenarios × 20,000 simulations** across 20%/35%/50% effects and SDs of 0.10–0.25. For a 20% H1/H2 effect, three-clone power falls from **76.86% at SD 0.10** to **28.27% at SD 0.20**; four-clone values are **90.73%** and **38.52%**. The paired H3 model removes clone/batch intercepts but retains response heterogeneity: a 20% interaction has **48.74%/63.70%** power for three/four clones at response SD 0.10. These exploratory results strengthen the case for blinded variance review; they do not change the registered design.
+
+![Power sensitivity for H1/H2 and paired H3](analysis/figures/power_sensitivity_v3_heatmap.svg)
 
 ## Systematic evidence audit
 

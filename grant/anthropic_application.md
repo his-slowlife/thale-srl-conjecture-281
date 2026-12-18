@@ -180,7 +180,7 @@ According to the [official Grants FAQ](https://conjectures.claude.com/grants-faq
 - Offline sequence lock and four-product FASTA resources.
 - Completed exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice outputs with raw files and limitations.
 - Thirty-five-claim evidence audit, QRS source reconciliation, and public-data provenance.
-- Hierarchical simulations, calibration v2, shared-batch stress test, and a proposed—not active—statistical addendum.
+- Hierarchical simulations, calibration v2, shared-batch stress test, 64-scenario power sensitivity v3 including paired H3, and a proposed—not active—statistical addendum.
 - Cross-artifact consistency tests and open-science release rules.
 
 **Required from the host team before submission/activation**
@@ -190,5 +190,5 @@ According to the [official Grants FAQ](https://conjectures.claude.com/grants-faq
 3. Vendor quotations and a feasible Stage 0–2 critical path within the base budget.
 4. Empirical assay-feasibility data and prospective approval of endpoint-denominator clarification.
 5. Prospective statistical-addendum approval, frozen batch/plate/randomization manifest, blinded variances, and final-layout calibration.
-6. Calibrated pacing/capture/viability criteria and H3-specific paired-design power assessment.
+6. Calibrated pacing/capture/viability criteria and final-layout H3 paired-design power recalibration using blinded response variances.
 7. Final novelty review and confirmation that Conjecture 281 remains open for applications.

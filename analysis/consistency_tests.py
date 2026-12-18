@@ -80,8 +80,20 @@ def main():
     assert "full H2 proteomics is **not** promised" in grant_text
     assert study["grant_stage_gate"]["status"] == "proposed_planning_envelope_no_prereg_change"
     assert study["operational_clarifications"]["status"] == "proposed_not_active_pending_prospective_approval_no_prereg_change"
+    assert "For prospective academic lab partners — start here" in readme
+    assert "analysis/figures/srl_locus_proteoforms.svg" in readme
+    assert "analysis/figures/power_sensitivity_v3_heatmap.svg" in readme
+    assert "power sensitivity v3" in registered
+    assert "64-scenario power sensitivity v3" in grant_text
+    assert "final-layout H3 paired-design power recalibration using blinded response variances" in grant_text
+    brief = (ROOT / "grant/collaboration_brief.md").read_text()
+    assert "https://conjectures.claude.com/genome-gazing/281" in brief
+    assert "conjectures.claude.com/c/281" not in brief
+    workflow = (ROOT / "analysis/github_actions_ci.yml").read_text()
+    assert "analysis/derive_srl_products.py" in workflow
+    assert "analysis/consistency_tests.py" in workflow
     assert (ROOT / "LICENSE").is_file()
-    for snapshot_copy in (ROOT / "reference/snapshots").glob("SRL_*.fasta"):
+    for snapshot_copy in (ROOT / "reference/snapshots").glob("SRL_*.fasta"): 
         canonical = ROOT / "reference/derived" / snapshot_copy.name
         assert canonical.is_file() and snapshot_copy.read_bytes() == canonical.read_bytes()
     print("PASS version crosswalk, Stage-Gate grant, license, and derived-FASTA consistency")
@@ -231,6 +243,17 @@ def main():
     assert float(sensitivity_point("h3_paired", "c4", "reduction_50", .20)["rejection_rate"]) == .95385
     assert study["power"]["sensitivity_v3"]["status"] == "completed_exploratory_sensitivity_no_prereg_change"
     print("PASS sensitivity-v3 checksums, 64 scenarios, null calibration, and paired-H3 limits")
+
+    figure_prov = json.loads((ROOT / "analysis/figures/provenance.json").read_text())
+    assert figure_prov["status"] == "generated_scientific_display_assets_no_new_results"
+    assert hashlib.sha256((ROOT / "analysis/generate_figures.py").read_bytes()).hexdigest() == figure_prov["code_sha256"]
+    for relative, expected in figure_prov["source_sha256"].items():
+        assert hashlib.sha256((ROOT / relative).read_bytes()).hexdigest() == expected
+    for relative, expected in figure_prov["output_sha256"].items():
+        path = ROOT / relative
+        assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == expected
+        assert path.read_text().startswith("<?xml") and "<svg" in path.read_text()
+    print("PASS partner brief, CI template, and reproducible SVG figure checksums")
 
     power_module = load_module("power", "analysis/power_planning.py")
     scenario = power_module.default_scenarios(.10, .10, .05)[0]
