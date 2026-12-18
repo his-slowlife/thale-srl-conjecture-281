@@ -1,0 +1,46 @@
+{
+  "status": "exploratory_statistical_sensitivity_no_prereg_change",
+  "run_date": "2026-12-18",
+  "scenario_count": 64,
+  "simulations_per_scenario": 20000,
+  "environment": {
+    "python": "3.12.12",
+    "numpy": "2.2.5",
+    "scipy": "1.16.2"
+  },
+  "config": {
+    "effects": {
+      "null": 0.0,
+      "reduction_20": 0.2,
+      "reduction_35": 0.35,
+      "reduction_50": 0.5
+    },
+    "sd_grid": [
+      0.1,
+      0.15,
+      0.2,
+      0.25
+    ],
+    "designs": {
+      "c3": {
+        "clones": 3,
+        "df": 8
+      },
+      "c4": {
+        "clones": 4,
+        "df": 12
+      }
+    },
+    "batches": 2,
+    "technical": 2,
+    "technical_sd": 0.05,
+    "base_seed": 18281
+  },
+  "interpretation_limit": "Normal-component planning simulations only; not empirical variances, biological results, final-layout calibration, or authorization to change the registered design.",
+  "code_sha256": "188075fe7907280f3d66664c0d741590698b6e86589487e8c143e80279ad0cb7",
+  "output_sha256": {
+    "h1h2_sensitivity.csv": "b1cf3466e085364ebf348447be2ea4f309dc3703eb2e7499c358244326e2150b",
+    "h3_paired_sensitivity.csv": "4814806f4c546b464316c9dbad55437d478afcfc97954623683866499235fd7b"
+  },
+  "validation": "64 scenarios passed null/coverage, monotonicity, noncentral-t agreement, and uniqueness checks; H3 pairing cancels intercepts but retains response heterogeneity."
+}
