@@ -1,99 +1,65 @@
-# Computational reproducibility plan — protocol v1.1
+# Computational reproducibility — protocol v1.2
 
-## Purpose
+## Validation layers
 
-The computational component reproduces the evidence structure behind Claude Conjecture 281, locks sequence-level definitions, and tests robustness. It does not replace the prospective laboratory experiment.
+The repository separates:
 
-## Sequence-level reproduction
+1. **offline reference validation:** snapshots, CDS-aware sequence derivation, independent HGVS checks, and checksum manifests;
+2. **computational reproducibility:** reanalysis of public data underlying the conjecture;
+3. **external molecular replication:** genuinely unused samples with prospective outcomes;
+4. **experimental causal validation:** new editing, molecular, functional, and rescue experiments;
+5. **exploratory model predictions:** AlphaGenome and structural models, which cannot affect confirmatory decisions.
 
-Run:
+No layer is silently substituted for another.
+
+## Offline reference audit
 
 ```bash
-python3 analysis/derive_srl_products.py --cache .cache/srl --output derived
+python3 analysis/derive_srl_products.py --output derived
 ```
 
-The script downloads public Ensembl and RefSeq records, reconstructs the 932-, 857-, 486-, and 473-aa products, verifies their lengths and junctions, and checks the 857-aa product against the RefSeq translation. Optional `--proteome` accepts a local FASTA for exact peptide-substring checks.
+This requires no network. It verifies all SHA-256 checksums, annotated CDS starts, independent Ensembl/NCBI HGVS records, four product sequences, committed FASTAs, and diagnostic peptides.
 
-The audit fixes the one-base DEL as:
+For the full reviewed-proteome check:
 
-- `NC_000016.10:g.4206759del`
-- `ENST00000572111.1:c.1411del`
-- `ENSP00000461179.1:p.Glu471ArgfsTer463`
+```bash
+python3 analysis/download_reference_proteome.py --output .cache/uniprot_human_reviewed.fasta.gz
+python3 analysis/derive_srl_products.py --output derived_with_proteome \
+  --proteome .cache/uniprot_human_reviewed.fasta.gz
+```
 
-All analysis files must declare coordinate type and strand. Plus-strand C-run and minus-strand G-run notation are not interchangeable.
+The dynamic UniProt response must match the locked SHA-256. A changed response is a new reference version, not a silent update.
 
-## Evidence labels
-
-Every analysis output must carry one of these labels:
-
-- **computational_reproducibility:** reuses public data or summaries that informed the original conjecture;
-- **external_molecular_replication:** uses samples and measurements that did not inform the conjecture, with outcomes fixed before inspecting associations;
-- **exploratory:** any analysis outside the registered hypotheses.
-
-Reusing GTEx, gnomAD, or public RNA-seq samples analyzed by Anthropic is not independent biological replication.
-
-## Analysis modules
-
-### 1. Reference and variant annotation
-
-- Freeze reference build, transcript accessions, exon boundaries, variant representation, and protein products.
-- Record GRCh38 and transcript-strand transformations explicitly.
-- Use the normalized HGVS in `analysis/sequence_audit.md`.
-- Validate local donor haplotypes rather than assuming the GRCh38 or UniProt sequence is universal.
-- Report annotation-sensitive differences rather than selecting a favorable transcript model.
-
-### 2. RNA-junction reproduction
-
-- Reimplement full-exon and upstream-splice junction definitions from locked sequences.
-- Quantify long-form and shared SRL reads using versioned references.
-- Test exact-match and splice-aware mapping sensitivity.
-- Report ambiguous, multi-mapping, and repeat-region reads.
-- Preserve sample inclusion and exclusion manifests.
-
-### 3. Allele-specific and linked-variant analysis
-
-- Separate allele-specific expression from total transcript abundance.
-- Evaluate linked marker rs9924822 without assuming it is mechanistically interchangeable with rs58255304.
-- Treat association and colocalization as motivation, not causal identification.
-- Do not infer individual-level causality from public summary statistics.
-
-### 4. External replication assessment
-
-A dataset qualifies as external molecular replication only if its samples and measurements did not contribute to the conjecture, inclusion and outcomes are fixed before genotype-outcome inspection, genotype and isoform measurements pass quality requirements, and the analysis is reported regardless of direction.
-
-If no dataset meets these conditions, the final paper must state that independent evidence comes from the new laboratory experiment alone.
-
-## Data provenance
-
-Every dataset record includes accession, download date, version, checksum where available, inclusion criteria, preprocessing, and exclusions. Reference downloads are cached locally and should be assigned SHA-256 checksums in the released manifest. Controlled-access human data are never redistributed.
-
-## Independent implementation
-
-Key analyses should be independently reimplemented from the raw data and locked biological definitions. Replaying existing code alone is insufficient. At least one alternative mapping or summarization implementation must test whether the central RNA result depends on a particular algorithmic choice.
-
-## Alternative explanations
-
-The analysis plan explicitly addresses linked variants, mapping bias, transcript-annotation sensitivity, allele assignment, NMD, tissue composition, and batch effects. Bulk RNA-seq interpretations must not assume identical tissue composition across genotypes or studies.
-
-## Power planning
+## Full hierarchical power analysis
 
 ```bash
 python3 -m pip install -r analysis/requirements.txt
-python3 analysis/power_planning.py --clone-sd 0.10 --batch-sd 0.10
+python3 analysis/power_planning.py --simulations 500 --output results/power.json
 ```
 
-The simulation uses conservative clone-level summaries with fixed background and genotype-by-background terms. It demonstrates planning scenarios only. Final power requires blinded variance estimates from the actual assay and differentiation workflow.
+The simulator explicitly generates two backgrounds, two genotypes per background, independent clones, batches within clones, and technical measurements. It fits fixed genotype, background, and genotype-by-background effects with random clone and batch components.
 
-## Statistical scope
+The primary estimand is the equal-weight average of the two background-specific genotype effects. Background-specific estimates and interaction are always reported. Sign reversal precludes a unified claim regardless of the average.
 
-No genome-wide candidate search may be folded into the confirmatory analysis. New candidates discovered during reproduction belong in a separate exploratory report and cannot change the SRL primary endpoint.
+Current 500-simulation scenarios give 85% average-effect power for a homogeneous 20% reduction under planning SDs of 0.10/0.10/0.05. Null false positives are 7.2% and coverage is 92.8%, so final submission requires blinded pilot variances, null calibration, convergence auditing, and clone-level small-sample sensitivity. The stored JSON is a scenario report, not an empirical power guarantee.
 
-## Planned outputs
+## Consistency tests
 
-- Sequence, transcript, protein, and diagnostic-peptide manifests.
-- Accession-level sample manifest with provenance and checksums.
-- Junction-count and allele-specific summary tables.
-- Robustness report for mapping and annotation choices.
-- Simulation-based power report using blinded variance estimates.
-- Reproducibility figures with sample counts and uncertainty.
-- A clear statement of which evidence is independent and which is not.
+```bash
+python3 analysis/consistency_tests.py
+python3 analysis/consistency_tests.py --word /path/to/protocol.docx
+```
+
+The tests cover checksum manifests, YAML/FASTA product lengths, design arithmetic, independent variant locks, diagnostic-peptide positions, current power summaries, and an actual hierarchical mixed-model fit. The optional DOCX mode checks key values against Markdown and YAML.
+
+## Public-data analysis rules
+
+Every output is labeled `computational_reproducibility`, `external_molecular_replication`, or `exploratory`. Reusing GTEx, gnomAD, or public RNA-seq samples analyzed by Anthropic is not independent biological replication.
+
+Every dataset record includes accession, download date, version, checksum where available, inclusion criteria, preprocessing, and exclusions. Controlled-access data are never redistributed.
+
+Key analyses require independent implementation from raw data and locked biological definitions. Alternative explanations include linked variants, mapping bias, annotation sensitivity, allele assignment, NMD, tissue composition, and batch effects. No genome-wide search may alter the confirmatory SRL endpoint.
+
+## Exploratory models
+
+See `analysis/model_predictions/README.md`. AlphaGenome requires an API key and has not been run. SimpleFold2 files are sequence-locked inputs only. Structural predictions do not demonstrate binding, affinity, stability, or physiological function.
