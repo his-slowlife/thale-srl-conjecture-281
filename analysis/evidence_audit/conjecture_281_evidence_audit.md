@@ -6,7 +6,7 @@
 
 > This audit does not modify PREREG v1.2, H1–H4, endpoints, or decision rules. Reanalysis of a dataset used by the conjecture is **computational reproducibility**, not independent biological replication. The conjecture page is a non-peer-reviewed scientific source containing new analyses and literature-derived evidence; those two layers are audited separately.
 
-The uploaded review called this object “No. 242.” The canonical URL and repository identifier are **Genome Gazing 281**; 242 may be a display or catalog ordinal and should not be used as the persistent study identifier.
+The persistent study identifier is **Genome Gazing 281**, matching the canonical URL and repository identifier. Display or catalog ordinals are not used as persistent study identifiers.
 
 ## Executive assessment
 
@@ -64,7 +64,7 @@ The genome deletion-allele frequency is 0.5447726, so the reference/insertion fr
 
 For `rs201805957`, the public VCFs report 7 alternative-allele homozygotes in genomes and 56 in exomes, totaling **63**, exactly as stated in the conjecture’s limitation. This observation weakens any expectation of a severe, fully penetrant phenotype in INS/INS individuals, but it does not exclude subtle or stress-dependent effects.
 
-A nominal chi-square Hardy–Weinberg check gives p = 0.0446 in the South Asian genome group and non-significant values in the other displayed ancestry groups. This is not strong evidence of genotyping failure after considering four groups, but the blanket phrase “matched Hardy–Weinberg expectation in each group” is too strong without the exact test and multiplicity convention. The pooled multi-ancestry genome set is strongly non-HWE, as expected when allele frequencies differ across ancestry groups; that pooled test is not a valid quality-control conclusion.
+A nominal chi-square Hardy–Weinberg check gives p = 0.0446 in the South Asian genome group and non-significant values in the other displayed ancestry groups. This is not strong evidence of genotyping failure after considering four groups, and the blanket phrase “matched Hardy–Weinberg expectation in each group” is too strong without the exact test and multiplicity convention. The pooled multi-ancestry genome set is strongly non-HWE, as expected when allele frequencies differ across ancestry groups; that pooled test is not a valid quality-control conclusion.
 
 ## 3. Human RNA evidence
 
@@ -148,7 +148,7 @@ For the QRS credible set:
 - the corresponding rs58255304 **CLPP = 0.2037822**;
 - only two variants colocalize in that comparison.
 
-**Interpretation:** H4 supports a shared signal between QRS and exon use. It does not show that rs58255304 is the causal variant. A lead-variant PIP of 0.240 and CLPP of 0.204 leave substantial probability on linked alternatives. The attachment’s shorthand “H4 = 0.996” is numerically reasonable but incomplete without PIP and CLPP.
+**Interpretation:** H4 supports a shared signal between QRS and exon use. It does not show that rs58255304 is the causal variant. A lead-variant PIP of 0.240 and CLPP of 0.204 leave substantial probability on linked alternatives. Reporting H4 alone is therefore incomplete; PIP and CLPP are required for variant-level interpretation.
 
 Heart-rate and multi-trait HCM associations in the same linked region are supportive locus context only. They are not evidence that editing rs58255304 will change heart rate, cardiomyopathy, or clinical outcomes.
 
