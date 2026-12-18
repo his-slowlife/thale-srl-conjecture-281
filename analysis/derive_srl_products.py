@@ -37,15 +37,15 @@ def fetch(name: str, cache: Path) -> str:
     target = cache / f"{name}.txt"
     if target.exists():
         return target.read_text()
-    request = urllib.request.Request(URLS[name], headers={"User-Agent": "thale-srl-sequence-audit/1.0"})
+    request = urllib.request.Request(URLS[name], headers={
+        "User-Agent": "thale-srl-sequence-audit/1.0",
+        "Content-Type": "text/plain",
+        "Accept": "text/plain",
+    })
     with urllib.request.urlopen(request, timeout=60) as response:
         text = response.read().decode()
     target.write_text(text)
     return text
-
-
-def fasta_sequence(text: str) -> str:
-    return "".join(line.strip() for line in text.splitlines() if not line.startswith(">")).upper()
 
 
 def clean_sequence(text: str) -> str:
@@ -80,18 +80,6 @@ def common_prefix_suffix(a: str, b: str) -> tuple[int, int]:
     while suffix < min(len(a), len(b)) - prefix and a[-1 - suffix] == b[-1 - suffix]:
         suffix += 1
     return prefix, suffix
-
-
-def tryptic_peptides(sequence: str, max_missed: int = 1):
-    cuts = [0]
-    for i, aa in enumerate(sequence[:-1]):
-        if aa in "KR" and sequence[i + 1] != "P":
-            cuts.append(i + 1)
-    cuts.append(len(sequence))
-    for missed in range(max_missed + 1):
-        for i in range(len(cuts) - missed - 1):
-            start, end = cuts[i], cuts[i + missed + 1]
-            yield sequence[start:end], start + 1, end, missed
 
 
 def main():
@@ -139,9 +127,6 @@ def main():
     proteome = None
     if args.proteome:
         records = []
-        for record in fasta_sequence(args.proteome.read_text()).split(">"):
-            pass
-        # Parse without removing internal sequence whitespace.
         for record in args.proteome.read_text().split(">"):
             if record:
                 records.append(record.splitlines())
@@ -159,6 +144,8 @@ def main():
             "position": products[product].find(peptide) + 1,
             "unique_among_four_products": peptide not in others,
         }
+        assert item["position"] > 0
+        assert item["unique_among_four_products"]
         if proteome is not None:
             item["proteome_hits"] = [header for header, sequence in proteome if peptide in sequence]
         report["candidates"].append(item)
