@@ -1,0 +1,55 @@
+{
+  "created": "2026-12-18",
+  "reference_build": "GRCh38/hg38",
+  "variant": {
+    "rsid": "rs58255304",
+    "vcf": "chr16:4206754 TC>T",
+    "hgvsg": "NC_000016.10:g.4206759del",
+    "fasta_ref_check": "TC at chr16:4206754-4206755",
+    "deleted_base_after_left_anchor": "C at chr16:4206755 in the VCF representation"
+  },
+  "target_mapping": {
+    "skipped_full_exon_segment": "chr16:4206727-4206952",
+    "skipped_length_nt": 226,
+    "alternative_exon_start": "chr16:4206953",
+    "upstream_junction": "chr16:4204634-4206952:-",
+    "variant_to_alternative_exon_start": 199
+  },
+  "inputs": {
+    "chr16.fa.gz": {
+      "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr16.fa.gz",
+      "sha256": "588201116a650cffa36b15a9a37cd149db63b0790485fd6653cbba6be89371ed",
+      "committed": false
+    },
+    "chr16.fa": {
+      "derived_from": "chr16.fa.gz",
+      "sha256": "3b5cb8d62fc9d7f256799e2daca37bcd4edc9f462fa607c5847043504593c551",
+      "committed": false
+    },
+    "gencode.v38.annotation.gtf.gz": {
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/gencode.v38.annotation.gtf.gz",
+      "sha256": "22020df0d3356e965868f4b193e89fa13e838b950a574349f7fcd461ac01c050",
+      "committed": false
+    },
+    "inputs/gencode.v38.SRL.gtf": {
+      "derived_from": "GENCODE v38 header plus SRL gene/transcript/exon records; CDS, start_codon, stop_codon, and UTR features omitted",
+      "sha256": "18fca01b3c0f5a7c78f10699edfef2f76a52b3987f491bf8d7ef750d53dffab9",
+      "committed": true,
+      "output_equivalence_check": "Pangolin and MMSplice outputs byte-identical to results from the full SRL feature set"
+    },
+    "inputs/rs58255304.vcf": {
+      "sha256": "682577d660151b0ccb460dd5cfc9e682dfddd85eda747c8bec0ed97629cc7215",
+      "committed": true
+    },
+    "inputs/rs58255304.csv": {
+      "sha256": "d3cd1042fe201f402292c3a774791caee341e8deee703876779d0a43b661cd9c",
+      "committed": true
+    },
+    "SpliceAI bundled annotations/grch38.txt": {
+      "package": "spliceai==1.3.1",
+      "annotation": "GENCODE v24 canonical",
+      "sha256": "565c0ea83f66b2210182364c3d626fef526229e3d02f444bab247329b6695f2c",
+      "committed": false
+    }
+  }
+}
