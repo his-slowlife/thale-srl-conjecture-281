@@ -4,7 +4,7 @@
 
 ## Status
 
-**Protocol version 1.2.** The repository contains the scientific protocol, offline sequence snapshots, checksum manifests, full hierarchical power simulations, consistency tests, and scientific narrative for an Anthropic Exploration Grant. **No new biological results or model predictions are reported.**
+**Protocol version 1.2.** The repository contains the scientific protocol, offline sequence snapshots, checksum manifests, full hierarchical power simulations, consistency tests, and scientific narrative for an Anthropic Exploration Grant. **No new biological results are reported.** A separate supplementary report contains exploratory AlphaGenome 2 predictions; these are not confirmatory evidence and are not incorporated into H1–H4.
 
 This is a **preregistered experimental protocol / Stage 1 Registered Report proposal**, not a formally accepted Registered Report. Formal Stage 1 status requires journal peer review before confirmatory results are known.
 
@@ -41,6 +41,17 @@ python3 analysis/power_planning.py --simulations 500 --output results/power.json
 
 Under the planning scenario of three clones per background-genotype cell, two batches per clone, two technical measurements per batch, and clone/batch/technical SDs of 0.10/0.10/0.05, the homogeneous 20% reduction scenario gives **85% power** among valid fits. This is a preliminary scenario, not an empirical guarantee. The null scenario gave a **7.2% false-positive rate** and **92.8% coverage**, indicating slightly anti-conservative uncertainty estimates. Final power requires blinded pilot variances, convergence auditing, and null calibration.
 
+## Supplementary AlphaGenome 2 analysis
+
+The [exploratory AlphaGenome report](analysis/model_predictions/alphagenome_results.md) contains actual model outputs for three cardiac contexts with observed tracks. Its main observations are:
+
+- predicted SRL RNA direction is context-dependent: +0.2257, +0.0449, and −0.0660 log(ALT/REF) in the selected observed tracks;
+- the reconstructed upstream junction `chr16:4204634-4206952:-` shows REF > ALT in all three contexts;
+- the largest target-junction effect occurs in left ventricle myocardium, with predicted counts 0.2068 REF versus 0.1637 ALT;
+- low predicted counts, uncalibrated indel scores, and lack of length-matched controls preclude statistical or biological confirmation.
+
+These outputs are supplementary model predictions, not independent replication, and do not alter the protocol.
+
 ## Experimental design summary
 
 - Two donor backgrounds and reciprocal one-base editing; prime editing preferred subject to host validation.
@@ -64,7 +75,7 @@ If intact-protein validation fails, the protein endpoint is **not evaluable**; R
 - [`analysis/power_planning.py`](analysis/power_planning.py) — full hierarchical mixed-model scenarios.
 - [`analysis/power_scenario_results.json`](analysis/power_scenario_results.json) — 500-simulation scenario results.
 - [`analysis/consistency_tests.py`](analysis/consistency_tests.py) — cross-artifact consistency tests.
-- [`analysis/model_predictions/`](analysis/model_predictions/) — exploratory AlphaGenome 2 and structural pipelines.
+- [`analysis/model_predictions/`](analysis/model_predictions/) — exploratory model pipelines and supplementary results.
 - [`reference/`](reference/) — locked input and derived sequences with checksums.
 - [`grant/anthropic_application.md`](grant/anthropic_application.md) — scientific grant narrative and submission blockers.
 - [`data/datasets.yml`](data/datasets.yml) — data resources and provenance rules.
@@ -79,7 +90,7 @@ The tests verify reference checksums, product lengths, design arithmetic, indepe
 
 ## Exploratory models
 
-AlphaGenome 2 is prepared for REF/ALT RNA and splicing assessment using VCF `chr16:4206754 TC>T`; it requires an API key and has not been run. SimpleFold2 input generation uses sequence-locked SRL products and SERCA2a `P16615-2` (997 aa), not SERCA2b. Structural outputs would be hypotheses about interfaces, not evidence of binding, affinity, or physiological function. Neither model can alter H1–H4 or the registered decision rules.
+AlphaGenome 2 uses the locked VCF `chr16:4206754 TC>T` and requires an API key. SimpleFold2 input generation uses sequence-locked SRL products and SERCA2a `P16615-2` (997 aa), not SERCA2b. SimpleFold2 has not been run. Structural outputs would be hypotheses about interfaces, not evidence of binding, affinity, or physiological function. Neither model can alter H1–H4 or the registered decision rules.
 
 ## Open-science policy
 

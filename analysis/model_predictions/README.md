@@ -1,6 +1,6 @@
 # Exploratory model predictions
 
-These work packages are **outside the confirmatory H1–H4 endpoints**. Model outputs cannot change the registered primary endpoint, decision thresholds, or interpretation rules. No model predictions have been run or reported by the current repository.
+These work packages are **outside the confirmatory H1–H4 endpoints**. Model outputs cannot change the registered primary endpoint, decision thresholds, or interpretation rules. AlphaGenome 2 predictions are now available in the supplementary report linked below. SimpleFold2 has not been run; only sequence-locked inputs are generated.
 
 ## 1. AlphaGenome 2 — variant and splicing assessment
 
@@ -15,6 +15,14 @@ alternate_bases: T
 
 This is the left-anchored representation of the one-base deletion on the plus strand. It is consistent with NCBI SPDI `NC_000016.10:4206754:CCCCC:CCCC` and HGVS `NC_000016.10:g.4206759del`. Do not submit `ENST00000572111.1:c.1411del` as a genomic REF/ALT variant.
 
+### Supplementary results
+
+See [`alphagenome_results.md`](alphagenome_results.md) for the completed exploratory analysis using `alphagenome` 2.1.0 and three cardiac contexts with observed tracks. The report includes signed RNA effects, raw REF/ALT target-junction counts, track-level imputation metadata, and limitations.
+
+The main observations are context-dependent RNA direction and REF > ALT for the reconstructed upstream junction in all three contexts. These are model outputs, not biological validation. Length-matched indel controls remain a required next step.
+
+### Reproduction utilities
+
 The supplied `alphagenome_srl.py` utility:
 
 1. reads the API key only from `ALPHAGENOME_API_KEY`;
@@ -23,6 +31,8 @@ The supplied `alphagenome_srl.py` utility:
 4. runs RNA_SEQ, SPLICE_SITES, SPLICE_SITE_USAGE, and SPLICE_JUNCTIONS scorers;
 5. saves tidy scores, variant metadata, package version, condition, and imputation metadata.
 
+`extract_alphagenome_junctions.py` additionally extracts signed REF/ALT junction counts. Junction coordinates returned by the API are already reference-aligned for indels; no manual coordinate shift is applied.
+
 Example:
 
 ```bash
@@ -30,7 +40,9 @@ python3 -m pip install alphagenome anndata pandas
 export ALPHAGENOME_API_KEY="..."
 python3 analysis/model_predictions/alphagenome_srl.py --list-conditions
 python3 analysis/model_predictions/alphagenome_srl.py \
-  --condition 'VERIFIED_SUPPORTED_CONDITION' \
+  --condition 'CL:0000746' \
+  --condition 'UBERON:0006566' \
+  --condition 'UBERON:0000948_CL:0002098' \
   --output results/alphagenome
 ```
 
@@ -68,6 +80,7 @@ CellGemma is deferred until suitable project-specific baseline expression data e
 
 - AlphaGenome 2 getting started: https://www.alphagenomedocs.com/getting_started.html
 - AlphaGenome variant scoring and indel handling: https://www.alphagenomedocs.com/variant_scoring.html
+- AlphaGenome indel tutorial: https://www.alphagenomedocs.com/colabs/v2/working_with_indels.html
 - SimpleFold2 paper: https://arxiv.org/abs/2612.08478
 - SimpleFold2 official repository: https://github.com/apple-aiml-research/ml-simplefold
 - SERCA2a UniProt record: https://www.uniprot.org/uniprotkb/P16615/entry
