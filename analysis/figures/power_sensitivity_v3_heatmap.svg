@@ -1,0 +1,884 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="766.701719pt" height="649.290313pt" viewBox="0 0 766.701719 649.290313" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 649.290313 
+L 766.701719 649.290313 
+L 766.701719 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 45.261719 297.72 
+L 369.916264 297.72 
+L 369.916264 81.72 
+L 45.261719 81.72 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#paf6c3f052c)">
+    <image xlink:href="data:image/png;base64,
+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" id="imageff4040c48b" transform="scale(1 -1) translate(0 -216)" x="45.261719" y="-81.72" width="324.72" height="216"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="ma1f0e6ec0c" d="M 0 0 
+L 0 3.5 
+" style="stroke: #18313b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="85.843537" y="297.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="167.007173" y="297.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="248.17081" y="297.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="329.334446" y="297.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <path d="M 45.261719 297.72 
+L 45.261719 81.72 
+" clip-path="url(#paf6c3f052c)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <path d="M 126.425355 297.72 
+L 126.425355 81.72 
+" clip-path="url(#paf6c3f052c)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <path d="M 207.588991 297.72 
+L 207.588991 81.72 
+" clip-path="url(#paf6c3f052c)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <path d="M 288.752628 297.72 
+L 288.752628 81.72 
+" clip-path="url(#paf6c3f052c)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <path d="M 369.916264 297.72 
+L 369.916264 81.72 
+" clip-path="url(#paf6c3f052c)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="text_1">
+     <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="207.588991" y="313.195" transform="rotate(-0 207.588991 313.195)">SD grid value</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_10">
+      <defs>
+       <path id="me8b0352d81" d="M 0 0 
+L -3.5 0 
+" style="stroke: #18313b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#me8b0352d81" x="45.261719" y="117.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: end; fill: #18313b" x="38.261719" y="121.7075" transform="rotate(-0 38.261719 121.7075)">20%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#me8b0352d81" x="45.261719" y="189.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: end; fill: #18313b" x="38.261719" y="193.702344" transform="rotate(-0 38.261719 193.702344)">35%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#me8b0352d81" x="45.261719" y="261.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: end; fill: #18313b" x="38.261719" y="265.702344" transform="rotate(-0 38.261719 265.702344)">50%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <path d="M 45.261719 81.72 
+L 369.916264 81.72 
+" clip-path="url(#paf6c3f052c)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 45.261719 153.72 
+L 369.916264 153.72 
+" clip-path="url(#paf6c3f052c)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_15">
+      <path d="M 45.261719 225.72 
+L 369.916264 225.72 
+" clip-path="url(#paf6c3f052c)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_16">
+      <path d="M 45.261719 297.72 
+L 369.916264 297.72 
+" clip-path="url(#paf6c3f052c)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="15.175" y="189.72" transform="rotate(-90 15.175 189.72)">Reduction</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 45.261719 297.72 
+L 45.261719 81.72 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 369.916264 297.72 
+L 369.916264 81.72 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 45.261719 297.72 
+L 369.916264 297.72 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 45.261719 81.72 
+L 369.916264 81.72 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="85.843537" y="120.632812" transform="rotate(-0 85.843537 120.632812)">76.9%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="167.007173" y="120.632812" transform="rotate(-0 167.007173 120.632812)">45.0%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="248.17081" y="120.632812" transform="rotate(-0 248.17081 120.632812)">28.3%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="329.334446" y="120.632812" transform="rotate(-0 329.334446 120.632812)">19.8%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="85.843537" y="192.632812" transform="rotate(-0 85.843537 192.632812)">99.9%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="167.007173" y="192.632812" transform="rotate(-0 167.007173 192.632812)">94.0%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="248.17081" y="192.632812" transform="rotate(-0 248.17081 192.632812)">75.1%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="329.334446" y="192.632812" transform="rotate(-0 329.334446 192.632812)">56.9%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="85.843537" y="264.645" transform="rotate(-0 85.843537 264.645)">100.0%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="167.007173" y="264.645" transform="rotate(-0 167.007173 264.645)">100.0%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="248.17081" y="264.632812" transform="rotate(-0 248.17081 264.632812)">98.9%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="329.334446" y="264.632812" transform="rotate(-0 329.334446 264.632812)">92.5%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="207.588991" y="71.72" transform="rotate(-0 207.588991 71.72)">H1/H2 · 3 clones · t(8)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 434.847173 297.72 
+L 759.501719 297.72 
+L 759.501719 81.72 
+L 434.847173 81.72 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p5d27164e2a)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAcMAAAEsCAYAAAC/lNiJAAAEyklEQVR4nO3XMUpDYRBGUd9LIKVIICBYCAFL7e2Cu3ATKdw/ugen+It7zgo+mOIy28f95/cBgH877PvqCQy5IAB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkHdcPYC5fdtWT2Dg5XJePYGh9+vr6gkM+QwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIC84/P5afUGhr5vn6snMPD1dl09gaHH02n1BIZ8hgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQN4fYjgG6BSrh6cAAAAASUVORK5CYII=" id="imagea692a818fb" transform="scale(1 -1) translate(0 -216)" x="434.847173" y="-81.72" width="324.72" height="216"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_10">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="475.428991" y="297.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="556.592628" y="297.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="637.756264" y="297.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="718.919901" y="297.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_21">
+      <path d="M 434.847173 297.72 
+L 434.847173 81.72 
+" clip-path="url(#p5d27164e2a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_22">
+      <path d="M 516.01081 297.72 
+L 516.01081 81.72 
+" clip-path="url(#p5d27164e2a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_23">
+      <path d="M 597.174446 297.72 
+L 597.174446 81.72 
+" clip-path="url(#p5d27164e2a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_24">
+      <path d="M 678.338082 297.72 
+L 678.338082 81.72 
+" clip-path="url(#p5d27164e2a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_25">
+      <path d="M 759.501719 297.72 
+L 759.501719 81.72 
+" clip-path="url(#p5d27164e2a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="597.174446" y="313.195" transform="rotate(-0 597.174446 313.195)">SD grid value</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_8">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#me8b0352d81" x="434.847173" y="117.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#me8b0352d81" x="434.847173" y="189.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#me8b0352d81" x="434.847173" y="261.72" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_29">
+      <path d="M 434.847173 81.72 
+L 759.501719 81.72 
+" clip-path="url(#p5d27164e2a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_30">
+      <path d="M 434.847173 153.72 
+L 759.501719 153.72 
+" clip-path="url(#p5d27164e2a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_31">
+      <path d="M 434.847173 225.72 
+L 759.501719 225.72 
+" clip-path="url(#p5d27164e2a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_32">
+      <path d="M 434.847173 297.72 
+L 759.501719 297.72 
+" clip-path="url(#p5d27164e2a)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="424.322173" y="189.72" transform="rotate(-90 424.322173 189.72)">Reduction</text>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 434.847173 297.72 
+L 434.847173 81.72 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 759.501719 297.72 
+L 759.501719 81.72 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 434.847173 297.72 
+L 759.501719 297.72 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 434.847173 81.72 
+L 759.501719 81.72 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="475.428991" y="120.632812" transform="rotate(-0 475.428991 120.632812)">90.7%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="556.592628" y="120.645" transform="rotate(-0 556.592628 120.645)">60.2%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="637.756264" y="120.632812" transform="rotate(-0 637.756264 120.632812)">38.5%</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="718.919901" y="120.632812" transform="rotate(-0 718.919901 120.632812)">26.9%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="475.428991" y="192.645" transform="rotate(-0 475.428991 192.645)">100.0%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="556.592628" y="192.632812" transform="rotate(-0 556.592628 192.632812)">99.0%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="637.756264" y="192.632812" transform="rotate(-0 637.756264 192.632812)">89.3%</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="718.919901" y="192.632812" transform="rotate(-0 718.919901 192.632812)">73.3%</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="475.428991" y="264.645" transform="rotate(-0 475.428991 264.645)">100.0%</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="556.592628" y="264.645" transform="rotate(-0 556.592628 264.645)">100.0%</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="637.756264" y="264.632812" transform="rotate(-0 637.756264 264.632812)">99.9%</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="718.919901" y="264.632812" transform="rotate(-0 718.919901 264.632812)">98.5%</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="597.174446" y="71.72" transform="rotate(-0 597.174446 71.72)">H1/H2 · 4 clones · t(12)</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_12">
+    <path d="M 45.261719 587.16 
+L 369.916264 587.16 
+L 369.916264 371.16 
+L 45.261719 371.16 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p78d38cc9d9)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAcMAAAEsCAYAAAC/lNiJAAAE3klEQVR4nO3XMUpDQRhGUaMRBVshBLtgRBAUwcYdiJuxcI/prVyNPBcxxfC456zgg2G4/JuXr+/ljFW73F7MnsCA+7v97AkMej0eZk9g0PnsAQAwmxgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAOSJIQB5YghAnhgCkCeGAORtb66vZm9g0Of72+wJDPh4epg9gUGPu9vZExjkMgQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPI2p9+fZfYIxjzvd7MnMGD58wVXzxOunssQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHI+weYRQ7HlhG+gwAAAABJRU5ErkJggg==" id="imagee0827d8bf9" transform="scale(1 -1) translate(0 -216)" x="45.261719" y="-371.16" width="324.72" height="216"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_19">
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="85.843537" y="587.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="85.843537" y="602.135" transform="rotate(-0 85.843537 602.135)">0.10</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="167.007173" y="587.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="167.007173" y="602.124688" transform="rotate(-0 167.007173 602.124688)">0.15</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="248.17081" y="587.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="248.17081" y="602.135" transform="rotate(-0 248.17081 602.135)">0.20</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="329.334446" y="587.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="329.334446" y="602.124688" transform="rotate(-0 329.334446 602.124688)">0.25</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_37">
+      <path d="M 45.261719 587.16 
+L 45.261719 371.16 
+" clip-path="url(#p78d38cc9d9)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_38">
+      <path d="M 126.425355 587.16 
+L 126.425355 371.16 
+" clip-path="url(#p78d38cc9d9)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_25">
+     <g id="line2d_39">
+      <path d="M 207.588991 587.16 
+L 207.588991 371.16 
+" clip-path="url(#p78d38cc9d9)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_40">
+      <path d="M 288.752628 587.16 
+L 288.752628 371.16 
+" clip-path="url(#p78d38cc9d9)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_27">
+     <g id="line2d_41">
+      <path d="M 369.916264 587.16 
+L 369.916264 371.16 
+" clip-path="url(#p78d38cc9d9)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="text_38">
+     <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="207.588991" y="617.135" transform="rotate(-0 207.588991 617.135)">Response SD grid value</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_15">
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#me8b0352d81" x="45.261719" y="407.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_39">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: end; fill: #18313b" x="38.261719" y="411.1475" transform="rotate(-0 38.261719 411.1475)">20%</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#me8b0352d81" x="45.261719" y="479.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: end; fill: #18313b" x="38.261719" y="483.142344" transform="rotate(-0 38.261719 483.142344)">35%</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#me8b0352d81" x="45.261719" y="551.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: end; fill: #18313b" x="38.261719" y="555.142344" transform="rotate(-0 38.261719 555.142344)">50%</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_45">
+      <path d="M 45.261719 371.16 
+L 369.916264 371.16 
+" clip-path="url(#p78d38cc9d9)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_46">
+      <path d="M 45.261719 443.16 
+L 369.916264 443.16 
+" clip-path="url(#p78d38cc9d9)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_47">
+      <path d="M 45.261719 515.16 
+L 369.916264 515.16 
+" clip-path="url(#p78d38cc9d9)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_48">
+      <path d="M 45.261719 587.16 
+L 369.916264 587.16 
+" clip-path="url(#p78d38cc9d9)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="text_42">
+     <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="15.175" y="479.16" transform="rotate(-90 15.175 479.16)">Reduction</text>
+    </g>
+   </g>
+   <g id="patch_13">
+    <path d="M 45.261719 587.16 
+L 45.261719 371.16 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 369.916264 587.16 
+L 369.916264 371.16 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 45.261719 587.16 
+L 369.916264 587.16 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 45.261719 371.16 
+L 369.916264 371.16 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="85.843537" y="410.072813" transform="rotate(-0 85.843537 410.072813)">48.7%</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="167.007173" y="410.072813" transform="rotate(-0 167.007173 410.072813)">25.9%</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="248.17081" y="410.085" transform="rotate(-0 248.17081 410.085)">16.6%</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="329.334446" y="410.085" transform="rotate(-0 329.334446 410.085)">12.6%</text>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="85.843537" y="482.072813" transform="rotate(-0 85.843537 482.072813)">95.8%</text>
+   </g>
+   <g id="text_48">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="167.007173" y="482.072813" transform="rotate(-0 167.007173 482.072813)">70.0%</text>
+   </g>
+   <g id="text_49">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="248.17081" y="482.072813" transform="rotate(-0 248.17081 482.072813)">46.9%</text>
+   </g>
+   <g id="text_50">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="329.334446" y="482.072813" transform="rotate(-0 329.334446 482.072813)">32.7%</text>
+   </g>
+   <g id="text_51">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="85.843537" y="554.085" transform="rotate(-0 85.843537 554.085)">100.0%</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="167.007173" y="554.072813" transform="rotate(-0 167.007173 554.072813)">97.7%</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="248.17081" y="554.072813" transform="rotate(-0 248.17081 554.072813)">85.5%</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="329.334446" y="554.085" transform="rotate(-0 329.334446 554.085)">68.4%</text>
+   </g>
+   <g id="text_55">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="207.588991" y="361.16" transform="rotate(-0 207.588991 361.16)">H3 paired · 3 clones · t(8)</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_17">
+    <path d="M 434.847173 587.16 
+L 759.501719 587.16 
+L 759.501719 371.16 
+L 434.847173 371.16 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p02fca4d493)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAcMAAAEsCAYAAAC/lNiJAAAE1klEQVR4nO3XwUlDQRhGUZ9koWABQggIrgRFkLRgEVbhwmKsRbA2n0XM4ifccyr4NjN3Znv9/NqvgDF3tzfTE1j0eLyfnsCi6+kBADBNDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8sQQgDwxBCBPDAHIE0MA8g7b9AKWPT2cpiew4P3teXoCi86n4/QEFvkZApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAeWIIQJ4YApAnhgDkiSEAedv3788+PYI1H+eX6QksOOzepJdu/3ONXjqnEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByBNDAPLEEIA8MQQgTwwByPsHpmAOGCmIP2gAAAAASUVORK5CYII=" id="imaged17f8851a1" transform="scale(1 -1) translate(0 -216)" x="434.847173" y="-371.16" width="324.72" height="216"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_28">
+     <g id="line2d_49">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="475.428991" y="587.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_56">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="475.428991" y="602.135" transform="rotate(-0 475.428991 602.135)">0.10</text>
+     </g>
+    </g>
+    <g id="xtick_29">
+     <g id="line2d_50">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="556.592628" y="587.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_57">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="556.592628" y="602.124688" transform="rotate(-0 556.592628 602.124688)">0.15</text>
+     </g>
+    </g>
+    <g id="xtick_30">
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="637.756264" y="587.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_58">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="637.756264" y="602.135" transform="rotate(-0 637.756264 602.135)">0.20</text>
+     </g>
+    </g>
+    <g id="xtick_31">
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#ma1f0e6ec0c" x="718.919901" y="587.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_59">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="718.919901" y="602.124688" transform="rotate(-0 718.919901 602.124688)">0.25</text>
+     </g>
+    </g>
+    <g id="xtick_32">
+     <g id="line2d_53">
+      <path d="M 434.847173 587.16 
+L 434.847173 371.16 
+" clip-path="url(#p02fca4d493)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_33">
+     <g id="line2d_54">
+      <path d="M 516.01081 587.16 
+L 516.01081 371.16 
+" clip-path="url(#p02fca4d493)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_34">
+     <g id="line2d_55">
+      <path d="M 597.174446 587.16 
+L 597.174446 371.16 
+" clip-path="url(#p02fca4d493)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_35">
+     <g id="line2d_56">
+      <path d="M 678.338082 587.16 
+L 678.338082 371.16 
+" clip-path="url(#p02fca4d493)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="xtick_36">
+     <g id="line2d_57">
+      <path d="M 759.501719 587.16 
+L 759.501719 371.16 
+" clip-path="url(#p02fca4d493)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="text_60">
+     <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="597.174446" y="617.135" transform="rotate(-0 597.174446 617.135)">Response SD grid value</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_22">
+     <g id="line2d_58">
+      <g>
+       <use xlink:href="#me8b0352d81" x="434.847173" y="407.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_59">
+      <g>
+       <use xlink:href="#me8b0352d81" x="434.847173" y="479.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_60">
+      <g>
+       <use xlink:href="#me8b0352d81" x="434.847173" y="551.16" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_61">
+      <path d="M 434.847173 371.16 
+L 759.501719 371.16 
+" clip-path="url(#p02fca4d493)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_62">
+      <path d="M 434.847173 443.16 
+L 759.501719 443.16 
+" clip-path="url(#p02fca4d493)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_63">
+      <path d="M 434.847173 515.16 
+L 759.501719 515.16 
+" clip-path="url(#p02fca4d493)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="ytick_28">
+     <g id="line2d_64">
+      <path d="M 434.847173 587.16 
+L 759.501719 587.16 
+" clip-path="url(#p02fca4d493)" style="fill: none; stroke: #ffffff; stroke-width: 2; stroke-linecap: square"/>
+     </g>
+    </g>
+    <g id="text_61">
+     <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="424.322173" y="479.16" transform="rotate(-90 424.322173 479.16)">Reduction</text>
+    </g>
+   </g>
+   <g id="patch_18">
+    <path d="M 434.847173 587.16 
+L 434.847173 371.16 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 759.501719 587.16 
+L 759.501719 371.16 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 434.847173 587.16 
+L 759.501719 587.16 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 434.847173 371.16 
+L 759.501719 371.16 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="475.428991" y="410.072813" transform="rotate(-0 475.428991 410.072813)">63.7%</text>
+   </g>
+   <g id="text_63">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="556.592628" y="410.072813" transform="rotate(-0 556.592628 410.072813)">35.0%</text>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="637.756264" y="410.072813" transform="rotate(-0 637.756264 410.072813)">22.3%</text>
+   </g>
+   <g id="text_65">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="718.919901" y="410.072813" transform="rotate(-0 718.919901 410.072813)">15.4%</text>
+   </g>
+   <g id="text_66">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="475.428991" y="482.072813" transform="rotate(-0 475.428991 482.072813)">99.4%</text>
+   </g>
+   <g id="text_67">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="556.592628" y="482.072813" transform="rotate(-0 556.592628 482.072813)">85.1%</text>
+   </g>
+   <g id="text_68">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="637.756264" y="482.072813" transform="rotate(-0 637.756264 482.072813)">61.7%</text>
+   </g>
+   <g id="text_69">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="718.919901" y="482.072813" transform="rotate(-0 718.919901 482.072813)">44.9%</text>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="475.428991" y="554.085" transform="rotate(-0 475.428991 554.085)">100.0%</text>
+   </g>
+   <g id="text_71">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="556.592628" y="554.072813" transform="rotate(-0 556.592628 554.072813)">99.8%</text>
+   </g>
+   <g id="text_72">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="637.756264" y="554.072813" transform="rotate(-0 637.756264 554.072813)">95.4%</text>
+   </g>
+   <g id="text_73">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #ffffff" x="718.919901" y="554.072813" transform="rotate(-0 718.919901 554.072813)">83.3%</text>
+   </g>
+   <g id="text_74">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="597.174446" y="361.16" transform="rotate(-0 597.174446 361.16)">H3 paired · 4 clones · t(12)</text>
+   </g>
+  </g>
+  <g id="text_75">
+   <text style="font-weight: 700; font-size: 22px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="390.861719" y="23.170625" transform="rotate(-0 390.861719 23.170625)">Power is a design assumption to calibrate — not a fixed promise</text>
+  </g>
+  <g id="text_76">
+   <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #8d4c5c" x="390.861719" y="639" transform="rotate(-0 390.861719 639)">64 scenarios; 20,000 simulations per scenario. Exploratory normal-component planning; not final-layout calibration or empirical variance.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paf6c3f052c">
+   <rect x="45.261719" y="81.72" width="324.654545" height="216"/>
+  </clipPath>
+  <clipPath id="p5d27164e2a">
+   <rect x="434.847173" y="81.72" width="324.654545" height="216"/>
+  </clipPath>
+  <clipPath id="p78d38cc9d9">
+   <rect x="45.261719" y="371.16" width="324.654545" height="216"/>
+  </clipPath>
+  <clipPath id="p02fca4d493">
+   <rect x="434.847173" y="371.16" width="324.654545" height="216"/>
+  </clipPath>
+ </defs>
+</svg>
