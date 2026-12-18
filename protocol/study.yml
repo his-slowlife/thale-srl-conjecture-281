@@ -86,6 +86,18 @@ power:
   null_scenario_coverage_95: 0.928
   interpretation: "Preliminary scenarios only; null behavior is slightly anti-conservative and requires sensitivity analysis and pilot-based recalibration"
   final_requirement: "Blinded variance estimates, convergence audit, null calibration, and final simulation report before submission"
+  calibration_v2:
+    path: "analysis/power_calibration_v2/power_calibration_v2.md"
+    status: "completed_exploratory_calibration_no_prereg_change"
+    normal_nested_c3_null_rejection: 0.08004802881729037
+    normal_nested_c3_null_coverage: 0.9199519711827097
+    clone_t_nested_c3_null_rejection: 0.051
+    clone_t_nested_c3_null_coverage: 0.949
+    clone_t_nested_c3_homogeneous_20_percent_power: 0.7784
+    clone_t_nested_c4_homogeneous_20_percent_power: 0.9023
+    shared_batch_warning: "Naive independent-clone inference is invalid for shared batches; null rejection was 0.1696"
+    kenward_roger: "external_R_lmerTest_validation_pending_not_run_here"
+    rule: "No sample-size or inference rule changes without a formal dated protocol amendment before unblinding"
 
 conditions:
   basal:
@@ -166,6 +178,7 @@ evidence_audit:
   status: "completed_computational_reproducibility"
   scope: "gnomAD, GTEx/Open Targets summaries, GWAS Catalog, plasma proteomics, public RNA-seq inventory, and mechanistic literature"
   causal_limit: "QRS/exon H4 does not identify rs58255304 as causal; PIP and CLPP must be reported"
+  qrs_reconciliation: "Young Data 8 verifies +0.0267 SD and +0.2097 ms per DEL; multi-ancestry variant N=142414, European variant N=172518, conditional-table N=171334, and study-wide European maximum N=212199 are distinct"
   unresolved: "The 0.39 allele-specific RNA estimate, splice-read counts, homozygote percentages, and long-read classifications require a frozen sample manifest and read-level code"
   rule: "Evidence-audit results do not modify H1-H4, endpoints, or decision rules"
 

@@ -40,7 +40,7 @@ Key distinctions:
 - QRS/LV-exon H4 = 0.9963335 is reported together with rs58255304 PIP = 0.2400639 and CLPP = 0.2037822, so variant-level causality is not inferred;
 - the plasma peptide `ALYADTAPQDK` does not distinguish 932-aa from 857-aa protein;
 - the conjecture-specific allele-specific RNA and long-read estimates remain not independently recomputed until exact sample manifests and read-level code are available;
-- the QRS sample-size discrepancy (142,414 on the conjecture page versus 212,199 in the current GWAS Catalog) is explicit.
+- Young et al. Supplementary Data 8 resolves the QRS sample sizes and scales: 142,414 is the multi-ancestry rs58255304 N, 172,518 is the European variant N, and 212,199 is the study-wide European maximum; DEL effects are +0.0267 SD and +0.2097 ms in separate analyses.
 
 Reproduction commands and source limitations are documented in the audit. These analyses do not modify PREREG v1.2 or H1–H4.
 
@@ -55,7 +55,9 @@ The simulator explicitly generates two backgrounds, two genotypes per background
 
 The primary estimand is the equal-weight average of the two background-specific genotype effects. Background-specific estimates and interaction are always reported. Sign reversal precludes a unified claim regardless of the average.
 
-Current 500-simulation scenarios give 85% average-effect power for a homogeneous 20% reduction under planning SDs of 0.10/0.10/0.05. Null false positives are 7.2% and coverage is 92.8%, so final submission requires blinded pilot variances, null calibration, convergence auditing, and clone-level small-sample sensitivity. The stored JSON is a scenario report, not an empirical power guarantee.
+The original 500-simulation scenarios give 85% normal-reference average-effect power for a homogeneous 20% reduction under planning SDs of 0.10/0.10/0.05. The stored JSON is a historical scenario report, not an empirical power guarantee.
+
+[`power_calibration_v2/power_calibration_v2.md`](power_calibration_v2/power_calibration_v2.md) now reports 5,000 actual REML fits per primary scenario, 10,000 clone-level simulations, 2,000 × 499 clone-level parametric-bootstrap sensitivity, four-clone scenarios, and shared-batch sensitivity. For three nested clones, normal mixed-model null rejection is 8.00% and coverage 92.00%; clone-level t(8) gives 5.10%, 94.90%, and 77.84% power for the homogeneous 20% reduction. Four clones give 90.23% clone-level power under unchanged hypothetical variances. These results do not modify PREREG or authorize outcome-driven expansion. Kenward–Roger remains an external R/lmerTest validation with a committed fixture and unexecuted-here script.
 
 ## Consistency tests
 
@@ -64,7 +66,7 @@ python3 analysis/consistency_tests.py
 python3 analysis/consistency_tests.py --word /path/to/protocol.docx
 ```
 
-The tests cover checksum manifests, YAML/FASTA product lengths, design arithmetic, independent variant locks, diagnostic-peptide positions, current power summaries, exploratory splice outputs, evidence-audit source checksums and causal-claim limits, and an actual hierarchical mixed-model fit. The optional DOCX mode checks key values against Markdown and YAML.
+The tests cover checksum manifests, YAML/FASTA product lengths, design arithmetic, independent variant locks, diagnostic-peptide positions, original power summaries, completed calibration-v2 outputs, exploratory splice outputs, evidence-audit source checksums and causal-claim limits, and an actual hierarchical mixed-model fit. The optional DOCX mode checks the frozen document against its original key values, not later supplementary additions.
 
 ## Public-data analysis rules
 

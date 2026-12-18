@@ -127,8 +127,40 @@ def main():
     gwas = json.loads((evidence_root / "raw/gwas_verification.json").read_text())
     assert gwas["initial_sample_size"] == "212,199 European ancestry individuals"
     assert gwas["association"]["beta"] == "0.0267 unit increase"
+    young = json.loads((evidence_root / "raw/young_qrs_supplement_verification.json").read_text())
+    young_multi = young["multi_ancestry_qrs"]
+    assert young_multi["variant_specific_sample_size"] == 142414
+    assert young_multi["european_variant_specific_sample_size"] == 172518
+    assert young_multi["beta_inverse_normal_transformed_sd"] == 0.0267
+    assert young_multi["beta_untransformed_ms"] == 0.2097
+    assert young_multi["p_value"] == 2.487e-12
+    assert young["european_conditional_table"]["sample_size"] == 171334
+    assert young["study_wide_maximum"]["european_sample_size"] == 212199
     assert study["evidence_audit"]["status"] == "completed_computational_reproducibility"
-    print("PASS evidence checksums, 35-claim matrix, primary-source values, and causal-claim limits")
+    print("PASS evidence checksums, 35-claim matrix, resolved QRS scales/denominators, and causal-claim limits")
+
+    calibration_root = ROOT / "analysis/power_calibration_v2"
+    calibration_prov = json.loads((calibration_root / "provenance.json").read_text())
+    for relative, expected in calibration_prov["result_files"].items():
+        actual = hashlib.sha256((calibration_root / relative).read_bytes()).hexdigest()
+        assert actual == expected, f"Calibration result checksum mismatch: {relative}"
+    with open(calibration_root / "calibration_summary.csv", newline="") as handle:
+        calibration = list(csv.DictReader(handle))
+    assert len(calibration) == 9
+    calibration_by_key = {(r["scenario"], r["design"]): r for r in calibration}
+    null_c3 = calibration_by_key[("null", "nested_c3")]
+    assert float(null_c3["clone_rejection"]) == 0.051
+    assert float(null_c3["clone_coverage"]) == 0.949
+    assert float(null_c3["mixed_rejection"]) > 0.065
+    homogeneous_c3 = calibration_by_key[("homogeneous_20_percent_reduction", "nested_c3")]
+    homogeneous_c4 = calibration_by_key[("homogeneous_20_percent_reduction", "nested_c4")]
+    assert float(homogeneous_c3["clone_rejection"]) == 0.7784
+    assert float(homogeneous_c4["clone_rejection"]) == 0.9023
+    shared_null = calibration_by_key[("null", "shared_c3")]
+    assert float(shared_null["clone_rejection"]) == 0.1696
+    assert float(shared_null["clone_coverage"]) < 0.90
+    assert study["power"]["calibration_v2"]["status"] == "completed_exploratory_calibration_no_prereg_change"
+    print("PASS calibration-v2 checksums, null calibration, power, and shared-batch limits")
 
     power_module = load_module("power", "analysis/power_planning.py")
     scenario = power_module.default_scenarios(.10, .10, .05)[0]

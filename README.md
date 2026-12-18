@@ -39,7 +39,9 @@ python3 -m pip install -r analysis/requirements.txt
 python3 analysis/power_planning.py --simulations 500 --output results/power.json
 ```
 
-Under the planning scenario of three clones per background-genotype cell, two batches per clone, two technical measurements per batch, and clone/batch/technical SDs of 0.10/0.10/0.05, the homogeneous 20% reduction scenario gives **85% power** among valid fits. This is a preliminary scenario, not an empirical guarantee. The null scenario gave a **7.2% false-positive rate** and **92.8% coverage**, indicating slightly anti-conservative uncertainty estimates. Final power requires blinded pilot variances, convergence auditing, and null calibration.
+Under the planning scenario of three clones per background-genotype cell, two batches per clone, two technical measurements per batch, and clone/batch/technical SDs of 0.10/0.10/0.05, the original 500-fit normal-reference scenario gave **85% power** among valid fits. This is a historical preliminary scenario, not an empirical guarantee.
+
+The completed [power calibration v2](analysis/power_calibration_v2/power_calibration_v2.md) provides 5,000 actual REML fits per primary scenario and 10,000 clone-level simulations. It confirms anti-conservative normal inference: **8.00% null rejection and 92.00% coverage** for three clones. Balanced clone-level t(8) inference gave **5.10% null rejection**, **94.90% coverage**, and **77.84% power** for the homogeneous 20% reduction. Four clones gave **90.23% clone-level power** under the same hypothetical variances, but this does not alter the frozen blinded-review expansion rule. Shared-batch scenarios and parametric-bootstrap sensitivity are reported separately; Kenward–Roger external validation remains pending.
 
 ## Systematic evidence audit
 
@@ -48,7 +50,7 @@ The [Conjecture 281 evidence audit](analysis/evidence_audit/conjecture_281_evide
 - gnomAD v4.1.1 genotype counts were recomputed from public VCFs: **17,298/75,984 = 22.7653% INS/INS** in genomes and **46,065/152,292 = 30.2478%** in exomes.
 - Suhre et al. supplementary data verify the rs9924822-T plasma peptide association (**−0.465252 SD**, p = **1.894787×10⁻³²**, n = **1,187**) and a second-cohort protein association. This is neither a causal rs58255304 test nor a 932-versus-857-aa measurement.
 - Open Targets 26.09 verifies QRS/LV-exon **H4 = 0.9963335**, but rs58255304 has **PIP = 0.2400639** and **CLPP = 0.2037822**. Colocalization does not identify the causal variant.
-- The GWAS Catalog reports **212,199** European-ancestry participants for `GCST90179162`, whereas the conjecture page reports 142,414; this discrepancy is logged rather than silently resolved.
+- Young et al. Supplementary Data 8 resolves the QRS scale and denominators: DEL is associated with **+0.0267 SD** and **+0.2097 ms** in the multi-ancestry variant-specific analysis (**N = 142,414**, p = **2.487×10⁻¹²**). The European variant-specific N is **172,518**; the catalog's **212,199** is the study-wide European maximum, not a contradictory variant N.
 - The 0.39 allele-specific RNA estimate, splice-read counts, homozygote percentages, and long-read classifications remain **not independently recomputed** pending exact sample manifests and read-level code.
 
 The audit adds Jiao et al. 2012 as direct aging-related SRL/SERCA2a literature while retaining the distinction between whole-gene knockout mice and human proteoform-specific effects.
@@ -97,7 +99,8 @@ If intact-protein validation fails, the protein endpoint is **not evaluable**; R
 - [`analysis/evidence_audit/`](analysis/evidence_audit/) — systematic public-evidence audit, claim matrix, raw source snapshots, and verification scripts.
 - [`analysis/derive_srl_products.py`](analysis/derive_srl_products.py) — offline reference reproduction.
 - [`analysis/power_planning.py`](analysis/power_planning.py) — full hierarchical mixed-model scenarios.
-- [`analysis/power_scenario_results.json`](analysis/power_scenario_results.json) — 500-simulation scenario results.
+- [`analysis/power_scenario_results.json`](analysis/power_scenario_results.json) — original 500-simulation normal-reference scenario results.
+- [`analysis/power_calibration_v2/`](analysis/power_calibration_v2/) — 5,000-fit mixed-model calibration, 10,000-simulation clone-level inference, bootstrap and shared-batch sensitivity.
 - [`analysis/consistency_tests.py`](analysis/consistency_tests.py) — cross-artifact consistency tests.
 - [`analysis/model_predictions/`](analysis/model_predictions/) — exploratory model pipelines and supplementary results.
 - [`reference/`](reference/) — locked input and derived sequences with checksums.
@@ -110,7 +113,7 @@ If intact-protein validation fails, the protein endpoint is **not evaluable**; R
 python3 analysis/consistency_tests.py
 ```
 
-The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, current power summaries, exploratory splice-output consistency, evidence-audit checksums and key values, and an actual hierarchical mixed-model fit. An optional `--word` argument checks the DOCX against key Markdown/YAML values.
+The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, original and calibrated power summaries, exploratory splice-output consistency, evidence-audit checksums and key values, and an actual hierarchical mixed-model fit. An optional `--word` argument checks the frozen DOCX against its original key values; the DOCX is not claimed to contain the later supplementary audit or calibration.
 
 ## Exploratory models
 
