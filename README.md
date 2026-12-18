@@ -56,6 +56,8 @@ Under the planning scenario of three clones per background-genotype cell, two ba
 
 The completed [power calibration v2](analysis/power_calibration_v2/power_calibration_v2.md) provides 5,000 actual REML fits per primary scenario and 10,000 clone-level simulations. It confirms anti-conservative normal inference: **8.00% null rejection and 92.00% coverage** for three clones. Balanced clone-level t(8) inference gave **5.10% null rejection**, **94.90% coverage**, and **77.84% power** for the homogeneous 20% reduction. Four clones gave **90.23% clone-level power** under the same hypothetical variances, but this does not alter the frozen blinded-review expansion rule. Shared-batch scenarios and parametric-bootstrap sensitivity are reported separately; Kenward–Roger external validation remains pending.
 
+The completed [power sensitivity v3](analysis/power_sensitivity_v3/power_sensitivity_v3.md) adds **64 scenarios × 20,000 simulations** across 20%/35%/50% effects and SDs of 0.10–0.25. For a 20% H1/H2 effect, three-clone power falls from **76.86% at SD 0.10** to **28.27% at SD 0.20**; four-clone values are **90.73%** and **38.52%**. The paired H3 model removes clone/batch intercepts but retains response heterogeneity: a 20% interaction has **48.74%/63.70%** power for three/four clones at response SD 0.10. These exploratory results strengthen the case for blinded variance review; they do not change the registered design.
+
 ## Systematic evidence audit
 
 The [Conjecture 281 evidence audit](analysis/evidence_audit/conjecture_281_evidence_audit.md) and its [35-row claim matrix](analysis/evidence_audit/claim_evidence_matrix.csv) distinguish source verification from causal inference.
@@ -123,6 +125,7 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 - [`analysis/power_planning.py`](analysis/power_planning.py) — full hierarchical mixed-model scenarios.
 - [`analysis/power_scenario_results.json`](analysis/power_scenario_results.json) — original 500-simulation normal-reference scenario results.
 - [`analysis/power_calibration_v2/`](analysis/power_calibration_v2/) — 5,000-fit mixed-model calibration, 10,000-simulation clone-level inference, bootstrap and shared-batch sensitivity.
+- [`analysis/power_sensitivity_v3/`](analysis/power_sensitivity_v3/) — 64-scenario effect/variance grid and paired H3 interaction-power analysis.
 - [`analysis/consistency_tests.py`](analysis/consistency_tests.py) — cross-artifact consistency tests.
 - [`analysis/model_predictions/`](analysis/model_predictions/) — exploratory model pipelines and supplementary results.
 - [`reference/`](reference/) — locked input and derived sequences with checksums.

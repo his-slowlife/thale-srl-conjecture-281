@@ -75,6 +75,11 @@ def main():
     assert "H4 is excluded from the base $120,000 critical path" in grant_text
     assert "Planned use of $100,000 Claude credits" in grant_text
     assert "proposed—not active—statistical addendum" in grant_text
+    assert "Jiao et al. 2012" in grant_text and "59% increase" in grant_text
+    assert "0.4–0.5 FTE" in grant_text
+    assert "full H2 proteomics is **not** promised" in grant_text
+    assert study["grant_stage_gate"]["status"] == "proposed_planning_envelope_no_prereg_change"
+    assert study["operational_clarifications"]["status"] == "proposed_not_active_pending_prospective_approval_no_prereg_change"
     assert (ROOT / "LICENSE").is_file()
     for snapshot_copy in (ROOT / "reference/snapshots").glob("SRL_*.fasta"):
         canonical = ROOT / "reference/derived" / snapshot_copy.name
@@ -196,6 +201,36 @@ def main():
     assert float(shared_null["clone_coverage"]) < 0.90
     assert study["power"]["calibration_v2"]["status"] == "completed_exploratory_calibration_no_prereg_change"
     print("PASS calibration-v2 checksums, null calibration, power, and shared-batch limits")
+
+    sensitivity_root = ROOT / "analysis/power_sensitivity_v3"
+    sensitivity_prov = json.loads((sensitivity_root / "provenance.json").read_text())
+    assert sensitivity_prov["scenario_count"] == 64
+    assert sensitivity_prov["simulations_per_scenario"] == 20000
+    assert hashlib.sha256((sensitivity_root / "calibrate_sensitivity.py").read_bytes()).hexdigest() == sensitivity_prov["code_sha256"]
+    for relative, expected in sensitivity_prov["output_sha256"].items():
+        actual = hashlib.sha256((sensitivity_root / relative).read_bytes()).hexdigest()
+        assert actual == expected, f"Sensitivity output checksum mismatch: {relative}"
+    sensitivity = []
+    for filename in ["h1h2_sensitivity.csv", "h3_paired_sensitivity.csv"]:
+        with open(sensitivity_root / filename, newline="") as handle:
+            sensitivity.extend(csv.DictReader(handle))
+    assert sensitivity_prov["status"] == "exploratory_statistical_sensitivity_no_prereg_change"
+    assert len(sensitivity) == 64
+    assert len({(r["analysis"], r["design"], r["effect"], r["sd_grid_value"]) for r in sensitivity}) == 64
+    assert all(r["seed_sequence"] for r in sensitivity)
+    for analysis in ["h1h2_nested", "h3_paired"]:
+        null_rates = [float(r["rejection_rate"]) for r in sensitivity if r["analysis"] == analysis and r["effect"] == "null"]
+        assert len(null_rates) == 8 and all(.04 <= rate <= .06 for rate in null_rates)
+        assert all(.94 <= float(r["coverage_95"]) <= .96 for r in sensitivity if r["analysis"] == analysis)
+    def sensitivity_point(analysis, design, effect, sd):
+        return next(r for r in sensitivity if r["analysis"] == analysis and r["design"] == design
+                    and r["effect"] == effect and float(r["sd_grid_value"]) == sd)
+    assert float(sensitivity_point("h1h2_nested", "c3", "reduction_20", .20)["rejection_rate"]) == .2827
+    assert float(sensitivity_point("h1h2_nested", "c4", "reduction_20", .20)["rejection_rate"]) == .38515
+    assert float(sensitivity_point("h3_paired", "c3", "reduction_50", .20)["rejection_rate"]) == .8552
+    assert float(sensitivity_point("h3_paired", "c4", "reduction_50", .20)["rejection_rate"]) == .95385
+    assert study["power"]["sensitivity_v3"]["status"] == "completed_exploratory_sensitivity_no_prereg_change"
+    print("PASS sensitivity-v3 checksums, 64 scenarios, null calibration, and paired-H3 limits")
 
     power_module = load_module("power", "analysis/power_planning.py")
     scenario = power_module.default_scenarios(.10, .10, .05)[0]
