@@ -1,0 +1,73 @@
+{
+  "status": "exploratory_statistical_calibration_no_prereg_change",
+  "scenario": {
+    "name": "null",
+    "effect_bg0": 0.0,
+    "effect_bg1": 0.0,
+    "clone_sd": 0.1,
+    "batch_sd": 0.1,
+    "technical_sd": 0.05,
+    "background_shift": 0.0
+  },
+  "design": {
+    "name": "nested_c4",
+    "clones": 4,
+    "batches": 2,
+    "technical": 2,
+    "shared_batch": false
+  },
+  "seed": 60281,
+  "environment": {
+    "python": "3.12.12",
+    "numpy": "2.2.5",
+    "pandas": "2.3.2",
+    "scipy": "1.16.2",
+    "statsmodels": "0.14.5"
+  },
+  "mixed_normal": {
+    "method": "nested_reml_normal",
+    "requested_simulations": 5000,
+    "valid_fits": 4999,
+    "failed_or_nonconverged_fits": 1,
+    "valid_fit_rate": 0.9998,
+    "rejection_rate_valid_fits": 0.08101620324064814,
+    "rejection_rate_all_requested_counting_failures_as_no_rejection": 0.081,
+    "rejection_mcse_valid_fits": 0.0038592090264049604,
+    "coverage_95_valid_fits": 0.9189837967593518,
+    "coverage_mcse_valid_fits": 0.0038592090264049617,
+    "power_interaction_valid_fits": 0.07301460292058412,
+    "variance_boundary_rate": 0.03740748149629926,
+    "nonconverged_or_failed_rate": 0.0002,
+    "mean_estimate": 0.0003776219201258482,
+    "mean_clone_variance": 0.010287743921396008,
+    "mean_batch_variance": 0.009889746635206278,
+    "mean_residual_variance": 0.0025144045278632805
+  },
+  "clone_t": {
+    "method": "clone_mean_ols_t",
+    "requested_simulations": 10000,
+    "valid_fits": 10000,
+    "failed_or_nonconverged_fits": 0,
+    "rejection_rate": 0.0497,
+    "rejection_mcse": 0.0021732443488940677,
+    "coverage_95": 0.9503,
+    "coverage_mcse": 0.0021732443488940672,
+    "power_interaction": 0.0451,
+    "sign_reversal_rate": 0.4997,
+    "material_heterogeneity_rate": 0.069,
+    "mean_estimate": -0.0008953390293479922,
+    "mean_df": 12.0,
+    "balanced_satterthwaite_equivalent": true
+  },
+  "parametric_bootstrap": {
+    "method": "clone_level_studentized_parametric_bootstrap",
+    "outer_simulations": 2000,
+    "inner_bootstrap_replicates": 499,
+    "rejection_rate": 0.0575,
+    "rejection_mcse": 0.005205465877325487,
+    "coverage_95": 0.942,
+    "coverage_mcse": 0.005226662414964259,
+    "scope_limit": "Balanced independent clone means; not a mixed-model bootstrap and not valid for shared batches"
+  },
+  "interpretation_limit": "Simulation results under specified normal variance components; not empirical power, not biological evidence, and not a protocol amendment."
+}
