@@ -1,25 +1,19 @@
 #!/usr/bin/env python3
-"""Derive and check SRL proteoforms relevant to Claude Conjecture 281.
+"""Offline, version-locked SRL reference and proteoform audit.
 
-Coordinates are deliberately explicit because the gene is on the minus strand and
-rs58255304 lies in a homopolymer run. No biological result is inferred by this
-script: it reproduces reference-sequence transformations only.
+Uses committed snapshots, verifies SHA-256 manifests and independent Ensembl/NCBI
+HGVS records, derives products from the annotated CDS start, and optionally checks
+peptide occurrences in a checksum-locked UniProt FASTA. No biological expression
+or stability claim is made.
 """
-
 import argparse
+import gzip
+import hashlib
 import json
 import re
-import urllib.request
 from pathlib import Path
 
-URLS = {
-    "ins_cdna": "https://rest.ensembl.org/sequence/id/ENST00000572111?type=cdna",
-    "ins_protein": "https://rest.ensembl.org/sequence/id/ENST00000572111?type=protein",
-    "short_protein": "https://rest.ensembl.org/sequence/id/ENST00000399609?type=protein",
-    "nm_fasta": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_001435440&rettype=fasta&retmode=text",
-    "nm_genbank": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_001435440&rettype=gb&retmode=text",
-}
-
+ROOT = Path(__file__).resolve().parents[1]
 CODON_TABLE = dict(zip(
     "TTT F TTC F TTA L TTG L TCT S TCC S TCA S TCG S TAT Y TAC Y TAA * TAG * TGT C TGC C TGA * TGG W "
     "CTT L CTC L CTA L CTG L CCT P CCC P CCA P CCG P CAT H CAC H CAA Q CAG Q CGT R CGC R CGA R CGG R "
@@ -32,32 +26,54 @@ CODON_TABLE = dict(zip(
 ))
 
 
-def fetch(name: str, cache: Path) -> str:
-    cache.mkdir(parents=True, exist_ok=True)
-    target = cache / f"{name}.txt"
-    if target.exists():
-        return target.read_text()
-    request = urllib.request.Request(URLS[name], headers={
-        "User-Agent": "thale-srl-sequence-audit/1.0",
-        "Content-Type": "text/plain",
-        "Accept": "text/plain",
-    })
-    with urllib.request.urlopen(request, timeout=60) as response:
-        text = response.read().decode()
-    target.write_text(text)
-    return text
+def sha256(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def clean_sequence(text: str) -> str:
-    return re.sub(r"\s+", "", text).upper()
+def fasta_records(text):
+    records = []
+    for record in text.split(">"):
+        if record:
+            lines = record.splitlines()
+            records.append((lines[0], re.sub(r"\s+", "", "".join(lines[1:])).upper()))
+    return records
 
 
-def translate_from_first_atg(cdna: str) -> str:
-    start = cdna.find("ATG")
-    if start < 0:
-        raise ValueError("No ATG found")
+def read_fasta(path):
+    text = gzip.open(path, "rt").read() if path.suffix == ".gz" else path.read_text()
+    return fasta_records(text)
+
+
+def verify_manifest(reference_dir):
+    manifest = json.loads((reference_dir / "manifest.json").read_text())
+    for relative, expected in manifest["files"].items():
+        path = ROOT / relative
+        if not path.exists():
+            raise FileNotFoundError(f"Missing locked reference: {relative}")
+        observed = sha256(path)
+        if observed != expected:
+            raise ValueError(f"Checksum mismatch for {relative}: {observed} != {expected}")
+    return manifest
+
+
+def cds_start_cdna(metadata):
+    """Return zero-based CDS start in spliced cDNA from exon/translation metadata."""
+    translation = metadata["Translation"]
+    strand = metadata["strand"]
+    genomic_start = translation["end"] if strand == -1 else translation["start"]
+    cumulative = 0
+    for exon in metadata["Exon"]:
+        length = exon["end"] - exon["start"] + 1
+        if exon["start"] <= genomic_start <= exon["end"]:
+            offset = exon["end"] - genomic_start if strand == -1 else genomic_start - exon["start"]
+            return cumulative + offset
+        cumulative += length
+    raise ValueError("Annotated CDS start is outside transcript exons")
+
+
+def translate(cdna, cds_start):
     amino_acids = []
-    for i in range(start, len(cdna) - 2, 3):
+    for i in range(cds_start, len(cdna) - 2, 3):
         aa = CODON_TABLE[cdna[i:i + 3]]
         if aa == "*":
             break
@@ -65,14 +81,7 @@ def translate_from_first_atg(cdna: str) -> str:
     return "".join(amino_acids)
 
 
-def refseq_translation(genbank: str) -> str:
-    match = re.search(r'/translation="([A-Z\s]+)"', genbank)
-    if not match:
-        raise ValueError("No RefSeq translation found")
-    return re.sub(r"\s+", "", match.group(1))
-
-
-def common_prefix_suffix(a: str, b: str) -> tuple[int, int]:
+def common_prefix_suffix(a, b):
     prefix = 0
     while prefix < min(len(a), len(b)) and a[prefix] == b[prefix]:
         prefix += 1
@@ -84,38 +93,50 @@ def common_prefix_suffix(a: str, b: str) -> tuple[int, int]:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--cache", type=Path, default=Path(".cache/srl"))
+    parser.add_argument("--reference-dir", type=Path, default=ROOT / "reference")
     parser.add_argument("--output", type=Path, default=Path("derived"))
-    parser.add_argument("--proteome", type=Path, help="Optional local FASTA for exact substring checks")
+    parser.add_argument("--proteome", type=Path, help="Optional FASTA/FASTA.GZ matching proteome_manifest.json")
     args = parser.parse_args()
+    manifest = verify_manifest(args.reference_dir)
+    snap = args.reference_dir / "snapshots"
 
-    cdna = clean_sequence(fetch("ins_cdna", args.cache))
-    ins_reference = clean_sequence(fetch("ins_protein", args.cache))
-    short = clean_sequence(fetch("short_protein", args.cache))
-    nm_cds_translation = refseq_translation(fetch("nm_genbank", args.cache))
+    long_meta = json.loads((snap / "ENST00000572111.1.lookup.json").read_text())
+    short_meta = json.loads((snap / "ENST00000399609.7.lookup.json").read_text())
+    assert long_meta["version"] == 1 and long_meta["assembly_name"] == "GRCh38"
+    assert short_meta["version"] == 7 and short_meta["assembly_name"] == "GRCh38"
+    cds_start = cds_start_cdna(long_meta)
+    assert cds_start == 8
+    assert cds_start_cdna(short_meta) == 13
 
-    # ENST00000572111.1:c.1411del; ATG begins at cDNA position 9.
+    cdna = read_fasta(snap / "ENST00000572111.1.cdna.fasta")[0][1]
+    ins_reference = read_fasta(snap / "ENST00000572111.1.protein.fasta")[0][1]
+    short = read_fasta(snap / "ENST00000399609.7.protein.fasta")[0][1]
+    refseq_857 = read_fasta(snap / "NP_001422369.1.protein.fasta")[0][1]
+    assert cdna[cds_start:cds_start + 3] == "ATG"
     assert cdna[1418] == "G"
-    full_932 = translate_from_first_atg(cdna[:1418] + cdna[1419:])
-    ins_486 = translate_from_first_atg(cdna)
 
-    # Upstream splice removes cDNA 1221–1446 (226 nt), including the run base.
+    full_932 = translate(cdna[:1418] + cdna[1419:], cds_start)
+    ins_486 = translate(cdna, cds_start)
     upstream_cdna = cdna[:1220] + cdna[1446:]
-    upstream_857 = translate_from_first_atg(upstream_cdna)
-
+    upstream_857 = translate(upstream_cdna, cds_start)
     assert len(ins_486) == 486 and ins_486 == ins_reference
     assert len(full_932) == 932
-    assert len(upstream_857) == 857 and upstream_857 == nm_cds_translation
+    assert len(upstream_857) == 857 and upstream_857 == refseq_857
     assert len(short) == 473
     assert common_prefix_suffix(full_932, upstream_857) == (404, 453)
     assert common_prefix_suffix(full_932, ins_486) == (470, 0)
 
+    ensembl_lock = json.loads((snap / "rs58255304.variant_lock.json").read_text())
+    ncbi_lock = json.loads((snap / "rs58255304.ncbi_lock.json").read_text())
+    assert ensembl_lock["CCCC"]["hgvsg"] == ["NC_000016.10:g.4206759del"]
+    assert "ENST00000572111.1:c.1411del" in ensembl_lock["CCCC"]["hgvsc"]
+    assert ncbi_lock["allele"]["hgvs"] == "NC_000016.10:g.4206759del"
+    assert ncbi_lock["allele"]["allele"]["spdi"]["inserted_sequence"] == "CCCC"
+
     products = {"SRL_932": full_932, "SRL_857": upstream_857, "SRL_486": ins_486, "SRL_473": short}
-    args.output.mkdir(parents=True, exist_ok=True)
     for name, sequence in products.items():
-        (args.output / f"{name}.fasta").write_text(f">{name}\n" + "\n".join(
-            sequence[i:i + 60] for i in range(0, len(sequence), 60)
-        ) + "\n")
+        committed = read_fasta(ROOT / "reference" / "derived" / f"{name}.fasta")[0][1]
+        assert sequence == committed, f"Derived {name} differs from committed sequence"
 
     candidates = [
         ("SRL_932", "Trypsin", "AEEPEEGHQGR"),
@@ -124,35 +145,34 @@ def main():
         ("SRL_857", "AspN", "DPQEAEEPQEGGAPQEGGEPQEEETE"),
         ("SRL_473", "Trypsin", "ALVLLGCLLASLLFSGQAEETEDANEEAPLR"),
     ]
-    proteome = None
-    if args.proteome:
-        records = []
-        for record in args.proteome.read_text().split(">"):
-            if record:
-                records.append(record.splitlines())
-        proteome = [(r[0], "".join(r[1:])) for r in records]
-
-    report = {"products": {}, "candidates": []}
+    report = {"manifest_version": manifest["version"], "products": {}, "candidates": [],
+              "hgvs_independently_cross_checked": True}
     for name, sequence in products.items():
         report["products"][name] = {"length": len(sequence)}
     for product, protease, peptide in candidates:
         others = "".join(s for n, s in products.items() if n != product)
-        item = {
-            "product": product,
-            "protease": protease,
-            "peptide": peptide,
-            "position": products[product].find(peptide) + 1,
-            "unique_among_four_products": peptide not in others,
-        }
-        assert item["position"] > 0
-        assert item["unique_among_four_products"]
-        if proteome is not None:
-            item["proteome_hits"] = [header for header, sequence in proteome if peptide in sequence]
+        item = {"product": product, "protease": protease, "peptide": peptide,
+                "position": products[product].find(peptide) + 1,
+                "unique_among_four_products": peptide not in others}
+        assert item["position"] > 0 and item["unique_among_four_products"]
         report["candidates"].append(item)
 
+    if args.proteome:
+        proteome_manifest = json.loads((args.reference_dir / "proteome_manifest.json").read_text())
+        if sha256(args.proteome) != proteome_manifest["sha256"]:
+            raise ValueError("Proteome checksum does not match the audited UniProt snapshot")
+        proteome = read_fasta(args.proteome)
+        assert len(proteome) == proteome_manifest["records"]
+        for item in report["candidates"]:
+            item["proteome_hits"] = [h for h, sequence in proteome if item["peptide"] in sequence]
+
+    args.output.mkdir(parents=True, exist_ok=True)
+    for name, sequence in products.items():
+        (args.output / f"{name}.fasta").write_text(f">{name}\n" + "\n".join(
+            sequence[i:i + 60] for i in range(0, len(sequence), 60)) + "\n")
     (args.output / "sequence_audit.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2))
-    print("\nAll sequence assertions passed. This is an in-silico reference audit, not experimental validation.")
+    print("\nAll offline sequence, checksum, CDS, HGVS, and peptide assertions passed.")
 
 
 if __name__ == "__main__":

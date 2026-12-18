@@ -3,16 +3,17 @@
   "retrieved": "2026-12-18",
   "policy": "Offline snapshots are the reference lock. Ensembl sequence endpoints do not accept version suffixes; lookup metadata and checksums lock versions instead.",
   "files": {
+    "reference/snapshots/ENST00000399609.7.lookup.json": "9ef1b0df0eee97db5f5b0878ba109cf64f9cf9f36e41ec807135a158e163947a",
+    "reference/snapshots/ENST00000399609.7.protein.fasta": "2a1541495aaa310a3808a5a0b10257ea2d33d9e3d5ab9fb3467a3bc83f24d3d0",
     "reference/snapshots/ENST00000572111.1.cdna.fasta": "a148030bdb9a5e83886af7600215eaacfe098fe41b9b41f9c35594d1ac8da6e1",
     "reference/snapshots/ENST00000572111.1.lookup.json": "c9428434483f13f70c0693a0b9dee1344e2c488b15302ed5c3ba8689833d45f2",
     "reference/snapshots/ENST00000572111.1.protein.fasta": "9a195ae5d81a51d63622973e2776249d7ea3f605e4b8649bc521ff5d16a226e6",
-    "reference/snapshots/ENST00000399609.7.lookup.json": "9ef1b0df0eee97db5f5b0878ba109cf64f9cf9f36e41ec807135a158e163947a",
-    "reference/snapshots/ENST00000399609.7.protein.fasta": "2a1541495aaa310a3808a5a0b10257ea2d33d9e3d5ab9fb3467a3bc83f24d3d0",
     "reference/snapshots/NP_001422369.1.protein.fasta": "03943ce6e0dda83ba5a737116e276c6d4dba43d5e3e8a22c1ceef9bbc4938b15",
+    "reference/snapshots/rs58255304.ncbi_lock.json": "db17813fa796fd9d62904da2cb965574341e65e87677ffbe8f4acf292c9281fc",
     "reference/snapshots/rs58255304.variant_lock.json": "af5ce10eca2d7a93e19b795876bb064e756a8f624abdd224fa7fe3510ade47d6",
-    "reference/derived/SRL_932.fasta": "48a0ebe23bd74ffcb78e1d8e498a7e965bc86b3ede520b5df5ed90c13b6423e5",
-    "reference/derived/SRL_857.fasta": "08f2eedcd7b380998a54a6951ce2bc95e52a62088ee1697124391ad6638dea6f",
+    "reference/derived/SRL_473.fasta": "554d55638b5d3047216e40cd53401259a759f073988e92b5c4a1e063ec131ef4",
     "reference/derived/SRL_486.fasta": "027d455ecb6d9057345f66102c101ef407a7e6c53a5da309f88cbade9c0b59f5",
-    "reference/derived/SRL_473.fasta": "554d55638b5d3047216e40cd53401259a759f073988e92b5c4a1e063ec131ef4"
+    "reference/derived/SRL_857.fasta": "08f2eedcd7b380998a54a6951ce2bc95e52a62088ee1697124391ad6638dea6f",
+    "reference/derived/SRL_932.fasta": "48a0ebe23bd74ffcb78e1d8e498a7e965bc86b3ede520b5df5ed90c13b6423e5"
   }
 }
