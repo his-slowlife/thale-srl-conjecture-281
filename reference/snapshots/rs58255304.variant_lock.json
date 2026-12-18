@@ -1,0 +1,11 @@
+{
+  "id": "rs58255304",
+  "source_url": "https://rest.ensembl.org/variant_recoder/human/rs58255304",
+  "retrieved": "2026-12-18",
+  "CCCC": {
+    "hgvsg": ["NC_000016.10:g.4206759del"],
+    "hgvsc": ["ENST00000572111.1:c.1411del", "NM_001435440.1:c.1213+198del"],
+    "hgvsp": ["ENSP00000461179.1:p.Glu471ArgfsTer463"],
+    "spdi": ["NC_000016.10:4206754:CCCCC:CCCC"]
+  }
+}

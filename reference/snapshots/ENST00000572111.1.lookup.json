@@ -1,0 +1,33 @@
+{
+  "id": "ENST00000572111",
+  "version": 1,
+  "display_name": "SRL-203",
+  "biotype": "nonsense_mediated_decay",
+  "seq_region_name": "16",
+  "start": 4189374,
+  "end": 4242075,
+  "strand": -1,
+  "assembly_name": "GRCh38",
+  "Exon": [
+    {"id": "ENSE00002220785", "start": 4242007, "end": 4242075, "strand": -1},
+    {"id": "ENSE00002643237", "start": 4206727, "end": 4208104, "strand": -1},
+    {"id": "ENSE00003679094", "start": 4204533, "end": 4204634, "strand": -1},
+    {"id": "ENSE00003499555", "start": 4203166, "end": 4203261, "strand": -1},
+    {"id": "ENSE00003664189", "start": 4197799, "end": 4197915, "strand": -1},
+    {"id": "ENSE00003494197", "start": 4195553, "end": 4195786, "strand": -1},
+    {"id": "ENSE00003580311", "start": 4189374, "end": 4192964, "strand": -1}
+  ],
+  "Translation": {
+    "length": 486,
+    "id": "ENSP00000461179",
+    "version": 1,
+    "db_type": "core",
+    "object_type": "Translation",
+    "species": "homo_sapiens",
+    "Parent": "ENST00000572111",
+    "end": 4242067,
+    "start": 4204613
+  },
+  "source_url": "https://rest.ensembl.org/lookup/id/ENST00000572111?expand=1",
+  "retrieved": "2026-12-18"
+}
