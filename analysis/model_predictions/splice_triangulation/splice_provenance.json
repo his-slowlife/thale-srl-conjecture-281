@@ -62,7 +62,7 @@
     "compact_gtf_output_equivalence": true
   },
   "sha256": {
-    "compare_splice_predictions.py": "2e28a0bc8b9c16ccbae3e50296aad2c85f1298e0fb3009fc46d09cae219c19d0",
+    "compare_splice_predictions.py": "894863360e129f5c6dcf90730bf4e511d9daedf9cb2d2bc5a5c7b395059f8837",
     "extract_spliceai_per_base.py": "27fc9be99d72ebe71bbfc314fd87bcf4c422f678e81837ac38cd93f385fd2464",
     "inputs/gencode.v38.SRL.gtf": "18fca01b3c0f5a7c78f10699edfef2f76a52b3987f491bf8d7ef750d53dffab9",
     "inputs/rs58255304.csv": "d3cd1042fe201f402292c3a774791caee341e8deee703876779d0a43b661cd9c",
@@ -76,7 +76,7 @@
     "requirements-splice.txt": "2557816f58719f3f7ed0fefe268d2e99ce21a12b2564411741d446e766619622",
     "run_mmsplice.py": "f4423aebb65d8f3544e555b1b029c53e5b2d2f3efd05acdf744b09a245077a19",
     "splice_input_manifest.json": "c7060fe34cd11fc6a937c931999aa916abf5ee0439a0fd6fc2f18ae32921c205",
-    "splice_prediction_comparison.csv": "56fddb1135e292c06db0d99c728e2d7e527512df8385122bf71e6b612b992107",
+    "splice_prediction_comparison.csv": "438ccf09453d896f4eef3f9af88fd4d05ffb2896691cda67796170506052e3b4",
     "splice_triangulation.md": "1fb80103abf01a31f4cdc5b67bb9ca748654e568a49c3f14599e591008ce502d"
   },
   "full_precision_tracks_committed": false,
