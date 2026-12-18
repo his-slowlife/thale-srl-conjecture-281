@@ -1,8 +1,9 @@
 protocol:
-  title: "A preregistered causal test of a common human SRL frameshift"
-  version: "1.0"
+  title: "Preregistered causal test of a common human SRL frameshift"
+  version: "1.1"
   date: "2026-12-18"
-  status: "stage_1_no_results"
+  status: "preregistered_experimental_protocol_proposal_no_results"
+  terminology: "Stage 1 Registered Report proposal only until journal peer review and acceptance"
   conjecture:
     catalog: "Genome Gazing"
     id: 281
@@ -12,89 +13,136 @@ variant:
   gene: "SRL"
   rsid: "rs58255304"
   reference_build: "GRCh38"
-  genomic_change: "chr16:4206754 TC>T"
-  coding_description: "A one-base difference in a guanine run in the long-form-specific exon"
+  strand: "minus"
+  ensembl_mapping: "16:4206755-4206759 CCCCC/CCC/CCCC on plus strand"
+  one_base_del_hgvsg: "NC_000016.10:g.4206759del"
+  one_base_del_hgvsc: "ENST00000572111.1:c.1411del"
+  one_base_del_hgvsp: "ENSP00000461179.1:p.Glu471ArgfsTer463"
   allele_labels:
-    INS: "Frame-disrupting reference state; label does not imply ancestral insertion"
-    DEL: "Frame-restoring one-base deletion state; label does not imply derived deletion"
+    INS: "Five-G coding-run reference state; frame-disrupting long-form annotation"
+    DEL: "Four-G coding-run one-base deletion state; frame-restoring full-length annotation"
+  sequence_audit: "analysis/sequence_audit.md"
+
+products:
+  full_long:
+    residues: 932
+    derivation: "ENST00000572111.1:c.1411del"
+  upstream_splice_long:
+    residues: 857
+    derivation: "Remove cDNA 1221-1446; exact match to NM_001435440.1 / NP_001422369.1"
+  reference_nmd:
+    residues: 486
+    derivation: "ENST00000572111.1 reference translation"
+  short:
+    residues: 473
+    derivation: "ENST00000399609.7 / UniProt Q86TD4"
+  haplotype_rule: "Sequence every donor and construct; GRCh38-derived 932 differs from UniProt Q86TD4-1 at residues 294 and 296"
 
 hypotheses:
   H1: "INS/INS reduces full-exon long-form SRL RNA and increases upstream splice-site use relative to DEL/DEL"
-  H2: "INS/INS reduces full-exon-encoded long sarcalumenin and increases the shortened long proteoform fraction"
-  H3: "Sustained demand reveals reduced SERCA2a stability and impaired SERCA-dependent calcium reuptake in INS/INS"
-  H4: "Matched-expression full-length rescue exceeds shortened-proteoform rescue"
+  H2: "INS/INS reduces orthogonally confirmed full-length long sarcalumenin and increases the directly detected shortened proteoform"
+  H3: "Chronic tachycardic stress reveals reduced SERCA2a stability and impaired SERCA-dependent calcium reuptake in INS/INS"
+  H4: "Matched, SR-localized, stable full-length rescue exceeds shortened-proteoform rescue"
 
 model:
   system: "human induced pluripotent stem cell-derived cardiomyocytes"
   backgrounds: 2
-  editing: "reciprocal precision editing"
-  clones_per_genotype_per_background: 2
-  independent_differentiations_per_clone: 3
+  background_model: "fixed effect plus genotype-by-background interaction"
+  editing: "prime editing preferred; host-specific validated one-base editing strategy required"
+  minimum_clones_per_genotype_per_background: 3
+  maximum_clones_per_genotype_per_background_after_blinded_variance_review: 4
+  minimum_independent_differentiations_per_clone: 2
+  maximum_independent_differentiations_per_clone_after_blinded_variance_review: 3
   minimum_batches_per_genotype: 12
-  maximum_batches_per_genotype_after_blinded_variance_review: 18
-  experimental_unit: "independent differentiation batch"
+  maximum_batches_per_genotype: 24
+  genetic_replication_unit: "independently edited clone in a donor background"
+  experimental_unit: "independent differentiation batch nested within clone unless batches are shared by design"
   technical_replicates: "averaged within batch before inference"
+
+power:
+  method: "simulation-based hierarchical planning plus blinded technical-pilot variance bounds"
+  minimum_effect: "20 percent reduction on the ratio scale, subject to analytical-precision and biological justification"
+  planning_assumptions: "log effect abs(log(0.8)); clone SD 0.10; batch SD 0.10"
+  planning_result: "3 clones and 2 batches per clone give approximately 80 percent power in the conservative clone-level scenario"
+  warning: "Power is not guaranteed; higher variance requires more clones or makes the protocol insufficiently sensitive"
+  code: "analysis/power_planning.py"
 
 conditions:
   basal:
     pacing_hz: 1
-  sustained_demand:
-    pacing_hz: 3
+  chronic_tachycardic_stress:
+    target_pacing_hz: 3
     duration_hours: 72
+    interpretation: "chronic electrical pacing or tachycardic stress, not an exercise model"
+    required_parameters:
+      - "pulse duration"
+      - "voltage or current"
+      - "waveform"
+      - "capture efficiency over time"
+      - "viability"
+      - "apoptosis"
+      - "general cellular-stress markers"
+    calibration_rule: "Calibrate blinded to genotype; no successful 3 Hz claim without sustained capture and acceptable nonspecific injury"
   functional_recording: "common acute measurement rate after chronic exposure"
-  calibration_rule: "Frequency may be lowered before unblinding only if prespecified viability thresholds fail"
 
 primary_endpoint:
-  name: "Full-exon-encoded long SRL protein normalized to total SRL"
+  name: "Orthogonally confirmed full-length long SRL abundance normalized to total SRL"
   contrast: "INS/INS versus DEL/DEL under basal conditions"
-  assay: "targeted parallel-reaction-monitoring mass spectrometry with heavy standards"
+  sequence_evidence: "At least two concordant diagnostic 932-aa peptides: AEEPEEGHQGR and ESPIIVAQEETEDANEEAPLR"
+  integrity_evidence: "Immunopurification plus intact, top-down, middle-down, or equivalently validated intact-size analysis"
+  quantification: "Heavy-standard targeted mass spectrometry after analytical validation"
   estimand: "geometric mean ratio"
   minimum_clear_effect_percent: 20
+  failure_rule: "If intact-protein validation fails, the protein endpoint is not evaluable; RNA cannot be substituted silently"
 
 secondary_endpoints:
   molecular:
-    - "Shortened long SRL proteoform as a fraction of total long SRL protein"
-    - "Full-exon and upstream-splice SRL RNA by junction-specific assays"
+    - "Direct 857-aa junction detection using AspN-PRM or another validated junction-aware assay"
+    - "Direct search for the 486-aa frameshift-specific product"
+    - "Full-exon and upstream-splice SRL RNA by sequence-locked junction assays"
     - "Full-length isoform structure by long-read sequencing"
   mechanistic:
-    - "SERCA2a protein abundance and half-life"
+    - "SERCA2a protein abundance and half-life as distinct outcomes"
     - "SERCA-dependent calcium-transient decay"
     - "Caffeine-releasable sarcoplasmic-reticulum calcium"
-    - "Genotype-by-sustained-demand interaction"
+    - "Genotype-by-chronic-tachycardic-stress interaction"
   specificity:
-    - "Full-length versus shortened long-form rescue at matched expression"
+    - "Full-length versus shortened long-form rescue at matched abundance, localization, SR targeting, and stability"
 
 analysis:
   primary_model: "linear mixed-effects model"
-  fixed_effect: "genotype"
-  random_effects:
-    - "donor background"
-    - "clone within background and genotype"
-    - "differentiation batch where identifiable"
-  stress_model_fixed_effects:
+  fixed_effects:
     - "genotype"
-    - "sustained demand"
-    - "genotype-by-demand interaction"
+    - "donor background"
+    - "genotype-by-background interaction"
+  random_effects:
+    - "clone within background and genotype"
+    - "differentiation batch nested within clone unless a shared batch design is documented"
+  stress_model_additional_fixed_effects:
+    - "chronic tachycardic stress"
+    - "genotype-by-stress interaction"
   multiplicity:
     primary: "single endpoint; no adjustment"
-    secondary_families: "Holm procedure"
+    molecular_secondary_family: "shortened 857 fraction, 486 product, and registered RNA outcomes; Holm procedure"
+    mechanistic_family: "SERCA2a abundance, half-life, calcium decay, SR calcium, and genotype-by-stress interaction; Holm procedure"
+    rescue_family: "full-length versus shortened construct on registered molecular and functional outcomes; Holm procedure"
+  confidence_rule: "Refutation requires the 95 percent interval to exclude the minimum effect; non-significance alone is insufficient"
   missing_data: "no imputation in the primary analysis"
   blinding: "sample labels concealed during acquisition and primary analysis"
-  internal_pilot: "variance-only review after six batches per genotype; no genotype effect inspection"
-
-interpretation:
-  molecular_support: "Concordant primary protein, shortened-proteoform, and RNA evidence across both backgrounds"
-  molecular_refutation: "Primary interval excludes a reduction of at least 20 percent and shortened-proteoform prediction is absent"
-  inconclusive: "Interval includes both no effect and a reduction of at least 20 percent, or assay sensitivity is inadequate"
-  functional_support: "Genotype-by-demand interaction plus concordant SERCA2a, calcium, and isoform-specific rescue evidence"
-  prohibited_claims:
-    - "proof beyond the tested model"
-    - "validated geroprotector"
-    - "established longevity intervention"
-    - "clinical benefit"
+  internal_pilot: "variance-only review; clone count may increase to four and batches to three per clone within the registered cap"
+  clone_sensitivity: "leave-one-clone-out and background-specific estimates are mandatory"
 
 open_science:
   preregistration: "public immutable timestamp before experimental unblinding"
-  release: "protocol, deviations, code, metadata, and nonidentifying raw-to-summary data"
+  release: "protocol, sequence manifests, deviations, code, metadata, and nonidentifying raw-to-summary data"
   null_results: "required"
   controlled_human_data: "cite accession; never redistribute"
+  preliminary_release: "public technical or preliminary progress by month 6 if funded; full study may extend to month 9"
+
+submission_blockers:
+  - "Confirmed academic or nonprofit PI and host laboratory"
+  - "Empirical diagnostic-peptide and intact-protein assay validation"
+  - "Blinded variance estimates and final simulation-based power report"
+  - "Calibrated pacing parameters, capture, viability, and nonspecific-injury thresholds"
+  - "Host-specific editing strategy and structural on-target QC"
+  - "Laboratory quotations and critical-path review"
