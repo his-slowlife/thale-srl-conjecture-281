@@ -1,0 +1,100 @@
+protocol:
+  title: "A preregistered causal test of a common human SRL frameshift"
+  version: "1.0"
+  date: "2026-12-18"
+  status: "stage_1_no_results"
+  conjecture:
+    catalog: "Genome Gazing"
+    id: 281
+    url: "https://conjectures.claude.com/genome-gazing/281"
+
+variant:
+  gene: "SRL"
+  rsid: "rs58255304"
+  reference_build: "GRCh38"
+  genomic_change: "chr16:4206754 TC>T"
+  coding_description: "A one-base difference in a guanine run in the long-form-specific exon"
+  allele_labels:
+    INS: "Frame-disrupting reference state; label does not imply ancestral insertion"
+    DEL: "Frame-restoring one-base deletion state; label does not imply derived deletion"
+
+hypotheses:
+  H1: "INS/INS reduces full-exon long-form SRL RNA and increases upstream splice-site use relative to DEL/DEL"
+  H2: "INS/INS reduces full-exon-encoded long sarcalumenin and increases the shortened long proteoform fraction"
+  H3: "Sustained demand reveals reduced SERCA2a stability and impaired SERCA-dependent calcium reuptake in INS/INS"
+  H4: "Matched-expression full-length rescue exceeds shortened-proteoform rescue"
+
+model:
+  system: "human induced pluripotent stem cell-derived cardiomyocytes"
+  backgrounds: 2
+  editing: "reciprocal precision editing"
+  clones_per_genotype_per_background: 2
+  independent_differentiations_per_clone: 3
+  minimum_batches_per_genotype: 12
+  maximum_batches_per_genotype_after_blinded_variance_review: 18
+  experimental_unit: "independent differentiation batch"
+  technical_replicates: "averaged within batch before inference"
+
+conditions:
+  basal:
+    pacing_hz: 1
+  sustained_demand:
+    pacing_hz: 3
+    duration_hours: 72
+  functional_recording: "common acute measurement rate after chronic exposure"
+  calibration_rule: "Frequency may be lowered before unblinding only if prespecified viability thresholds fail"
+
+primary_endpoint:
+  name: "Full-exon-encoded long SRL protein normalized to total SRL"
+  contrast: "INS/INS versus DEL/DEL under basal conditions"
+  assay: "targeted parallel-reaction-monitoring mass spectrometry with heavy standards"
+  estimand: "geometric mean ratio"
+  minimum_clear_effect_percent: 20
+
+secondary_endpoints:
+  molecular:
+    - "Shortened long SRL proteoform as a fraction of total long SRL protein"
+    - "Full-exon and upstream-splice SRL RNA by junction-specific assays"
+    - "Full-length isoform structure by long-read sequencing"
+  mechanistic:
+    - "SERCA2a protein abundance and half-life"
+    - "SERCA-dependent calcium-transient decay"
+    - "Caffeine-releasable sarcoplasmic-reticulum calcium"
+    - "Genotype-by-sustained-demand interaction"
+  specificity:
+    - "Full-length versus shortened long-form rescue at matched expression"
+
+analysis:
+  primary_model: "linear mixed-effects model"
+  fixed_effect: "genotype"
+  random_effects:
+    - "donor background"
+    - "clone within background and genotype"
+    - "differentiation batch where identifiable"
+  stress_model_fixed_effects:
+    - "genotype"
+    - "sustained demand"
+    - "genotype-by-demand interaction"
+  multiplicity:
+    primary: "single endpoint; no adjustment"
+    secondary_families: "Holm procedure"
+  missing_data: "no imputation in the primary analysis"
+  blinding: "sample labels concealed during acquisition and primary analysis"
+  internal_pilot: "variance-only review after six batches per genotype; no genotype effect inspection"
+
+interpretation:
+  molecular_support: "Concordant primary protein, shortened-proteoform, and RNA evidence across both backgrounds"
+  molecular_refutation: "Primary interval excludes a reduction of at least 20 percent and shortened-proteoform prediction is absent"
+  inconclusive: "Interval includes both no effect and a reduction of at least 20 percent, or assay sensitivity is inadequate"
+  functional_support: "Genotype-by-demand interaction plus concordant SERCA2a, calcium, and isoform-specific rescue evidence"
+  prohibited_claims:
+    - "proof beyond the tested model"
+    - "validated geroprotector"
+    - "established longevity intervention"
+    - "clinical benefit"
+
+open_science:
+  preregistration: "public immutable timestamp before experimental unblinding"
+  release: "protocol, deviations, code, metadata, and nonidentifying raw-to-summary data"
+  null_results: "required"
+  controlled_human_data: "cite accession; never redistribute"

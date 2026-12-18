@@ -1,0 +1,75 @@
+version: "1.0"
+as_of: "2026-12-18"
+source_conjecture: "https://conjectures.claude.com/genome-gazing/281"
+note: "These resources are identified for computational reproducibility. Inclusion does not imply independent replication or current access authorization."
+
+resources:
+  - id: "gnomAD_v4.1.1"
+    type: "population_genotypes"
+    access: "public_summary"
+    scope:
+      - "rs58255304"
+      - "rs201805957"
+      - "rs9924822"
+    planned_use: "Reproduce allele and homozygote counts; inspect other rare variants in the long-form exon"
+    evidence_label: "computational_reproducibility"
+
+  - id: "GTEx_v10"
+    type: "RNA_junctions_and_splicing_QTL"
+    access: "mixed_public_and_controlled"
+    tissues:
+      - "heart_left_ventricle"
+      - "skeletal_muscle"
+    planned_use: "Reproduce junction and splicing-QTL summaries using public tables"
+    restriction: "Do not redistribute controlled individual-level data"
+    evidence_label: "computational_reproducibility"
+
+  - id: "Open_Targets_26.06_and_26.09"
+    type: "QTL_GWAS_colocalization"
+    access: "public"
+    planned_use: "Reproduce locus annotations and colocalization reported by the conjecture"
+    evidence_label: "computational_reproducibility"
+
+  - id: "GCST90179162"
+    type: "QRS_GWAS_summary_statistics"
+    access: "public"
+    source: "GWAS Catalog"
+    planned_use: "Reproduce the SRL locus association and annotation-sensitive summaries"
+    evidence_label: "computational_reproducibility"
+
+  - id: "SRP602591"
+    type: "heart_or_muscle_RNA_seq"
+    access: "public_raw_reads"
+    planned_use: "Allele-specific and splice-junction reproduction"
+    evidence_label: "computational_reproducibility"
+
+  - id: "SRP526608"
+    type: "heart_or_muscle_RNA_seq"
+    access: "public_raw_reads"
+    planned_use: "Allele-specific and splice-junction reproduction"
+    evidence_label: "computational_reproducibility"
+
+  - id: "SRP439857"
+    type: "heart_or_muscle_RNA_seq"
+    access: "public_raw_reads"
+    planned_use: "Allele-specific and splice-junction reproduction"
+    evidence_label: "computational_reproducibility"
+
+  - id: "SRP614107"
+    type: "heart_or_muscle_RNA_seq"
+    access: "public_raw_reads"
+    planned_use: "Allele-specific and splice-junction reproduction"
+    evidence_label: "computational_reproducibility"
+
+reference_records:
+  - "GENCODE 44 and 50 SRL transcript annotations"
+  - "RefSeq NM_001435440"
+  - "UniProt Q86TD4 human sarcalumenin"
+  - "UniProt P13666 rabbit sarcalumenin"
+  - "UniProt Q7TQ48 mouse sarcalumenin"
+  - "GRCh38 chr16:4206727-4208104, minus strand"
+
+release_policy:
+  public_data: "Release manifests, code, derived nonrestricted summaries, and checksums"
+  controlled_data: "Release accession and workflow only"
+  new_laboratory_data: "Release nonidentifying raw and processed data with metadata"

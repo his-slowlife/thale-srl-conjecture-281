@@ -1,0 +1,26 @@
+# Raw and controlled-access data
+/data/raw/
+/data/controlled/
+
+# Analysis outputs
+/results/
+/work/
+*.tmp
+*.log
+
+# Local environments
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editors and operating systems
+.DS_Store
+.vscode/
+.idea/
+
+# Credentials
+*.pem
+*.key
+credentials*
