@@ -182,6 +182,18 @@ evidence_audit:
   unresolved: "The 0.39 allele-specific RNA estimate, splice-read counts, homozygote percentages, and long-read classifications require a frozen sample manifest and read-level code"
   rule: "Evidence-audit results do not modify H1-H4, endpoints, or decision rules"
 
+statistical_addendum:
+  path: "protocol/statistical_analysis_addendum_v1_0.md"
+  batch_manifest_template: "protocol/batch_manifest_template.csv"
+  status: "proposed_not_active_pending_prospective_approval"
+  proposed_primary: "clone-level factorial model with two-sided Student t inference for the unchanged equal-weight contrast"
+  parent_prereg_sha1: "c7109b913c9294ac8b27ae7d123817f64ae1dd32"
+  activation_required: "PI and independent biostatistician approval, immutable timestamp before unblinding, frozen batch layout, and blinded variance review"
+  clone_choice: "Retain three clones if blinded final-layout simulation reaches at least 80% power; otherwise expand to four only when that reaches at least 80%; never exceed four"
+  batch_rule: "Actual sharing must be documented and calibrated; within-cell sharing invalidates naive independent-clone inference"
+  kenward_roger: "Single-fixture implementation checks are insufficient; final-layout simulation calibration is required"
+  rule: "This draft does not modify PREREG v1.2 or authorize outcome-driven test selection"
+
 open_science:
   preregistration: "public immutable timestamp before experimental unblinding"
   release: "protocol, offline reference manifests, deviations, code, metadata, and nonidentifying raw-to-summary data"

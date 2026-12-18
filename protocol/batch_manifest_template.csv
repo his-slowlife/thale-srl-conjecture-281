@@ -1,0 +1,1 @@
+record_id,clone_code,background_code,genotype_blinded_code,differentiation_date,batch_id,plate_id,shared_batch_group,assay_run_id,operator_code,randomization_block,processing_order,technical_well_ids,inclusion_status,exclusion_reason,metadata_freeze_date,metadata_sha256

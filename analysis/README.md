@@ -59,6 +59,8 @@ The original 500-simulation scenarios give 85% normal-reference average-effect p
 
 [`power_calibration_v2/power_calibration_v2.md`](power_calibration_v2/power_calibration_v2.md) now reports 5,000 actual REML fits per primary scenario, 10,000 clone-level simulations, 2,000 × 499 clone-level parametric-bootstrap sensitivity, four-clone scenarios, and shared-batch sensitivity. For three nested clones, normal mixed-model null rejection is 8.00% and coverage 92.00%; clone-level t(8) gives 5.10%, 94.90%, and 77.84% power for the homogeneous 20% reduction. Four clones give 90.23% clone-level power under unchanged hypothetical variances. These results do not modify PREREG or authorize outcome-driven expansion. Kenward–Roger remains an external R/lmerTest validation with a committed fixture and unexecuted-here script.
 
+The [proposed Statistical Analysis Addendum v1.0](../protocol/statistical_analysis_addendum_v1_0.md) translates these findings into a prospective, not-yet-active inference rule. It specifies clone-level t as primary only after approval before unblinding, requires the actual batch/plate manifest and exact-layout calibration, and defines a blinded 80%-power rule for three versus four clones. No actual laboratory layout or variance estimate is asserted.
+
 ## Consistency tests
 
 ```bash

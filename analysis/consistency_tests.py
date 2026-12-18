@@ -51,6 +51,21 @@ def main():
     assert design["minimum_clones_per_background_genotype_cell"] == 3
     print("PASS explicit clone/batch design arithmetic")
 
+    narrative_bytes = (ROOT / "paper/preregistered_protocol.md").read_bytes()
+    narrative_blob = b"blob " + str(len(narrative_bytes)).encode() + b"\0" + narrative_bytes
+    assert hashlib.sha1(narrative_blob).hexdigest() == "c7109b913c9294ac8b27ae7d123817f64ae1dd32"
+    addendum = (ROOT / "protocol/statistical_analysis_addendum_v1_0.md").read_text()
+    assert "PROPOSED — NOT ACTIVE" in addendum
+    assert "PI name and written approval | Pending" in addendum
+    assert study["statistical_addendum"]["status"] == "proposed_not_active_pending_prospective_approval"
+    assert study["statistical_addendum"]["parent_prereg_sha1"] == "c7109b913c9294ac8b27ae7d123817f64ae1dd32"
+    with open(ROOT / "protocol/batch_manifest_template.csv", newline="") as handle:
+        batch_header = next(csv.reader(handle))
+    for required in ["clone_code", "batch_id", "plate_id", "shared_batch_group",
+                     "randomization_block", "inclusion_status", "metadata_sha256"]:
+        assert required in batch_header
+    print("PASS frozen PREREG hash and proposed-not-active statistical addendum")
+
     ensembl = json.loads((ROOT / "reference/snapshots/rs58255304.variant_lock.json").read_text())
     ncbi = json.loads((ROOT / "reference/snapshots/rs58255304.ncbi_lock.json").read_text())
     expected_hgvs = study["variant"]["one_base_del_hgvsg"]

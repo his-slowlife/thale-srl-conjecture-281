@@ -91,10 +91,16 @@ The directional convergence strengthens the rationale for direct junction assays
 
 If intact-protein validation fails, the protein endpoint is **not evaluable**; RNA cannot be substituted silently.
 
+## Proposed statistical analysis addendum
+
+The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_v1_0.md) is **proposed, not active**. It prospectively defines clone-level Student t inference as the primary method if approved before unblinding, retains the original normal mixed model as sensitivity, freezes batch/plate metadata and randomization, and specifies a blinded 80%-power rule for retaining three or expanding to four clones. It does not modify PREREG v1.2 without PI/biostatistician approval and an immutable timestamp. The actual laboratory batch layout, blinded variances, and external KR calibration remain pending.
+
 ## Repository map
 
 - [`paper/preregistered_protocol.md`](paper/preregistered_protocol.md) — current narrative protocol v1.2.
 - [`protocol/study.yml`](protocol/study.yml) — machine-readable summary, not the sole preregistration source.
+- [`protocol/statistical_analysis_addendum_v1_0.md`](protocol/statistical_analysis_addendum_v1_0.md) — proposed, not active, prospective inference and batch-layout addendum.
+- [`protocol/batch_manifest_template.csv`](protocol/batch_manifest_template.csv) — required laboratory batch/plate/randomization metadata template.
 - [`analysis/sequence_audit.md`](analysis/sequence_audit.md) — sequence and proteoform audit.
 - [`analysis/evidence_audit/`](analysis/evidence_audit/) — systematic public-evidence audit, claim matrix, raw source snapshots, and verification scripts.
 - [`analysis/derive_srl_products.py`](analysis/derive_srl_products.py) — offline reference reproduction.

@@ -61,7 +61,7 @@ According to the [official Grants FAQ](https://conjectures.claude.com/grants-faq
 1. Confirmed eligible PI, host laboratory, and institutional signatory.
 2. Donor identifiers, local haplotypes, and host-specific editing/structural-QC plan.
 3. Empirical diagnostic-peptide, intact-protein, and 857-junction assay validation.
-4. Blinded variance estimates, final mixed-model power analysis, null calibration, and small-sample sensitivity.
+4. Prospective approval of the [statistical addendum](../protocol/statistical_analysis_addendum_v1_0.md), a frozen batch/plate/randomization manifest, blinded variance estimates, final-layout null calibration, and small-sample sensitivity; the addendum is currently proposed, not active.
 5. Calibrated pacing, capture, viability, apoptosis, and nonspecific-injury thresholds.
 6. Laboratory quotations and a feasible nine-month critical path.
 7. Final novelty review and confirmation that the conjecture remains open for applications.
