@@ -2,7 +2,7 @@
   "status": "generated_scientific_display_assets_no_new_results",
   "run_date": "2026-12-18",
   "font": "Cormorant Garamond (local static 400/700 instances)",
-  "code_sha256": "f0d7bad715660f8fa243b10d84ac84c480319943c9f644769bf43b3761621959",
+  "code_sha256": "7acbfacdf306b2c590e2098a4c72e67336a3f7c3c4a54adfd5a403ef6bd203be",
   "source_sha256": {
     "analysis/diagnostic_peptides.tsv": "4b34b820507e51e1d1da81a58a9307d09444f9a3de1ed3434e0f28daf31c490d",
     "analysis/power_sensitivity_v3/h1h2_sensitivity.csv": "b1cf3466e085364ebf348447be2ea4f309dc3703eb2e7499c358244326e2150b",
@@ -10,7 +10,7 @@
   },
   "output_sha256": {
     "analysis/figures/srl_locus_proteoforms.svg": "a8ff48cce13deec9649b9dc07bce398212c90236d26d8ae1d8f5c877b131fdb3",
-    "analysis/figures/power_sensitivity_v3_heatmap.svg": "387e7fbb2c3b55eab1f8879b0ef4bd923f779a795c53ec55c4a8eaf13b130bdc"
+    "analysis/figures/power_sensitivity_v3_heatmap.svg": "a69ac8876aee556a8f58b783bc776a2ff1e1d3486715e1f1afb577e4dd03b9fb"
   },
   "interpretation_limit": "Display assets only; sequence maps are not expression measurements and power is not final-layout calibration."
 }

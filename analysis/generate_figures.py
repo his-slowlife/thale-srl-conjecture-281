@@ -170,7 +170,8 @@ def power_figure(h1_rows, h3_rows, png_dir=None):
     ]
     for ax, rows, design, title in panels:
         values = matrix(rows, design)
-        ax.imshow(values, vmin=0, vmax=100, cmap=cmap, aspect="auto")
+        ax.pcolormesh(np.arange(-.5, 4.5), np.arange(-.5, 3.5), values,
+                      vmin=0, vmax=100, cmap=cmap)
         ax.set_title(title, fontsize=15, fontweight="bold", color=COLORS["ink"], pad=10)
         ax.set_xticks(range(4), ["0.10", "0.15", "0.20", "0.25"])
         ax.set_yticks(range(3), ["20%", "35%", "50%"])
