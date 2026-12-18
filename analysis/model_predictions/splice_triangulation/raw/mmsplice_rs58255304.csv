@@ -1,0 +1,2 @@
+ID,exons,exon_id,gene_id,gene_name,transcript_id,region,delta_logit_psi,ref_acceptorIntron,ref_acceptor,ref_exon,ref_donor,ref_donorIntron,alt_acceptorIntron,alt_acceptor,alt_exon,alt_donor,alt_donorIntron,pathogenicity,efficiency
+chr16:4206754:TC>T,chr16:4206726-4208104:-,ENSE00002643237.1,ENSG00000185739.13,SRL,ENST00000572111.1,exonic,0.02660479562761412,-2.8845239,1.8139818,-2.7001915,2.675528,0.5466231,-2.8845239,1.8139818,-2.6834192,2.675528,0.5466231,0.4066138443467407,-0.058149136101719415

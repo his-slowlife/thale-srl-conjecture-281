@@ -1,0 +1,4 @@
+##fileformat=VCFv4.2
+##contig=<ID=chr16>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr16	4206754	rs58255304	TC	T	.	PASS	.

@@ -1,0 +1,17 @@
+# Tested with Python 3.11.2. Install Pangolin separately from the official commit.
+# Install torch==2.2.2+cpu separately from https://download.pytorch.org/whl/cpu.
+# PyVCF 0.6.8 is installed separately with --no-build-isolation after setuptools<58.
+numpy==1.26.4
+tensorflow==2.15.1
+spliceai==1.3.1
+mmsplice==2.3.0
+cyvcf2==0.31.4
+pyranges==0.0.125
+ncls==0.0.68
+sorted-nearest==0.0.39
+kipoiseq==0.7.1
+gffutils==0.14
+pyfastx==2.3.1
+pyfaidx==0.9.4
+pandas==2.3.3
+biopython==1.89
