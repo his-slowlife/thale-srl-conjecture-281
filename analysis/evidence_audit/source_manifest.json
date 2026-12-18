@@ -1,0 +1,144 @@
+{
+  "audit_date": "2026-12-18",
+  "canonical_conjecture": "https://conjectures.claude.com/genome-gazing/281",
+  "evidence_rule": "Reanalysis of sources used by the conjecture is computational reproducibility, not independent biological replication.",
+  "sources": [
+    {
+      "id": "conjecture_281",
+      "version": "HTML snapshot with build-id 2d697277ea36f01ad3347c46be3f45e489535b61",
+      "url": "https://conjectures.claude.com/genome-gazing/281",
+      "accessed": "2026-12-18",
+      "artifact": "raw/conjecture_281_claims.json",
+      "sha256": "9e61b5c8f3b5e0549fab528c7e16d03c968a249f4fdf82faa5f9d5a4dfe5e349",
+      "note": "Compact normalized claims are committed; source HTML SHA-256 is retained in the claims file."
+    },
+    {
+      "id": "gnomAD_v4.1.1",
+      "version": "4.1.1 public chromosome-16 sites VCF",
+      "urls": [
+        "https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1.1/vcf/genomes/gnomad.genomes.v4.1.1.sites.chr16.vcf.bgz",
+        "https://storage.googleapis.com/gcp-public-data--gnomad/release/4.1.1/vcf/exomes/gnomad.exomes.v4.1.1.sites.chr16.vcf.bgz"
+      ],
+      "accessed": "2026-12-18",
+      "artifact": "raw/gnomad_verification.json",
+      "sha256": "cb8032a52481484f48fa65f9b6ade60a4c230536e0539f73c0a95089c8a3e8a1",
+      "note": "Remote VCFs are not redistributed; pysam range queries recover compact public counts."
+    },
+    {
+      "id": "Open_Targets_26.09",
+      "version": "26.09 legacy GraphQL",
+      "url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "accessed": "2026-12-18",
+      "artifacts": [
+        "raw/opentargets_2609_verification.json"
+      ],
+      "note": "Version-pinned legacy endpoint; do not silently substitute 26.12 identifiers or schema.",
+      "regeneration_outputs_not_committed": [
+        "opentargets_2609_16_4206754_TC_T.json",
+        "opentargets_2609_16_4207285_T_C.json",
+        "opentargets_2609_qrs_colocalisation.json"
+      ]
+    },
+    {
+      "id": "GCST90179162",
+      "version": "GWAS Catalog APIs current on audit date",
+      "urls": [
+        "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90179162",
+        "https://www.ebi.ac.uk/gwas/api/v2/studies/GCST90179162/associations?size=500"
+      ],
+      "accessed": "2026-12-18",
+      "artifacts": [
+        "raw/gwas_verification.json"
+      ],
+      "regeneration_outputs_not_committed": [
+        "gwas_GCST90179162_study.json",
+        "gwas_GCST90179162_associations.json"
+      ]
+    },
+    {
+      "id": "Suhre_2025_proteomics",
+      "version": "Supplementary workbook 41588_2025_2413_MOESM10_ESM.xlsx",
+      "publication": "https://doi.org/10.1038/s41588-025-02413-w",
+      "download": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12695657/supplementaryFiles",
+      "accessed": "2026-12-18",
+      "source_xlsx_sha256": "7214c9fb3b735de3962b65cafa27668ada0461ed1475c2856f3b58ab939775c8",
+      "source_xlsx_committed": false,
+      "artifact": "raw/suhre_srl_verification.json",
+      "sha256": "7ef71631046139aa3369f2ddbfe3c1013766c79832f77e841f8920cb894c6946"
+    },
+    {
+      "id": "SRA_RunInfo",
+      "version": "RunInfo responses on audit date",
+      "url": "https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo",
+      "accessed": "2026-12-18",
+      "accessions": [
+        "SRP602591",
+        "SRP526608",
+        "SRP439857",
+        "SRP614107"
+      ],
+      "artifacts": [
+        "raw/sra_runinfo_summary.json"
+      ],
+      "note": "Project inventory only; no RNA reads were downloaded or reanalyzed.",
+      "regeneration_outputs_not_committed": [
+        "SRP602591_runinfo.csv",
+        "SRP526608_runinfo.csv",
+        "SRP439857_runinfo.csv",
+        "SRP614107_runinfo.csv"
+      ]
+    },
+    {
+      "id": "Young_2022_correction",
+      "version": "Author correction published 2026-12-03",
+      "url": "https://doi.org/10.1038/s41467-026-80240-1",
+      "verified_change": "Author name Morten Salling Olesen corrected to Morten S. Olesen; no genetic result changed."
+    }
+  ],
+  "literature": [
+    {
+      "id": "Yoshida_2005",
+      "doi": "10.1074/jbc.M406618200",
+      "pmid": "15569689"
+    },
+    {
+      "id": "Shimura_2008",
+      "doi": "10.1093/cvr/cvm019",
+      "pmid": "18006473",
+      "note": "Journal issue 2008; online publication 2007."
+    },
+    {
+      "id": "Jiao_2009",
+      "doi": "10.1152/ajpheart.00946.2008",
+      "pmid": "19502553"
+    },
+    {
+      "id": "Jiao_2012",
+      "doi": "10.1016/j.ceca.2011.10.003",
+      "pmid": "22119571"
+    },
+    {
+      "id": "Young_2022",
+      "doi": "10.1038/s41467-022-32821-z",
+      "pmid": "36050321"
+    },
+    {
+      "id": "Wang_2006",
+      "doi": "10.1016/j.molcel.2006.05.018",
+      "pmid": "16797197"
+    },
+    {
+      "id": "Rimoldi_2013",
+      "doi": "10.1371/journal.pone.0059333",
+      "pmid": "23533617"
+    }
+  ],
+  "raw_sha256": {
+    "raw/conjecture_281_claims.json": "9e61b5c8f3b5e0549fab528c7e16d03c968a249f4fdf82faa5f9d5a4dfe5e349",
+    "raw/gnomad_verification.json": "cb8032a52481484f48fa65f9b6ade60a4c230536e0539f73c0a95089c8a3e8a1",
+    "raw/gwas_verification.json": "7101701789fd231421f3a3cd0bccb3bb187c527494f8c399928b013e7eb7d442",
+    "raw/opentargets_2609_verification.json": "d0dfee3adcb2f82279e3f897cf948173f7a90ce17902265600ec0575f7b61f18",
+    "raw/sra_runinfo_summary.json": "0470b9d0865db9f1d2b26c63834233e3102e7f228ba8f12cc57827963ffc156d",
+    "raw/suhre_srl_verification.json": "7ef71631046139aa3369f2ddbfe3c1013766c79832f77e841f8920cb894c6946"
+  }
+}
