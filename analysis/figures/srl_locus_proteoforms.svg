@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="935.900936pt" height="668.629512pt" viewBox="0 0 935.900936 668.629512" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 668.629512 
+L 935.900936 668.629512 
+L 935.900936 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 269.5995 201.534405 
+L 845.874 201.534405 
+" clip-path="url(#p5e92e26b90)" style="fill: none; stroke: #2f6f73; stroke-width: 15"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 269.5995 219.515031 
+L 269.5995 168.141812 
+" clip-path="url(#p5e92e26b90)" style="fill: none; stroke: #2f6f73; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 281.3175 219.515031 
+L 281.3175 168.141812 
+" clip-path="url(#p5e92e26b90)" style="fill: none; stroke: #8d4c5c; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 364.1805 219.515031 
+L 364.1805 168.141812 
+" clip-path="url(#p5e92e26b90)" style="fill: none; stroke: #c58b3a; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="557.5275" y="183.553778" transform="rotate(-0 557.5275 183.553778)">long exon  chr16:4206727–4208104</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Cormorant Garamond'; fill: #2f6f73" transform="translate(236.240281 118.072071)">full-exon donor</text>
+    <text style="font-size: 11px; font-family: 'Cormorant Garamond'; fill: #2f6f73" transform="translate(240.061922 130.679446)">4206727  (−27)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Cormorant Garamond'; fill: #8d4c5c" transform="translate(258.562109 143.732212)">rs58255304</text>
+    <text style="font-size: 11px; font-family: 'Cormorant Garamond'; fill: #8d4c5c" transform="translate(222.812109 156.337524)">NC_000016.10:g.4206759del</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Cormorant Garamond'; fill: #c58b3a" transform="translate(329.974797 118.072071)">upstream donor</text>
+    <text style="font-size: 11px; font-family: 'Cormorant Garamond'; fill: #c58b3a" transform="translate(332.256438 130.679446)">4206953  (+199)</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 745.583556 226.875188 
+Q 752.494611 216.324456 758.302951 207.45718 
+" style="fill: none; stroke: #2f6f73; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 754.051666 209.932372 
+L 758.302951 207.45718 
+L 757.732334 212.343323 
+" style="fill: none; stroke: #2f6f73; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #2f6f73" x="739.575" y="238.523123" transform="rotate(-0 739.575 238.523123)">DEL: full-exon route</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 155.339524 228.231036 
+Q 258.767367 216.281734 360.196047 204.5634 
+" style="fill: none; stroke: #c58b3a; stroke-width: 1.8; stroke-linecap: round"/>
+    <path d="M 355.572629 202.882922 
+L 360.196047 204.5634 
+L 356.077614 207.253848 
+" style="fill: none; stroke: #c58b3a; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: start; fill: #c58b3a" x="7.2" y="238.523123" transform="rotate(-0 7.2 238.523123)">INS/reference: upstream bypass route</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="551.25" y="71.376" transform="rotate(-0 551.25 71.376)">SRL long exon and competing donor sites (GRCh38, minus strand)</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m6a52e89c2b" d="M 0 3.708099 
+C 0.983399 3.708099 1.926654 3.317391 2.622022 2.622022 
+C 3.317391 1.926654 3.708099 0.983399 3.708099 0 
+C 3.708099 -0.983399 3.317391 -1.926654 2.622022 -2.622022 
+C 1.926654 -3.317391 0.983399 -3.708099 0 -3.708099 
+C -0.983399 -3.708099 -1.926654 -3.317391 -2.622022 -2.622022 
+C -3.317391 -1.926654 -3.708099 -0.983399 -3.708099 0 
+C -3.708099 0.983399 -3.317391 1.926654 -2.622022 2.622022 
+C -1.926654 3.317391 -0.983399 3.708099 0 3.708099 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p5e92e26b90)">
+     <use xlink:href="#m6a52e89c2b" x="269.5995" y="201.534405" style="fill: #2f6f73; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m3758b71378" d="M 0 3.708099 
+C 0.983399 3.708099 1.926654 3.317391 2.622022 2.622022 
+C 3.317391 1.926654 3.708099 0.983399 3.708099 0 
+C 3.708099 -0.983399 3.317391 -1.926654 2.622022 -2.622022 
+C 1.926654 -3.317391 0.983399 -3.708099 0 -3.708099 
+C -0.983399 -3.708099 -1.926654 -3.317391 -2.622022 -2.622022 
+C -3.317391 -1.926654 -3.708099 -0.983399 -3.708099 0 
+C -3.708099 0.983399 -3.317391 1.926654 -2.622022 2.622022 
+C -1.926654 3.317391 -0.983399 3.708099 0 3.708099 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p5e92e26b90)">
+     <use xlink:href="#m3758b71378" x="281.3175" y="201.534405" style="fill: #8d4c5c; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m26a347bd47" d="M 0 3.708099 
+C 0.983399 3.708099 1.926654 3.317391 2.622022 2.622022 
+C 3.317391 1.926654 3.708099 0.983399 3.708099 0 
+C 3.708099 -0.983399 3.317391 -1.926654 2.622022 -2.622022 
+C 1.926654 -3.317391 0.983399 -3.708099 0 -3.708099 
+C -0.983399 -3.708099 -1.926654 -3.317391 -2.622022 -2.622022 
+C -3.317391 -1.926654 -3.708099 -0.983399 -3.708099 0 
+C -3.708099 0.983399 -3.317391 1.926654 -2.622022 2.622022 
+C -1.926654 3.317391 -0.983399 3.708099 0 3.708099 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p5e92e26b90)">
+     <use xlink:href="#m26a347bd47" x="364.1805" y="201.534405" style="fill: #c58b3a; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 174.6 593.424 
+L 927.9 593.424 
+L 927.9 327.017162 
+L 174.6 327.017162 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_5">
+      <path d="M 174.6 593.424 
+L 174.6 327.017162 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #dce5e4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <defs>
+       <path id="m272fda4f96" d="M 0 0 
+L 0 3.5 
+" style="stroke: #18313b; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m272fda4f96" x="174.6" y="593.424" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="174.6" y="608.399" transform="rotate(-0 174.6 608.399)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_7">
+      <path d="M 298.091803 593.424 
+L 298.091803 327.017162 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #dce5e4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m272fda4f96" x="298.091803" y="593.424" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="298.091803" y="608.399" transform="rotate(-0 298.091803 608.399)">200</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_9">
+      <path d="M 421.583607 593.424 
+L 421.583607 327.017162 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #dce5e4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m272fda4f96" x="421.583607" y="593.424" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="421.583607" y="608.399" transform="rotate(-0 421.583607 608.399)">400</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_11">
+      <path d="M 545.07541 593.424 
+L 545.07541 327.017162 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #dce5e4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m272fda4f96" x="545.07541" y="593.424" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="545.07541" y="608.399" transform="rotate(-0 545.07541 608.399)">600</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_13">
+      <path d="M 668.567213 593.424 
+L 668.567213 327.017162 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #dce5e4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m272fda4f96" x="668.567213" y="593.424" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="668.567213" y="608.399" transform="rotate(-0 668.567213 608.399)">800</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_15">
+      <path d="M 792.059016 593.424 
+L 792.059016 327.017162 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #dce5e4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m272fda4f96" x="792.059016" y="593.424" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="792.059016" y="608.399" transform="rotate(-0 792.059016 608.399)">1000</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_17">
+      <path d="M 915.55082 593.424 
+L 915.55082 327.017162 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #dce5e4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m272fda4f96" x="915.55082" y="593.424" style="fill: #18313b; stroke: #18313b; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="915.55082" y="608.399" transform="rotate(-0 915.55082 608.399)">1200</text>
+     </g>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 12px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="551.25" y="624.124" transform="rotate(-0 551.25 624.124)">Amino-acid position; bars are proportional to reconstructed product length</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_5">
+    <path d="M 174.6 389.934522 
+L 750.071803 389.934522 
+L 750.071803 360.459723 
+L 174.6 360.459723 
+z
+" clip-path="url(#p57756e4f2d)" style="fill: #2f6f73; opacity: 0.92"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 174.6 446.616828 
+L 703.762377 446.616828 
+L 703.762377 417.142029 
+L 174.6 417.142029 
+z
+" clip-path="url(#p57756e4f2d)" style="fill: #c58b3a; opacity: 0.92"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 174.6 503.299134 
+L 474.685082 503.299134 
+L 474.685082 473.824335 
+L 174.6 473.824335 
+z
+" clip-path="url(#p57756e4f2d)" style="fill: #8d4c5c; opacity: 0.92"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 174.6 559.98144 
+L 466.658115 559.98144 
+L 466.658115 530.50664 
+L 174.6 530.50664 
+z
+" clip-path="url(#p57756e4f2d)" style="fill: #78858a; opacity: 0.92"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 459.248607 394.469106 
+L 459.248607 355.925138 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #18313b; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 466.040656 394.469106 
+L 466.040656 355.925138 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #18313b; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 411.086803 451.151412 
+L 411.086803 412.607444 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #18313b; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 459.248607 507.833718 
+L 459.248607 469.28975 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #18313b; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 176.452377 564.516024 
+L 176.452377 525.972056 
+" clip-path="url(#p57756e4f2d)" style="fill: none; stroke: #18313b; stroke-width: 1.4; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 174.6 593.424 
+L 927.9 593.424 
+" style="fill: none; stroke: #18313b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Cormorant Garamond'; text-anchor: start; fill: #2f6f73" x="761.186066" y="373.799413" transform="rotate(-0 761.186066 373.799413)">SRL 932 aa</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.5px; font-family: 'Cormorant Garamond'; text-anchor: start; fill: #18313b" x="761.186066" y="387.741109" transform="rotate(-0 761.186066 387.741109)">DEL full-exon long form</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'Cormorant Garamond'; text-anchor: end; fill: #18313b" x="451.839098" y="351.957377" transform="rotate(-0 451.839098 351.957377)">461–471</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9px; font-family: 'Cormorant Garamond'; text-anchor: start; fill: #18313b" x="485.799344" y="351.957377" transform="rotate(-0 485.799344 351.957377)">472–492</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Cormorant Garamond'; text-anchor: start; fill: #c58b3a" x="714.876639" y="430.481719" transform="rotate(-0 714.876639 430.481719)">SRL 857 aa</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10.5px; font-family: 'Cormorant Garamond'; text-anchor: start; fill: #18313b" x="714.876639" y="444.423415" transform="rotate(-0 714.876639 444.423415)">Upstream-splice long form; matches NP_001422369.1</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="411.086803" y="408.639683" transform="rotate(-0 411.086803 408.639683)">383–408</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Cormorant Garamond'; text-anchor: start; fill: #8d4c5c" x="485.799344" y="487.17715" transform="rotate(-0 485.799344 487.17715)">SRL 486 aa</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 10.5px; font-family: 'Cormorant Garamond'; text-anchor: start; fill: #18313b" x="485.799344" y="501.168885" transform="rotate(-0 485.799344 501.168885)">INS/reference premature-stop reconstruction</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="459.248607" y="465.321989" transform="rotate(-0 459.248607 465.321989)">461–481</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Cormorant Garamond'; text-anchor: start; fill: #78858a" x="477.772377" y="543.846331" transform="rotate(-0 477.772377 543.846331)">SRL 473 aa</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10.5px; font-family: 'Cormorant Garamond'; text-anchor: start; fill: #18313b" x="477.772377" y="557.814277" transform="rotate(-0 477.772377 557.814277)">Canonical short isoform; distinct transcriptional route</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="176.452377" y="522.004295" transform="rotate(-0 176.452377 522.004295)">3–33</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="551.25" y="315.017162" transform="rotate(-0 551.25 315.017162)">Four sequence-locked products and diagnostic peptide positions</text>
+   </g>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #18313b" x="539.1" y="23.896562" transform="rotate(-0 539.1 23.896562)">SRL rs58255304: splice-route hypothesis and proteoform map</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 11px; font-family: 'Cormorant Garamond'; text-anchor: middle; fill: #8d4c5c" x="539.1" y="658.3392" transform="rotate(-0 539.1 658.3392)">Sequence reconstructions and assay targets — not measured expression, abundance, stability, or biological confirmation.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5e92e26b90">
+   <rect x="174.6" y="83.376" width="753.3" height="169.531624"/>
+  </clipPath>
+  <clipPath id="p57756e4f2d">
+   <rect x="174.6" y="327.017162" width="753.3" height="266.406838"/>
+  </clipPath>
+ </defs>
+</svg>
