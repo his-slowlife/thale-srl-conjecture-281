@@ -98,6 +98,21 @@ power:
     shared_batch_warning: "Naive independent-clone inference is invalid for shared batches; null rejection was 0.1696"
     kenward_roger: "external_R_lmerTest_validation_pending_not_run_here"
     rule: "No sample-size or inference rule changes without a formal dated protocol amendment before unblinding"
+  sensitivity_v3:
+    path: "analysis/power_sensitivity_v3/power_sensitivity_v3.md"
+    h1h2_summary: "analysis/power_sensitivity_v3/h1h2_sensitivity.csv"
+    h3_paired_summary: "analysis/power_sensitivity_v3/h3_paired_sensitivity.csv"
+    status: "completed_exploratory_sensitivity_no_prereg_change"
+    scenario_count: 64
+    simulations_per_scenario: 20000
+    effects: [0.20, 0.35, 0.50]
+    sd_grid: [0.10, 0.15, 0.20, 0.25]
+    h1h2_20_percent_c3_power_by_sd: [0.7686, 0.4497, 0.2827, 0.1978]
+    h1h2_20_percent_c4_power_by_sd: [0.9073, 0.60185, 0.38515, 0.26865]
+    h3_20_percent_c3_power_by_response_sd: [0.4874, 0.25875, 0.16595, 0.1255]
+    h3_20_percent_c4_power_by_response_sd: [0.637, 0.3501, 0.2231, 0.15425]
+    interpretation: "Planning grid only; H3 response SD is distinct from H1/H2 intercept SD; blinded variances and final-layout calibration remain required"
+    rule: "No clone expansion, endpoint change, or activation of the statistical addendum is authorized by these outputs"
 
 conditions:
   basal:
@@ -193,6 +208,28 @@ statistical_addendum:
   batch_rule: "Actual sharing must be documented and calibrated; within-cell sharing invalidates naive independent-clone inference"
   kenward_roger: "Single-fixture implementation checks are insufficient; final-layout simulation calibration is required"
   rule: "This draft does not modify PREREG v1.2 or authorize outcome-driven test selection"
+
+grant_stage_gate:
+  path: "grant/anthropic_application.md"
+  status: "proposed_planning_envelope_no_prereg_change"
+  stage0: "Months 0-2: native long-exon expression, maturation/purity, minigene, proteoform-assay, and editing-feasibility gates"
+  stage1: "Initial H1 RNA/ASE by month 6; complete orthogonal H2 proteomics and locked molecular analysis by months 7-9"
+  month6_public_deliverable: "Stage 0 results, validated assays, verified isogenic clones, and initial RNA/ASE; full H2 completion is not promised"
+  stage2: "Conditional paired 1-Hz/3-Hz H3 and locked analysis by months 7-9"
+  h4: "Separately resourced stretch aim outside the base $120000 critical path"
+  base_budget: "$100000 direct costs including approximately 0.4-0.5 FTE personnel effort, fringe where applicable, and core charges; up to $20000 indirect"
+  activation_rule: "Host-specific thresholds and quotations require prospective approval; stage gates do not rewrite H1-H4"
+
+operational_clarifications:
+  status: "proposed_not_active_pending_prospective_approval_no_prereg_change"
+  protein_denominator: "Absolute 932-aa normalization, within-long-form 932/(932+857), and 473-containing ratios are distinct; total SRL requires an approved operational definition before unblinding"
+  proposed_primary_readout: "Absolute 932-aa abundance normalized to cardiomyocyte/SR markers and total protein; within-long-form ratio is key secondary; prospective amendment required"
+  deglycosylation: "Evaluate PNGase F/Endo H before size-resolved or middle-down analysis with glycosylation-aware controls"
+  junction_857: "Acidic AspN-PRM is unvalidated; alternative proteases, junction-spanning middle-down, and negative-mode evaluation are backup routes"
+  heterozygous_ase: "Supportive within-clone RNA evidence only; does not replace reciprocal homozygous independent-clone comparisons"
+  h3_pairing: "Split each differentiation batch into 1-Hz and 3-Hz fractions where feasible; clone/batch intercepts cancel but response heterogeneity remains"
+  maturity: "Lock days post-differentiation, maturation conditions, and cardiac purity; proposed minimum is at least 85 percent cTnT-positive cells"
+  rule: "No post hoc denominator selection or silent substitution of RNA for failed protein-identity assays"
 
 open_science:
   preregistration: "public immutable timestamp before experimental unblinding"

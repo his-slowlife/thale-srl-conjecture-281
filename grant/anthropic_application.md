@@ -44,11 +44,13 @@ The [35-claim evidence audit](../analysis/evidence_audit/conjecture_281_evidence
 - Suhre et al. plasma mass spectrometry verifies an association at linked **rs9924822**, not a causal rs58255304 test. `ALYADTAPQDK` does not distinguish 932-aa from 857-aa protein.
 - The conjecture-specific 0.39 allele-specific RNA estimate, splice-read counts, and long-read classifications still require a frozen sample manifest and read-level reproduction.
 
+The SRL–SERCA2a stress rationale also has direct experimental precedent. [Yoshida et al. 2005](https://doi.org/10.1074/jbc.M406618200) found impaired SR calcium handling in SRL-deficient mice. [Shimura et al. 2008](https://doi.org/10.1093/cvr/cvm019) linked SRL to SERCA2a interaction, stability, and pressure-overload response. After endurance training, [Jiao et al. 2009](https://doi.org/10.1152/ajpheart.00946.2008) reported a **30% SERCA2a decrease** in SRL-knockout hearts versus a **59% increase** in WT. [Jiao et al. 2012](https://doi.org/10.1016/j.ceca.2011.10.003) connected SRL loss to SERCA2 decline and dysfunction in senescent mice. These whole-gene mouse studies motivate H3 and the cardiac-resilience context; they do not establish human 932/857 proteoform-specific effects or geroprotection.
+
 ### Statistical calibration rather than a single optimistic power claim
 
 The original 500-fit normal-reference scenario gave **85% power** under hypothetical SDs of 0.10/0.10/0.05. [Calibration v2](../analysis/power_calibration_v2/power_calibration_v2.md) subsequently showed that normal-reference small-sample inference is anti-conservative: **8.00% null rejection** and **92.00% coverage** for three clones per cell. Balanced clone-level t(8) inference gave **5.10% rejection**, **94.90% coverage**, and **77.84% power** for a 20% reduction; four clones gave **90.23% power** under the same assumptions.
 
-These are hypothetical scenarios, not final design guarantees. Before confirmatory unblinding, the host team must complete blinded variance review, final-layout simulations, and prospective approval of the [statistical addendum](../protocol/statistical_analysis_addendum_v1_0.md). A sensitivity grid will cover 20%/35%/50% effects and clone/batch SDs of 0.10–0.25. H3 requires its own interaction-power analysis using the paired pacing layout. A single Kenward–Roger fixture is only an implementation check, not calibration.
+These are hypothetical scenarios, not final design guarantees. The completed [power sensitivity v3](../analysis/power_sensitivity_v3/power_sensitivity_v3.md) now covers 20%/35%/50% effects and SDs of 0.10–0.25 in 64 scenarios with 20,000 simulations each. For a 20% H1/H2 effect, three-clone power falls from **76.86% at SD 0.10** to **44.97% at 0.15** and **28.27% at 0.20**; four-clone values are **90.73%, 60.19%, and 38.52%**. Under the paired H3 response model, a 20% interaction has only **48.74%/63.70%** power for three/four clones at response SD 0.10; a 50% interaction at response SD 0.20 reaches **85.52%/95.39%**. Pairing removes intercept variation but not stress-response heterogeneity. Before confirmatory unblinding, the host team must complete blinded variance review, final-layout simulations, and prospective approval of the [statistical addendum](../protocol/statistical_analysis_addendum_v1_0.md). A single Kenward–Roger fixture is only an implementation check, not calibration.
 
 ## Stage-Gate experimental plan
 
@@ -67,7 +69,7 @@ Run in parallel with host-line onboarding and initial editing design:
 **Go to Stage 1:** the native long-exon/junction assays are detectable and sequence-confirmed, the cardiac maturation/purity criteria are met, and the editing/QC route is feasible.  
 **No-Go or redesign:** if the long exon is not measurable under the locked maturation conditions, report the minigene and feasibility result and do not claim a native-cardiomyocyte molecular test. A different model requires a prospective amendment.
 
-### Stage 1 — Causal molecular test of H1/H2 (months 2–6)
+### Stage 1 — Causal molecular test of H1/H2 (initial RNA by month 6; full H2 by months 7–9)
 
 - Reciprocal one-base editing in two donor backgrounds; at least three independently edited clones per background-genotype cell.
 - Two independent differentiations per clone and two technical measurements per batch; technical replicates are not independent genetic replication.
@@ -127,6 +129,8 @@ The official award is $120,000 cash, including up to $20,000 indirect costs. Thi
 | Institutional indirect costs | **Up to $20,000** |
 | **Total cash envelope** | **$120,000** |
 
+**Personnel assumption:** these are not reagent-only estimates. Collectively, the experimental packages are intended to include approximately **0.4–0.5 FTE** of postdoctoral/RA/technical effort, applicable fringe, and core-facility charges within the $100,000 direct-cost subtotal. The host finance office must reallocate each package into institutional salary, fringe, consumables, and service categories before submission; no additional full-time salary is assumed outside this envelope.
+
 Submission requires actual host quotations and a critical-path review. If orthogonal protein identity or the registered replication cannot be funded, the limitation will be explicit; the endpoint will not be silently weakened.
 
 ## Planned use of $100,000 Claude credits
@@ -155,8 +159,9 @@ All AI-assisted outputs used scientifically will be versioned, checked against r
 ## Timeline and public deliverables
 
 - **Months 0–2:** host-specific feasibility, maturation series, minigene, assay and editing gates.
-- **Months 2–6:** reciprocal isogenic H1/H2 experiments, locked analysis, public technical/preliminary package.
-- **Months 5–9:** conditional paired H3 experiments and final reporting.
+- **Months 2–6:** reciprocal editing, structural clone QC, initial H1 RNA/ASE experiments, and continued analytical validation.
+- **Month 6 public deliverable:** Stage 0 minigene/feasibility results, validated assays, verified isogenic clones, and initial RNA/ASE data; completion of full H2 proteomics is **not** promised by this date.
+- **Months 6–9:** complete orthogonal H2 proteomics and locked molecular analysis; conduct conditional paired H3 experiments and final locked analysis.
 - **After base award / separately resourced:** H4 rescue only if its scientific gate is met.
 
 Positive, negative, inconclusive, and non-evaluable outcomes will be released with dated deviations. Public release is targeted within six months of award in accordance with the program's sharing expectation.
