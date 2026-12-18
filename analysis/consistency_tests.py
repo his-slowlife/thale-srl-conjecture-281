@@ -66,6 +66,21 @@ def main():
         assert required in batch_header
     print("PASS frozen PREREG hash and proposed-not-active statistical addendum")
 
+    readme = (ROOT / "README.md").read_text()
+    registered = (ROOT / "paper/registered_report.md").read_text()
+    grant_text = (ROOT / "grant/anthropic_application.md").read_text()
+    assert "Frozen v1.2 versus later supplements" in readme
+    assert "Preregistered Experimental Protocol version 1.2" in registered
+    assert "Exploratory model triangulation is complete" in grant_text
+    assert "H4 is excluded from the base $120,000 critical path" in grant_text
+    assert "Planned use of $100,000 Claude credits" in grant_text
+    assert "proposed—not active—statistical addendum" in grant_text
+    assert (ROOT / "LICENSE").is_file()
+    for snapshot_copy in (ROOT / "reference/snapshots").glob("SRL_*.fasta"):
+        canonical = ROOT / "reference/derived" / snapshot_copy.name
+        assert canonical.is_file() and snapshot_copy.read_bytes() == canonical.read_bytes()
+    print("PASS version crosswalk, Stage-Gate grant, license, and derived-FASTA consistency")
+
     ensembl = json.loads((ROOT / "reference/snapshots/rs58255304.variant_lock.json").read_text())
     ncbi = json.loads((ROOT / "reference/snapshots/rs58255304.ncbi_lock.json").read_text())
     expected_hgvs = study["variant"]["one_base_del_hgvsg"]
@@ -139,9 +154,14 @@ def main():
     suhre = json.loads((evidence_root / "raw/suhre_srl_verification.json").read_text())
     assert suhre["ALYADTAPQDK_peptide_association"]["N"] == 1187
     assert suhre["ALYADTAPQDK_peptide_association"]["beta"] == -0.465252
+    evidence_text = (evidence_root / "conjecture_281_evidence_audit.md").read_text()
+    assert "uploaded review" not in evidence_text.lower()
+    assert "attachment" not in evidence_text.lower()
     gwas = json.loads((evidence_root / "raw/gwas_verification.json").read_text())
     assert gwas["initial_sample_size"] == "212,199 European ancestry individuals"
     assert gwas["association"]["beta"] == "0.0267 unit increase"
+    assert "young_qrs_supplement_verification.json" in gwas["interpretation"][0]
+    assert "distinct and reconciled" in gwas["interpretation"][0]
     young = json.loads((evidence_root / "raw/young_qrs_supplement_verification.json").read_text())
     young_multi = young["multi_ancestry_qrs"]
     assert young_multi["variant_specific_sample_size"] == 142414

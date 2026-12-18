@@ -50,6 +50,7 @@
       "artifacts": [
         "raw/gwas_verification.json"
       ],
+      "sha256": "eabbe062c4edbab47552251c9f21372abe22025b6f54121889f2b83560c57863",
       "regeneration_outputs_not_committed": [
         "gwas_GCST90179162_study.json",
         "gwas_GCST90179162_associations.json"
@@ -148,7 +149,7 @@
   "raw_sha256": {
     "raw/conjecture_281_claims.json": "9e61b5c8f3b5e0549fab528c7e16d03c968a249f4fdf82faa5f9d5a4dfe5e349",
     "raw/gnomad_verification.json": "cb8032a52481484f48fa65f9b6ade60a4c230536e0539f73c0a95089c8a3e8a1",
-    "raw/gwas_verification.json": "7101701789fd231421f3a3cd0bccb3bb187c527494f8c399928b013e7eb7d442",
+    "raw/gwas_verification.json": "eabbe062c4edbab47552251c9f21372abe22025b6f54121889f2b83560c57863",
     "raw/young_qrs_supplement_verification.json": "316450b62df63119ec2dcc6ab4bf78e8425ab20426cee569a0cb7a797fae0589",
     "raw/opentargets_2609_verification.json": "d0dfee3adcb2f82279e3f897cf948173f7a90ce17902265600ec0575f7b61f18",
     "raw/sra_runinfo_summary.json": "0470b9d0865db9f1d2b26c63834233e3102e7f228ba8f12cc57827963ffc156d",

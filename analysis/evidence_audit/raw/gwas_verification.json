@@ -46,8 +46,8 @@
     }
   },
   "interpretation": [
-    "The catalog reports 212,199 European-ancestry participants; the Conjecture page reports 142,414. The discrepancy must be reconciled before quoting the latter as the study N.",
-    "The catalog reports +0.0267 units per deletion allele, not a millisecond effect. Do not substitute units without the GWAS analysis scale.",
+    "The catalog's 212,199 is the study-wide European maximum. young_qrs_supplement_verification.json verifies 142,414 as the multi-ancestry variant-specific N and 172,518 as the European variant-specific N; these denominators are distinct and reconciled.",
+    "The catalog reports +0.0267 units per deletion allele. young_qrs_supplement_verification.json verifies that this is an inverse-normalized SD effect and separately reports +0.2097 ms in the untransformed analysis; the scales are not interconverted.",
     "The 2026 correction (10.1038/s41467-026-80240-1) changes an author name, not the reported genetic results."
   ]
 }
