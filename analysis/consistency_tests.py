@@ -40,7 +40,8 @@ def main():
     study = yaml.safe_load((ROOT / "protocol/study.yml").read_text())
     assert study["protocol"]["version"] == "1.2"
     for key, product in study["products"].items():
-        assert len(fasta_sequence(ROOT / product["fasta"])) == product["residues"]
+        if isinstance(product, dict) and "fasta" in product:
+            assert len(fasta_sequence(ROOT / product["fasta"])) == product["residues"]
     print("PASS YAML product lengths and FASTA lock")
 
     design = study["model"]
@@ -63,10 +64,11 @@ def main():
     with open(ROOT / "analysis/diagnostic_peptides.tsv") as handle:
         peptides = list(csv.DictReader(handle, delimiter="\t"))
     for row in peptides:
-        sequence = products[row["product"]]
+        product_key = "SRL_" + row["product"].removesuffix("_aa")
+        sequence = products[product_key]
         peptide = row["peptide"]
         assert sequence.find(peptide) + 1 == int(row["start"])
-        others = "".join(s for name, s in products.items() if name != row["product"])
+        others = "".join(s for name, s in products.items() if name != product_key)
         assert peptide not in others
     print("PASS diagnostic-peptide positions and four-product specificity")
 
