@@ -134,7 +134,7 @@ def main():
 
     output = HERE / "splice_prediction_comparison.csv"
     with open(output, "w", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=FIELDS)
+        writer = csv.DictWriter(handle, fieldnames=FIELDS, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     print(f"Wrote {len(rows)} comparison rows to {output}")
