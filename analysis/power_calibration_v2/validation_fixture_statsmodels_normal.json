@@ -1,0 +1,13 @@
+{
+  "estimate": 0.13088244723517595,
+  "se": 0.07123592337513412,
+  "p": 0.06616420068989534,
+  "lower": -0.008737396985541906,
+  "upper": 0.2705022914558938,
+  "interaction_p": 0.8717153860221858,
+  "converged": true,
+  "clone_variance": 0.00970321966105823,
+  "batch_variance": 0.010306987526224295,
+  "residual_variance": 0.0014678276526144064,
+  "variance_boundary": false
+}

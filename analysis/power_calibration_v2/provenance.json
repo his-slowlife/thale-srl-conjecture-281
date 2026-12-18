@@ -1,0 +1,20 @@
+{
+  "status": "exploratory_statistical_calibration_no_prereg_change",
+  "result_files": {
+    "results/homogeneous_20_percent_reduction_nested_c3.json": "62d43c8831daa8794e6fcb9a6454aff19fa9e2e46f518480e952ba6af157d71d",
+    "results/homogeneous_20_percent_reduction_nested_c4.json": "c48b5db63aa21b94a24a4cecd3c675652eb33f950a7c9e6d6c10a02aedb2b30a",
+    "results/homogeneous_20_percent_reduction_shared_c3.json": "27a83f74b62b49b6ba2c13f29d94f31210606818bc0a76596ba58beabe57da63",
+    "results/moderate_heterogeneity_30_and_10_nested_c3.json": "e3d565ea75e581cde4537aef30de8c5b457ab8fffbfb7a3f133ace179a1d5577",
+    "results/null_nested_c3.json": "fe60c301df0c8bb2fbfc81884dab1b3038f19be3a5cc13523d033edb85ff3543",
+    "results/null_nested_c4.json": "39143cd656b49daec08f22a59aecf919e0d1669ca9ddf28160c4174c3c837afa",
+    "results/null_shared_c3.json": "cbf90907eaaf65126e439ab0be92a252f4105a1db76c0527b2b65ef846bc6a49",
+    "results/sign_reversal_30_reduction_10_increase_nested_c3.json": "4c5dc66883cbd9f68735806c36495a85f26c6e95b3b60fc5ffee4dac1e37fd86",
+    "results/strong_heterogeneity_40_and_0_nested_c3.json": "5b781da8823fde7c617d14417e9cbb26d740a457eb29f0d8914cab18a5ad2871"
+  },
+  "code_sha256": {
+    "calibrate_power.py": "9846bb78795453d155ce719cc8a198d21cfcdd25e295eaf43fbb81c5050cc6c9",
+    "validate_and_summarize.py": "4e36af94519937be32ddd300f0ef8b52cd7001535c22d3ce15e3cd3a497e9d2e"
+  },
+  "summary_sha256": "e63d0ae5539b90cf6c0f1947c1b08e0d26c69731ead1f7a603a49db8cfeff256",
+  "validation": "All numerical and design assertions passed; self_test confirms mixed/clone point-estimate identity and df=8."
+}
