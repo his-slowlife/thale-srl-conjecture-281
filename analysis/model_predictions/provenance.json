@@ -1,0 +1,23 @@
+{
+  "model": "AlphaGenome 2",
+  "package_version": "2.1.0",
+  "variant": {
+    "chromosome": "chr16",
+    "position": 4206754,
+    "reference_bases": "TC",
+    "alternate_bases": "T"
+  },
+  "hgvsg": "NC_000016.10:g.4206759del",
+  "conditions": [
+    "CL:0000746",
+    "UBERON:0006566",
+    "UBERON:0000948_CL:0002098"
+  ],
+  "scorers": [
+    "RNA_SEQ",
+    "SPLICE_SITES",
+    "SPLICE_SITE_USAGE",
+    "SPLICE_JUNCTIONS"
+  ],
+  "status": "exploratory_not_confirmatory"
+}
