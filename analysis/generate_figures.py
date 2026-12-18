@@ -4,6 +4,7 @@ import argparse
 import csv
 import hashlib
 import json
+import re
 from pathlib import Path
 
 import matplotlib
@@ -31,7 +32,8 @@ def configure_font(font_dir):
         "font.family": "serif", "font.size": 11, "text.color": COLORS["ink"],
         "axes.labelcolor": COLORS["ink"], "axes.edgecolor": COLORS["ink"],
         "xtick.color": COLORS["ink"], "ytick.color": COLORS["ink"],
-        "svg.fonttype": "none", "figure.facecolor": "white", "axes.facecolor": "white",
+        "svg.fonttype": "none", "svg.hashsalt": "thale-srl-281",
+        "figure.facecolor": "white", "axes.facecolor": "white",
     })
     if font_dir:
         for name in ["CormorantGaramond-Regular.ttf", "CormorantGaramond-Bold.ttf"]:
@@ -44,10 +46,25 @@ def configure_font(font_dir):
     return "Matplotlib serif fallback; pass --font-dir for Cormorant Garamond"
 
 
+def wrap_embedded_pngs(path, width=76):
+    """Keep base64 payloads valid while avoiding very long SVG lines."""
+    text = path.read_text()
+    pattern = r'(data:image/png;base64,\n)([^\"]+)'
+
+    def wrapped(match):
+        payload = match.group(2)
+        return match.group(1) + "\n".join(
+            payload[i:i + width] for i in range(0, len(payload), width)
+        )
+
+    path.write_text(re.sub(pattern, wrapped, text))
+
+
 def save(fig, stem, png_dir=None):
     OUT.mkdir(parents=True, exist_ok=True)
     svg = OUT / f"{stem}.svg"
     fig.savefig(svg, format="svg", bbox_inches="tight", metadata={"Date": "2026-12-18"})
+    wrap_embedded_pngs(svg)
     if png_dir:
         png_dir.mkdir(parents=True, exist_ok=True)
         fig.savefig(png_dir / f"{stem}.png", dpi=220, bbox_inches="tight",
