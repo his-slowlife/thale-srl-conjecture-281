@@ -8,6 +8,19 @@
 
 This is a **preregistered experimental protocol / Stage 1 Registered Report proposal**, not a formally accepted Registered Report. Formal Stage 1 status requires journal peer review before confirmatory results are known.
 
+### Frozen v1.2 versus later supplements
+
+PREREG v1.2 remains immutable at Git blob SHA-1 `c7109b913c9294ac8b27ae7d123817f64ae1dd32`. Statements in that historical document must be read with this crosswalk rather than treated as current execution status.
+
+| Frozen v1.2 text | Current dated supplement | Status |
+|---|---|---|
+| AlphaGenome 2 “has not been run” | [AlphaGenome 2 report](analysis/model_predictions/alphagenome_results.md), 18 December 2026 | Completed exploratory predictions; no H1–H4 change and no biological replication |
+| Original 500-simulation, normal-reference power summary | [Power calibration v2](analysis/power_calibration_v2/power_calibration_v2.md) | Completed exploratory calibration; original 85% scenario is historical, not final calibrated power |
+| Normal mixed-model contrast as primary inference | [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_v1_0.md) | Clone-level Student t inference is proposed, **not active**, pending prospective approval and final-layout calibration |
+| Broad H1–H4 experimental narrative | [Stage-Gate grant plan](grant/anthropic_application.md) | H1/H2 form the base molecular test; H3 is conditional; H4 is a separately resourced stretch aim |
+
+Later supplements cannot silently alter the frozen hypotheses, endpoints, or decision rules. Any operational clarification, including the protein-denominator definition, requires prospective approval before confirmatory unblinding.
+
 ## Scientific question
 
 Does the common human SRL variant **rs58255304** causally reduce intact 932-aa long-form sarcalumenin, increase the predicted 857-aa proteoform, and alter **SERCA2a-dependent calcium handling under chronic tachycardic stress**?
@@ -79,15 +92,18 @@ The directional convergence strengthens the rationale for direct junction assays
 
 ## Experimental design summary
 
-- Two donor backgrounds and reciprocal one-base editing; prime editing preferred subject to host validation.
-- At least three independently edited clones per background-genotype cell.
+- Two donor backgrounds and reciprocal one-base editing; prime editing preferred subject to host validation and homopolymer-specific structural QC.
+- At least three independently edited clones per background-genotype cell; supportive heterozygous ASE does not replace the registered reciprocal homozygous comparison.
 - Two independent differentiations per clone and two technical measurements per batch.
 - Minimum arithmetic: **6 batches per cell, 12 per genotype across backgrounds, 24 across all four cells**.
-- Two sequence-specific 932-aa peptide readouts plus a separate intact-protein or size-resolved method.
-- Direct junction-aware detection of the 857-aa product; AspN-PRM is a candidate, not a validated assay.
+- Stage 0 directly tests long-exon/junction expression in the actual maturing hiPSC-CM model, with prospectively locked culture age, maturation, and cardiac-purity criteria.
+- Two sequence-specific 932-aa peptide readouts plus a separate intact-protein or size-resolved method; deglycosylation is evaluated for size-resolved analysis.
+- Direct junction-aware detection of the 857-aa product; acidic AspN-PRM is an unvalidated candidate with alternative-protease and middle-down backups.
 - Explicit search for the 486-aa frameshift product.
+- The phrase “total SRL” requires prospective operational clarification: absolute 932-aa normalization, within-long-form 932/(932+857), and 473-containing ratios are distinct readouts.
+- Conditional H3 uses a paired 1-Hz/3-Hz split within differentiation batches where feasible and requires separate interaction-power calibration.
 - Chronic pacing calibrated by pulse parameters, capture, viability, apoptosis, and nonspecific injury before unblinding.
-- Rescue interpreted only after matched abundance, localization, SR targeting, and stability are demonstrated.
+- H4 rescue is a separately resourced stretch aim and is interpreted only after matched abundance, localization, SR targeting, and stability are demonstrated.
 
 If intact-protein validation fails, the protein endpoint is **not evaluable**; RNA cannot be substituted silently.
 
@@ -128,6 +144,8 @@ AlphaGenome 2 uses the locked VCF `chr16:4206754 TC>T` and requires an API key. 
 ## Open-science policy
 
 Analyses reusing datasets underlying the original conjecture are labeled **computational reproducibility**, not independent biological replication. Independent causal evidence must come from new experiments or genuinely unused datasets. All confirmatory outcomes, including negative and inconclusive results, are to be released with dated deviations.
+
+Original code is released under the MIT License and original scientific text/protocols under CC BY 4.0; third-party materials retain their original terms. See [`LICENSE`](LICENSE).
 
 ## Funding and submission readiness
 

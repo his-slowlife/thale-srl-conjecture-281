@@ -1,67 +1,189 @@
-# Anthropic Exploration Grant — scientific narrative, protocol v1.2
+# Anthropic Exploration Grant — Thale / SRL Conjecture 281
 
 **Conjecture:** [Genome Gazing 281](https://conjectures.claude.com/genome-gazing/281)  
-**Project:** Preregistered causal test of a common human SRL frameshift affecting sarcalumenin isoforms and cardiac calcium handling  
-**Protocol:** Version 1.2, 18 December 2026
+**Project:** A preregistered causal test of a common human SRL frameshift, sarcalumenin proteoforms, and cardiac calcium handling  
+**Frozen parent protocol:** Version 1.2, 18 December 2026  
+**Application status:** Scientific draft for adaptation with an eligible host laboratory; no host capability, empirical assay performance, or funding outcome is asserted.
 
-> **Readiness statement:** This is a scientific draft, not a submission-ready application. No host-laboratory capability, institutional affiliation, empirical assay performance, or funding outcome is asserted.
+## Executive proposal
 
-## What we will test
+A common one-base deletion in **SRL**, rs58255304, changes the reading frame of the long sarcalumenin isoform and is associated with cardiac molecular and QRS signals. The central unresolved question is causal and experimentally tractable: **does the INS/reference allele, relative to DEL, reduce full-length 932-aa sarcalumenin and reroute RNA/protein production toward an 857-aa product in human cardiomyocytes?**
 
-We will test whether the common SRL reference allele at rs58255304 causally reduces intact 932-aa long-form sarcalumenin and increases production of the predicted 857-aa shortened proteoform in human cardiomyocytes. We will explicitly search for the 486-aa frameshift product and distinguish these products from the 473-aa short isoform.
+Thale will answer that question by reciprocal precision editing in two donor hiPSC backgrounds, sequence-specific RNA and protein assays, and independent clone-level inference. A conditional second stage will test whether the molecular lesion alters SERCA2a abundance/stability and calcium reuptake during chronic tachycardic stress. Proteoform-matched rescue is a separately gated stretch aim, not an assumed part of the base award.
 
-We will then test whether molecular changes alter SERCA2a abundance or stability and SERCA-dependent calcium reuptake under **chronic tachycardic stress**, and whether donor-matched full-length and shortened proteoforms differ in rescue after localization, SR targeting, and stability are verified. The work separates molecular, functional, and geroscience interpretations and will not claim a validated geroprotector.
+The project is designed to produce a useful public result at each stage: a mechanism-resolving minigene and assay package, a causal molecular result even if the functional phenotype is absent, and—only if justified—a stress-physiology result. It will not equate a human proteoform shift with whole-gene knockout, an aging model, clinical benefit, or geroprotection.
 
-## Computational validation completed
+## Preliminary work already completed
 
-The sequence audit is fully offline and version-locked. Saved Ensembl and RefSeq sequences, CDS-aware translation, SHA-256 manifests, and independent Ensembl/NCBI HGVS snapshots reconstruct four reference-relative products: 932, 857, 486, and 473 aa. The 857-aa sequence matches `NP_001422369.1`. The audit identifies two diagnostic 932-aa tryptic candidates and a diagnostic 486-aa candidate. It also demonstrates that the 857-aa junction requires a separate assay strategy; a suitable unique tryptic junction peptide was not found under the initial window.
+### Sequence-locked molecular reconstruction
 
-The power simulator generates the complete hierarchy of background, genotype, clone, differentiation batch, and technical measurement. The original 500-fit normal-reference scenario gave **85% power** for a homogeneous 20% reduction under three clones per cell and SDs of 0.10/0.10/0.05. The completed [calibration v2](../analysis/power_calibration_v2/power_calibration_v2.md) confirms that normal-reference uncertainty is anti-conservative: 5,000 REML null fits gave **8.00% rejection** and **92.00% coverage**. Balanced clone-level t(8) inference gave **5.10% rejection**, **94.90% coverage**, and **77.84% power**; four clones gave **90.23% power** under the same hypothetical variances. This is not an outcome-driven sample-size change: the frozen protocol permits expansion only after blinded variance review. Shared-batch risks, bootstrap sensitivity, convergence, and boundary rates are reported. Blinded pilot variances and external Kenward–Roger validation remain required.
+The offline sequence audit reconstructs four reference-relative products: **932, 857, 486, and 473 aa**. Saved Ensembl/RefSeq records, CDS-aware translation, independent HGVS checks, and SHA-256 manifests lock the exact inputs. The 857-aa reconstruction matches `NP_001422369.1`. The audit identifies diagnostic 932-aa and 486-aa peptides and shows why the 857-aa junction needs a separate analytical strategy. These are sequence reconstructions, not measurements of abundance or stability.
 
-## Public evidence audit and related work
+### Exploratory model triangulation is complete
 
-The [systematic evidence audit](../analysis/evidence_audit/conjecture_281_evidence_audit.md) verifies the principal population-genetic and proteomic source values while preserving the causal gap. gnomAD v4.1.1 counts reproduce 22.7653% INS/INS among genotyped genome participants. Suhre et al. 2025 supplementary data reproduce the plasma SRL peptide association at linked rs9924822, but the measured peptide does not distinguish 932-aa from 857-aa protein.
+All predictors used the same REF-verified locked deletion, `chr16:4206754 TC>T` / `NC_000016.10:g.4206759del`. Raw outputs, versions, annotations, alignment rules, and reproduction code are preserved.
 
-Open Targets 26.09 reproduces strong QRS/left-ventricle exon colocalization (H4 = 0.9963335), yet rs58255304 has PIP = 0.2400639 and CLPP = 0.2037822. We therefore use colocalization to justify a causal experiment, not to declare the frameshift causal. The conjecture-specific 0.39 allele-specific RNA estimate, splice-read counts, and long-read classifications remain subject to a frozen-manifest/read-level reproduction.
+| Model/context | Prespecified readout | REF/INS → DEL | Interpretation and limit |
+|---|---|---:|---|
+| SpliceAI 1.3.1 | Upstream donor `chr16:4206953` (`+199`) | 0.443341 → 0.301954; Δ = −0.141387 | Lower predicted donor probability; not measured junction use |
+| Pangolin 1.0.2, heart | Same upstream donor | 0.160918 → 0.120462; Δ = −0.040456 | Same direction in all four tissue outputs; scores are not isoform proportions |
+| AlphaGenome 2, left-ventricle observed track | Upstream junction `chr16:4204634-4206952:-` | 0.206815 → 0.163674; log(DEL/REF) = −0.233943 | Directionally concordant, but predicted counts are low and fragile |
+| MMSplice 2.3.0 | Long-exon inclusion | `delta_logit_psi = +0.0266048` | Near-zero and not a direct test of the upstream junction |
 
-Young et al. Supplementary Data 8 now directly verifies the QRS direction and scale: DEL is associated with +0.0267 SD and +0.2097 ms in the multi-ancestry rs58255304 analysis (N = 142,414; p = 2.487×10⁻¹²), corresponding to approximately −0.2097 ms per INS/reference allele. The European variant-specific N is 172,518, while the GWAS Catalog's 212,199 is the study-wide European maximum. Raw-ms and inverse-normalized estimates are reported as separate analyses rather than interconverted.
+SpliceAI and Pangolin also predict strengthening of the competing full-exon donor at `chr16:4206727` (`−27`): SpliceAI **+0.037750**, Pangolin heart **+0.176961**. AlphaGenome predicts the upstream-junction direction as REF > ALT in all three examined cardiac contexts, while its RNA-direction predictions vary by context. This convergence prioritizes direct junction assays; it is **not independent biological confirmation**. Length-matched one-base-deletion controls and known splice controls remain necessary. See the [AlphaGenome report](../analysis/model_predictions/alphagenome_results.md) and [splice-triangulation report](../analysis/model_predictions/splice_triangulation/splice_triangulation.md).
 
-The SRL–SERCA2a rationale is supported by Yoshida et al. 2005 and Shimura et al. 2008, and by the 30% SERCA2a decrease after endurance training in SRL-knockout mice versus a 59% increase in WT reported by Jiao et al. 2009. Jiao et al. 2012 (DOI [10.1016/j.ceca.2011.10.003](https://doi.org/10.1016/j.ceca.2011.10.003)) additionally links SRL loss to age-related SERCA2a decline and cardiac dysfunction in senescent mice. These studies motivate the stress and geroscience questions but do not establish human 932/857 proteoform-specific effects or geroprotection.
+AlphaGenome also exposes a model-feasibility warning rather than hiding it: the target-junction predicted count is approximately **0.0019** in the `heart regular cardiac myocyte` context versus **0.2068** in left-ventricle myocardium. This is not an hiPSC-CM expression measurement, but it motivates a direct Stage 0 long-exon expression gate.
 
-## How the conjecture will be tested
+### Public evidence audit
 
-Reciprocal precision editing will be performed in two donor hiPSC backgrounds, with prime editing preferred subject to host validation. Structural on-target QC will detect unintended indels, large deletions, allele loss, and rearrangements.
+The [35-claim evidence audit](../analysis/evidence_audit/conjecture_281_evidence_audit.md) separates source verification, computational reproducibility, and causal inference:
 
-The minimum design uses three independently edited clones per background-genotype cell and two differentiations per clone. This corresponds to six batches per cell, 12 per genotype across backgrounds, and 24 across all four cells. Clones provide genetic replication; batches improve precision within clones and are not additional independent genetic replicates.
+- gnomAD v4.1.1 genotype counts reproduce **22.7653% INS/INS** among genotyped genome participants.
+- Young et al. Supplementary Data 8 verifies DEL effects of **+0.0267 SD** and **+0.2097 ms** in separate multi-ancestry analyses (variant-specific N = **142,414**), corresponding to approximately −0.2097 ms per INS/reference allele. European variant-specific N = **172,518**; the catalog's **212,199** is the study-wide European maximum.
+- Open Targets 26.09 verifies QRS/left-ventricle exon colocalization (**H4 = 0.9963335**), but rs58255304 has **PIP = 0.2400639** and **CLPP = 0.2037822**. Locus-level colocalization does not identify the causal variant.
+- Suhre et al. plasma mass spectrometry verifies an association at linked **rs9924822**, not a causal rs58255304 test. `ALYADTAPQDK` does not distinguish 932-aa from 857-aa protein.
+- The conjecture-specific 0.39 allele-specific RNA estimate, splice-read counts, and long-read classifications still require a frozen sample manifest and read-level reproduction.
 
-The primary estimand is the equal-weight average of the two background-specific genotype effects on the log scale. Background, genotype, and their interaction are fixed effects; clone and batch structure is modeled explicitly. Sign reversal or material heterogeneity precludes a unified cross-background claim regardless of the average effect.
+### Statistical calibration rather than a single optimistic power claim
 
-The primary protein endpoint requires two sequence-specific peptide readouts and a separate intact-protein or size-resolved method. Two peptides from one digest are not treated as independent analytical methods. The 857-aa product requires direct junction-aware detection, and the 486-aa product is sought explicitly. If intact-protein validation fails, the protein endpoint is not evaluable; RNA cannot be substituted.
+The original 500-fit normal-reference scenario gave **85% power** under hypothetical SDs of 0.10/0.10/0.05. [Calibration v2](../analysis/power_calibration_v2/power_calibration_v2.md) subsequently showed that normal-reference small-sample inference is anti-conservative: **8.00% null rejection** and **92.00% coverage** for three clones per cell. Balanced clone-level t(8) inference gave **5.10% rejection**, **94.90% coverage**, and **77.84% power** for a 20% reduction; four clones gave **90.23% power** under the same assumptions.
 
-The chronic-pacing model is calibrated before genotype unblinding using pulse parameters, capture efficiency, viability, apoptosis, and nonspecific-stress criteria. It is not presented as an exercise or aging model. Rescue requires matched abundance, localization, SR targeting, and stability.
+These are hypothetical scenarios, not final design guarantees. Before confirmatory unblinding, the host team must complete blinded variance review, final-layout simulations, and prospective approval of the [statistical addendum](../protocol/statistical_analysis_addendum_v1_0.md). A sensitivity grid will cover 20%/35%/50% effects and clone/batch SDs of 0.10–0.25. H3 requires its own interaction-power analysis using the paired pacing layout. A single Kenward–Roger fixture is only an implementation check, not calibration.
 
-## Expected contribution
+## Stage-Gate experimental plan
 
-The project will deliver a direct human causal test of Conjecture 281, offline sequence resources, validated molecular assays, and evidence on SERCA2a-dependent calcium handling under chronic demand. Positive, negative, and inconclusive outcomes will be released. Exploratory AlphaGenome and structural models may generate additional hypotheses but cannot alter the confirmatory endpoints.
+All gate thresholds, assay definitions, and deviations will be timestamped before genotype unblinding. Failure at a gate triggers a prespecified report or scope reduction, not silent endpoint substitution.
 
-## Timeline and budget
+### Stage 0 — Feasibility and mechanism de-risking (months 0–2)
 
-The full critical path is nine months: months 0–2 for sequence/assay/editing feasibility; months 2–5 for editing and analytical validation; months 4–7 for molecular, chronic-demand, and rescue experiments; months 7–9 for locked analysis and reporting. A public technical or preliminary-progress package is targeted by month six if funded.
+Run in parallel with host-line onboarding and initial editing design:
 
-The initial planning envelope remains $120,000 including up to $20,000 indirect costs. Submission requires actual laboratory quotations for personnel, editing, diagnostic and intact-protein proteomics, long-read sequencing, imaging, and repeat batches. If the required method or replication cannot be funded, the limitation must be stated rather than silently weakening the endpoint.
+1. **Native-model expression gate.** Quantify the long exon, full-exon junction, and upstream junction in the actual donor hiPSC-CMs across a prespecified maturation series. Confirm amplicon identity by sequencing. Require detection above a validated blank/LoQ in independent differentiation batches before committing to the native H1/H2 endpoint.
+2. **Maturation and identity gate.** Lock days post-differentiation, metabolic/maturation conditions, and cardiac purity with the host laboratory. The proposed minimum is **≥85% cTnT-positive cells**, with ACTN2/cTnT and SR-marker characterization; any alternative threshold must be approved prospectively. Record SERCA2a, RYR2, CASQ2, and relevant NCX context rather than assuming adult-cardiac physiology.
+3. **Minigene mechanism test.** Compare the locked G-run states and prespecified length-matched controls in a minigene/native-sequence assay. This provides a rapid mechanistic result even if native hiPSC-CM expression is inadequate; it does not replace the native-locus causal test.
+4. **Proteoform assay gate.** Develop two sequence-specific 932-aa readouts, direct 857-junction detection, explicit 486-aa search, and an independent intact or size-resolved method. Establish LoD/LoQ, recovery, linearity, digestion repeatability, and technical log-scale SD before biological comparisons.
+5. **Editing-feasibility gate.** Inspect local pegRNA/PAM options and homopolymer-specific failure modes; sequence donor haplotypes and lock structural on-target QC. Heterozygous INS/DEL clones may provide a supportive within-clone allele-specific RNA test, but do not replace the registered homozygous reciprocal comparison.
+
+**Go to Stage 1:** the native long-exon/junction assays are detectable and sequence-confirmed, the cardiac maturation/purity criteria are met, and the editing/QC route is feasible.  
+**No-Go or redesign:** if the long exon is not measurable under the locked maturation conditions, report the minigene and feasibility result and do not claim a native-cardiomyocyte molecular test. A different model requires a prospective amendment.
+
+### Stage 1 — Causal molecular test of H1/H2 (months 2–6)
+
+- Reciprocal one-base editing in two donor backgrounds; at least three independently edited clones per background-genotype cell.
+- Two independent differentiations per clone and two technical measurements per batch; technical replicates are not independent genetic replication.
+- Equal-weight average of the two background-specific genotype effects on the log scale, with background-specific estimates and interaction always reported.
+- Direct full-exon and upstream-junction RNA assays, allele-specific RNA analysis where informative, long-read isoform structure, and explicit mapping-bias controls.
+- Independent 932-aa peptide and intact/size-resolved evidence; direct 857-junction detection and 486-aa search. RNA cannot substitute for a failed protein-identity endpoint.
+
+**Protein denominator clarification before activation.** The frozen v1.2 phrase “normalized to total SRL” will not be interpreted after seeing results. A prospective assay addendum must lock the operational denominator and any protocol amendment before unblinding. For planning, the panel distinguishes:
+
+1. absolute 932-aa abundance normalized to cardiomyocyte/SR markers and total protein;
+2. the within-long-form ratio **932/(932+857)**, measured independently of RNA amount;
+3. ratios involving the 473-aa short isoform as separate secondary measurements.
+
+The proposed operational primary readout is absolute 932-aa abundance with the within-long-form ratio as a key secondary endpoint; this clarification requires prospective approval because it must not silently rewrite v1.2.
+
+**Assay risk mitigation.** The acidic candidate 857 AspN peptide is not assumed to be adequate in positive-mode ESI-PRM. Backup routes include alternative proteases, a junction-spanning middle-down peptide, and negative-mode evaluation where technically justified. PNGase F/Endo H deglycosylation will be evaluated before SDS-PAGE/capillary-Western or middle-down analysis, with glycosylation-aware controls. Two peptides from one digest remain one analytical method.
+
+**Go to Stage 2:** a reproducible molecular change is supported by the locked RNA/protein assays and the chronic-pacing model passes calibration.  
+**Stop at a complete molecular publication:** if H1/H2 are refuted, materially heterogeneous, or analytically non-evaluable, report that result without escalating to an unsupported functional claim.
+
+### Stage 2 — Conditional chronic-stress test of H3 (months 5–9)
+
+Each differentiation batch will be split into paired **1-Hz control** and **3-Hz chronic-stress** fractions wherever the host platform permits. The paired split is designed to isolate the genotype-by-stress interaction from between-differentiation noise; plate and batch layout will be frozen and included in final simulations.
+
+Before genotype unblinding, calibrate pulse parameters, sustained capture, viability, apoptosis, synchrony, and nonspecific injury. Chronic pacing is a tachycardic-stress challenge, not an exercise or aging model. Measure SERCA2a abundance and half-life separately, SERCA-dependent calcium-transient decay, caffeine-releasable SR calcium, and relaxation under a common acute recording protocol.
+
+**No-Go:** inadequate sustained capture or unacceptable nonspecific injury prevents a valid H3 comparison. The molecular result remains publishable and is not relabeled as functional evidence.
+
+### Stretch aim — Proteoform-specific H4 rescue (separately funded/gated)
+
+Only a confirmed, reproducible H3 defect and adequate additional resources justify 932-versus-857 rescue. Constructs must be matched for abundance, localization, SR targeting, and stability before functional rescue is interpreted. H4 is excluded from the base $120,000 critical path rather than being promised within an infeasible scope.
+
+## Why this matters
+
+The base project converts a plausible but unresolved human-genetic conjecture into a direct causal molecular experiment. Its value does not depend on finding a functional defect:
+
+- **Positive molecular result:** identifies a causal role for a common frameshift in human SRL RNA/protein production.
+- **Null or heterogeneous result:** constrains the conjecture and prevents overinterpretation of locus-level genetic colocalization.
+- **Conditional functional result:** tests whether the molecular change affects SERCA2a-dependent calcium handling under sustained demand.
+- **Methods output:** releases sequence locks, assay-validation data, batch manifests, analysis code, negative results, and a reusable benchmark for testing AI-generated biological hypotheses.
+
+Geroscience relevance is limited to possible cardiac-resilience mechanisms after molecular and functional results. The project does not claim a validated geroprotector.
+
+## Base cash budget — planning envelope
+
+The official award is $120,000 cash, including up to $20,000 indirect costs. This allocation is a feasibility plan, not a vendor quotation; H4 is outside it.
+
+| Base-award component | Planning amount |
+|---|---:|
+| Reciprocal editing, clone generation, donor haplotypes, and structural QC | $25,000 |
+| hiPSC-CM differentiation, maturation, purity, and independent batches | $20,000 |
+| Targeted proteomics, heavy standards, deglycosylation, and independent size-resolved analysis | $20,000 |
+| Long-read RNA-seq, junction assays, and dPCR | $12,000 |
+| Paired chronic pacing and calcium imaging | $13,000 |
+| Stage 0 minigene, controls, and consumables | $10,000 |
+| **Direct-cost subtotal** | **$100,000** |
+| Institutional indirect costs | **Up to $20,000** |
+| **Total cash envelope** | **$120,000** |
+
+Submission requires actual host quotations and a critical-path review. If orthogonal protein identity or the registered replication cannot be funded, the limitation will be explicit; the endpoint will not be silently weakened.
+
+## Planned use of $100,000 Claude credits
+
+Claude credits support auditable computation and reporting, not autonomous changes to hypotheses or decision rules:
+
+1. **Reproducible public-RNA workflows:** frozen manifests, donor/tissue inclusion, read-level junction and allele-specific analyses, WASP-equivalent mapping-bias controls, and donor-level models for the four inventoried SRA projects (190 runs; approximately 2.61 trillion bases before conjecture-specific filtering).
+2. **Assay and QC verification:** structured checks of mass-spectrometry, electrophysiology, pacing-capture, and exclusion records against locked acceptance rules, with human sign-off.
+3. **Reproducible deviation and evidence audits:** cross-file assertions, checksums, source-to-claim traceability, and dated deviation reports.
+4. **Open AI-hypothesis benchmark:** a reusable package showing how model triangulation, public-evidence verification, prospective causal experiments, and negative results are kept distinct.
+
+All AI-assisted outputs used scientifically will be versioned, checked against raw records, and reviewed by the responsible investigators.
+
+## Risk and mitigation register
+
+| Risk | Early indicator | Prespecified mitigation |
+|---|---|---|
+| Long SRL exon inadequately expressed in hiPSC-CM | Junction below validated LoQ across maturation conditions | Stage 0 maturation series; sequence-confirmed junction assays; stop native-locus claim if expression remains inadequate |
+| Immature SR/calcium phenotype | Low SR-marker context or unreliable pacing response | Lock maturation and purity; characterize SERCA2a/RYR2/CASQ2/NCX context; do not generalize to adult myocardium |
+| 932/857 protein ambiguity | Missing junction evidence or discordant intact result | Independent methods, heavy standards, alternative proteases/middle-down routes, and deglycosylation; endpoint non-evaluable if identity fails |
+| Homopolymer editing byproducts | Mixed indels, second-allele changes, rearrangements | pegRNA/PAM feasibility review, deep on-target and structural QC, independent clones; ASE as supportive evidence only |
+| Optimistic variance or shared batches | Blinded SDs above planning values or shared within-cell batches | Effect/variance grid, final-layout simulation, frozen batch manifest, four-clone expansion only under the prospective rule |
+| Underpowered H3 interaction | Large between-batch stress variability | Paired 1-Hz/3-Hz split within batch and H3-specific power calibration |
+| Over-scoping | H4 competes with H1–H3 resources | H4 removed from base critical path and activated only as a separately resourced stretch aim |
+
+## Timeline and public deliverables
+
+- **Months 0–2:** host-specific feasibility, maturation series, minigene, assay and editing gates.
+- **Months 2–6:** reciprocal isogenic H1/H2 experiments, locked analysis, public technical/preliminary package.
+- **Months 5–9:** conditional paired H3 experiments and final reporting.
+- **After base award / separately resourced:** H4 rescue only if its scientific gate is met.
+
+Positive, negative, inconclusive, and non-evaluable outcomes will be released with dated deviations. Public release is targeted within six months of award in accordance with the program's sharing expectation.
 
 ## Safety, eligibility, and governance
 
-The work uses established human hiPSC lines, precision genome editing, standard cardiomyocyte culture, targeted proteomics, and calcium imaging. Any viral rescue vectors require approved biosafety procedures. The project does not involve human intervention, identifiable recruitment, pathogen enhancement, or engineering of infectious agents.
+The work uses established human hiPSC lines, precision genome editing, cardiomyocyte culture, targeted proteomics, and calcium imaging. Any viral vectors in the optional rescue stage require approved biosafety procedures. No human intervention, identifiable recruitment, pathogen enhancement, or engineering of infectious agents is proposed.
 
-According to the [official Grants FAQ](https://conjectures.claude.com/grants-faq), applicants must be researchers at academic or nonprofit institutions; for-profit companies are not eligible. An eligible Claude Team or Enterprise account and institutional approval are required. Applications are reviewed on a rolling basis beginning in January 2027.
+According to the [official Grants FAQ](https://conjectures.claude.com/grants-faq), applicants must be researchers at academic or nonprofit institutions; for-profit companies are not eligible. An eligible Claude Team or Enterprise account and institutional signatory are required. Applications are reviewed on a rolling basis beginning in January 2027, and each conjecture closes when a group is selected or Anthropic begins testing it.
 
-## Submission blockers
+## Readiness: repository complete versus host-dependent
 
-1. Confirmed eligible PI, host laboratory, and institutional signatory.
-2. Donor identifiers, local haplotypes, and host-specific editing/structural-QC plan.
-3. Empirical diagnostic-peptide, intact-protein, and 857-junction assay validation.
-4. Prospective approval of the [statistical addendum](../protocol/statistical_analysis_addendum_v1_0.md), a frozen batch/plate/randomization manifest, blinded variance estimates, final-layout null calibration, and small-sample sensitivity; the addendum is currently proposed, not active.
-5. Calibrated pacing, capture, viability, apoptosis, and nonspecific-injury thresholds.
-6. Laboratory quotations and a feasible nine-month critical path.
-7. Final novelty review and confirmation that the conjecture remains open for applications.
+**Ready in the repository**
+
+- Frozen PREREG v1.2 and its immutable narrative hash; later work is separated into dated supplements.
+- Offline sequence lock and four-product FASTA resources.
+- Completed exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice outputs with raw files and limitations.
+- Thirty-five-claim evidence audit, QRS source reconciliation, and public-data provenance.
+- Hierarchical simulations, calibration v2, shared-batch stress test, and a proposed—not active—statistical addendum.
+- Cross-artifact consistency tests and open-science release rules.
+
+**Required from the host team before submission/activation**
+
+1. Eligible PI, laboratory, Claude organization, and institutional signatory.
+2. Donor identifiers, local haplotypes, editing/QC plan, and demonstrated hiPSC-CM maturation capability.
+3. Vendor quotations and a feasible Stage 0–2 critical path within the base budget.
+4. Empirical assay-feasibility data and prospective approval of endpoint-denominator clarification.
+5. Prospective statistical-addendum approval, frozen batch/plate/randomization manifest, blinded variances, and final-layout calibration.
+6. Calibrated pacing/capture/viability criteria and H3-specific paired-design power assessment.
+7. Final novelty review and confirmation that Conjecture 281 remains open for applications.
