@@ -89,7 +89,7 @@ def main():
     brief = (ROOT / "grant/collaboration_brief.md").read_text()
     assert "https://conjectures.claude.com/genome-gazing/281" in brief
     assert "conjectures.claude.com/c/281" not in brief
-    workflow = (ROOT / "analysis/github_actions_ci.yml").read_text()
+    workflow = (ROOT / ".github/workflows/consistency.yml").read_text()
     assert "analysis/derive_srl_products.py" in workflow
     assert "analysis/consistency_tests.py" in workflow
     assert (ROOT / "LICENSE").is_file()

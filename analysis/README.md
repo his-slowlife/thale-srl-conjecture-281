@@ -63,12 +63,24 @@ The original 500-simulation scenarios give 85% normal-reference average-effect p
 
 The [proposed Statistical Analysis Addendum v1.0](../protocol/statistical_analysis_addendum_v1_0.md) translates these findings into a prospective, not-yet-active inference rule. It specifies clone-level t as primary only after approval before unblinding, requires the actual batch/plate manifest and exact-layout calibration, and defines a blinded 80%-power rule for three versus four clones. No actual laboratory layout or variance estimate is asserted.
 
+## Figures
+
+```bash
+python3 analysis/generate_figures.py --font-dir /path/to/cormorant-garamond
+```
+
+The generator writes both SVGs **and** `analysis/figures/provenance.json` in one run. Commit them together: a figure committed without its regenerated manifest breaks the provenance chain and now fails CI.
+
+The committed SVGs were produced with local static Cormorant Garamond 400/700 instances, recorded in the manifest's `font` field. **Those font files are not redistributed in this repository**, and `svg.fonttype: none` keeps text as text rather than paths, so the committed SVGs reference the family by name. Without `--font-dir` the generator falls back to the Matplotlib serif family and produces different bytes and a different `font` field. Byte-identical regeneration therefore requires the same fonts and the pinned Matplotlib version; the committed manifest remains verifiable by checksum regardless.
+
 ## Consistency tests
 
 ```bash
 python3 analysis/consistency_tests.py
 python3 analysis/consistency_tests.py --word /path/to/protocol.docx
 ```
+
+These run in CI on every push and pull request via [`.github/workflows/consistency.yml`](../.github/workflows/consistency.yml).
 
 The tests cover checksum manifests, YAML/FASTA product lengths, design arithmetic, independent variant locks, diagnostic-peptide positions, original power summaries, completed calibration-v2 outputs, exploratory splice outputs, evidence-audit source checksums and causal-claim limits, and an actual hierarchical mixed-model fit. The optional DOCX mode checks the frozen document against its original key values, not later supplementary additions.
 

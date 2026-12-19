@@ -10,7 +10,7 @@
   },
   "output_sha256": {
     "analysis/figures/srl_locus_proteoforms.svg": "a8ff48cce13deec9649b9dc07bce398212c90236d26d8ae1d8f5c877b131fdb3",
-    "analysis/figures/power_sensitivity_v3_heatmap.svg": "a69ac8876aee556a8f58b783bc776a2ff1e1d3486715e1f1afb577e4dd03b9fb"
+    "analysis/figures/power_sensitivity_v3_heatmap.svg": "f2d4907d21b6b1cb41f373eda9bfbc72fdb399c2ef089537073879f2efd016e7"
   },
   "interpretation_limit": "Display assets only; sequence maps are not expression measurements and power is not final-layout calibration."
 }
