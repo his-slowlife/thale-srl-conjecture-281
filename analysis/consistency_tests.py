@@ -266,13 +266,29 @@ def main():
     assert all(j["annotated"] == "1" for j in stage0["junctions"].values())
     primary = stage0["primary_comparison_depth_conditioned"]
     assert primary["depth_threshold"] == 20
-    # The depth-conditioned long-exon share must stay within a point of adult myocardium,
-    # since that equivalence is what keeps the hiPSC-CM model viable for H1.
-    assert abs(primary["ipsc_cm"]["long_exon_share_pct"]
-               - primary["adult_heart"]["long_exon_share_pct"]) < 1.0
-    assert stage0["statistical_tests"]["per_sample_bypass_fraction_mann_whitney"]["p_value"] > .05
-    assert stage0["statistical_tests"]["pooled_per_read_fisher_exact"]["unit"].startswith("read")
-    print("PASS Stage-0 feasibility checksums, annotated junctions, and depth-conditioned equivalence")
+    assert primary["unit"] == "sample"
+    # This gate checks that the dated snapshot reproduces, NOT that it reached a
+    # particular scientific conclusion. An earlier version asserted that the two
+    # groups' long-exon shares stayed within a percentage point and that the rank
+    # test did not reject, which would have failed the build precisely when new
+    # data overturned the favourable reading. Only the snapshot's identity and
+    # the honesty of its framing are enforced here.
+    assert stage0["query_date"] == stage0_prov["query_date"] == "2026-12-19"
+    assert stage0["compilation"] == "srav3h"
+    assert stage0["region"] == "chr16:4204000-4209000"
+    assert stage0_prov["bootstrap_seed"] == 20261219
+    assert primary["equivalence_claimed"] is False
+    for metric in ("long_exon_share", "bypass_fraction"):
+        entry = primary["per_sample"][metric]
+        lo, hi = entry["ci95"]
+        assert lo <= entry["difference_of_means"] <= hi, metric
+    assert stage0["classification_sensitivity"]["hipsc_cm_reassigned_without_study_title"] > 0
+    assert stage0["study_level_comparison"]["unit"] == "study"
+    assert stage0["hipsc_cm_depth_reach"]["n_at_depth_ge_100"] > 0, (
+        "Some public hiPSC-CM samples do reach high junction depth; the report must "
+        "not claim RNA-seq is unusable at any sequencing budget.")
+    assert len(stage0["limits"]) >= 6
+    print("PASS Stage-0 snapshot reproducibility, interval coherence, and stated limits")
 
     figure_prov = json.loads((ROOT / "analysis/figures/provenance.json").read_text())
     assert figure_prov["status"] == "generated_scientific_display_assets_no_new_results"

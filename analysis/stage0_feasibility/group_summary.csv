@@ -1,8 +1,8 @@
-group,n_samples,pct_with_long_exon_read,median_depth,pct_depth_ge_20,pooled_long_exon_share_pct,pooled_bypass_share_pct
-other,8043,38.14,2,7.8,14.391,25.76
-skeletal muscle,1997,80.77,47,72.71,16.128,27.594
-adult heart / myocardium,1546,93.47,82.5,89.07,18.818,28.145
-iPSC/ESC (non-CM),939,23.32,2,3.73,14.91,22.405
-iPSC/ESC-derived CM,707,53.75,2,8.06,23.555,28.365
-fetal heart,86,84.88,44.0,67.44,22.056,18.635
-cardiomyocyte (unspecified),75,64.0,4,20.0,14.35,34.375
+group,n_samples,n_studies,pct_with_long_exon_read,median_depth,pct_depth_ge_20,mean_long_exon_share_depth_ge_20,mean_bypass_fraction_depth_ge_20
+other,8043,1209,38.14,2,7.8,0.1252,0.3655
+skeletal muscle,1997,75,80.77,47,72.71,0.1785,0.4295
+adult heart / myocardium,1546,59,93.47,82.5,89.07,0.1905,0.4273
+iPSC/ESC (non-CM),939,221,23.32,2,3.73,0.213,0.4624
+iPSC/ESC-derived CM,707,37,53.75,2,8.06,0.1985,0.3103
+fetal heart,86,16,84.88,44.0,67.44,0.3517,0.2967
+cardiomyocyte (unspecified),75,15,64.0,4,20.0,0.0769,0.3806

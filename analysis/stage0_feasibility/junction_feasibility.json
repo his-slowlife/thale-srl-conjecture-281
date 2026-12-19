@@ -3,6 +3,7 @@
   "evidence_label": "computational_reproducibility",
   "compilation": "srav3h",
   "region": "chr16:4204000-4209000",
+  "query_date": "2026-12-19",
   "min_samples_filter": 20,
   "boundary_convention": "Snaptron reports the first intronic base; its 4204635 is the boundary written 4204634 elsewhere in this repository.",
   "junctions": {
@@ -32,62 +33,148 @@
     }
   },
   "total_samples_analyzed": 13393,
+  "robust_findings": [
+    "All three competing junctions are annotated and detected in public hiPSC-CM data.",
+    "SRL junction depth in hiPSC-CM is far below adult myocardium."
+  ],
   "primary_comparison_depth_conditioned": {
     "depth_threshold": 20,
+    "unit": "sample",
+    "per_sample": {
+      "long_exon_share": {
+        "ipsc_cm": {
+          "n": 57,
+          "mean": 0.19853,
+          "median": 0.17143
+        },
+        "adult_heart": {
+          "n": 1377,
+          "mean": 0.19054,
+          "median": 0.16111
+        },
+        "difference_of_means": 0.00799,
+        "ci95": [
+          -0.03198,
+          0.05313
+        ],
+        "ci90": [
+          -0.0257,
+          0.04563
+        ],
+        "mann_whitney_p": 0.40872
+      },
+      "bypass_fraction": {
+        "ipsc_cm": {
+          "n": 54,
+          "mean": 0.31027,
+          "median": 0.25
+        },
+        "adult_heart": {
+          "n": 1330,
+          "mean": 0.42728,
+          "median": 0.25
+        },
+        "difference_of_means": -0.11701,
+        "ci95": [
+          -0.19198,
+          -0.03356
+        ],
+        "ci90": [
+          -0.1808,
+          -0.04743
+        ],
+        "mann_whitney_p": 0.15444
+      }
+    },
+    "equivalence_claimed": false,
+    "note": "No equivalence margin was prespecified and none is asserted. A non-significant rank test does not establish that the groups behave alike, and these intervals are wide enough to admit differences that would matter for assay design."
+  },
+  "classification_sensitivity": {
+    "description": "The same comparison with group labels from sample-level fields only, excluding the study title.",
+    "hipsc_cm_reassigned_without_study_title": 106,
+    "of_which_to_adult_heart": 53,
+    "per_sample": {
+      "long_exon_share": {
+        "ipsc_cm": {
+          "n": 20,
+          "mean": 0.25339,
+          "median": 0.19139
+        },
+        "adult_heart": {
+          "n": 1345,
+          "mean": 0.19703,
+          "median": 0.16558
+        },
+        "difference_of_means": 0.05636,
+        "ci95": [
+          -0.03296,
+          0.16293
+        ],
+        "ci90": [
+          -0.02088,
+          0.14558
+        ],
+        "mann_whitney_p": 0.29817
+      },
+      "bypass_fraction": {
+        "ipsc_cm": {
+          "n": 19,
+          "mean": 0.4413,
+          "median": 0.30769
+        },
+        "adult_heart": {
+          "n": 1298,
+          "mean": 0.42564,
+          "median": 0.25
+        },
+        "difference_of_means": 0.01565,
+        "ci95": [
+          -0.14748,
+          0.17957
+        ],
+        "ci90": [
+          -0.12082,
+          0.15395
+        ],
+        "mann_whitney_p": 0.455
+      }
+    },
+    "note": "The sign of the bypass difference is not stable across the two labellings."
+  },
+  "study_level_comparison": {
+    "difference_of_means": -0.14043,
+    "ci95": [
+      -0.29441,
+      0.01775
+    ],
+    "ci90": [
+      -0.27179,
+      -0.01422
+    ],
+    "unit": "study",
     "ipsc_cm": {
-      "n_samples": 57,
-      "j_full_exon": 408,
-      "j_bypass": 193,
-      "j_short_form": 2598,
-      "long_exon_share_pct": 18.787,
-      "bypass_share_pct": 32.113,
-      "median_per_sample_bypass_fraction": 0.25,
-      "n_with_long_exon": 54
+      "k_studies": 8,
+      "mean": 0.24054
     },
     "adult_heart": {
-      "n_samples": 1377,
-      "j_full_exon": 39087,
-      "j_bypass": 15344,
-      "j_short_form": 235424,
-      "long_exon_share_pct": 18.779,
-      "bypass_share_pct": 28.19,
-      "median_per_sample_bypass_fraction": 0.25,
-      "n_with_long_exon": 1330
+      "k_studies": 41,
+      "mean": 0.38098
     }
   },
-  "statistical_tests": {
-    "per_sample_bypass_fraction_mann_whitney": {
-      "unit": "sample",
-      "u": 31825.0,
-      "p_value": 0.15443589715239803,
-      "interpretation": "No detectable difference in donor choice between groups."
-    },
-    "pooled_per_read_fisher_exact": {
-      "unit": "read (pseudoreplicated)",
-      "odds_ratio": 1.2050106767159419,
-      "p_value": 0.0360382603960109,
-      "interpretation": "Shown for contrast only. Treating reads as independent units overstates significance; this is the error the evidence audit flags in the conjecture's own read-level analyses."
-    }
-  },
-  "maturation_keyword_contrast": {
-    "with_maturation_keyword": {
-      "n_samples": 73,
-      "n_depth_ge_20": 16,
-      "pct_depth_ge_20": 21.92,
-      "median_depth": 4
-    },
-    "without_maturation_keyword": {
-      "n_samples": 634,
-      "n_depth_ge_20": 41,
-      "pct_depth_ge_20": 6.47,
-      "median_depth": 2.0
-    }
+  "hipsc_cm_depth_reach": {
+    "n_at_depth_ge_20": 57,
+    "n_at_depth_ge_50": 15,
+    "n_at_depth_ge_100": 10,
+    "n_total": 707,
+    "max_depth_observed": 253,
+    "note": "Deep or targeted sequencing does reach usable depth in a minority of public hiPSC-CM samples. These data justify a more sensitive primary assay; they do not show that RNA-seq cannot work at any depth."
   },
   "limits": [
-    "Snaptron junction counts are not normalized to library size; absolute depth comparisons are confounded by sequencing depth, while shares within SRL are not.",
-    "A sample enters a junction record only with at least one read, which inflates the long-exon share in the lowest depth bins through selection.",
-    "Group labels come from keyword matching on free-text metadata and are approximate.",
-    "These are third-party lines and protocols, not the donor backgrounds of this study.",
-    "Per-read pooled tests overstate significance; the per-sample fraction is the appropriate unit, consistent with the donor-level rule used elsewhere here."
+    "Snaptron junction counts are not normalized to library size; absolute depth comparisons across groups are confounded by sequencing depth, while shares computed within SRL are not.",
+    "A sample enters a junction record only with at least one read, which inflates the apparent long-exon share in the lowest depth bins through selection.",
+    "The depth filter selects a subset, not a representative sample of preparations.",
+    "Samples within a study share donors, protocol and library preparation, so the effective unit count is the study count, not the sample count.",
+    "Group labels come from keyword matching over free-text metadata and are approximate; see classification_sensitivity.",
+    "These are third-party lines and protocols, not the donor backgrounds of this study."
   ]
 }
