@@ -1,0 +1,154 @@
+# Project Thale
+
+## A preregistered experimental test of whether a common human frameshift reduces and shortens long-form sarcalumenin
+
+*Overview of completed work and remaining path · 19 December 2026*
+*Object under test: [Conjecture 281, Genome Gazing](https://conjectures.claude.com/genome-gazing/281), published by Anthropic, 17 December 2026*
+
+---
+
+## Significance if the test succeeds
+
+Muscle makes a short and a long form of sarcalumenin, a calcium-binding protein of the sarcoplasmic reticulum. The human reference genome carries a common allele that frameshifts the long form, and splicing can bypass that frameshift at the cost of shortening the protein. More than a fifth of the world's genomes carry two copies.
+
+Conjecture 281 proposes that these people make less long-form sarcalumenin, and that most of what they do make is missing an internal segment. The proposal is unusually tractable: it names a specific base, a specific splice site, and a specific protein length. It is also unresolved in the way that matters, because thirteen to twenty linked variants travel with the one in question, and association data cannot separate them.
+
+Only one class of experiment can. Change that single base, change nothing else, and measure what the cell does. Project Thale is the protocol for that experiment, written and frozen before any data exist.
+
+---
+
+## Summary
+
+Thale tests whether the insertion allele of **rs58255304**, relative to the one-base deletion, reduces full-length 932-residue sarcalumenin and reroutes production toward an 857-residue product in human cardiomyocytes. The design is reciprocal precision editing in two donor hiPSC backgrounds, with sequence-specific RNA and protein assays and clone-level inference. A conditional second stage asks whether that molecular change alters SERCA2a abundance and calcium reuptake under chronic tachycardic stress.
+
+The protocol is preregistered and immutable, fixed at git blob `c7109b9` before any experiment was designed around a result. Every later analysis is a dated supplement that cannot alter it.
+
+The computational groundwork is complete and, more unusually, it has been audited against its own source. Thirty-five claims from the conjecture were traced to primary data and re-derived where possible. Seven were recomputed from public data, twelve were verified in primary publications or supplements, and **eight could not be independently reproduced** because the read-level inputs are not public. One claim, the causal interpretation of the colocalization signal, is **not supported** by its own cited evidence: the lead variant carries a posterior inclusion probability of 0.2401, so the locus colocalizes while the variant does not.
+
+That audit is adversarial toward the project's own premise, and it is the reason the experiment is worth funding rather than assuming.
+
+What remains is not computational. Thale has no principal investigator, no host institution, and no wet-lab data. The binding constraint is a laboratory partner.
+
+---
+
+## Figure 1 — design specification
+
+**Panel a. The molecular question.** The SRL long exon on chromosome 16, minus strand. Mark the G-homopolymer and the single base whose presence or absence sets the reading frame. Show three competing 5′ splice donors converging on one shared acceptor, each labelled with its protein outcome: full exon to **932** residues (deletion allele) or **486** (insertion allele, frameshifted); upstream bypass to **857**; exon skipped to the short isoform. Dashes mark proposed outcomes; protein lengths are predicted from sequence, not measured.
+
+**Panel b. What public data already show.** Three bars, one per donor, from 13,393 public RNA-seq samples. Full exon 74,582 reads across 5,544 samples; upstream bypass 28,256 across 3,853; exon skipped 491,779 across 11,370. All three junctions are annotated. The competition the conjecture describes is directly observable.
+
+**Panel c. The model risk, resolved and unresolved.** Paired bars, hiPSC-cardiomyocytes against adult myocardium, at matched read depth. Long-exon share **18.79%** against **18.78%**; median per-sample bypass fraction **0.250** in both. Beneath, the depth distribution: median SRL junction depth **2** in hiPSC-CM against **82.5** in adult heart. Caption: splice-route proportions are indistinguishable, so the mechanism is present in the model; absolute depth is an order of magnitude lower, so the assay, not the biology, is the constraint.
+
+**Panel d. Where the project stands.** A stage bar with Stage 0 to Stage 2 and the stretch aim. Shade the computational segment as complete, the wet-lab segments as pending a host laboratory.
+
+---
+
+## What has been established
+
+### 1. The four protein products are derived from sequence, offline and reproducibly.
+
+A dependency-free script reconstructs all four products from locked reference sequence and asserts their relationships: 932 and 857 residues share a 404-residue prefix and a 453-residue suffix, and 932 minus 857 is exactly the 75 codons plus one base that the upstream donor removes, which is why the bypass cancels the frameshift rather than propagating it. The 857-residue reconstruction matches NP_001422369.1 exactly. Marker peptides are unique among all four products.
+
+*Limitation: this is sequence arithmetic. It establishes what the alleles can encode, not what a cell does encode.*
+
+### 2. The population genetics were recomputed, and one of the conjecture's claims is too strong.
+
+Genotype counts were re-derived from gnomAD v4.1.1: 22.765% of genomes carry two insertion alleles, and homozygote frequency ranges from 6.19% in African ancestry to 52.27% in East Asian. Independent Hardy-Weinberg recomputation gives p = 4.628 × 10⁻¹¹⁴ overall. The conjecture states that genotypes matched Hardy-Weinberg expectation in each group; in South Asian ancestry the recomputed p is **0.0446**, which does not support a claim of per-group equilibrium.
+
+*Limitation: a deviation at this magnitude is consistent with ordinary population structure or genotyping behaviour in a homopolymer, and is not evidence against the conjecture's mechanism.*
+
+### 3. The association statistics were re-queried live and reproduce exactly.
+
+Open Targets Platform 26.09 was re-queried on 19 December 2026. The colocalization values reproduce to the last significant digit: H4 = 0.9963335329, CLPP = 0.2037822322, lead-variant PIP = 0.2400639, β = 0.0267, two colocalizing variants, method COLOC_PIP_ECAVIAR. The QRS and plasma-peptide associations were verified in the GWAS Catalog and in the primary supplements of Young et al. 2022 and Suhre et al. 2025.
+
+*Limitation: the numbers are genuine and the interpretation is not. A PIP of 0.24 means the lead variant is one candidate among several at a colocalizing locus. This is precisely why an editing experiment is required.*
+
+### 4. The statistical plan is calibrated, not asserted.
+
+Power was estimated three independent ways that agree: hierarchical Monte Carlo simulation (77.84%), a 64-scenario sensitivity sweep (76.86%), and an exact analytic noncentral-t calculation (**77.27%**) for a 20% effect at clone SD 0.10 with three clones per genotype. An early null-calibration defect was found and fixed: normal-reference inference rejected at 7.2% rather than 5%, and the plan now uses clone-level Student t.
+
+Twenty percent is a **detection floor**, not the predicted effect. The conjecture implies roughly 61%. At a 50% reduction, three-clone power is 98.88% at clone SD 0.20.
+
+**H3, not H1 or H2, is the power-limited hypothesis.** Under the paired response model a 20% interaction reaches only 48.74% power with three clones at response SD 0.10. Pairing removes intercept variation but not stress-response heterogeneity. H3 is therefore conditional and explicitly gated.
+
+*Limitation: every variance assumption is a prior. Final-layout recalibration against blinded host variances is required before confirmatory unblinding.*
+
+### 5. The hiPSC-cardiomyocyte model is viable for the molecular endpoint, and the reason it is risky has changed.
+
+The first entry in the risk register was that the long exon might not be expressed in the fetal-like hiPSC-CM model at all. Measured against 13,393 public samples, conditioned on at least 20 SRL junction reads so that library size cancels within the gene, hiPSC-CM and adult myocardium give a long-exon share of **18.79% against 18.78%**, with the same median per-sample bypass fraction of **0.250** and Mann-Whitney p = 0.154. The donor competition operates in the model at adult-tissue proportions.
+
+The constraint is depth. Median SRL junction depth is **2** reads in hiPSC-CM against **82.5** in adult heart, and only 8.1% of hiPSC-CM samples reach a depth at which proportions are estimable, against 89.1% of heart samples. Fetal heart sits near adult tissue at a median of 44, so the shortfall is a property of the hiPSC-CM preparation rather than of developmental stage alone.
+
+Two consequences follow. Junction-specific digital PCR is a requirement rather than a preference, because bulk RNA-seq cannot support the native endpoint at any sequencing budget. And low transcript abundance propagates to protein, so the Stage 0 minigene is better treated as a parallel line of evidence than as a fallback.
+
+*Limitation: public third-party lines and protocols, not the donor backgrounds this study will use. Keyword classification of sample metadata is approximate.*
+
+### 6. The computational package is self-verifying.
+
+Continuous integration runs cross-artifact consistency tests on every change. They assert the preregistration's immutable hash, every recorded checksum across figures, evidence files, and derived outputs, and the depth-conditioned equivalence in item 5, since that result is what keeps the model viable. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently. Both defect classes were found and closed during audit.
+
+---
+
+## What remains
+
+### The binding constraint is a host laboratory
+
+Thale is computational preparation for an experiment it cannot yet run. It requires an eligible principal investigator, an institution, and a Claude organization. Three readiness items are sequencing constraints rather than tasks:
+
+- **An institutional signatory who is neither the applicant nor the principal investigator.** Review does not begin until the program terms are signed, so this signature sits on the critical path and is the item most likely to be underestimated.
+- **Donor identifiers, local haplotypes, an editing and QC plan, and demonstrated maturation capability**, none of which can be specified without the host.
+- **Re-confirmation that Conjecture 281 is still open.** It was open as of 19 December 2026. It closes once a group is selected or Anthropic begins testing it internally.
+
+### Outreach is built but unsent
+
+Thirty-five principal investigators are mapped across four competencies: isogenic hiPSC-CM editing, splicing and proteoform mass spectrometry, sarcoplasmic reticulum calcium and pacing physiology, and non-profit institutes including East Asia, where the homozygote frequency of 52.27% is itself an argument. Tier 1 contacts are warm, citing work the protocol already references. Not one message has been sent.
+
+### Data that only Anthropic can release
+
+A formal request has been drafted for the 140-sample manifest, donor-level counts, and read-level code behind the eight claims that could not be independently reproduced. Granting it would convert those eight from asserted to verified and would let the protocol's denominator conventions be matched to the original analysis rather than inferred.
+
+### The experiment itself
+
+| Stage | Months | Question | Gate |
+|---|---|---|---|
+| **0** | 0–2 | Is the long exon measurable in the host's own lines, and is the editing route feasible? | Detectable above validated LoQ, ≥85% cTnT purity, workable pegRNA route |
+| **1** | RNA by 6, protein by 7–9 | Does the insertion allele reduce 932 and reroute to 857? | Clone-level inference across two donor backgrounds |
+| **2** | 5–9 | Does that change SERCA2a and calcium reuptake under chronic pacing? | Conditional on Stage 1; power-limited and explicitly gated |
+| **Stretch** | separately funded | Proteoform-matched rescue | Only on a confirmed, reproducible H3 defect |
+
+A no-go at Stage 0 is a publishable result, not a failure: the minigene answers the mechanism even when the native model cannot.
+
+---
+
+## Budget
+
+The award is **$120,000** cash, of which up to $20,000 is indirect, leaving a **$100,000** direct-cost envelope that assumes roughly 0.4 to 0.5 FTE of postdoctoral and technical effort. Indirect cost is a ceiling rather than a fixed charge, so an institution requiring less releases the balance to research. A separate **$100,000** in Claude credits supports the computational work.
+
+| Package | Direct cost |
+|---|---:|
+| Reciprocal editing, clones, haplotypes, structural QC | $25,000 |
+| Differentiation, maturation, purity, independent batches | $20,000 |
+| Targeted proteomics, heavy standards, size-resolved analysis | $20,000 |
+| Long-read RNA-seq, junction assays, digital PCR | $12,000 |
+| Paired chronic pacing and calcium imaging | $13,000 |
+| Stage 0 minigene, controls, consumables | $10,000 |
+
+The stretch aim is excluded from this envelope rather than promised inside it.
+
+---
+
+## What this project will not claim
+
+A proteoform shift in a human cell is not a whole-gene knockout, not an aging model, not a clinical benefit, and not geroprotection. The mouse knockout literature is context, not evidence for this variant. A null result at Stage 1 is a real answer to a real question and will be reported as such.
+
+---
+
+## Data and provenance
+
+Six public sources underpin the computational package: gnomAD v4.1.1, Open Targets Platform 26.09, the GWAS Catalog, the primary supplements of Young et al. 2022 and Suhre et al. 2025, SRA RunInfo, and the Snaptron `srav3h` junction index over public SRA. Every derived output carries a SHA-256 digest; every digest is enforced in continuous integration. Dynamic sources are dated, and a changed value becomes a new dated analysis rather than a silent replacement.
+
+The repository is public: [`his-slowlife/thale-srl-conjecture-281`](https://github.com/his-slowlife/thale-srl-conjecture-281).
+
+---
+
+*Prepared for laboratory partners evaluating a joint application to the Anthropic Exploration Grant. Contact: [name, affiliation, email].*
