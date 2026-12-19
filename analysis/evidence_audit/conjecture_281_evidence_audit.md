@@ -207,7 +207,7 @@ Unsupported wording:
 
 ## 9. Required validation ladder
 
-1. **Computational reproducibility:** release the exact 140-sample and long-read manifests, frozen inclusion/exclusion rules, read-level allele assignments, donor-level model, mapping-bias controls, and all exploratory-versus-preset analyses.
+1. **Computational reproducibility:** release the exact 140-sample and long-read manifests, frozen inclusion/exclusion rules, read-level allele assignments, donor-level model, mapping-bias controls, and all exploratory-versus-preset analyses. These items are itemized, prioritized, and bounded against the controlled-access limit in the [data and code request](data_request_conjecture_281.md).
 2. **Causal RNA test:** reciprocal isogenic editing with direct full-exon and upstream-junction assays; local haplotypes sequenced; linked variants held constant.
 3. **Protein identity:** independent 932-specific peptides plus intact/size-resolved evidence; direct 857-junction detection; explicit search for the 486-aa product.
 4. **Mechanistic specificity:** matched-abundance, SR-localized 932 and 857 rescue; SERCA2a abundance and half-life measured separately.
