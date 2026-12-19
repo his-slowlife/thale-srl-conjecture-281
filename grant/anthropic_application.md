@@ -176,7 +176,20 @@ Positive, negative, inconclusive, and non-evaluable outcomes will be released wi
 
 The work uses established human hiPSC lines, precision genome editing, cardiomyocyte culture, targeted proteomics, and calcium imaging. Any viral vectors in the optional rescue stage require approved biosafety procedures. No human intervention, identifiable recruitment, pathogen enhancement, or engineering of infectious agents is proposed.
 
-According to the [official Grants FAQ](https://conjectures.claude.com/grants-faq), applicants must be researchers at academic or nonprofit institutions; for-profit companies are not eligible. An eligible Claude Team or Enterprise account and institutional signatory are required. Applications are reviewed on a rolling basis beginning in January 2027, and each conjecture closes when a group is selected or Anthropic begins testing it.
+According to the [official Grants FAQ](https://conjectures.claude.com/grants-faq), read 19 December 2026, applicants must be researchers at academic or nonprofit institutions, including universities, hospitals, and research institutes; for-profit companies are not eligible. An eligible Claude Team or Enterprise account and institutional signatory are required. Applications are reviewed on a rolling basis beginning in January 2027, and each conjecture closes when a group is selected or Anthropic begins testing it.
+
+Operational conditions that shape the submission sequence rather than the science:
+
+- **The applicant need not be the PI.** Postdocs and students may apply with their PI's approval, so an eligible host PI is required as approver and scientific lead, not necessarily as the named applicant.
+- **The signatory cannot be the applicant or the PI.** It must be someone authorized to sign for the institution, normally through the grants or sponsored-research office.
+- **Program terms must be signed before review begins**, not at award. An application is not reviewable until the institution has signed, and the terms are non-negotiable. This is a lead-time dependency that runs in parallel with host recruitment, not after it. One signature covers later applications from the same Claude organization.
+- **The application itself is a short form**, asking what will be tested, how, why this laboratory is suited to this specific conjecture, plus a safety question and the signatory. This document and the repository are supporting material and the public record, not the submission text. The stated review criteria are scientific rigour and impact, feasibility, team expertise, and a commitment to sharing results openly.
+- **Applications are not confidential**, and Anthropic states that its own work may overlap with what is proposed. Nothing in this project depends on confidentiality; all artifacts are already public.
+- **Indirect costs are a ceiling, not a fixed charge.** If the host institution requires less than the $20,000, the balance may be repurposed to research, releasing up to $20,000 of additional direct cost against the budget below.
+- **Progress can be converted into a larger award.** Grantees who share initial progress publicly may apply for larger awards. The month-six public deliverable is therefore also the gate through which the separately resourced H4 rescue aim could be funded.
+- Published tests of a conjecture do not qualify; new experiments and unpublished data intended for public release do. The Life Sciences Verification Program is recommended but not required.
+
+Conjecture 281 was published **17 December 2026** and carried an active application route when last checked on **19 December 2026**. Because applications close once a group is selected or Anthropic begins testing the conjecture itself, submission timing is a live constraint.
 
 ## Readiness: repository complete versus host-dependent
 
@@ -191,10 +204,11 @@ According to the [official Grants FAQ](https://conjectures.claude.com/grants-faq
 
 **Required from the host team before submission/activation**
 
-1. Eligible PI, laboratory, Claude organization, and institutional signatory.
+1. Eligible PI, laboratory, and Claude organization, plus an institutional signatory who is neither the applicant nor the PI. The signature on the program terms must be obtained early, because review cannot begin without it.
 2. Donor identifiers, local haplotypes, editing/QC plan, and demonstrated hiPSC-CM maturation capability.
 3. Vendor quotations and a feasible Stage 0–2 critical path within the base budget.
 4. Empirical assay-feasibility data and prospective approval of endpoint-denominator clarification.
 5. Prospective statistical-addendum approval, frozen batch/plate/randomization manifest, blinded variances, and final-layout calibration.
 6. Calibrated pacing/capture/viability criteria and final-layout H3 paired-design power recalibration using blinded response variances.
-7. Final novelty review and confirmation that Conjecture 281 remains open for applications.
+7. Final novelty review, and re-confirmation that Conjecture 281 is still open for applications. It was open as of 19 December 2026; this must be re-checked immediately before submission, since the conjecture closes once a group is selected or Anthropic begins testing it.
+8. The short application form itself, drafted from this document: what will be tested, how, why the host laboratory is suited to this conjecture, and the safety question.

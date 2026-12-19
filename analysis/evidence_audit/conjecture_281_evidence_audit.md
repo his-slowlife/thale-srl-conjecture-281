@@ -2,6 +2,7 @@
 
 **Audit date:** 18 December 2026  
 **Canonical object:** [A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin](https://conjectures.claude.com/genome-gazing/281)  
+**Citation metadata, as published:** author *Claude*; publication *Claude Conjectures*; publisher Anthropic; publication date **17 December 2026**. The catalog display ordinal is Conjecture XVIII, which is not used as an identifier here.  
 **Scope:** reference sequence, population genetics, human RNA, proteomics, QRS genetics, SRL–SERCA2a biology, and splicing mechanism relevant to Thale.
 
 > This audit does not modify PREREG v1.2, H1–H4, endpoints, or decision rules. Reanalysis of a dataset used by the conjecture is **computational reproducibility**, not independent biological replication. The conjecture page is a non-peer-reviewed scientific source containing new analyses and literature-derived evidence; those two layers are audited separately.
