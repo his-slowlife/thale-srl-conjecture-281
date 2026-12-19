@@ -1,0 +1,17 @@
+group,depth_bin,n_samples,pct_of_group,pooled_long_exon_share_pct,pooled_bypass_share_pct
+iPSC/ESC-derived CM,1-4,547,77.37,35.117,20.317
+iPSC/ESC-derived CM,5-19,103,14.57,29.054,29.457
+iPSC/ESC-derived CM,20-99,47,6.65,18.769,29.87
+iPSC/ESC-derived CM,>=100,10,1.41,18.806,34.471
+adult heart / myocardium,1-4,58,3.75,34.109,20.455
+adult heart / myocardium,5-19,111,7.18,27.036,21.474
+adult heart / myocardium,20-99,642,41.53,19.709,27.644
+adult heart / myocardium,>=100,735,47.54,18.665,28.26
+skeletal muscle,1-4,170,8.51,16.349,31.667
+skeletal muscle,5-19,375,18.78,16.638,24.701
+skeletal muscle,20-99,905,45.32,17.936,27.689
+skeletal muscle,>=100,547,27.39,15.524,27.636
+fetal heart,1-4,9,10.47,9.524,50.0
+fetal heart,5-19,19,22.09,26.699,14.545
+fetal heart,20-99,37,43.02,41.414,19.848
+fetal heart,>=100,21,24.42,15.529,17.746

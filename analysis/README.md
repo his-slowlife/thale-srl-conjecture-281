@@ -44,6 +44,18 @@ Key distinctions:
 
 Reproduction commands and source limitations are documented in the audit. These analyses do not modify PREREG v1.2 or H1–H4.
 
+## Stage 0 feasibility — is the long exon expressed in the model?
+
+```bash
+python3 analysis/stage0_feasibility/srl_junction_feasibility.py
+```
+
+[`stage0_feasibility/stage0_feasibility.md`](stage0_feasibility/stage0_feasibility.md) measures the three competing donors that share the SRL acceptor at `chr16:4,204,634` across public SRA samples indexed by Snaptron, and compares hiPSC-cardiomyocytes with adult myocardium. All three junctions are annotated.
+
+Conditioned on samples with at least 20 SRL junction reads, hiPSC-CM and adult heart give a long-exon share of 18.79% versus 18.78%, with the same median per-sample bypass fraction of 0.250 and Mann–Whitney p = 0.154. The splice-route biology the conjecture describes is therefore present in the model at adult-tissue proportions. The constraint is depth: median SRL junction depth is 2 in hiPSC-CM against 82.5 in adult heart, and only 8.1% of hiPSC-CM samples reach a depth at which proportions are estimable. Fetal heart sits near adult tissue, so the shortfall is a property of the hiPSC-CM preparation rather than of developmental stage alone.
+
+This is exploratory analysis of third-party public data. It does not modify PREREG v1.2 or H1–H4, authorize a maturation protocol, or measure any donor line used here.
+
 ## Full hierarchical power analysis
 
 ```bash
