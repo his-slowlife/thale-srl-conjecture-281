@@ -59,9 +59,21 @@ The original 500-simulation scenarios give 85% normal-reference average-effect p
 
 [`power_calibration_v2/power_calibration_v2.md`](power_calibration_v2/power_calibration_v2.md) now reports 5,000 actual REML fits per primary scenario, 10,000 clone-level simulations, 2,000 × 499 clone-level parametric-bootstrap sensitivity, four-clone scenarios, and shared-batch sensitivity. For three nested clones, normal mixed-model null rejection is 8.00% and coverage 92.00%; clone-level t(8) gives 5.10%, 94.90%, and 77.84% power for the homogeneous 20% reduction. Four clones give 90.23% clone-level power under unchanged hypothetical variances. These results do not modify PREREG or authorize outcome-driven expansion. Kenward–Roger remains an external R/lmerTest validation with a committed fixture and unexecuted-here script.
 
-[`power_sensitivity_v3/power_sensitivity_v3.md`](power_sensitivity_v3/power_sensitivity_v3.md) adds 64 scenarios with 20,000 simulations each. It covers 20%/35%/50% H1/H2 effects over clone/batch SDs of 0.10–0.25 and a paired 1-Hz/3-Hz H3 interaction with explicit response heterogeneity. At a 20% effect, H1/H2 power is 76.86%/90.73% for three/four clones at SD 0.10 and 28.27%/38.52% at SD 0.20. H3 remains conditional and requires blinded response-variance estimates. Full CSV outputs, exact seeds, noncentral-t checks, and SHA-256 provenance are committed.
+[`power_sensitivity_v3/power_sensitivity_v3.md`](power_sensitivity_v3/power_sensitivity_v3.md) adds 64 scenarios with 20,000 simulations each. It covers 20%/35%/50% H1/H2 effects over a grid in which clone SD and batch SD move together from 0.10 to 0.25 at a fixed technical SD of 0.05, plus a paired 1-Hz/3-Hz H3 interaction with explicit response heterogeneity. At a 20% effect, H1/H2 power is 76.86%/90.73% for three/four clones at SD 0.10 and 28.27%/38.52% at SD 0.20. H3 remains conditional and requires blinded response-variance estimates. Full CSV outputs, exact seeds, noncentral-t checks, and SHA-256 provenance are committed.
+
+The 76.86% here and the 77.84% from calibration v2 estimate the same quantity by independent Monte Carlo runs; the exact noncentral-t value is 77.27%, published per cell in the `theoretical_power` column. Read the 20% row as a detection floor rather than an expectation: the conjecture's reported long-exon allelic ratio of 0.39 corresponds to roughly a 61% reduction, and at a 50% reduction three-clone power is 98.88% at SD 0.20 and 92.49% at SD 0.25. Power is therefore binding on H3 and on small molecular effects, not on the molecular effect sizes the conjecture actually predicts. No protein effect size is inferred from an RNA ratio.
 
 The [proposed Statistical Analysis Addendum v1.0](../protocol/statistical_analysis_addendum_v1_0.md) translates these findings into a prospective, not-yet-active inference rule. It specifies clone-level t as primary only after approval before unblinding, requires the actual batch/plate manifest and exact-layout calibration, and defines a blinded 80%-power rule for three versus four clones. No actual laboratory layout or variance estimate is asserted.
+
+## Figures
+
+```bash
+python3 analysis/generate_figures.py --font-dir /path/to/cormorant-garamond
+```
+
+The generator writes both SVGs **and** `analysis/figures/provenance.json` in one run. Commit them together: a figure committed without its regenerated manifest breaks the provenance chain and now fails CI.
+
+The committed SVGs were produced with local static Cormorant Garamond 400/700 instances, recorded in the manifest's `font` field. **Those font files are not redistributed in this repository**, and `svg.fonttype: none` keeps text as text rather than paths, so the committed SVGs reference the family by name. Without `--font-dir` the generator falls back to the Matplotlib serif family and produces different bytes and a different `font` field. Byte-identical regeneration therefore requires the same fonts and the pinned Matplotlib version; the committed manifest remains verifiable by checksum regardless.
 
 ## Consistency tests
 
@@ -69,6 +81,8 @@ The [proposed Statistical Analysis Addendum v1.0](../protocol/statistical_analys
 python3 analysis/consistency_tests.py
 python3 analysis/consistency_tests.py --word /path/to/protocol.docx
 ```
+
+These run in CI on every push and pull request via [`.github/workflows/consistency.yml`](../.github/workflows/consistency.yml).
 
 The tests cover checksum manifests, YAML/FASTA product lengths, design arithmetic, independent variant locks, diagnostic-peptide positions, original power summaries, completed calibration-v2 outputs, exploratory splice outputs, evidence-audit source checksums and causal-claim limits, and an actual hierarchical mixed-model fit. The optional DOCX mode checks the frozen document against its original key values, not later supplementary additions.
 

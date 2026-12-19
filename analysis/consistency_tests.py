@@ -89,7 +89,7 @@ def main():
     brief = (ROOT / "grant/collaboration_brief.md").read_text()
     assert "https://conjectures.claude.com/genome-gazing/281" in brief
     assert "conjectures.claude.com/c/281" not in brief
-    workflow = (ROOT / "analysis/github_actions_ci.yml").read_text()
+    workflow = (ROOT / ".github/workflows/consistency.yml").read_text()
     assert "analysis/derive_srl_products.py" in workflow
     assert "analysis/consistency_tests.py" in workflow
     assert (ROOT / "LICENSE").is_file()
@@ -156,6 +156,15 @@ def main():
     for relative, expected in evidence_manifest["raw_sha256"].items():
         actual = hashlib.sha256((evidence_root / relative).read_bytes()).hexdigest()
         assert actual == expected, f"Evidence artifact checksum mismatch: {relative}"
+    # checksums.sha256 covers the narrative report and scripts as well as raw/, and was
+    # previously only synchronized by hand. Enforce it so an edited audit document cannot
+    # silently diverge from its recorded digest.
+    for line in (evidence_root / "checksums.sha256").read_text().splitlines():
+        if not line.strip():
+            continue
+        expected, relative = line.split("  ", 1)
+        actual = hashlib.sha256((evidence_root / relative).read_bytes()).hexdigest()
+        assert actual == expected, f"Evidence checksums.sha256 mismatch: {relative}"
     with open(evidence_root / "claim_evidence_matrix.csv", newline="") as handle:
         claims = list(csv.DictReader(handle))
     assert len(claims) == 35

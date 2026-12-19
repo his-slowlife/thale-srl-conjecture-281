@@ -3,6 +3,7 @@ name: consistency
 on:
   push:
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -12,12 +13,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
       - name: Install analysis dependencies
         run: python3 -m pip install -r analysis/requirements.txt
+
+      # Fully offline: snapshots, SHA-256 manifests, CDS-aware translation,
+      # independent Ensembl/NCBI HGVS records, four products, diagnostic peptides.
       - name: Reproduce locked SRL products
         run: python3 analysis/derive_srl_products.py --output /tmp/thale-derived
+
+      # Cross-artifact gate. This also re-hashes every committed figure against
+      # analysis/figures/provenance.json, so an artifact committed without
+      # re-running analysis/generate_figures.py fails the build instead of
+      # silently breaking the provenance chain.
       - name: Run cross-artifact consistency tests
         run: python3 analysis/consistency_tests.py

@@ -150,6 +150,23 @@ For the QRS credible set:
 
 **Interpretation:** H4 supports a shared signal between QRS and exon use. It does not show that rs58255304 is the causal variant. A lead-variant PIP of 0.240 and CLPP of 0.204 leave substantial probability on linked alternatives. Reporting H4 alone is therefore incomplete; PIP and CLPP are required for variant-level interpretation.
 
+### 5.3 Independent re-verification, 19 December 2026
+
+The committed Open Targets values were re-queried against the live public GraphQL endpoint one day after the original audit run, independently of `verify_opentargets.py`, to confirm that `raw/opentargets_2609_verification.json` records real API responses rather than transcribed or derived numbers. Every value reproduced at full stored precision:
+
+| Quantity | Committed | Live re-query |
+|---|---|---|
+| rs58255304 PIP, QRS credible set | 0.24006392786424513 | 0.24006392786424513 |
+| QRS / LV-exon H4 | 0.9963335329220955 | 0.9963335329220955 |
+| QRS / LV-exon H3 | 0.0036664670779046177 | 0.0036664670779046177 |
+| rs58255304 CLPP | 0.20378223219875422 | 0.20378223219875422 |
+| QRS beta, standard error | 0.0267, 0.0037955876597465955 | 0.0267, 0.0037955876597465955 |
+| Colocalising variants | 2 | 2 |
+
+The colocalisation method is reported as `COLOC_PIP_ECAVIAR`. The Hardy–Weinberg tests of section 2 were also recomputed independently from the committed gnomAD genotype counts, returning p = 0.0446 for the South Asian genome group and p = 4.6 × 10⁻¹¹⁴ for the pooled multi-ancestry set, confirming both the nominal South Asian deviation and that the pooled test reflects ancestry structure rather than genotyping failure.
+
+This establishes source fidelity only. It does not add biological evidence, and it does not change the interpretation above: a high H4 with a lead-variant PIP of 0.240 still leaves variant-level causality unresolved.
+
 Heart-rate and multi-trait HCM associations in the same linked region are supportive locus context only. They are not evidence that editing rs58255304 will change heart rate, cardiomyopathy, or clinical outcomes.
 
 ## 6. SRL–SERCA2a and geroscience literature
