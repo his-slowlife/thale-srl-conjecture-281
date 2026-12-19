@@ -156,6 +156,15 @@ def main():
     for relative, expected in evidence_manifest["raw_sha256"].items():
         actual = hashlib.sha256((evidence_root / relative).read_bytes()).hexdigest()
         assert actual == expected, f"Evidence artifact checksum mismatch: {relative}"
+    # checksums.sha256 covers the narrative report and scripts as well as raw/, and was
+    # previously only synchronized by hand. Enforce it so an edited audit document cannot
+    # silently diverge from its recorded digest.
+    for line in (evidence_root / "checksums.sha256").read_text().splitlines():
+        if not line.strip():
+            continue
+        expected, relative = line.split("  ", 1)
+        actual = hashlib.sha256((evidence_root / relative).read_bytes()).hexdigest()
+        assert actual == expected, f"Evidence checksums.sha256 mismatch: {relative}"
     with open(evidence_root / "claim_evidence_matrix.csv", newline="") as handle:
         claims = list(csv.DictReader(handle))
     assert len(claims) == 35
