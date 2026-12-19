@@ -37,7 +37,7 @@ What remains is not computational. Thale has no principal investigator, no host 
 
 **Panel b. What public data already show.** Three bars, one per donor, from 13,393 public RNA-seq samples. Full exon 74,582 reads across 5,544 samples; upstream bypass 28,256 across 3,853; exon skipped 491,779 across 11,370. All three junctions are annotated. The competition the conjecture describes is directly observable.
 
-**Panel c. The model risk, resolved and unresolved.** Paired bars, hiPSC-cardiomyocytes against adult myocardium, at matched read depth. Long-exon share **18.79%** against **18.78%**; median per-sample bypass fraction **0.250** in both. Beneath, the depth distribution: median SRL junction depth **2** in hiPSC-CM against **82.5** in adult heart. Caption: splice-route proportions are indistinguishable, so the mechanism is present in the model; absolute depth is an order of magnitude lower, so the assay, not the biology, is the constraint.
+**Panel c. The model risk, one part settled and one part open.** Left, expression: 53.8% of 707 public hiPSC-CM samples carry at least one long-exon read, so the exon is present in the model. Centre, routing: per-sample long-exon share **0.1985** against **0.1905**, drawn with its 95% interval **[−0.032, +0.053]** spanning the axis, so the comparison is shown as uninformative rather than as agreement. Right, the depth distribution: median SRL junction depth **2** in hiPSC-CM against **82.5** in adult heart. Caption: the mechanism is present in the model, how it is routed there is not yet established, and depth is why.
 
 **Panel d. Where the project stands.** A stage bar with Stage 0 to Stage 2 and the stretch aim. Shade the computational segment as complete, the wet-lab segments as pending a host laboratory.
 
@@ -84,23 +84,25 @@ Power was estimated three independent ways that agree: hierarchical Monte Carlo 
 
 Twenty percent is a **detection floor**, not the predicted effect. The conjecture implies roughly 61%. At a 50% reduction, three-clone power is 98.88% at clone SD 0.20.
 
-**H3, not H1 or H2, is the power-limited hypothesis.** Under the paired response model a 20% interaction reaches only 48.74% power with three clones at response SD 0.10. Pairing removes intercept variation but not stress-response heterogeneity. H3 is therefore conditional and explicitly gated.
+**H3 is the power-limited hypothesis; H2 is limited by something else.** Under the paired response model a 20% interaction reaches only 48.74% power with three clones at response SD 0.10, because pairing removes intercept variation but not stress-response heterogeneity. H3 is therefore conditional and explicitly gated. H1 is well powered for the effects the conjecture implies. H2 is not power-limited in the same sense, but its protein effect size, limit of quantification and assay recovery are all unmeasured, so its feasibility is undetermined rather than assured. No protein effect size is inferred from an RNA ratio.
 
 *Limitation: every variance assumption is a prior. Final-layout recalibration against blinded host variances is required before confirmatory unblinding.*
 
-### 6. The hiPSC-cardiomyocyte model is viable for the molecular endpoint, and the reason it is risky has changed.
+### 6. The long exon is expressed in the hiPSC-cardiomyocyte model; how it is routed there is unresolved.
 
-The first entry in the risk register was that the long exon might not be expressed in the fetal-like hiPSC-CM model at all. Measured against 13,393 public samples, conditioned on at least 20 SRL junction reads so that library size cancels within the gene, hiPSC-CM and adult myocardium give a long-exon share of **18.79% against 18.78%**, with the same median per-sample bypass fraction of **0.250** and Mann-Whitney p = 0.154. The donor competition operates in the model at adult-tissue proportions.
+The first entry in the risk register was that the long exon might not be expressed in the fetal-like hiPSC-CM model at all. It is. All three competing junctions are annotated, and **53.8%** of 707 public hiPSC-CM samples carry at least one long-exon read. That part of the risk is closed.
+
+Whether the two systems divide traffic among the donors in the same way is open. Conditioned on at least 20 SRL junction reads so that library size cancels within the gene, the per-sample long-exon share is **0.1985** in hiPSC-CM against **0.1905** in adult myocardium: a difference of **+0.008** with a 95% bootstrap interval of **[−0.032, +0.053]**, wide enough to admit any difference that would matter. The per-sample mean bypass fraction differs by **−0.117** with an interval excluding zero, even though the medians coincide at 0.250 and the rank test does not reject. The sign is not robust either: labelling samples without the study title reassigns 106 of 707, and flips it. The 57 samples passing the depth filter come from 8 studies, 18 from one. No equivalence margin was prespecified and no equivalence is claimed.
 
 The constraint is depth. Median SRL junction depth is **2** reads in hiPSC-CM against **82.5** in adult heart, and only 8.1% of hiPSC-CM samples reach a depth at which proportions are estimable, against 89.1% of heart samples. Fetal heart sits near adult tissue at a median of 44, so the shortfall is a property of the hiPSC-CM preparation rather than of developmental stage alone.
 
-Two consequences follow. Junction-specific digital PCR is a requirement rather than a preference, because bulk RNA-seq cannot support the native endpoint at any sequencing budget. And low transcript abundance propagates to protein, so the Stage 0 minigene is better treated as a parallel line of evidence than as a fallback.
+Two consequences follow. Junction-specific digital PCR is the right primary assay on sensitivity grounds: three quarters of public hiPSC-CM samples sit at four SRL reads or fewer, so sequencing would spend most of its budget reaching a floor dPCR starts above. That is an efficiency argument, not an impossibility one. Fifteen public hiPSC-CM samples do reach depth 50 and ten reach 100, so targeted RNA-seq stays viable as the orthogonal confirmation. And low transcript abundance propagates to protein, so the Stage 0 minigene is better treated as a parallel line of evidence than as a fallback. The limits of detection and quantification, the recovery and precision criteria, and the go/no-go gates that decide which assay becomes primary are prespecified in the [Stage 0 assay plan](../protocol/stage0_assay_plan_v1_0.md).
 
 *Limitation: public third-party lines and protocols, not the donor backgrounds this study will use. Keyword classification of sample metadata is approximate.*
 
 ### 7. The computational package is self-verifying.
 
-Continuous integration runs cross-artifact consistency tests on every change. They assert the preregistration's immutable hash, every recorded checksum across figures, evidence files, and derived outputs, and the depth-conditioned equivalence in item 5, since that result is what keeps the model viable. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently. Both defect classes were found and closed during audit.
+Continuous integration runs cross-artifact consistency tests on every change. They assert the preregistration's immutable hash, every recorded checksum across figures, evidence files, and derived outputs, and that the dated Stage 0 snapshot reproduces. They deliberately assert no scientific conclusion: an earlier version of this gate required the Stage 0 rank test not to reject, which would have failed the build precisely when new data overturned a favourable reading. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently. Both defect classes were found and closed during audit.
 
 ---
 
@@ -166,4 +168,4 @@ The repository is public: [`his-slowlife/thale-srl-conjecture-281`](https://gith
 
 ---
 
-*Prepared for laboratory partners evaluating a joint application to the Anthropic Exploration Grant. Contact: [name, affiliation, email].*
+*Prepared for laboratory partners evaluating a joint application to the Anthropic Exploration Grant. Contact: Sergio Goriachev, independent researcher, polza.serzh@gmail.com.*

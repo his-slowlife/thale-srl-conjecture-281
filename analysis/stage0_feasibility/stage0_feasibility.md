@@ -105,6 +105,10 @@ justify is a **more sensitive primary assay** — junction-specific dPCR, with
 targeted RNA-seq as the orthogonal confirmation — not a claim of impossibility.
 Choosing dPCR is an efficiency argument, and should be written as one.
 
+How that assay is qualified, and the go/no-go gates it has to clear before
+Stage 1, are specified in
+[`protocol/stage0_assay_plan_v1_0.md`](../../protocol/stage0_assay_plan_v1_0.md).
+
 The best available public reference remains "A Comparative Assessment of iPSC
 Derived Cardiomyocytes with Heart Tissues in Humans" (18 samples past the
 depth filter), which measures both cell types under one protocol.

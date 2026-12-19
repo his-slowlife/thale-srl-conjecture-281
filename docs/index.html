@@ -543,7 +543,7 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
     <div>
       <h3>The statistical plan is calibrated, not asserted.</h3>
       <p>Power was estimated three independent ways that agree: hierarchical Monte Carlo simulation (77.84%), a 64-scenario sensitivity sweep (76.86%) and an exact analytic noncentral-<em>t</em> calculation (<strong>77.27%</strong>) for a 20% effect at clone SD 0.10 with three clones per genotype. An early null-calibration defect was found and fixed: normal-reference inference rejected at 7.2% rather than 5%, and the plan now uses clone-level Student <em>t</em>.</p>
-      <p>Twenty percent is a <strong>detection floor</strong>, not the predicted effect. The conjecture implies roughly 61%. At a 50% reduction, three-clone power is 98.88% at clone SD 0.20. <strong>H3, not H1 or H2, is the power-limited hypothesis</strong>: a 20% interaction reaches only 48.74% power with three clones at response SD 0.10, because pairing removes intercept variation but not stress-response heterogeneity.</p>
+      <p>Twenty percent is a <strong>detection floor</strong>, not the predicted effect. The conjecture implies roughly 61%. At a 50% reduction, three-clone power is 98.88% at clone SD 0.20. <strong>H3 is the power-limited hypothesis</strong>: a 20% interaction reaches only 48.74% power with three clones at response SD 0.10, because pairing removes intercept variation but not stress-response heterogeneity. H2 is limited by something else: its protein effect size, limit of quantification and assay recovery are unmeasured, so its feasibility is undetermined rather than assured, and no protein effect size is inferred from the RNA ratio.</p>
       <p class="limit">Every variance assumption is a prior. Final-layout recalibration against blinded host variances is required before confirmatory unblinding.</p>
     </div>
   </div>
@@ -551,15 +551,16 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
   <div class="ev">
     <div class="idx">6</div>
     <div>
-      <h3>The cardiomyocyte model is viable, and the reason it is risky has changed.</h3>
-      <p>The first entry in the risk register was that the long exon might not be expressed in the fetal-like hiPSC-CM model at all. Measured against 13,393 public RNA-seq samples, and conditioned on at least 20 <em>SRL</em> junction reads so that library size cancels within the gene, hiPSC-CM and adult myocardium give a long-exon share of <strong>18.79% against 18.78%</strong>, with the same median per-sample bypass fraction of <strong>0.250</strong> and Mann–Whitney p = 0.154. The donor competition operates in the model at adult-tissue proportions.</p>
+      <h3>The long exon is expressed in the cardiomyocyte model; how it is routed there is unresolved.</h3>
+      <p>The first entry in the risk register was that the long exon might not be expressed in the fetal-like hiPSC-CM model at all. It is: all three competing junctions are annotated, and <strong>53.8%</strong> of 707 public hiPSC-CM samples carry at least one long-exon read. That part of the risk is closed.</p>
+      <p>Whether the two systems divide traffic among the donors in the same way is open. Conditioned on at least 20 <em>SRL</em> junction reads so that library size cancels within the gene, the per-sample long-exon share is <strong>0.199</strong> in hiPSC-CM against <strong>0.191</strong> in adult myocardium: a difference of <strong>+0.008</strong> with a 95% bootstrap interval of <strong>[−0.032, +0.053]</strong>, wide enough to admit any difference that would matter. The mean bypass fraction differs by <strong>−0.117</strong> with an interval excluding zero, even though the medians coincide and the rank test does not reject, and the sign flips when samples are labelled without the study title. The 57 samples passing the depth filter come from 8 studies. No equivalence margin was prespecified and none is claimed.</p>
       <p>The constraint is depth. Median <em>SRL</em> junction depth is <strong>2</strong> reads in hiPSC-CM against <strong>82.5</strong> in adult heart, and only 8.1% of hiPSC-CM samples reach a depth at which proportions are estimable, against 89.1% of heart samples. Fetal heart sits near adult tissue at a median of 44, so the shortfall is a property of the hiPSC-CM preparation rather than of developmental stage alone.</p>
       <p class="limit">Public third-party lines and protocols, not the donor backgrounds this study will use. Classification of sample metadata by keyword is approximate.</p>
     </div>
   </div>
 
   <figure>
-    <svg viewBox="0 0 800 392" xmlns="http://www.w3.org/2000/svg" role="img"
+    <svg viewBox="0 0 800 414" xmlns="http://www.w3.org/2000/svg" role="img"
          aria-label="Public RNA-seq evidence for the three junctions and the depth-conditioned comparison"
          font-family="Cormorant Garamond, Garamond, Georgia, serif">
       <style>
@@ -596,29 +597,45 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
 
       <line x1="0" y1="116" x2="800" y2="116" stroke="#d1cfc5" stroke-width="1"/>
 
-      <!-- panel b: the equivalence -->
+      <!-- panel b: what the comparison does not settle -->
       <text class="pl3" x="0" y="142">b</text>
-      <text class="ph3" x="17" y="142">At matched depth, the model behaves like adult myocardium</text>
+      <text class="ph3" x="17" y="142">At matched depth, the comparison is uninformative</text>
 
       <g>
-        <text class="lb3" x="0" y="172">Long-exon share of SRL junction reads</text>
+        <text class="lb3" x="0" y="168">Per-sample long-exon share, mean and 95% interval</text>
 
-        <!-- two bars, scale 25% -> 96 px -->
-        <rect x="24" y="212" width="80" height="72.2" fill="#cbd9e5" stroke="#4d4c48" stroke-width=".8"/>
-        <rect x="200" y="212" width="80" height="72.1" fill="#557795" stroke="#4d4c48" stroke-width=".8"/>
-        <line x1="0" y1="284.5" x2="332" y2="284.5" stroke="#4d4c48" stroke-width="1"/>
-        <text class="hero" x="64" y="202" text-anchor="middle">18.79%</text>
-        <text class="hero" x="240" y="202" text-anchor="middle">18.78%</text>
-        <text class="sm3" x="64" y="302" text-anchor="middle">hiPSC-CM</text>
-        <text class="sm3" x="64" y="318" text-anchor="middle">n = 57</text>
-        <text class="sm3" x="240" y="302" text-anchor="middle">adult heart</text>
-        <text class="sm3" x="240" y="318" text-anchor="middle">n = 1,377</text>
+        <!-- bars: baseline y=268, scale 0.25 -> 96 px -->
+        <rect x="24" y="191.8" width="80" height="76.2" fill="#cbd9e5" stroke="#4d4c48" stroke-width=".8"/>
+        <rect x="200" y="194.9" width="80" height="73.1" fill="#557795" stroke="#4d4c48" stroke-width=".8"/>
+        <line x1="64" y1="175.3" x2="64" y2="206.2" stroke="#1f1e1d" stroke-width="1.4"/>
+        <line x1="54" y1="175.3" x2="74" y2="175.3" stroke="#1f1e1d" stroke-width="1.4"/>
+        <line x1="54" y1="206.2" x2="74" y2="206.2" stroke="#1f1e1d" stroke-width="1.4"/>
+        <line x1="240" y1="191.5" x2="240" y2="198" stroke="#1f1e1d" stroke-width="1.4"/>
+        <line x1="230" y1="191.5" x2="250" y2="191.5" stroke="#1f1e1d" stroke-width="1.4"/>
+        <line x1="230" y1="198" x2="250" y2="198" stroke="#1f1e1d" stroke-width="1.4"/>
+        <line x1="0" y1="268.5" x2="332" y2="268.5" stroke="#4d4c48" stroke-width="1"/>
+        <text class="sm3" x="64" y="286" text-anchor="middle">hiPSC-CM</text>
+        <text class="nm3" x="64" y="304" text-anchor="middle">0.199</text>
+        <text class="sm3" x="64" y="320" text-anchor="middle">n = 57, 8 studies</text>
+        <text class="sm3" x="240" y="286" text-anchor="middle">adult heart</text>
+        <text class="nm3" x="240" y="304" text-anchor="middle">0.191</text>
+        <text class="sm3" x="240" y="320" text-anchor="middle">n = 1,377, 41 studies</text>
 
-        <text class="lb3" x="0" y="348">Median bypass fraction 0.250 in both groups;</text>
-        <text class="lb3" x="0" y="366">Mann–Whitney p = 0.154. No difference detected.</text>
+        <!-- difference of means on a zero-centred axis, 1500 px per unit -->
+        <text class="lb3" x="0" y="344">Difference of means, with its 95% interval</text>
+        <line x1="91" y1="368" x2="241" y2="368" stroke="#dedcd1" stroke-width="1"/>
+        <line x1="166" y1="358" x2="166" y2="378" stroke="#4d4c48" stroke-width="1"/>
+        <line x1="118" y1="368" x2="245.5" y2="368" stroke="#ba5b3c" stroke-width="2"/>
+        <line x1="118" y1="362" x2="118" y2="374" stroke="#ba5b3c" stroke-width="2"/>
+        <line x1="245.5" y1="362" x2="245.5" y2="374" stroke="#ba5b3c" stroke-width="2"/>
+        <circle cx="178" cy="368" r="3.4" fill="#ba5b3c"/>
+        <text class="sm3" x="91" y="388" text-anchor="middle">−0.05</text>
+        <text class="sm3" x="166" y="388" text-anchor="middle">0</text>
+        <text class="sm3" x="241" y="388" text-anchor="middle">+0.05</text>
+        <text class="nm3" x="0" y="408">+0.008 [−0.032, +0.053] — spans zero</text>
       </g>
 
-      <line x1="390" y1="132" x2="390" y2="380" stroke="#dedcd1" stroke-width="1"/>
+      <line x1="390" y1="132" x2="390" y2="400" stroke="#dedcd1" stroke-width="1"/>
 
       <!-- panel c: depth -->
       <text class="pl3" x="420" y="142">c</text>
@@ -643,18 +660,19 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
         <rect x="598.1" y="280" width="161.9" height="26" fill="#557795" stroke="#4d4c48" stroke-width=".8"/>
         <text class="nm3" x="679" y="298" text-anchor="middle" fill="#fff">89.1% at 20+ reads</text>
 
-        <text class="lb3" x="420" y="348">Median depth 2 against 82.5. Standard RNA-seq cannot</text>
-        <text class="lb3" x="420" y="366">support the native endpoint; junction dPCR can.</text>
+        <text class="lb3" x="420" y="348">Median depth 2 against 82.5, so junction dPCR is the</text>
+        <text class="lb3" x="420" y="366">sensitive primary assay. Fifteen hiPSC-CM samples still</text>
+        <text class="lb3" x="420" y="384">reach 50+, so targeted RNA-seq stays viable alongside.</text>
       </g>
     </svg>
-    <figcaption><span class="lead">Fig. 3</span><b>The model risk, resolved on one axis and quantified on the other.</b> <b>a,</b> The three competing junctions are annotated and widely detected in public RNA-seq. <b>b,</b> Conditioned on at least 20 <em>SRL</em> junction reads, so that library size cancels within the gene, hiPSC-derived cardiomyocytes and adult myocardium are indistinguishable in how they choose among the donors. <b>c,</b> They are not comparable in depth. Three quarters of hiPSC-CM samples carry four reads or fewer, against nine in ten heart samples at twenty or more. The mechanism is present in the model; the measurement has to be more sensitive than sequencing.</figcaption>
+    <figcaption><span class="lead">Fig. 3</span><b>One part of the model risk is settled; the other is not.</b> <b>a,</b> The three competing junctions are annotated and widely detected in public RNA-seq, and 53.8% of hiPSC-CM samples carry a long-exon read, so the mechanism is present in the model. <b>b,</b> How the two systems divide traffic among the donors is undetermined. Conditioned on at least 20 <em>SRL</em> junction reads, the per-sample long-exon shares differ by +0.008 with a 95% interval spanning zero and four points either side; the interval, not the point estimate, is the result. No equivalence margin was prespecified and none is claimed. <b>c,</b> Depth is why. Three quarters of hiPSC-CM samples carry four reads or fewer, against nine in ten heart samples at twenty or more.</figcaption>
   </figure>
 
   <div class="ev">
     <div class="idx">7</div>
     <div>
       <h3>The computational package is self-verifying.</h3>
-      <p>Continuous integration runs cross-artifact consistency tests on every change. They assert the preregistration's immutable hash, every recorded checksum across figures, evidence files and derived outputs, and the depth-conditioned equivalence above, since that result is what keeps the model viable. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently.</p>
+      <p>Continuous integration runs cross-artifact consistency tests on every change. They assert the preregistration's immutable hash, every recorded checksum across figures, evidence files and derived outputs, and that the dated Stage 0 snapshot reproduces. They deliberately assert no scientific conclusion: an earlier version of this gate required the Stage 0 rank test not to reject, which would have failed the build precisely when new data overturned a favourable reading. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently.</p>
       <p class="limit">Both of those defect classes were found in this repository during audit, and closed. Tests constrain consistency, not correctness.</p>
     </div>
   </div>
@@ -774,7 +792,7 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
 
   <p class="closing">
     Prepared for laboratory partners evaluating a joint application to the Anthropic Exploration Grant.<br>
-    Repository: <a href="https://github.com/his-slowlife/thale-srl-conjecture-281">github.com/his-slowlife/thale-srl-conjecture-281</a> · Contact: [name, affiliation, email]
+    Repository: <a href="https://github.com/his-slowlife/thale-srl-conjecture-281">github.com/his-slowlife/thale-srl-conjecture-281</a> · Contact: Sergio Goriachev, independent researcher, polza.serzh@gmail.com
   </p>
 
 </article>
