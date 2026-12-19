@@ -1,86 +1,137 @@
-# Stage 0 feasibility — SRL long-exon donor competition in public RNA-seq
+# Stage 0 feasibility: SRL donor competition in public RNA-seq
 
-**Query date:** 19 December 2026
-**Source:** Snaptron `srav3h`, the public SRA junction index
-**Status:** exploratory analysis of third-party public data; no PREREG change
-**Evidence label:** computational reproducibility, not biological replication
+**Status:** exploratory analysis of third-party public data. Does not modify
+PREREG v1.2, H1–H4, endpoints, or decision rules.
+**Source:** Snaptron `srav3h` (public SRA junction index), queried 2026-12-19.
+**Region:** chr16:4,204,000–4,209,000 (GRCh38, minus strand), junctions seen in
+at least 20 samples.
 
-This package addresses the first risk in the grant risk register: whether the long SRL exon is expressed at all in the hiPSC-cardiomyocyte model on which H1 and H2 depend. It is not a measurement of any donor line used in this study, and it does not modify PREREG v1.2, H1–H4, endpoints, or decision rules.
+## Correction notice
 
-## What is measured
+An earlier version of this report stated that hiPSC-CMs and adult myocardium
+use the competing donors in "the same proportions", citing pooled long-exon
+shares of 18.79% and 18.78% and a non-significant Mann–Whitney test. That
+conclusion is withdrawn. It did not survive three checks that should have been
+run before it was written:
 
-Three competing 5′ splice sites share one acceptor at `chr16:4,204,634` (GRCh38, minus strand). The donor choice among them is exactly the molecular event Conjecture 281 describes, so it can be observed directly in public RNA-seq rather than inferred.
+1. **Pooling weights by depth.** The two-decimal agreement was a property of
+   read-pooled ratios, in which a few deep samples dominate. Computed per
+   sample, the long-exon share difference is +0.008 with a 95% bootstrap
+   interval of [−0.032, +0.053].
+2. **A non-significant rank test is not equivalence.** No equivalence margin
+   was prespecified, so none can be claimed. Worse, the choice of test drove
+   the conclusion: the per-sample *mean* bypass fraction differs by −0.117
+   with an interval that excludes zero, while the medians coincide at 0.250
+   and Mann–Whitney returns p = 0.154.
+3. **Samples are not independent units.** The 57 hiPSC-CM samples that pass
+   the depth filter come from 8 studies, 18 of them from one. The effective
+   unit count is the study count.
 
-| Junction | Snaptron coordinates | Product | Annotated | Samples | Reads |
-|---|---|---|---:|---:|---:|
-| `J_full_exon` | `chr16:4204635-4206726:-` | full long exon → **932 aa** (DEL) / **486 aa** (INS) | yes | 5,544 | 74,582 |
-| `J_bypass` | `chr16:4204635-4206952:-` | upstream bypass → **857 aa** | yes | 3,853 | 28,256 |
-| `J_short_form` | `chr16:4204635-4242006:-` | long exon skipped → short isoform | yes | 11,370 | 491,779 |
+A fourth problem is the group labelling itself; see "Classification
+sensitivity" below.
 
-All three are annotated junctions, so this is not a novel-junction artifact. Snaptron reports the first intronic base, so its `4204635` denotes the boundary this repository writes as `4204634`; that is the coordinate-convention difference the [evidence audit](../evidence_audit/conjecture_281_evidence_audit.md) already flagged for the FUSION endpoint, not a discrepancy.
+## What the three junctions look like
 
-## Result 1 — the splice-route biology is preserved in hiPSC-CM
+All three share the acceptor at chr16:4,204,634 and all three are annotated.
+Snaptron reports the first intronic base, so its 4,204,635 is the boundary
+written 4,204,634 elsewhere in this repository.
 
-Conditioning on samples with at least 20 SRL junction reads, so that library depth cancels within the gene:
+| Junction | Snaptron coordinates | Product | Samples | Reads |
+| --- | --- | --- | ---: | ---: |
+| Full long exon | chr16:4204635-4206726 | 932 aa (DEL) / 486 aa (INS) | 5,544 | 74,582 |
+| Upstream bypass | chr16:4204635-4206952 | 857 aa | 3,853 | 28,256 |
+| Long exon skipped | chr16:4204635-4242006 | short isoform | 11,370 | 491,779 |
 
-| Metric | iPSC/ESC-derived CM (n = 57) | Adult heart / myocardium (n = 1,377) |
-|---|---:|---:|
-| Long-exon share, `(full+bypass)/all` | **18.79%** | **18.78%** |
-| Bypass share, `bypass/(full+bypass)` | 32.11% | 28.19% |
-| Median per-sample bypass fraction | **0.250** | **0.250** |
+## What holds
 
-The long-exon share agrees to two decimal places, and the per-sample bypass fraction has the same median in both groups. A Mann–Whitney test on the per-sample fraction gives **p = 0.154**: no detectable difference in donor choice.
+**All three competing junctions are annotated and detected in public hiPSC-CM
+data.** 53.8% of the 707 hiPSC-CM samples carry at least one long-exon read.
+The splice choice the project cares about is present in the model system.
 
-The pooled per-read Fisher test gives p = 0.036, and is reported in the JSON only to show the size of the distortion. Treating reads as independent units is pseudoreplication, the same error the evidence audit flags in the conjecture's own read-level counts, so the per-sample test governs.
+**Junction depth in hiPSC-CM is far below adult myocardium.** Median SRL
+junction depth is 2 in hiPSC-CM against 82.5 in adult heart, and 8.1% against
+89.1% of samples reach depth ≥ 20.
 
-**Interpretation.** The competing-donor mechanism operates in hiPSC-cardiomyocytes in the same proportions as in adult myocardium. The model is not biologically disqualified for the H1 endpoint.
+| Group | n | Studies | % with long-exon read | Median depth | % depth ≥ 20 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| iPSC/ESC-derived CM | 707 | 37 | 53.8 | 2 | 8.1 |
+| Adult heart / myocardium | 1,546 | 59 | 93.5 | 82.5 | 89.1 |
+| Fetal heart | 86 | 16 | 84.9 | 44 | 67.4 |
+| Skeletal muscle | 1,997 | 75 | 80.8 | 47 | 72.7 |
 
-## Result 2 — the binding constraint is depth, not biology
+Fetal heart sits with the tissues, not with the hiPSC-CMs, so the shortfall
+tracks the preparation rather than developmental stage.
 
-| Group | n | % with any long-exon read | Median SRL junction depth | % at depth ≥ 20 |
-|---|---:|---:|---:|---:|
-| Adult heart / myocardium | 1,546 | 93.5% | **82.5** | 89.1% |
-| Skeletal muscle | 1,997 | 80.8% | 47 | 72.7% |
-| Fetal heart | 86 | 84.9% | 44 | 67.4% |
-| **iPSC/ESC-derived CM** | **707** | **53.8%** | **2** | **8.1%** |
-| iPSC/ESC (non-CM) | 939 | 23.3% | 2 | 3.7% |
+## What does not hold
 
-Standard RNA-seq yields a median of two SRL junction reads per hiPSC-CM sample, and fewer than one in twelve samples reaches a depth at which splice-route proportions can be estimated at all.
+Restricted to samples at depth ≥ 20, per sample:
 
-Note that **fetal heart tissue sits close to adult tissue**, not close to hiPSC-CM. The shortfall therefore cannot be explained by developmental stage alone; it is a property of the hiPSC-CM preparation, which bears on purity, dissociation, and culture format as much as on maturity.
+| Metric | hiPSC-CM | Adult heart | Difference of means | 95% CI |
+| --- | ---: | ---: | ---: | --- |
+| Long-exon share | 0.1985 (n=57) | 0.1905 (n=1,377) | +0.0080 | [−0.0320, +0.0531] |
+| Bypass fraction | 0.3103 (n=54) | 0.4273 (n=1,330) | −0.1170 | [−0.1920, −0.0336] |
 
-Maturation helps, but does not close the gap. Splitting hiPSC-CM samples on maturation-associated keywords in their metadata:
+The long-exon interval spans roughly four percentage points either way, which
+excludes nothing of interest. The bypass interval excludes zero. Neither
+result supports a claim that the two systems route the donor alike; the first
+is uninformative and the second points the other way.
 
-| | n | % at depth ≥ 20 | Median depth |
-|---|---:|---:|---:|
-| Maturation keyword present | 73 | 21.9% | 4 |
-| Absent | 634 | 6.5% | 2 |
+Collapsing to one value per study, the bypass difference is −0.1404 with a 95%
+interval of [−0.2944, +0.0178] across 8 hiPSC-CM studies and 41 heart studies.
 
-A roughly threefold enrichment from a crude text heuristic is suggestive, not a protocol recommendation.
+### Classification sensitivity
 
-## Consequences for the protocol
+Group labels come from keyword matching over free-text SRA metadata. Taking
+labels from sample-level fields only, and dropping the study title, reassigns
+**106 of 707** hiPSC-CM samples, **53** of them to adult heart. That is the
+contamination route a shared study title opens: a study containing both
+hiPSC-CMs and tissue can pull a tissue sample into the hiPSC-CM group. Under
+that stricter labelling only 20 hiPSC-CM samples pass the depth filter and the
+bypass difference **flips sign** to +0.0157, 95% CI [−0.1475, +0.1796].
 
-1. **The choice of junction-specific digital PCR is now quantitatively justified.** At a median of two junction reads per sample, bulk RNA-seq cannot support the native-locus RNA endpoint, whatever the sequencing budget. The registered decision to use sequence-locked junction dPCR with allele-matched templates is a requirement rather than a preference, and the Stage 0 gate should be powered against the depth distribution above, not against adult-tissue intuition.
+Both labellings are reported in `junction_feasibility.json`; neither is
+privileged. The sign of the effect is not determined by these data.
 
-2. **The protein endpoint gets harder, not easier.** Low transcript abundance propagates to the 932-aa and 857-aa proteoforms, and H2 already carries the heaviest analytical risk: two sequence-specific 932-aa readouts, direct 857-junction detection, and a separate intact or size-resolved method. This result strengthens the case for treating the Stage 0 minigene as a parallel line of evidence rather than a fallback, since it yields a mechanistic answer independent of native expression level.
+## What this means for assay choice
 
-3. **A public calibration dataset exists.** The study *"A Comparative Assessment of iPSC Derived Cardiomyocytes with Heart Tissues in Humans"* contributes 60 hiPSC-CM samples with 264 full-exon and 128 bypass reads, and compares hiPSC-CM against heart tissue directly. It is the natural external reference against which a host laboratory can calibrate expected Stage 0 yield before generating any data.
+Depth, not biology, is the binding constraint for a public-data reading of
+this locus, and it is a real constraint: three quarters of public hiPSC-CM
+samples sit at 1–4 SRL junction reads.
 
-4. **The maturation and purity criteria in Stage 0 remain prospective.** Nothing here authorizes a specific maturation protocol, culture age, or purity threshold. Those must still be locked with the host laboratory before unblinding.
+It does **not** follow that RNA-seq cannot support the Stage 0 endpoint at any
+sequencing budget. The data refute that: 57 hiPSC-CM samples reach depth ≥ 20,
+15 reach ≥ 50, 10 reach ≥ 100, and the deepest reaches 253. What these numbers
+justify is a **more sensitive primary assay** — junction-specific dPCR, with
+targeted RNA-seq as the orthogonal confirmation — not a claim of impossibility.
+Choosing dPCR is an efficiency argument, and should be written as one.
+
+The best available public reference remains "A Comparative Assessment of iPSC
+Derived Cardiomyocytes with Heart Tissues in Humans" (18 samples past the
+depth filter), which measures both cell types under one protocol.
 
 ## Limits
 
-- Snaptron junction counts are not normalized to library size. Absolute depth comparisons across groups are confounded by sequencing depth; shares computed within SRL are not, which is why the primary comparison is depth-conditioned and ratio-based.
-- A sample appears in a junction record only if it has at least one read there. This inflates the apparent long-exon share in the lowest depth bins by selection, visible in `depth_distribution.csv`, and is why bins below 20 reads are not used for inference.
-- Group labels come from keyword matching over free-text SRA metadata and are approximate. Misclassification is certain at the margins.
-- These are third-party donor lines, differentiation protocols, and library preparations, not the two donor backgrounds this study will use.
-- Snaptron is a dynamic resource. A later run may index more samples; a changed result is a new dated analysis, not a silent replacement of this one.
+- Snaptron counts are not normalized to library size. Absolute depth
+  comparisons across groups are confounded by sequencing depth; shares
+  computed within SRL are not.
+- A sample enters a junction record only with at least one read, inflating the
+  apparent long-exon share in the lowest depth bins through selection.
+- The depth filter selects a subset, not a representative sample of
+  preparations: 57 of 707 hiPSC-CM and 1,377 of 1,546 adult heart samples.
+- Samples within a study share donors, protocol and library preparation.
+- Group labels are approximate; see "Classification sensitivity".
+- These are third-party lines and protocols, not this study's donor
+  backgrounds. Nothing here measures a line the project will use.
+- Snaptron is dynamic. A later re-run may index more samples; treat a changed
+  result as a new dated analysis, not a silent replacement.
 
-## Reproduction
+## Reproducing
 
-```bash
-python3 -m pip install -r analysis/requirements.txt
+```
 python3 analysis/stage0_feasibility/srl_junction_feasibility.py
 ```
 
-The script queries Snaptron, resolves the three junctions, fetches sample metadata in batches, classifies samples, and writes `srl_junction_samples.csv`, `group_summary.csv`, `depth_distribution.csv`, `junction_feasibility.json`, and `provenance.json`. Network responses are cached under `.cache/`, which is not committed. Output checksums are locked in `provenance.json` and verified by `analysis/consistency_tests.py`.
+Cached Snaptron responses live in `.cache/` and are not committed. Outputs and
+the code hash are recorded in `provenance.json`; `analysis/consistency_tests.py`
+checks that this dated snapshot reproduces, and deliberately does not assert
+any scientific conclusion.
