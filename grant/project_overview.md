@@ -63,7 +63,22 @@ Open Targets Platform 26.09 was re-queried on 19 December 2026. The colocalizati
 
 *Limitation: the numbers are genuine and the interpretation is not. A PIP of 0.24 means the lead variant is one candidate among several at a colocalizing locus. This is precisely why an editing experiment is required.*
 
-### 4. The statistical plan is calibrated, not asserted.
+### 4. Four predictors agree on direction, and the one checkable prediction has held.
+
+All four ran on the same REF-verified locked variant, with raw outputs, versions and reproduction code preserved. For the bypass donor, SpliceAI, Pangolin and AlphaGenome all predict that the deletion allele lowers its use, which is the direction the mechanism requires. SpliceAI and Pangolin additionally predict that the competing full-exon donor strengthens, by +0.0378 and +0.1770 respectively.
+
+| Predictor | Readout | Reference → deletion |
+|---|---|---:|
+| SpliceAI 1.3.1 | bypass donor at 4,206,953 | 0.443 → 0.302 (Δ −0.141) |
+| Pangolin 1.0.2, heart | same donor | 0.161 → 0.120 (Δ −0.040) |
+| AlphaGenome 2, left ventricle | upstream junction count | 0.207 → 0.164 (log ratio −0.234) |
+| MMSplice 2.3.0 | long-exon inclusion | +0.027 logit, near zero |
+
+One of these outputs was a warning rather than a prediction, and it has since been checked against data. AlphaGenome put the target junction at roughly **0.0019** predicted counts in a cardiac-myocyte context against **0.2068** in left-ventricle myocardium, a hundredfold gap, and that is what first put the expression gate at the top of the risk register. The public-data measurement in item 6 found median *SRL* junction depth of 2 in hiPSC-CM against 82.5 in adult heart, a fortyfold gap. Same direction, same order of magnitude. The model was right to be pessimistic about the model system.
+
+*Limitation: exploratory triangulation, not independent biological confirmation. These predictors share training data and assumptions, so their agreement is weaker evidence than four genuinely independent measurements, and their scores are not isoform proportions. Length-matched one-base-deletion controls remain necessary. Stage 1 junction dPCR is what turns these into a test that can fail.*
+
+### 5. The statistical plan is calibrated, not asserted.
 
 Power was estimated three independent ways that agree: hierarchical Monte Carlo simulation (77.84%), a 64-scenario sensitivity sweep (76.86%), and an exact analytic noncentral-t calculation (**77.27%**) for a 20% effect at clone SD 0.10 with three clones per genotype. An early null-calibration defect was found and fixed: normal-reference inference rejected at 7.2% rather than 5%, and the plan now uses clone-level Student t.
 
@@ -73,7 +88,7 @@ Twenty percent is a **detection floor**, not the predicted effect. The conjectur
 
 *Limitation: every variance assumption is a prior. Final-layout recalibration against blinded host variances is required before confirmatory unblinding.*
 
-### 5. The hiPSC-cardiomyocyte model is viable for the molecular endpoint, and the reason it is risky has changed.
+### 6. The hiPSC-cardiomyocyte model is viable for the molecular endpoint, and the reason it is risky has changed.
 
 The first entry in the risk register was that the long exon might not be expressed in the fetal-like hiPSC-CM model at all. Measured against 13,393 public samples, conditioned on at least 20 SRL junction reads so that library size cancels within the gene, hiPSC-CM and adult myocardium give a long-exon share of **18.79% against 18.78%**, with the same median per-sample bypass fraction of **0.250** and Mann-Whitney p = 0.154. The donor competition operates in the model at adult-tissue proportions.
 
@@ -83,7 +98,7 @@ Two consequences follow. Junction-specific digital PCR is a requirement rather t
 
 *Limitation: public third-party lines and protocols, not the donor backgrounds this study will use. Keyword classification of sample metadata is approximate.*
 
-### 6. The computational package is self-verifying.
+### 7. The computational package is self-verifying.
 
 Continuous integration runs cross-artifact consistency tests on every change. They assert the preregistration's immutable hash, every recorded checksum across figures, evidence files, and derived outputs, and the depth-conditioned equivalence in item 5, since that result is what keeps the model viable. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently. Both defect classes were found and closed during audit.
 

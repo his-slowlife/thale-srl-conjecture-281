@@ -217,19 +217,24 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
 @page{size:A4; margin:16mm 15mm 18mm}
 @media print{
   html,body{background:#fff}
-  body{font-size:10.4pt; line-height:1.48}
+  body{font-size:11.6pt; line-height:1.53}
   .masthead{padding:0 0 8pt; margin:0 0 14pt; border-color:var(--line2)}
   .shell{display:block; max-width:none; margin:0; padding:0}
   nav.rail,aside.meta{display:none}
-  h1{font-size:27pt; line-height:1.1; max-width:none}
-  .deck{font-size:13.5pt; max-width:none}
+  h1{font-size:29pt; line-height:1.1; max-width:none}
+  .deck{font-size:15pt; max-width:none}
   .byline{margin-bottom:20pt; padding-bottom:12pt}
-  h2{font-size:17pt; margin:22pt 0 8pt; break-after:avoid}
-  h3{font-size:12pt; break-after:avoid}
+  h2{font-size:18.5pt; margin:24pt 0 9pt; break-after:avoid}
+  h3{font-size:13pt; break-after:avoid}
+  .eyebrow,.significance h2{font-size:9.5pt}
+  .limit{font-size:10.6pt}
+  .ev .idx{font-size:17pt}
+  .gates span,.closing{font-size:10.4pt}
   p{orphans:3; widows:3}
   figure{break-inside:avoid; padding:12pt 12pt 0}
-  figcaption{font-size:9pt; margin:10pt -12pt 0; padding:9pt 12pt 11pt}
-  table{font-size:9.6pt}
+  figcaption{font-size:10pt; margin:10pt -12pt 0; padding:9pt 12pt 11pt}
+  table{font-size:10.4pt}
+  thead th{font-size:9pt}
   .ev{break-inside:avoid}
   .significance{padding:14pt 16pt}
   a{text-decoration:none; color:var(--ink)}
@@ -412,7 +417,7 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
 
   <h2 id="established">What is established</h2>
 
-  <p>Six results are complete and independently checked. Each carries its own limitation, because the limitation is usually the more useful half.</p>
+  <p>Seven results are complete and independently checked. Each carries its own limitation, because the limitation is usually the more useful half.</p>
 
   <div class="ev">
     <div class="idx">1</div>
@@ -514,6 +519,28 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
   <div class="ev">
     <div class="idx">4</div>
     <div>
+      <h3>Four predictors agree on direction, and the one checkable prediction has held.</h3>
+      <p>All four ran on the same REF-verified locked variant, with raw outputs, versions and reproduction code preserved. For the bypass donor, SpliceAI, Pangolin and AlphaGenome all predict that the deletion allele lowers its use, which is the direction the mechanism requires. SpliceAI and Pangolin additionally predict that the competing full-exon donor strengthens, by +0.0378 and +0.1770 respectively.</p>
+
+      <table>
+        <thead><tr><th>Predictor</th><th>Readout</th><th class="n" style="width:11.5em">Reference → deletion</th></tr></thead>
+        <tbody>
+          <tr><td>SpliceAI 1.3.1</td><td>bypass donor at 4,206,953</td><td class="n">0.443 → 0.302<br><span style="color:var(--mute)">Δ −0.141</span></td></tr>
+          <tr><td>Pangolin 1.0.2, heart</td><td>same donor</td><td class="n">0.161 → 0.120<br><span style="color:var(--mute)">Δ −0.040</span></td></tr>
+          <tr><td>AlphaGenome 2, left ventricle</td><td>upstream junction count</td><td class="n">0.207 → 0.164<br><span style="color:var(--mute)">log ratio −0.234</span></td></tr>
+          <tr><td>MMSplice 2.3.0</td><td>long-exon inclusion</td><td class="n">+0.027 logit<br><span style="color:var(--mute)">near zero</span></td></tr>
+        </tbody>
+      </table>
+
+      <p>One of these outputs was a warning rather than a prediction, and it has since been checked against data. AlphaGenome put the target junction at roughly <strong>0.0019</strong> predicted counts in a cardiac-myocyte context against <strong>0.2068</strong> in left-ventricle myocardium, a hundredfold gap, and that is what first put the expression gate at the top of the risk register. The public-data measurement below found median <em>SRL</em> junction depth of 2 in hiPSC-CM against 82.5 in adult heart, a fortyfold gap. Same direction, same order of magnitude. The model was right to be pessimistic about the model system.</p>
+
+      <p class="limit">Exploratory triangulation, not independent biological confirmation. These predictors share training data and assumptions, so their agreement is weaker evidence than four genuinely independent measurements, and their scores are not isoform proportions. Length-matched one-base-deletion controls remain necessary. Stage 1 junction dPCR is what turns these into a test that can fail.</p>
+    </div>
+  </div>
+
+  <div class="ev">
+    <div class="idx">5</div>
+    <div>
       <h3>The statistical plan is calibrated, not asserted.</h3>
       <p>Power was estimated three independent ways that agree: hierarchical Monte Carlo simulation (77.84%), a 64-scenario sensitivity sweep (76.86%) and an exact analytic noncentral-<em>t</em> calculation (<strong>77.27%</strong>) for a 20% effect at clone SD 0.10 with three clones per genotype. An early null-calibration defect was found and fixed: normal-reference inference rejected at 7.2% rather than 5%, and the plan now uses clone-level Student <em>t</em>.</p>
       <p>Twenty percent is a <strong>detection floor</strong>, not the predicted effect. The conjecture implies roughly 61%. At a 50% reduction, three-clone power is 98.88% at clone SD 0.20. <strong>H3, not H1 or H2, is the power-limited hypothesis</strong>: a 20% interaction reaches only 48.74% power with three clones at response SD 0.10, because pairing removes intercept variation but not stress-response heterogeneity.</p>
@@ -522,7 +549,7 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
   </div>
 
   <div class="ev">
-    <div class="idx">5</div>
+    <div class="idx">6</div>
     <div>
       <h3>The cardiomyocyte model is viable, and the reason it is risky has changed.</h3>
       <p>The first entry in the risk register was that the long exon might not be expressed in the fetal-like hiPSC-CM model at all. Measured against 13,393 public RNA-seq samples, and conditioned on at least 20 <em>SRL</em> junction reads so that library size cancels within the gene, hiPSC-CM and adult myocardium give a long-exon share of <strong>18.79% against 18.78%</strong>, with the same median per-sample bypass fraction of <strong>0.250</strong> and Mann–Whitney p = 0.154. The donor competition operates in the model at adult-tissue proportions.</p>
@@ -624,7 +651,7 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
   </figure>
 
   <div class="ev">
-    <div class="idx">6</div>
+    <div class="idx">7</div>
     <div>
       <h3>The computational package is self-verifying.</h3>
       <p>Continuous integration runs cross-artifact consistency tests on every change. They assert the preregistration's immutable hash, every recorded checksum across figures, evidence files and derived outputs, and the depth-conditioned equivalence above, since that result is what keeps the model viable. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently.</p>
