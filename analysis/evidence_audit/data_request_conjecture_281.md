@@ -2,7 +2,9 @@
 
 **Prepared:** 19 December 2026
 **From:** Thale / SRL Conjecture 281 preregistration team
+**To:** claude-conjectures@anthropic.com, per the [Grants FAQ](https://conjectures.claude.com/grants-faq); the Send feedback control on the conjecture page is the alternative route the FAQ names for groups proposing to work together
 **Subject:** [Genome Gazing 281](https://conjectures.claude.com/genome-gazing/281) — sample manifest, read-level analysis code, and derived count tables
+**Object under test:** "A common human frameshift may reduce and shorten the long form of the muscle protein sarcalumenin," Claude, *Claude Conjectures*, Anthropic, published 17 December 2026. Catalog display ordinal Conjecture XVIII; the persistent identifier used throughout is Genome Gazing 281.
 **Status:** living document, revised as items are resolved; deliberately not entered into `checksums.sha256`
 
 ## Purpose
@@ -84,9 +86,9 @@ For the four public SRA projects, run-level manifests carry no access restrictio
 
 If a full release is not practical, the single most valuable item is **the frozen sample manifest with per-donor junction counts and assignability (items 1 and 3)**. That alone would let us recompute the 0.39 ratio under a donor-level model, test it against mapping-bias controls, and either confirm or bound the effect size our power analysis rests on.
 
-## Open question on process
+## One suggestion for the series
 
-The conjecture page carries no byline, contact address, or data-availability statement, and we would rather ask than guess the right channel. We would welcome guidance on where such requests should go, and whether a data-availability section is planned for the Genome Gazing series. Given that these pages are explicitly intended to be taken up and tested by outside groups, a standing manifest-and-code release would reduce duplicated effort for every group that attempts one.
+The conjecture page carries a citation block and a grant application route but no data-availability statement, so there is no documented way to reach the inputs behind its own analyses. Since these pages are explicitly intended to be taken up and tested by outside groups, and since a grant application is expected to state how the conjecture will be tested, a standing manifest-and-code release per conjecture would remove duplicated effort for every group that attempts one. We would also welcome knowing whether such a section is planned for Genome Gazing.
 
 ---
 
