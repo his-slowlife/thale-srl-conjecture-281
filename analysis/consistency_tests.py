@@ -253,6 +253,27 @@ def main():
     assert study["power"]["sensitivity_v3"]["status"] == "completed_exploratory_sensitivity_no_prereg_change"
     print("PASS sensitivity-v3 checksums, 64 scenarios, null calibration, and paired-H3 limits")
 
+    stage0_root = ROOT / "analysis/stage0_feasibility"
+    stage0_prov = json.loads((stage0_root / "provenance.json").read_text())
+    assert stage0_prov["status"] == "exploratory_public_data_analysis_no_prereg_change"
+    assert hashlib.sha256((stage0_root / "srl_junction_feasibility.py").read_bytes()).hexdigest() == stage0_prov["code_sha256"]
+    for relative, expected in stage0_prov["output_sha256"].items():
+        actual = hashlib.sha256((stage0_root / relative).read_bytes()).hexdigest()
+        assert actual == expected, f"Stage-0 feasibility output checksum mismatch: {relative}"
+    stage0 = json.loads((stage0_root / "junction_feasibility.json").read_text())
+    assert stage0["evidence_label"] == "computational_reproducibility"
+    assert {"J_full_exon", "J_bypass", "J_short_form"} == set(stage0["junctions"])
+    assert all(j["annotated"] == "1" for j in stage0["junctions"].values())
+    primary = stage0["primary_comparison_depth_conditioned"]
+    assert primary["depth_threshold"] == 20
+    # The depth-conditioned long-exon share must stay within a point of adult myocardium,
+    # since that equivalence is what keeps the hiPSC-CM model viable for H1.
+    assert abs(primary["ipsc_cm"]["long_exon_share_pct"]
+               - primary["adult_heart"]["long_exon_share_pct"]) < 1.0
+    assert stage0["statistical_tests"]["per_sample_bypass_fraction_mann_whitney"]["p_value"] > .05
+    assert stage0["statistical_tests"]["pooled_per_read_fisher_exact"]["unit"].startswith("read")
+    print("PASS Stage-0 feasibility checksums, annotated junctions, and depth-conditioned equivalence")
+
     figure_prov = json.loads((ROOT / "analysis/figures/provenance.json").read_text())
     assert figure_prov["status"] == "generated_scientific_display_assets_no_new_results"
     assert hashlib.sha256((ROOT / "analysis/generate_figures.py").read_bytes()).hexdigest() == figure_prov["code_sha256"]

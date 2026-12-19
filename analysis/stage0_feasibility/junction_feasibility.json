@@ -1,0 +1,93 @@
+{
+  "status": "exploratory_public_data_analysis_no_prereg_change",
+  "evidence_label": "computational_reproducibility",
+  "compilation": "srav3h",
+  "region": "chr16:4204000-4209000",
+  "min_samples_filter": 20,
+  "boundary_convention": "Snaptron reports the first intronic base; its 4204635 is the boundary written 4204634 elsewhere in this repository.",
+  "junctions": {
+    "J_full_exon": {
+      "coordinates_snaptron": "chr16:4204635-4206726:-",
+      "annotated": "1",
+      "samples_count": 5544,
+      "coverage_sum": 74582,
+      "repository_coordinates": "chr16:4204634-4206726:-",
+      "product": "932 aa (DEL) / 486 aa (INS)"
+    },
+    "J_bypass": {
+      "coordinates_snaptron": "chr16:4204635-4206952:-",
+      "annotated": "1",
+      "samples_count": 3853,
+      "coverage_sum": 28256,
+      "repository_coordinates": "chr16:4204634-4206952:-",
+      "product": "857 aa"
+    },
+    "J_short_form": {
+      "coordinates_snaptron": "chr16:4204635-4242006:-",
+      "annotated": "1",
+      "samples_count": 11370,
+      "coverage_sum": 491779,
+      "repository_coordinates": "chr16:4204634-4242006:-",
+      "product": "short isoform"
+    }
+  },
+  "total_samples_analyzed": 13393,
+  "primary_comparison_depth_conditioned": {
+    "depth_threshold": 20,
+    "ipsc_cm": {
+      "n_samples": 57,
+      "j_full_exon": 408,
+      "j_bypass": 193,
+      "j_short_form": 2598,
+      "long_exon_share_pct": 18.787,
+      "bypass_share_pct": 32.113,
+      "median_per_sample_bypass_fraction": 0.25,
+      "n_with_long_exon": 54
+    },
+    "adult_heart": {
+      "n_samples": 1377,
+      "j_full_exon": 39087,
+      "j_bypass": 15344,
+      "j_short_form": 235424,
+      "long_exon_share_pct": 18.779,
+      "bypass_share_pct": 28.19,
+      "median_per_sample_bypass_fraction": 0.25,
+      "n_with_long_exon": 1330
+    }
+  },
+  "statistical_tests": {
+    "per_sample_bypass_fraction_mann_whitney": {
+      "unit": "sample",
+      "u": 31825.0,
+      "p_value": 0.15443589715239803,
+      "interpretation": "No detectable difference in donor choice between groups."
+    },
+    "pooled_per_read_fisher_exact": {
+      "unit": "read (pseudoreplicated)",
+      "odds_ratio": 1.2050106767159419,
+      "p_value": 0.0360382603960109,
+      "interpretation": "Shown for contrast only. Treating reads as independent units overstates significance; this is the error the evidence audit flags in the conjecture's own read-level analyses."
+    }
+  },
+  "maturation_keyword_contrast": {
+    "with_maturation_keyword": {
+      "n_samples": 73,
+      "n_depth_ge_20": 16,
+      "pct_depth_ge_20": 21.92,
+      "median_depth": 4
+    },
+    "without_maturation_keyword": {
+      "n_samples": 634,
+      "n_depth_ge_20": 41,
+      "pct_depth_ge_20": 6.47,
+      "median_depth": 2.0
+    }
+  },
+  "limits": [
+    "Snaptron junction counts are not normalized to library size; absolute depth comparisons are confounded by sequencing depth, while shares within SRL are not.",
+    "A sample enters a junction record only with at least one read, which inflates the long-exon share in the lowest depth bins through selection.",
+    "Group labels come from keyword matching on free-text metadata and are approximate.",
+    "These are third-party lines and protocols, not the donor backgrounds of this study.",
+    "Per-read pooled tests overstate significance; the per-sample fraction is the appropriate unit, consistent with the donor-level rule used elsewhere here."
+  ]
+}

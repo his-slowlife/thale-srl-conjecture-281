@@ -1,0 +1,14 @@
+{
+  "status": "exploratory_public_data_analysis_no_prereg_change",
+  "source": "Snaptron srav3h (public SRA junction index)",
+  "endpoint": "https://snaptron.cs.jhu.edu/srav3h",
+  "query_date": "2026-12-19",
+  "code_sha256": "6307dc02e65f7cdf213cf94b089ea48959a644b76b28a3813bcbdae05e2cd4f8",
+  "output_sha256": {
+    "srl_junction_samples.csv": "ca54838b08ef7dc3272f9b62d1b903ca6b1e5190290e8645b57a890249ed9a57",
+    "group_summary.csv": "57fbd45aadcfe7939659e176c775fc9343174be03ea1947f84559c0a610f5af7",
+    "depth_distribution.csv": "70b7ae7589db3b619d8b9a0f63669d2c99a4cb43ebb77c7c371fa6f61c13d301",
+    "junction_feasibility.json": "2ceb2a1de4921ae06a4ca151feb691953e4721d5606fe210fb3feef3fcf98b04"
+  },
+  "interpretation_limit": "Feasibility context for the Stage 0 expression gate. Not a measurement of study donor lines and not confirmatory evidence."
+}

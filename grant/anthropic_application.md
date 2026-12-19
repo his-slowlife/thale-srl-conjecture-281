@@ -154,7 +154,7 @@ All AI-assisted outputs used scientifically will be versioned, checked against r
 
 | Risk | Early indicator | Prespecified mitigation |
 |---|---|---|
-| Long SRL exon inadequately expressed in hiPSC-CM | Junction below validated LoQ across maturation conditions | Stage 0 maturation series; sequence-confirmed junction assays; stop native-locus claim if expression remains inadequate |
+| Long SRL exon inadequately expressed in hiPSC-CM | Junction below validated LoQ across maturation conditions | Quantified against public RNA-seq in [Stage 0 feasibility](../analysis/stage0_feasibility/stage0_feasibility.md): splice-route proportions match adult myocardium, but median depth is 2 junction reads per hiPSC-CM sample, so junction dPCR rather than RNA-seq is required. Stage 0 maturation series; sequence-confirmed junction assays; minigene run in parallel; stop native-locus claim if expression remains inadequate |
 | Immature SR/calcium phenotype | Low SR-marker context or unreliable pacing response | Lock maturation and purity; characterize SERCA2a/RYR2/CASQ2/NCX context; do not generalize to adult myocardium |
 | 932/857 protein ambiguity | Missing junction evidence or discordant intact result | Independent methods, heavy standards, alternative proteases/middle-down routes, and deglycosylation; endpoint non-evaluable if identity fails |
 | Homopolymer editing byproducts | Mixed indels, second-allele changes, rearrangements | pegRNA/PAM feasibility review, deep on-target and structural QC, independent clones; ASE as supportive evidence only |
