@@ -39,7 +39,7 @@ Key distinctions:
 - gnomAD genotype counts and the published plasma associations are reproduced, but remain associations in the same underlying datasets;
 - QRS/LV-exon H4 = 0.9963335 is reported together with rs58255304 PIP = 0.2400639 and CLPP = 0.2037822, so variant-level causality is not inferred;
 - the plasma peptide `ALYADTAPQDK` does not distinguish 932-aa from 857-aa protein;
-- the conjecture-specific allele-specific RNA and long-read estimates remain not independently recomputed until exact sample manifests and read-level code are available;
+- the conjecture-specific allele-specific RNA and long-read estimates remain not independently recomputed until exact sample manifests and read-level code are available, which are requested in [`evidence_audit/data_request_conjecture_281.md`](evidence_audit/data_request_conjecture_281.md);
 - Young et al. Supplementary Data 8 resolves the QRS sample sizes and scales: 142,414 is the multi-ancestry rs58255304 N, 172,518 is the European variant N, and 212,199 is the study-wide European maximum; DEL effects are +0.0267 SD and +0.2097 ms in separate analyses.
 
 Reproduction commands and source limitations are documented in the audit. These analyses do not modify PREREG v1.2 or H1–H4.
