@@ -155,13 +155,16 @@
       },
       "difference_of_means": -0.11701,
       "ci95": [
-        -0.19488,
-        -0.03482
+        -0.1903,
+        -0.0345
       ],
       "ci90": [
-        -0.18312,
-        -0.04757
-      ]
+        -0.17996,
+        -0.04703
+      ],
+      "mann_whitney_p": 0.15444,
+      "estimand": "choice between the two long-exon routes competing for the same donor",
+      "source": "primary analysis, reused rather than re-estimated"
     },
     "bypass_of_all_srl_junction_reads": {
       "ipsc_cm": {
@@ -174,6 +177,8 @@
         "mean": 0.05304,
         "median": 0.04098
       },
+      "estimand": "bypass share of all SRL junction reads, exon skipping included",
+      "source": "independent estimate",
       "difference_of_means": 0.00657,
       "ci95": [
         -0.00995,
@@ -184,7 +189,7 @@
         0.0222
       ]
     },
-    "note": "The headline bypass fraction is a fraction of long-exon reads only. Taken as a fraction of all SRL junction reads it folds in exon skipping, a different splice decision. Neither denominator is privileged; a conclusion that survives only one of them is a conclusion about the denominator."
+    "note": "Two estimands, not one estimand measured twice. The long-exon denominator is the mechanistic donor-choice ratio and remains the primary endpoint; the all-junction denominator additionally includes exon skipping and a different set of samples. Their disagreement shows that the apparent difference is not robust across endpoint definitions and sample inclusion rules, which is weaker than either analysis refuting the other."
   },
   "study_identifier": {
     "field_used": "study_title",
@@ -226,6 +231,7 @@
     "The depth filter selects a subset, not a representative sample of preparations.",
     "Samples within a study share donors, protocol and library preparation, so the effective unit count is the study count, not the sample count.",
     "Group labels come from keyword matching over free-text metadata and are approximate; see classification_sensitivity.",
+    "Studies are grouped by study_key throughout, including the study-level comparison and the group summary.",
     "Studies are identified by a hash of their title, not by an accession, because the snapshot carries no usable accession. Two studies sharing a title would collapse into one key.",
     "These are third-party lines and protocols, not the donor backgrounds of this study."
   ]

@@ -168,4 +168,4 @@ The repository is public: [`his-slowlife/thale-srl-conjecture-281`](https://gith
 
 ---
 
-*Prepared for laboratory partners evaluating a joint application to the Anthropic Exploration Grant. Contact: Sergio Goriachev, independent researcher, polza.serzh@gmail.com.*
+*Prepared for laboratory partners evaluating a joint application to the Anthropic Exploration Grant. Contact: Sergei Goriachev, independent researcher, hello@sergeigoriachev.com.*

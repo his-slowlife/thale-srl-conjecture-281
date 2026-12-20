@@ -98,11 +98,17 @@ established for each form separately rather than assumed common.
 construct is expressed.** The GRCh38-derived sequence reads `N-Q-S` at
 residues 294 to 296 and is a sequon. Reviewed UniProt `Q86TD4-1` carries
 S294 and A296 at those positions and is **not**. Expressing the UniProt
-sequence therefore gives a protein with three sequons rather than four, and a
-correspondingly different glycan load and intact mass. We can supply either
-sequence; the choice should be deliberate rather than inherited from whichever
-database the construct was ordered against, and donor material should be
-haplotype-sequenced at this position.
+sequence therefore gives a protein with **three potential N-glycosylation
+sequons instead of four**, and the two amino-acid substitutions also change
+the unmodified sequence mass.
+
+What that does to the measurement is **not** predictable from the sequon count:
+actual site occupancy, glycan composition and intact mass have to be measured,
+not inferred. The point is only that the standard and the donor protein may
+not be interchangeable, and that this should be established rather than
+assumed. We can supply either sequence; the choice should be deliberate rather
+than inherited from whichever database the construct was ordered against, and
+donor material should be haplotype-sequenced at this position.
 
 ---
 
@@ -134,7 +140,13 @@ published as one.
 **Not asked for:** cell culture, genome editing, or any commitment beyond the
 feasibility work. Those decisions follow the answer rather than precede it.
 
-Reagents to be arranged with the facility: a synthetic peptide standard
-(optionally heavy-labelled) and recombinant 932 and 857 protein.
+Reagents to be arranged with the facility:
 
-Contact: Sergio Goriachev, independent researcher, polza.serzh@gmail.com
+- a synthetic `GGAPQEGGEPQEE` standard, heavy-labelled if budget allows, for A1
+- recombinant SRL or an equivalent GluC substrate for A2
+- recombinant 932 and 857 protein for B
+- **standards for the 486 and 473 products, or an agreed equivalent
+  interference-control plan**, since task B asks for them as specificity
+  controls and they are otherwise missing from this list
+
+Contact: Sergei Goriachev, independent researcher, hello@sergeigoriachev.com

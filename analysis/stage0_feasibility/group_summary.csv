@@ -1,5 +1,5 @@
 group,n_samples,n_studies,pct_with_long_exon_read,median_depth,pct_depth_ge_20,mean_long_exon_share_depth_ge_20,mean_bypass_fraction_depth_ge_20
-other,8043,1209,38.14,2,7.8,0.1252,0.3655
+other,8043,1207,38.14,2,7.8,0.1252,0.3655
 skeletal muscle,1997,75,80.77,47,72.71,0.1785,0.4295
 adult heart / myocardium,1546,59,93.47,82.5,89.07,0.1905,0.4273
 iPSC/ESC (non-CM),939,221,23.32,2,3.73,0.213,0.4624

@@ -252,28 +252,33 @@ def study_key(title):
     return "ST_" + hashlib.sha256(normalised.encode()).hexdigest()[:12]
 
 
-def denominator_sensitivity(ipsc, heart):
+def denominator_sensitivity(ipsc, heart, primary):
     """The bypass fraction depends on what it is a fraction OF.
 
-    The headline denominator counts only the two long-exon routes, since those
-    are the ones competing for the same donor. Taking all three junctions
-    instead folds in exon skipping, which is a different decision. Both are
-    reported, because a conclusion that holds under one denominator and not the
-    other is a conclusion about the denominator.
+    These are two estimands, not one estimand measured two ways. The headline
+    denominator counts only the two long-exon routes, which is the mechanistic
+    donor-choice question and stays the primary ratio. Taking all three
+    junctions instead folds in exon skipping, a different splice decision, over
+    a different set of samples. Disagreement between them is therefore not
+    evidence that either is wrong.
+
+    The long-exon row is the primary result itself, not a re-estimate. Running
+    a second bootstrap over the same numbers under a different label would
+    print a second interval for one result and invite a reader to wonder which
+    is right.
     """
-    out = {}
-    for name, extract in (
-        ("bypass_of_long_exon_reads",
-         lambda r: (r["bypass"] / (r["full"] + r["bypass"])
-                    if r["full"] + r["bypass"] else None)),
-        ("bypass_of_all_srl_junction_reads",
-         lambda r: r["bypass"] / r["depth"] if r["depth"] else None),
-    ):
-        a = [v for v in (extract(r) for r in ipsc) if v is not None]
-        b = [v for v in (extract(r) for r in heart) if v is not None]
-        entry = {"ipsc_cm": describe(a), "adult_heart": describe(b)}
-        entry.update(bootstrap_diff(a, b, f"denominator:{name}"))
-        out[name] = entry
+    out = {"bypass_of_long_exon_reads": dict(
+        primary["bypass_fraction"],
+        estimand="choice between the two long-exon routes competing for the same donor",
+        source="primary analysis, reused rather than re-estimated")}
+    extract = lambda r: r["bypass"] / r["depth"] if r["depth"] else None
+    a = [v for v in (extract(r) for r in ipsc) if v is not None]
+    b = [v for v in (extract(r) for r in heart) if v is not None]
+    entry = {"ipsc_cm": describe(a), "adult_heart": describe(b),
+             "estimand": "bypass share of all SRL junction reads, exon skipping included",
+             "source": "independent estimate"}
+    entry.update(bootstrap_diff(a, b, "denominator:bypass_of_all_srl_junction_reads"))
+    out["bypass_of_all_srl_junction_reads"] = entry
     return out
 
 
@@ -283,7 +288,7 @@ def study_means(records, group):
     for r in records:
         if (r["group"] == group and r["depth"] >= ANALYSIS_DEPTH
                 and r["full"] + r["bypass"] > 0):
-            buckets[r["study"]].append(r["bypass"] / (r["full"] + r["bypass"]))
+            buckets[r["study_key"]].append(r["bypass"] / (r["full"] + r["bypass"]))
     return [statistics.mean(v) for v in buckets.values()]
 
 
@@ -354,7 +359,7 @@ def main():
             fracs = [r["bypass"] / (r["full"] + r["bypass"]) for r in deep
                      if r["full"] + r["bypass"] > 0]
             writer.writerow([
-                group, len(rows), len({r["study"] for r in rows}),
+                group, len(rows), len({r["study_key"] for r in rows}),
                 round(100 * sum(1 for r in rows if r["full"] + r["bypass"] > 0) / len(rows), 2),
                 statistics.median([r["depth"] for r in rows]),
                 round(100 * len(deep) / len(rows), 2),
@@ -378,7 +383,7 @@ def main():
     ipsc = [r for r in by_group[IPSC_GROUP] if r["depth"] >= ANALYSIS_DEPTH]
     heart = [r for r in by_group[HEART_GROUP] if r["depth"] >= ANALYSIS_DEPTH]
     primary = compare(ipsc, heart, "primary")
-    denominators = denominator_sensitivity(ipsc, heart)
+    denominators = denominator_sensitivity(ipsc, heart, primary)
 
     # Sensitivity: the same comparison under sample-level-only classification.
     alt = collections.defaultdict(list)
@@ -448,11 +453,13 @@ def main():
         },
         "denominator_sensitivity": dict(
             denominators,
-            note=("The headline bypass fraction is a fraction of long-exon reads only. "
-                  "Taken as a fraction of all SRL junction reads it folds in exon "
-                  "skipping, a different splice decision. Neither denominator is "
-                  "privileged; a conclusion that survives only one of them is a "
-                  "conclusion about the denominator.")),
+            note=("Two estimands, not one estimand measured twice. The long-exon "
+                  "denominator is the mechanistic donor-choice ratio and remains the "
+                  "primary endpoint; the all-junction denominator additionally "
+                  "includes exon skipping and a different set of samples. Their "
+                  "disagreement shows that the apparent difference is not robust "
+                  "across endpoint definitions and sample inclusion rules, which is "
+                  "weaker than either analysis refuting the other.")),
         "study_identifier": {
             "field_used": STUDY_FIELD,
             "key_scheme": "ST_ + first 12 hex of sha256 of the whitespace-normalised, "
@@ -476,6 +483,8 @@ def main():
             "effective unit count is the study count, not the sample count.",
             "Group labels come from keyword matching over free-text metadata and are "
             "approximate; see classification_sensitivity.",
+            "Studies are grouped by study_key throughout, including the study-level "
+            "comparison and the group summary.",
             "Studies are identified by a hash of their title, not by an accession, "
             "because the snapshot carries no usable accession. Two studies sharing a "
             "title would collapse into one key.",
