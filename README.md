@@ -8,8 +8,8 @@
 
 - **[Project overview](grant/project_overview.md)** — current partner-facing narrative; also available as an [11-page PDF](docs/project-overview.pdf).
 - **[Stage 0 public-RNA feasibility](analysis/stage0_feasibility/stage0_feasibility.md)** and **[assay plan](protocol/stage0_assay_plan_v1_0.md)** — exploratory public-data limits and the proposed junction-assay gates.
-- **[H2 proteoform-assay feasibility](protocol/proteoform_assay_feasibility_v1_0.md)** and **[proteomics facility brief](grant/proteomics_technical_brief.md)** — sequence-specific measurement limits and the two standards-first pilots.
-- **[Pre-host computational design package](analysis/prehost_design/)** — executable RNA/proteomics design packs, synthetic LC-MS benchmark, editing inventory, binder sequence triage, and the executed R fixture check.
+- **[H2 proteoform-assay feasibility](protocol/proteoform_assay_feasibility_v1_0.md)**, **[proteomics facility brief](grant/proteomics_technical_brief.md)** and **[Proteomics Pilot RFQ v1.0](grant/proteomics_pilot_RFQ_v1_0.md)** — sequence-specific measurement limits, exact constructs, mass conventions and the standards-first pilots.
+- **[Pre-host computational design package](analysis/prehost_design/)** — executable RNA/proteomics design packs, transcriptome/genome BLAST specificity screens, matched-model and robustness LC-MS benchmarks, full-haplotype editing reconstruction, binder sequence triage, and the executed R fixture check.
 - **[Collaboration brief](grant/collaboration_brief.md)** — concise entry point for a Lead PI and host institution.
 - **[Stage-Gate application](grant/anthropic_application.md)** — scope, decision gates, timeline, risk register, and budget.
 - **[Exploratory triangulation](analysis/model_predictions/splice_triangulation/splice_triangulation.md)** — completed SpliceAI/Pangolin/MMSplice analysis, with AlphaGenome 2 linked separately.
@@ -149,7 +149,7 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 - [`reference/`](reference/) — locked input and derived sequences with checksums.
 - [`grant/project_overview.md`](grant/project_overview.md) — current partner-facing project narrative.
 - [`grant/anthropic_application.md`](grant/anthropic_application.md) — scientific grant narrative and submission blockers.
-- [`grant/proteomics_technical_brief.md`](grant/proteomics_technical_brief.md) — two-pilot technical brief for a proteomics facility.
+- [`grant/proteomics_technical_brief.md`](grant/proteomics_technical_brief.md) and [`grant/proteomics_pilot_RFQ_v1_0.md`](grant/proteomics_pilot_RFQ_v1_0.md) — technical brief and executable quotation specification for a proteomics facility.
 - [`docs/project-overview.pdf`](docs/project-overview.pdf) — 11-page partner-ready overview.
 - [`data/datasets.yml`](data/datasets.yml) — data resources, audit statuses, and provenance rules.
 

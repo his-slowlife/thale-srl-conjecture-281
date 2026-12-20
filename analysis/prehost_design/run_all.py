@@ -27,9 +27,14 @@ def main():
     for folder in ("rna", "proteomics", "lcms", "editing", "binder"):
         for path in (HERE / folder).rglob("*"):
             if path.is_file() and path.name != "grch38_chr16_4206300_4207200.fasta":
+                # Reference-wide RNA BLAST outputs are preserved by default:
+                # their multi-gigabyte source FASTAs are intentionally external.
+                # Re-run build_rna_specificity.py explicitly to replace them.
+                if "specificity" in path.parts:
+                    continue
                 path.unlink()
     modules = ["build_rna_assay", "build_proteomics_execution", "synthetic_lcms_benchmark",
-               "build_editing_inventory", "sequence_epitope_triage"]
+               "synthetic_lcms_robustness", "build_editing_inventory", "sequence_epitope_triage"]
     for module in modules:
         subprocess.run([sys.executable, "-m", f"analysis.prehost_design.{module}"], cwd=ROOT, env=env, check=True)
     if not args.skip_r:
@@ -39,8 +44,8 @@ def main():
     subprocess.run([sys.executable, "-m", "analysis.statistical_validation.validate_fixture"], cwd=ROOT, check=True)
 
     code = [HERE / name for name in (
-        "build_rna_assay.py", "build_proteomics_execution.py", "synthetic_lcms_benchmark.py",
-        "build_editing_inventory.py", "sequence_epitope_triage.py", "run_all.py")]
+        "build_rna_assay.py", "build_rna_specificity.py", "build_proteomics_execution.py", "synthetic_lcms_benchmark.py",
+        "synthetic_lcms_robustness.py", "build_editing_inventory.py", "editing_reconstruction.py", "sequence_epitope_triage.py", "run_all.py")]
     code.append(ROOT / "analysis/statistical_validation/validate_fixture.py")
     code.append(ROOT / "analysis/power_calibration_v2/run_lmerTest_validation.R")
     sources = [ROOT / "reference/snapshots/ENST00000572111.1.cdna.fasta",

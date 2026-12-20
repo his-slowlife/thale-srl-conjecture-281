@@ -1,6 +1,6 @@
 # Pre-host computational design package
 
-**Status:** reference-based candidates, synthetic pipeline tests and one executed R fixture. **No laboratory assay, editing, binding or biological result is reported.**
+**Status:** reference-based candidates, reference-wide sequence screens, synthetic pipeline/robustness tests and one executed R fixture. **No laboratory assay, editing, binding or biological result is reported.**
 
 This package turns the pre-host plan into executable design inputs. It does not change H1–H4 and does not upgrade any prediction into validation.
 
@@ -12,37 +12,53 @@ The locked ENST00000572111.1 cDNA yields:
 - full-exon DEL IVT: 5,586 nt, translating to 932 aa;
 - upstream-bypass IVT: 5,361 nt, translating to 857 aa.
 
-The reference-minus-upstream difference is **226 nt**; the allele-matched full-DEL-minus-upstream difference is **225 nt**. The deleted one-base variant lies inside the 226-nt bypassed block. Both comparisons are now explicit so the recovery gate does not use the wrong template lengths.
+The reference-minus-upstream difference is **226 nt**; the allele-matched full-DEL-minus-upstream difference is **225 nt**. The deleted one-base variant lies inside the 226-nt bypassed block.
 
-Thirty dPCR and thirty targeted-RNA-seq common primer pairs passed exact occurrence checks in all three locked SRL templates. Ten full-exon and ten upstream-bypass probe candidates passed the implemented Tm, GC, homopolymer, hairpin, homodimer and exact-route filters. The selected dPCR amplicons are 176 bp (upstream) and 401 bp (full DEL); the RNA-seq amplicons are 354/579 bp, with both probes inside the selected products. This is **not** transcriptome-wide specificity or dPCR validation. The IVT FASTAs are payloads only; cap, poly(A), promoter, purification and quantification remain production decisions.
+Thirty dPCR and thirty targeted-RNA-seq common-primer rows passed exact occurrence checks in all three locked SRL templates. These rows are not independent architectures: dPCR collapses to 20 exact binding architectures and 12 amplicon-size signatures; targeted RNA-seq has 30 exact binding architectures and 28 size signatures. Selected common-primer products remain 176/401 bp for dPCR and 354/579 bp for targeted RNA-seq. Separate short probe-based alternatives produce **168-bp full-exon DEL** and **176-bp upstream-bypass** amplicons for comparison on the same full-length IVT mixtures. Route specificity of these alternatives is conferred by junction probes, not asserted for both primers.
 
-## 2. Proteomics execution — `proteomics/`
+The package is explicitly a **two-route long-transcript assay design** for the primary homozygous H1 pilot. INS/DEL allele-specific heterozygous ASE and a separate canonical 473 assay belong to an expanded panel and do not block that primary pilot.
 
-Contains eight construct specifications (untagged preferred; tagged alternatives explicitly flagged), six recombinant-mixture rows, 621 theoretical transition candidates and empty result schemas. Tagged constructs are method-development materials, not silent surrogates for donor protein. No expression yield, digestion, ionisation, glycan occupancy or matrix performance is asserted.
+### Reference-wide specificity — `rna/specificity/`
 
-## 3. Synthetic LC-MS benchmark — `lcms/`
+Forty-seven unique oligos and 62 primer-pair architectures were screened with NCBI BLAST 2.12.0 against **GENCODE v47 transcripts** (385,659 records) and the **Ensembl 113 GRCh38 primary assembly** (194 sequences). Alignments are full-length, ungapped and limited to two mismatches. Predicted amplicons additionally require exact primer 3′ five-base ends, correct pair orientation and a 50–2500-bp product. Compressed-source and plain-FASTA SHA-256 values and exact commands are in `specificity_summary.json`.
 
-Sequence-derived carbon-13-only approximate envelopes, Gaussian peaks, fixed charge states and additive noise generate 75 synthetic runs across three mixtures and five nominal resolutions. The area-normalized NNLS fitting code recovers the known synthetic fractions under its own assumptions.
+No predicted non-SRL amplicon was found under these rules. At probe level, the selected full-exon probe has only an ENST00000572111.1 hit; the novel upstream-bypass junction probe has no contiguous transcriptome/genome hit. Oligo hits occur in ENST00000399609.7, ENST00000537996.1 and ENST00000572111.1; per-oligo and per-amplicon tables prevent the alternative-transcript question from being hidden by a binary “specific” label. Exon–exon junction probes are not expected to have full-length contiguous genome hits. This remains a **sequence screen**, not thermodynamic, RT/recovery, probe cross-reactivity, donor-haplotype or laboratory specificity validation.
 
-This tests the fitting implementation. It does **not** establish real instrument resolution, sensitivity or matrix feasibility. Chromatography, adducts, ion suppression, actual glycoforms and transmission are not modelled.
+IVT FASTAs are payloads only; cap, poly(A), promoter, purification and quantification remain production decisions. Full-length allele-matched IVT calibration and the 0.90–1.10 recovery gate remain mandatory.
+
+## 2. Proteomics RFQ — `proteomics/`
+
+Contains eight exact construct specifications and construct FASTAs, a sequence-hash-locked mass manifest, 24 recombinant-mixture/interference rows, explicit controls, 621 theoretical transition candidates and empty result schemas. Untagged material is preferred; tagged alternatives are method-development materials, not silent surrogates for donor protein.
+
+Average and monoisotopic neutral unmodified sequence masses are separate fields. The 932/857 average neutral gap is **8046.4245 Da**; the monoisotopic gap is **8041.6863 Da**. No protons, adducts, glycans or PTMs are included. Facility-specific deconvolution and Da/ppm conventions must be locked before acquisition.
+
+The mixture design crosses 1:1, 1:4 and 4:1 932:857 molar ratios with 0×, 0.2×, 1× and 5× 486/473 interference. Three independent preparations and two acquisitions per preparation are proposed technical-pilot minima, not power-justified. Expression host, absolute concentrations, signal-peptide/tag processing and glycosylation strategy require a facility proposal and prospective lock. See `grant/proteomics_pilot_RFQ_v1_0.md`.
+
+## 3. Synthetic LC-MS — `lcms/`
+
+The original 75-run matched-model benchmark remains an **inverse-crime-prone implementation check**: its generator and NNLS basis are identical. It does not establish resolution, sensitivity or matrix feasibility.
+
+The separate 126-run robustness benchmark deliberately mismatches forward and fitting models: unequal response factors, C+N forward isotopes versus C-only fitting, charge-state distributions, glycoform/adduct/drift, carryover, suppression and coelution. It includes 857-absent, 486/473-only and blank mixtures. False identification requires both relative pair fraction and absolute pair signal thresholds; blank and 486/473-only controls are summarised separately. Unequal response and carryover produce substantial synthetic errors/false identifications. These are stress-test results, not measured instrument performance or a resolution recommendation.
 
 ## 4. Editing inventory — `editing/`
 
-A verified 901-bp GRCh38 Ensembl window reproduces the locked `TC` anchor and `CCCCC` homopolymer. The oriented SpCas9 model yields 47 guide rows and 180 bidirectional algorithmic pegRNA extension candidates. Every extension passes the implemented sequence reconstruction assertion.
+A verified 901-bp GRCh38 Ensembl window reproduces the locked `TC` anchor and `CCCCC` homopolymer. The oriented SpCas9 model yields 47 guide rows and **171** bidirectional algorithmic pegRNA extensions after correcting the minus-strand reverse-insertion boundary. The previous 180-row inventory is superseded; Git history preserves it.
 
-These are not validated pegRNAs. Genome-wide off-target search, donor haplotype checks, scaffold/secondary-structure review, nickase-pair optimization and editing efficiency remain unrun.
+Reconstruction no longer checks `rc(rc(x)) == x`. For each candidate, an independent module verifies PBS geometry, reverse-complements RTT, finds a unique longest exact terminal homology anchor, reconstructs the complete oriented target-prefix/RT-extension/target-suffix haplotype and compares it exactly with the independently constructed desired sequence. Synthetic insertion/deletion tests cover both orientations and wrong-RTT, wrong-PBS and truncated-RTT controls. **165 rows pass full-haplotype reconstruction; six lack a sufficient terminal anchor and are archive-only.**
+
+Even passing rows are not validated pegRNAs. Ranking is sequence-geometric only. Genome-wide off-target alignment, donor haplotypes, independent prime-editing design-tool comparison, scaffold/secondary-structure review and editing efficiency/byproducts remain unrun.
 
 ## 5. Sequence-based binder triage — `binder/`
 
 One hundred forty-four 857 junction-spanning windows are absent from the locked 42,560-record reviewed human proteome and from the other three products. The package includes sequence composition and a metapredict disorder profile.
 
-Disorder is not structural accessibility, and exact peptide absence is not binder specificity. No affinity or native-protein recognition is predicted. No full-length structural model was run.
+Disorder is not structural accessibility, and exact peptide absence is not binder specificity. No affinity or native-protein recognition is predicted. No full-length structural model was run. This branch remains optional.
 
 ## 6. Executed R validation — `../statistical_validation/`
 
 The committed 48-row fixture was fitted in R with lmerTest 3.1-3 and pbkrtest 0.5.2. Kenward–Roger returned denominator df = 8 and p = 0.1034687; Satterthwaite returned denominator df = 7.999921 and p = 0.1034690. The R F statistic agrees with the normal-reference squared t statistic within 0.002%.
 
-This is a single-fixture implementation check. Additional fixtures, boundary cases, blinded variances and final-layout calibration remain required.
+This is a single-fixture implementation check. Additional fixtures, null/coverage calibration, boundary cases, blinded variances and final-layout power remain required before a confirmatory study.
 
 ## Reproduce
 
@@ -53,8 +69,19 @@ python3 analysis/download_reference_proteome.py --output .cache/uniprot_human_re
 python3 -m analysis.prehost_design.run_all --proteome .cache/uniprot_human_reviewed.fasta.gz
 ```
 
-`run_all.py` reruns R when `Rscript`, lmerTest, pbkrtest and jsonlite are installed. `--skip-r` reuses the committed R output while rerunning its independent consistency assertions. All generated hashes are recorded in `provenance.json` and checked by the repository consistency suite.
+`run_all.py` preserves committed reference-wide RNA BLAST results by default because their source FASTAs are large and intentionally external. To rebuild those results, install NCBI BLAST+, decompress the two checksum-locked FASTAs and run:
+
+```bash
+python3 -m analysis.prehost_design.build_rna_specificity \
+  --transcriptome /path/gencode.v47.transcripts.fa \
+  --genome /path/Homo_sapiens.GRCh38.dna.primary_assembly.fa \
+  --work-dir /path/blast_work \
+  --transcriptome-source-sha256 cffa0e4c05569bc7741f8c2f9cf3147ae4962151173ab5ee45abc07c52659060 \
+  --genome-source-sha256 d8c3af0094a7bba6125763bad779ec18a81483c739c6ed122094bdf86c187b92
+```
+
+`run_all.py` reruns R when Rscript, lmerTest, pbkrtest and jsonlite are installed. `--skip-r` reuses the committed R output while rerunning independent consistency assertions. All generated hashes are recorded in `provenance.json` and checked by the repository consistency suite.
 
 ## What remains experimental
 
-LoD, LoQ, RT/recovery, probe cross-reactivity, digestion yield, intact/middle-down performance, glycan occupancy, donor haplotypes, off-targets, editing byproducts, binder affinity and all causal endpoints remain open.
+LoD, LoQ, RT/recovery, probe cross-reactivity, digestion yield, intact/middle-down performance, glycan occupancy, donor haplotypes, genome-wide editing off-targets, independent prime-editing tool comparison, editing byproducts, binder affinity and all causal endpoints remain open.

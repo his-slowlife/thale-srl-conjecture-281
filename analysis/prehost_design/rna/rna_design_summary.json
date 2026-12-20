@@ -1,5 +1,7 @@
 {
-  "status": "reference_based_in_silico_candidates_not_laboratory_validated",
+  "status": "reference_based_two_route_long_transcript_candidates_not_laboratory_validated",
+  "primary_scope": "Homozygous two-route H1 pilot: full-exon route versus upstream-bypass route. This is not a complete four-isoform or allele-specific RNA panel.",
+  "expanded_panel_status": "INS/DEL allele-specific heterozygous ASE and a separate canonical 473 assay are optional expanded-panel work, not blockers for the primary homozygous two-route H1 pilot.",
   "transcript": "ENST00000572111.1",
   "template_lengths_nt": {
     "INS_reference": 5587,
@@ -17,6 +19,34 @@
   "common_primer_pairs_passing_exact_match": {
     "dpcr": 30,
     "targeted_rnaseq": 30
+  },
+  "candidate_architecture_deduplication": {
+    "dpcr": {
+      "rows": 30,
+      "unique_exact_binding_architectures": 20,
+      "unique_amplicon_size_signatures": 12,
+      "unique_left_primers": 7,
+      "unique_right_primers": 9
+    },
+    "targeted_rnaseq": {
+      "rows": 30,
+      "unique_exact_binding_architectures": 30,
+      "unique_amplicon_size_signatures": 28,
+      "unique_left_primers": 9,
+      "unique_right_primers": 4
+    }
+  },
+  "short_route_alternatives": {
+    "full_exon_DEL": {
+      "amplicon_bp": 168,
+      "probe_5_3": "CATTGTTGCCCAGGAAGAGACGGAG",
+      "route_specificity_mechanism": "junction_probe; primers are not asserted allele- or route-specific"
+    },
+    "upstream_bypass": {
+      "amplicon_bp": 176,
+      "probe_5_3": "AGCCCCAGGAAGAAGAGACGGAG",
+      "route_specificity_mechanism": "junction_probe; primers are not asserted allele- or route-specific"
+    }
   },
   "probe_candidates": {
     "full_exon": 10,
@@ -38,7 +68,7 @@
     "both_probes_inside_selected_amplicons": true,
     "selected_primer_secondary_structure_filter": "hairpin and homodimer Tm below 45 C"
   },
-  "specificity_scope": "Exact occurrence in the three locked SRL templates only. No transcriptome-wide or genome-wide specificity claim.",
+  "specificity_scope": "GENCODE v47 transcriptome and Ensembl 113 GRCh38 full-length BLAST near-match and primer-pair screen. Sequence screening only; no laboratory specificity claim.",
   "not_measured": [
     "LoD",
     "LoQ",
@@ -48,5 +78,91 @@
     "matrix effects",
     "donor-haplotype compatibility"
   ],
-  "ivt_production_note": "Sequences are reference payloads only. Cap, poly(A), promoter, purification and quantification designs require the selected production route."
+  "ivt_production_note": "Sequences are reference payloads only. Cap, poly(A), promoter, purification and quantification designs require the selected production route.",
+  "reference_wide_specificity": {
+    "summary": "specificity/specificity_summary.json",
+    "selected_assays": [
+      {
+        "assay_id": "dpcr_rank_17",
+        "architecture": "dpcr",
+        "left_query_id": "Od0e787fb83f703a9",
+        "right_query_id": "Oc37c768fd971b824",
+        "expected_upstream_bp": "176",
+        "expected_full_DEL_bp": "401",
+        "transcriptome_SRL_amplicons": 2,
+        "transcriptome_offtarget_amplicons": 0,
+        "genome_SRL_region_amplicons": 0,
+        "genome_offtarget_amplicons": 0,
+        "screen_status": "sequence_screen_only_laboratory_specificity_unvalidated"
+      },
+      {
+        "assay_id": "targeted_rnaseq_rank_1",
+        "architecture": "targeted_rnaseq",
+        "left_query_id": "O7d24d73942d3bc94",
+        "right_query_id": "Oc37c768fd971b824",
+        "expected_upstream_bp": "354",
+        "expected_full_DEL_bp": "579",
+        "transcriptome_SRL_amplicons": 1,
+        "transcriptome_offtarget_amplicons": 0,
+        "genome_SRL_region_amplicons": 0,
+        "genome_offtarget_amplicons": 0,
+        "screen_status": "sequence_screen_only_laboratory_specificity_unvalidated"
+      },
+      {
+        "assay_id": "short_full_exon_DEL",
+        "architecture": "short_probe_based",
+        "left_query_id": "O0429b34b7a3cad64",
+        "right_query_id": "Oc37c768fd971b824",
+        "expected_upstream_bp": "",
+        "expected_full_DEL_bp": "",
+        "transcriptome_SRL_amplicons": 1,
+        "transcriptome_offtarget_amplicons": 0,
+        "genome_SRL_region_amplicons": 0,
+        "genome_offtarget_amplicons": 0,
+        "screen_status": "sequence_screen_only_laboratory_specificity_unvalidated"
+      },
+      {
+        "assay_id": "short_upstream_bypass",
+        "architecture": "short_probe_based",
+        "left_query_id": "Od0e787fb83f703a9",
+        "right_query_id": "Oc37c768fd971b824",
+        "expected_upstream_bp": "",
+        "expected_full_DEL_bp": "",
+        "transcriptome_SRL_amplicons": 2,
+        "transcriptome_offtarget_amplicons": 0,
+        "genome_SRL_region_amplicons": 0,
+        "genome_offtarget_amplicons": 0,
+        "screen_status": "sequence_screen_only_laboratory_specificity_unvalidated"
+      }
+    ],
+    "selected_probes": [
+      {
+        "probe": "full_exon_probe",
+        "query_id": "O9dd3ac420530f734",
+        "sequence_5_3": "CATTGTTGCCCAGGAAGAGACGGAG",
+        "transcriptome_SRL_hits": 1,
+        "transcriptome_non_SRL_hits": 0,
+        "genome_hits": 0,
+        "genome_non_SRL_region_hits": 0,
+        "hit_subjects": "transcriptome:ENST00000572111.1",
+        "interpretation": "Near-match sequence screen only; novel exon-exon junction probes may have no contiguous reference hit."
+      },
+      {
+        "probe": "upstream_bypass_probe",
+        "query_id": "O9b0bc7e4524a9891",
+        "sequence_5_3": "AGCCCCAGGAAGAAGAGACGGAG",
+        "transcriptome_SRL_hits": 0,
+        "transcriptome_non_SRL_hits": 0,
+        "genome_hits": 0,
+        "genome_non_SRL_region_hits": 0,
+        "hit_subjects": "none",
+        "interpretation": "Near-match sequence screen only; novel exon-exon junction probes may have no contiguous reference hit."
+      }
+    ],
+    "alternative_SRL_transcripts": [
+      "ENST00000399609.7",
+      "ENST00000537996.1",
+      "ENST00000572111.1"
+    ]
+  }
 }

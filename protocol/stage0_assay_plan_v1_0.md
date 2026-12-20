@@ -100,6 +100,33 @@ a clean recovery while leaving the real bias unmeasured. Short templates
 remain useful for probe specificity and for the no-template and RT-minus
 controls, where length is irrelevant.
 
+### Candidate architectures and reference-wide sequence specificity
+
+The primary candidate set remains a two-route long-transcript panel, not a
+complete four-isoform or allele-specific assay. The common-primer dPCR
+architecture yields 176-bp upstream-bypass and 401-bp full-DEL products; the
+targeted-RNA-seq architecture yields 354/579 bp. Separate short probe-based
+alternatives now yield 168-bp full-exon-DEL and 176-bp upstream-bypass
+products. The common and short architectures are compared on the **same
+full-length IVT mixtures** under G3; in-silico rankings do not select the
+winner. Route specificity of the short alternatives is conferred by their
+junction probes, not asserted for both primers.
+
+All 47 unique candidate oligos and 62 primer-pair architectures were screened
+with full-length ungapped BLAST alignments (at most two mismatches) against
+GENCODE v47 transcripts and the Ensembl 113 GRCh38 primary assembly. Predicted
+amplicons additionally require exact primer 3′ five-base ends, correct pair
+orientation and a 50–2500-bp product. The selected architectures produced no
+predicted non-SRL amplicons under these rules; hits across annotated
+ENST00000399609.7, ENST00000537996.1 and ENST00000572111.1 are reported per
+oligo in `analysis/prehost_design/rna/specificity/`. This is a sequence screen,
+not proof of thermodynamic exclusivity, RT/recovery equivalence or laboratory
+specificity. Donor haplotypes still require separate checks.
+
+An INS/DEL allele-specific heterozygous ASE assay and a separate canonical
+473 assay belong to the expanded RNA panel. They are useful but do not block
+the primary homozygous two-route H1 pilot.
+
 ### Limit of detection
 
 Eight-point dilution series of each synthetic template, six replicates per

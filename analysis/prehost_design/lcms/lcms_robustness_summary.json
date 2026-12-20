@@ -1,0 +1,88 @@
+{
+  "status": "synthetic_robustness_model_mismatch_benchmark_not_instrument_validation",
+  "n_runs": 126,
+  "nominal_resolution_FWHM": 60000,
+  "forward_fitting_mismatch": "C-13+N-15 forward isotopes versus C-13-only fit; charge distributions versus fixed charge; glycoform/adduct/drift; response suppression; carryover and coelution.",
+  "null_operational_rule": "For synthetic benchmark only, false identification in 486/473-only or blank mixtures requires pair fraction >0.05 and absolute fitted pair signal >5% of the scenario-specific 1:1 reference. This is not a laboratory LoD threshold.",
+  "scenario_summary": [
+    {
+      "scenario": "matched_model",
+      "n_runs": 18,
+      "max_absolute_fraction_error_nonblank": 0.003344,
+      "rmse_fraction_nonblank": 0.001704,
+      "null_486_473_only_max_pair_signal_relative_to_1to1": 0.003502,
+      "null_486_473_only_false_identification_rate": 0.0,
+      "blank_max_pair_signal_relative_to_1to1": 0.0,
+      "blank_false_identification_rate": 0.0
+    },
+    {
+      "scenario": "unequal_response",
+      "n_runs": 18,
+      "max_absolute_fraction_error_nonblank": 0.107655,
+      "rmse_fraction_nonblank": 0.072954,
+      "null_486_473_only_max_pair_signal_relative_to_1to1": 0.007218,
+      "null_486_473_only_false_identification_rate": 0.0,
+      "blank_max_pair_signal_relative_to_1to1": 0.0,
+      "blank_false_identification_rate": 0.0
+    },
+    {
+      "scenario": "C_N_forward_vs_C_fit",
+      "n_runs": 18,
+      "max_absolute_fraction_error_nonblank": 0.003324,
+      "rmse_fraction_nonblank": 0.001703,
+      "null_486_473_only_max_pair_signal_relative_to_1to1": 0.004344,
+      "null_486_473_only_false_identification_rate": 0.0,
+      "blank_max_pair_signal_relative_to_1to1": 0.0,
+      "blank_false_identification_rate": 0.0
+    },
+    {
+      "scenario": "charge_state_mismatch",
+      "n_runs": 18,
+      "max_absolute_fraction_error_nonblank": 0.003856,
+      "rmse_fraction_nonblank": 0.001833,
+      "null_486_473_only_max_pair_signal_relative_to_1to1": 0.002946,
+      "null_486_473_only_false_identification_rate": 0.0,
+      "blank_max_pair_signal_relative_to_1to1": 0.0,
+      "blank_false_identification_rate": 0.0
+    },
+    {
+      "scenario": "glycoform_adduct_drift",
+      "n_runs": 18,
+      "max_absolute_fraction_error_nonblank": 0.003457,
+      "rmse_fraction_nonblank": 0.001604,
+      "null_486_473_only_max_pair_signal_relative_to_1to1": 0.004943,
+      "null_486_473_only_false_identification_rate": 0.0,
+      "blank_max_pair_signal_relative_to_1to1": 0.0,
+      "blank_false_identification_rate": 0.0
+    },
+    {
+      "scenario": "carryover_suppression_coelution",
+      "n_runs": 18,
+      "max_absolute_fraction_error_nonblank": 0.144187,
+      "rmse_fraction_nonblank": 0.096544,
+      "null_486_473_only_max_pair_signal_relative_to_1to1": 0.089995,
+      "null_486_473_only_false_identification_rate": 1.0,
+      "blank_max_pair_signal_relative_to_1to1": 0.082183,
+      "blank_false_identification_rate": 1.0
+    },
+    {
+      "scenario": "combined_mismatch",
+      "n_runs": 18,
+      "max_absolute_fraction_error_nonblank": 0.137989,
+      "rmse_fraction_nonblank": 0.092376,
+      "null_486_473_only_max_pair_signal_relative_to_1to1": 0.082619,
+      "null_486_473_only_false_identification_rate": 1.0,
+      "blank_max_pair_signal_relative_to_1to1": 0.077229,
+      "blank_false_identification_rate": 1.0
+    }
+  ],
+  "not_modelled": [
+    "real chromatography",
+    "measured glycan structures",
+    "instrument-specific transmission",
+    "donor matrix",
+    "actual ion statistics",
+    "native abundance"
+  ],
+  "interpretation_limit": "These stress tests show sensitivity to specified model mismatches. They do not determine sufficient mass resolution, LoQ or instrument feasibility."
+}

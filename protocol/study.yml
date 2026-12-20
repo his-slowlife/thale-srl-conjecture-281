@@ -224,6 +224,8 @@ proteoform_assay:
   code: "analysis/proteoform_assay/srl_proteoform_assay.py"
   results: "analysis/proteoform_assay/proteoform_assay_feasibility.json"
   facility_brief: "grant/proteomics_technical_brief.md"
+  pilot_rfq: "grant/proteomics_pilot_RFQ_v1_0.md"
+  mass_manifest: "analysis/prehost_design/proteomics/theoretical_mass_manifest.csv"
   status: "exploratory_in_silico_assay_feasibility_no_prereg_change"
   primary_candidate: "intact or middle-down LC-MS after deglycosylation, pending experimental validation"
   gates: "P0a/P0b synthetic-peptide and digestion pilots; P1 recombinant-mixture and parental-background controls"
@@ -233,9 +235,9 @@ prehost_design:
   path: "analysis/prehost_design/README.md"
   provenance: "analysis/prehost_design/provenance.json"
   status: "computational_design_and_synthetic_validation_no_laboratory_results"
-  modules: ["RNA assay candidates", "proteomics execution specifications", "synthetic LC-MS benchmark", "GRCh38 editing inventory", "sequence-based binder triage"]
+  modules: ["two-route RNA assay candidates and reference-wide BLAST specificity", "proteomics RFQ specifications and mass manifest", "matched-model and model-mismatch LC-MS benchmarks", "GRCh38 editing inventory with full-haplotype reconstruction", "sequence-based binder triage"]
   r_validation: "analysis/statistical_validation/validation_summary.json"
-  limits: "No transcriptome-wide assay claim, genome-wide off-target call, structural model, binding claim or laboratory performance result"
+  limits: "Reference-wide RNA sequence screens are not laboratory specificity; no genome-wide editing off-target call, structural model, binding claim or laboratory performance result"
   rule: "Design candidates and synthetic tests support preparation only and do not activate H1-H4 or replace pilot experiments"
 
 statistical_addendum:
@@ -264,7 +266,10 @@ grant_stage_gate:
 operational_clarifications:
   status: "proposed_not_active_pending_prospective_approval_no_prereg_change"
   protein_denominator: "Absolute 932-aa normalization, within-long-form 932/(932+857), and 473-containing ratios are distinct; total SRL requires an approved operational definition before unblinding"
-  proposed_primary_readout: "Absolute 932-aa abundance normalized to cardiomyocyte/SR markers and total protein; within-long-form ratio is key secondary; prospective amendment required"
+  proposed_primary_readout: "Absolute 932-aa amount in fmol per microgram total protein in the assayed SR-enriched fraction, using sequence-matched calibrators; within-long-form 932/(932+857) is key secondary"
+  proposed_primary_normalization_formula: "fmol_SRL_932 / microgram_total_protein_in_the_same_assayed_SR_enriched_fraction"
+  normalization_sensitivity: "cTnT cardiomyocyte-abundance adjustment is a sensitivity analysis; SERCA2a is not used as the primary denominator because its abundance is itself downstream in the causal chain"
+  protein_endpoint_lock_status: "proposed_not_locked_requires_host_PI_facility_and_independent_biostatistician_prospective_approval_before_confirmatory_unblinding"
   deglycosylation: "Evaluate PNGase F/Endo H before size-resolved or middle-down analysis with glycosylation-aware controls"
   junction_857: "Acidic AspN-PRM is unvalidated; alternative proteases, junction-spanning middle-down, and negative-mode evaluation are backup routes"
   heterozygous_ase: "Supportive within-clone RNA evidence only; does not replace reciprocal homozygous independent-clone comparisons"

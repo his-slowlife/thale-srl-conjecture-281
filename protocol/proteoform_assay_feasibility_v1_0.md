@@ -134,19 +134,21 @@ a difference estimate as a measurement.
 
 | Product | Average mass |
 | --- | ---: |
-| 932 | 100,831.4 Da |
-| 857 | 92,784.9 Da |
-| 473 | 54,430.7 Da |
-| 486 | 49,136.9 Da |
+| 932 | 100,830.3 Da |
+| 857 | 92,783.9 Da |
+| 473 | 54,430.1 Da |
+| 486 | 49,136.4 Da |
 
-The 932/857 gap is **8,046.5 Da, 7.98% of the intact mass**, and all four
+These are unmodified sequence-only average neutral masses calculated with Pyteomics 5.0.2. The separate monoisotopic values and acquisition-convention requirements are locked in the pre-host mass manifest.
+
+The 932/857 gap is **8,046.4 Da, 7.98% of the intact mass**, and all four
 products are separated from each other by mass. That is the real advantage
 over the peptide routes: an intact or middle-down measurement is **not subject
 to the shared-peptide problem that defeats subtraction**, because it does not
 rely on a region being unique to a pair.
 
 The 932/857 pair is the comfortable case. **486 and 473 are separated by only
-5,293.8 Da**, about a tenth of either mass, which is a far harder assignment
+5,293.7 Da**, about a tenth of either mass, which is a far harder assignment
 at 50 kDa with glycan heterogeneity present. Note also that the 473-residue
 product is the heavier of the two, so residue count is not a safe proxy for
 mass order anywhere in this system.

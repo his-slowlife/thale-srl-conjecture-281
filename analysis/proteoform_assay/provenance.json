@@ -2,14 +2,14 @@
   "status": "exploratory_in_silico_assay_feasibility_no_prereg_change",
   "source": "UniProt reviewed human proteome, checksum-locked snapshot",
   "proteome_sha256": "96a0fc42f6dbba02386eaae1d0241407eef335876bf0ddc6b1aa91144cb961ae",
-  "code_sha256": "b0b7743460450930982db7aa3c76372ffbe64f2a489eb7d175cde6a849b5661c",
+  "code_sha256": "566b6a0b39e0d50f5f3535f633f969d0e081e910e213601e073cb6e3a4881c7f",
   "output_sha256": {
     "proteoform_peptides.tsv": "bd82177eaf6926f7601d570ec1cccc19aaeb0f77e06a546fa636e15a7d203300",
-    "proteoform_assay_feasibility.json": "2267264d262e6f5fa302dc4b51b565ed8bd213748bb1e7e13c80828edd2c0080"
+    "proteoform_assay_feasibility.json": "6cc5efdf5e37d4562cdaa90c3ff0a460bcedd6fc51e30cef5ba90795f7fc2a0e"
   },
   "environment": {
-    "python": "3.9.6",
-    "platform": "Darwin",
+    "python": "3.12.12",
+    "platform": "Linux",
     "rounding": "decimal ROUND_HALF_UP on repr(), sums via math.fsum"
   },
   "determinism_note": "All written numbers are rounded half-up on their decimal representation and all sums use math.fsum, so the outputs do not depend on float summation order or on the platform's round-half-to-even behaviour.",

@@ -1,0 +1,6 @@
+control,products,purpose
+process_blank,none,background and carryover
+single_product_identity,SRL_932;SRL_857;SRL_486;SRL_473 separately,"mass assignment, response and false-identification controls"
+932_857_only,SRL_932;SRL_857,mixture recovery without 486/473
+486_473_only,SRL_486;SRL_473,false assignment to 932/857
+deglycosylation_completeness,each form separately and in mixture,form-specific completeness and residual glycoform distributions

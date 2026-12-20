@@ -102,21 +102,22 @@
     "consequence": "A generic shared-region peptide measures total SRL across all four products, so total minus 932 equals 857 plus 486 plus 473, not 857. Obtaining 857 by subtraction requires independently quantifying 486 and 473 as well, propagating four assays' error into one endpoint. Product-specific peptides do exist for 486 and 473, so this is possible, but it is inference and must be labelled as such."
   },
   "intact_mass_route": {
+    "mass_convention": "unmodified_sequence_only_average_neutral_mass_pyteomics_5_0_2",
     "average_masses_Da": {
-      "SRL_932": 100831.4,
-      "SRL_857": 92784.9,
-      "SRL_486": 49136.9,
-      "SRL_473": 54430.7
+      "SRL_932": 100830.3,
+      "SRL_857": 92783.9,
+      "SRL_486": 49136.4,
+      "SRL_473": 54430.1
     },
-    "difference_932_857_Da": 8046.5,
+    "difference_932_857_Da": 8046.4,
     "difference_pct_of_intact": 7.98,
     "pairwise_separation_Da": {
-      "SRL_932_vs_SRL_857": 8046.5,
-      "SRL_932_vs_SRL_486": 51694.5,
-      "SRL_932_vs_SRL_473": 46400.7,
-      "SRL_857_vs_SRL_486": 43648.0,
-      "SRL_857_vs_SRL_473": 38354.2,
-      "SRL_486_vs_SRL_473": 5293.8
+      "SRL_932_vs_SRL_857": 8046.4,
+      "SRL_932_vs_SRL_486": 51693.9,
+      "SRL_932_vs_SRL_473": 46400.2,
+      "SRL_857_vs_SRL_486": 43647.5,
+      "SRL_857_vs_SRL_473": 38353.8,
+      "SRL_486_vs_SRL_473": 5293.7
     },
     "n_glycosylation_sequons": {
       "SRL_932": [

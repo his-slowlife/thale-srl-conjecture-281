@@ -69,12 +69,14 @@ A2 is unnecessary.
 
 | Product | Average mass |
 | --- | ---: |
-| 932 | 100,831.4 Da |
-| 857 | 92,784.9 Da |
-| 473 | 54,430.7 Da |
-| 486 | 49,136.9 Da |
+| 932 | 100,830.3 Da |
+| 857 | 92,783.9 Da |
+| 473 | 54,430.1 Da |
+| 486 | 49,136.4 Da |
 
-The 932/857 gap is **8,046.5 Da**, about 8% of the intact mass. Intact or
+These are unmodified sequence-only **average neutral masses** calculated with Pyteomics 5.0.2. Monoisotopic masses and acquisition-specific conventions are separated in the [Proteomics Pilot RFQ v1.0](proteomics_pilot_RFQ_v1_0.md) and its mass manifest.
+
+The 932/857 gap is **8,046.4 Da**, about 8% of the intact mass. Intact or
 middle-down LC-MS is not subject to the shared-region problem above, because
 it does not depend on any region being unique to a pair. That is the argument
 for it, and it is an argument from arithmetic, not from data.
@@ -84,7 +86,7 @@ assigned on **recombinant 932 and 857**, alone and in mixtures at 1:1, 1:4
 and 4:1, with **486 and 473 included as interference controls** so that
 neither can be mis-assigned as one of the pair.
 
-Note that the other two products are separated by only **5,293.8 Da**, about
+Note that the other two products are separated by only **5,293.7 Da**, about
 a tenth of either mass, and that the 473-residue product is the heavier of
 them. The primary pair is the easy case; if the method is ever to control all
 four, that narrower gap is where it will be tested.

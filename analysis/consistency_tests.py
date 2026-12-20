@@ -365,7 +365,8 @@ def main():
     assert geometry["shared_prefix_aa"] + geometry["shared_suffix_aa"] == 857
     assert geometry["block_932_positions"] == [405, 479]
     intact = pf["intact_mass_route"]
-    assert intact["difference_932_857_Da"] == 8046.5
+    assert intact["difference_932_857_Da"] == 8046.4
+    assert intact["mass_convention"] == "unmodified_sequence_only_average_neutral_mass_pyteomics_5_0_2"
     assert intact["sequons_inside_the_block"] == 0
     # The brief tells a facility that one of the four sequons is sequence-dependent,
     # so the positions it rests on are pinned to the snapshot.
@@ -414,18 +415,77 @@ def main():
     rna = json.loads((prehost_root / "rna/rna_design_summary.json").read_text())
     assert rna["length_differences_nt"] == {"INS_reference_minus_upstream": 226, "full_exon_DEL_minus_upstream": 225}
     assert rna["translation_lengths_aa"] == {"full_exon_DEL": 932, "upstream_bypass": 857}
-    assert "No transcriptome-wide" in rna["specificity_scope"]
+    assert "GENCODE v47" in rna["specificity_scope"] and "no laboratory specificity claim" in rna["specificity_scope"]
+    assert rna["candidate_architecture_deduplication"]["dpcr"]["unique_exact_binding_architectures"] == 20
+    assert rna["short_route_alternatives"]["full_exon_DEL"]["amplicon_bp"] == 168
+    assert rna["short_route_alternatives"]["upstream_bypass"]["amplicon_bp"] == 176
+    assert "optional expanded-panel work, not blockers" in rna["expanded_panel_status"]
+    specificity = json.loads((prehost_root / "rna/specificity/specificity_summary.json").read_text())
+    assert specificity["unique_oligos"] == 47 and specificity["assay_pairs"] == 62
+    assert specificity["references"]["transcriptome"]["records"] == 385659
+    assert specificity["references"]["genome"]["records"] == 194
+    assert specificity["references"]["transcriptome"]["compressed_source_sha256"] == "cffa0e4c05569bc7741f8c2f9cf3147ae4962151173ab5ee45abc07c52659060"
+    assert specificity["references"]["genome"]["compressed_source_sha256"] == "d8c3af0094a7bba6125763bad779ec18a81483c739c6ed122094bdf86c187b92"
+    assert set(specificity["SRL_transcripts_with_oligo_hits"]) == {"ENST00000399609.7", "ENST00000537996.1", "ENST00000572111.1"}
+    assert all(r["transcriptome_offtarget_amplicons"] == 0 and r["genome_offtarget_amplicons"] == 0
+               for r in specificity["selected_assay_results"])
+    assert len(specificity["selected_probe_results"]) == 2
+    assert all(r["transcriptome_non_SRL_hits"] == 0 and r["genome_non_SRL_region_hits"] == 0
+               for r in specificity["selected_probe_results"])
+    bypass_probe = next(r for r in specificity["selected_probe_results"] if r["probe"] == "upstream_bypass_probe")
+    assert bypass_probe["hit_subjects"] == "none"
+
     editing = json.loads((prehost_root / "editing/editing_inventory_summary.json").read_text())
-    assert "genome-wide off-target search" in editing["not_performed"]
+    assert "genome-wide off-target alignment" in editing["not_performed"]
+    assert editing["pegrna_extension_rows"] == 171
+    assert editing["full_haplotype_reconstruction"]["passed"] == 165
+    assert editing["full_haplotype_reconstruction"]["failed_or_ambiguous"] == 6
+    editing_module = load_module("editing_reconstruction", "analysis/prehost_design/editing_reconstruction.py")
+    assert len(editing_module.run_self_tests()) == 5
+    reference_seq = "".join(line.strip() for line in (prehost_root / "editing/grch38_chr16_4206300_4207200.fasta").read_text().splitlines() if not line.startswith(">"))
+    deleted_seq = reference_seq[:459] + reference_seq[460:]
+    with (prehost_root / "editing/pegrna_algorithmic_candidates.csv").open(newline="") as handle:
+        editing_rows = list(csv.DictReader(handle))
+    assert len(editing_rows) == 171
+    for row in editing_rows:
+        target = reference_seq if row["direction"] == "INS_reference_to_DEL" else deleted_seq
+        desired = deleted_seq if row["direction"] == "INS_reference_to_DEL" else reference_seq
+        if row["strand"] == "minus":
+            target, desired = editing_module.rc(target), editing_module.rc(desired)
+        rebuilt = editing_module.reconstruct_edited_haplotype(target, int(row["nick_after_0based_base"]), row["PBS_5_3"], row["RT_template_5_3"])
+        passed = rebuilt["sequence"] == desired
+        assert passed == (row["sequence_reconstruction"] == "passed_full_haplotype"), row["guide_id"]
+        if passed:
+            assert editing_module.sha256(rebuilt["sequence"]) == row["reconstructed_haplotype_sha256"] == row["desired_haplotype_sha256"]
+
+    with (prehost_root / "proteomics/theoretical_mass_manifest.csv").open(newline="") as handle:
+        mass_rows = list(csv.DictReader(handle))
+    assert len(mass_rows) == 4 and all(len(r["sequence_sha256"]) == 64 for r in mass_rows)
+    assert {r["product"]: round(float(r["average_neutral_mass_Da"]), 1) for r in mass_rows} == intact["average_masses_Da"]
+    with (prehost_root / "proteomics/recombinant_mixture_design.csv").open(newline="") as handle:
+        mixture_rows = list(csv.DictReader(handle))
+    assert len(mixture_rows) == 24
+    assert {r["interference_scenario"] for r in mixture_rows} == {"none", "low_0.2x_each", "equimolar_1x_each", "high_5x_each"}
+    assert study["operational_clarifications"]["protein_endpoint_lock_status"].startswith("proposed_not_locked")
+    assert study["operational_clarifications"]["proposed_primary_normalization_formula"].startswith("fmol_SRL_932")
+
     lcms = json.loads((prehost_root / "lcms/lcms_benchmark_summary.json").read_text())
     assert lcms["status"] == "synthetic_pipeline_benchmark_not_instrument_validation"
+    assert "inverse-crime-prone" in lcms["matched_model_limit"]
+    robustness = json.loads((prehost_root / "lcms/lcms_robustness_summary.json").read_text())
+    assert robustness["status"] == "synthetic_robustness_model_mismatch_benchmark_not_instrument_validation"
+    assert robustness["n_runs"] == 126
+    robust_by_scenario = {r["scenario"]: r for r in robustness["scenario_summary"]}
+    assert robust_by_scenario["unequal_response"]["max_absolute_fraction_error_nonblank"] > .05
+    assert robust_by_scenario["carryover_suppression_coelution"]["null_486_473_only_false_identification_rate"] == 1.0
+    assert robust_by_scenario["matched_model"]["null_486_473_only_false_identification_rate"] == 0.0
     binder = json.loads((prehost_root / "binder/binder_triage_summary.json").read_text())
     assert binder["full_length_structure_model_status"].startswith("not_run")
     r_validation = json.loads((ROOT / "analysis/statistical_validation/validation_summary.json").read_text())
     assert r_validation["status"] == "single_fixture_R_implementation_check_completed_not_final_layout_calibration"
     assert abs(r_validation["kenward_roger_denominator_df"] - 8) < 1e-6
     assert study["power"]["calibration_v2"]["kenward_roger"].startswith("single_fixture")
-    print("PASS pre-host design provenance, exact template lengths, synthetic limits, and executed R fixture")
+    print("PASS pre-host provenance, BLAST specificity, full-haplotype editing reconstruction, mass/RFQ and LC-MS robustness")
 
     figure_prov = json.loads((ROOT / "analysis/figures/provenance.json").read_text())
     assert figure_prov["status"] == "generated_scientific_display_assets_no_new_results"

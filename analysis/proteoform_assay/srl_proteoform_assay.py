@@ -54,6 +54,8 @@ import sys
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
+from pyteomics import mass as pyteomics_mass
+
 ROOT = Path(__file__).resolve().parents[2]
 PRODUCTS = ["SRL_932", "SRL_857", "SRL_486", "SRL_473"]
 SRL_ACCESSION = "Q86TD4"
@@ -339,12 +341,15 @@ def main():
     }
 
     def avg_mass(seq):
-        return rnd(math.fsum([AVG[a] for a in seq]) + AVG_WATER, 1)
+        # One shared convention across legacy feasibility and pre-host RFQ:
+        # unmodified neutral average sequence mass from elemental composition.
+        return rnd(pyteomics_mass.calculate_mass(sequence=seq, average=True), 1)
 
     masses = {n: avg_mass(s) for n, s in products.items()}
     sequons = {n: [m.start() + 1 for m in re.finditer(SEQUON, s)] for n, s in products.items()}
     delta = masses["SRL_932"] - masses["SRL_857"]
     intact = {
+        "mass_convention": "unmodified_sequence_only_average_neutral_mass_pyteomics_5_0_2",
         "average_masses_Da": masses,
         "difference_932_857_Da": rnd(delta, 1),
         "difference_pct_of_intact": rnd(100 * delta / masses["SRL_932"], 2),

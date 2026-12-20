@@ -1,9 +1,13 @@
 {
-  "status": "in_silico_execution_specifications_no_assay_results",
+  "status": "in_silico_RFQ_specifications_no_assay_results",
   "construct_rows": 8,
-  "mixture_rows": 6,
+  "mixture_rows": 24,
   "theoretical_transition_rows": 621,
+  "mass_manifest": "theoretical_mass_manifest.csv",
+  "mass_convention_status": "Average and monoisotopic neutral unmodified sequence masses are separate columns; acquisition-specific convention and tolerance remain to be locked with facility.",
   "preferred_standard": "untagged sequence-matched where production permits",
+  "expression_status": "Host, construct production, signal-peptide/tag processing and glycosylation strategy require facility proposal and prospective lock.",
+  "replicate_status": "Three independent preparations and two acquisitions per preparation are proposed technical-pilot minima, not power-justified.",
   "tag_warning": "Tagged alternatives are method-development materials, not silent surrogates for donor protein.",
   "not_demonstrated": [
     "expression yield",
@@ -12,6 +16,9 @@
     "ionisation",
     "matrix performance",
     "intact resolution",
-    "glycan occupancy"
+    "glycan occupancy",
+    "LoQ",
+    "carryover",
+    "ion suppression"
   ]
 }

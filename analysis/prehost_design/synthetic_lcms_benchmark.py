@@ -110,6 +110,8 @@ def main():
                "model": "Sequence-derived carbon-13-only approximate isotope envelopes, Gaussian peaks, four products, fixed charge states and additive noise.",
                "fixed_charge_states": charges,
                "not_modelled": ["real chromatography", "ion suppression", "glycan occupancy", "adducts", "instrument transmission", "native abundance"],
+               "matched_model_limit": "The forward generator and NNLS fitting basis are identical: this is an inverse-crime-prone implementation check, not robustness evidence.",
+               "robustness_companion": "lcms_robustness_summary.json contains separate model-mismatch and null-mixture stress tests.",
                "interpretation_limit": "Recovery in synthetic data tests the fitting code under its own assumptions. It does not establish real LC-MS feasibility or resolution requirements."}
     (OUT / "lcms_benchmark_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     print(json.dumps(summary, indent=2))

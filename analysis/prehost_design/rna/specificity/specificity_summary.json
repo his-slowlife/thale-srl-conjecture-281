@@ -1,0 +1,172 @@
+{
+  "status": "reference_wide_sequence_specificity_screen_not_laboratory_validation",
+  "references": {
+    "transcriptome": {
+      "name": "GENCODE v47 human transcripts",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_47/gencode.v47.transcripts.fa.gz",
+      "compressed_source_sha256": "cffa0e4c05569bc7741f8c2f9cf3147ae4962151173ab5ee45abc07c52659060",
+      "plain_fasta_sha256": "199a96553c1012f0793955b92c6cde2d3a7f330ad760b89f8f44a7cecf8d97aa",
+      "records": 385659
+    },
+    "genome": {
+      "name": "Ensembl 113 GRCh38 primary assembly",
+      "url": "https://ftp.ensembl.org/pub/release-113/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz",
+      "compressed_source_sha256": "d8c3af0094a7bba6125763bad779ec18a81483c739c6ed122094bdf86c187b92",
+      "plain_fasta_sha256": "1e74081a49ceb9739cc14c812fbb8b3db978eb80ba8e5350beb80d8ad8dfef3b",
+      "records": 194
+    }
+  },
+  "retrieved": "2026-12-20",
+  "blast_version": "blastn: 2.12.0+",
+  "commands": {
+    "transcriptome": [
+      "blastn",
+      "-query",
+      "/tmp/thale_push/analysis/prehost_design/rna/specificity/oligo_specificity_queries.fasta",
+      "-db",
+      "/tmp/thale_specificity_work/transcriptome",
+      "-task",
+      "blastn-short",
+      "-word_size",
+      "7",
+      "-dust",
+      "no",
+      "-soft_masking",
+      "false",
+      "-evalue",
+      "1000",
+      "-ungapped",
+      "-num_threads",
+      "2",
+      "-max_target_seqs",
+      "100000",
+      "-max_hsps",
+      "100000",
+      "-outfmt",
+      "6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen sstrand qseq sseq"
+    ],
+    "genome": [
+      "blastn",
+      "-query",
+      "/tmp/thale_push/analysis/prehost_design/rna/specificity/oligo_specificity_queries.fasta",
+      "-db",
+      "/tmp/thale_specificity_work/genome",
+      "-task",
+      "blastn-short",
+      "-word_size",
+      "7",
+      "-dust",
+      "no",
+      "-soft_masking",
+      "false",
+      "-evalue",
+      "1000",
+      "-ungapped",
+      "-num_threads",
+      "2",
+      "-max_target_seqs",
+      "100000",
+      "-max_hsps",
+      "100000",
+      "-outfmt",
+      "6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore qlen sstrand qseq sseq"
+    ]
+  },
+  "screen_rules": {
+    "alignment": "full-length ungapped, <=2 mismatches",
+    "primer_pair": "exact query 3-prime 5 bases, correct orientation, 50-2500 bp product",
+    "max_target_seqs": 100000,
+    "max_hsps": 100000
+  },
+  "unique_oligos": 47,
+  "assay_pairs": 62,
+  "full_length_near_match_hits": {
+    "transcriptome": 127,
+    "genome": 122
+  },
+  "SRL_transcripts_with_oligo_hits": [
+    "ENST00000399609.7",
+    "ENST00000537996.1",
+    "ENST00000572111.1"
+  ],
+  "selected_assay_results": [
+    {
+      "assay_id": "dpcr_rank_17",
+      "architecture": "dpcr",
+      "left_query_id": "Od0e787fb83f703a9",
+      "right_query_id": "Oc37c768fd971b824",
+      "expected_upstream_bp": "176",
+      "expected_full_DEL_bp": "401",
+      "transcriptome_SRL_amplicons": 2,
+      "transcriptome_offtarget_amplicons": 0,
+      "genome_SRL_region_amplicons": 0,
+      "genome_offtarget_amplicons": 0,
+      "screen_status": "sequence_screen_only_laboratory_specificity_unvalidated"
+    },
+    {
+      "assay_id": "targeted_rnaseq_rank_1",
+      "architecture": "targeted_rnaseq",
+      "left_query_id": "O7d24d73942d3bc94",
+      "right_query_id": "Oc37c768fd971b824",
+      "expected_upstream_bp": "354",
+      "expected_full_DEL_bp": "579",
+      "transcriptome_SRL_amplicons": 1,
+      "transcriptome_offtarget_amplicons": 0,
+      "genome_SRL_region_amplicons": 0,
+      "genome_offtarget_amplicons": 0,
+      "screen_status": "sequence_screen_only_laboratory_specificity_unvalidated"
+    },
+    {
+      "assay_id": "short_full_exon_DEL",
+      "architecture": "short_probe_based",
+      "left_query_id": "O0429b34b7a3cad64",
+      "right_query_id": "Oc37c768fd971b824",
+      "expected_upstream_bp": "",
+      "expected_full_DEL_bp": "",
+      "transcriptome_SRL_amplicons": 1,
+      "transcriptome_offtarget_amplicons": 0,
+      "genome_SRL_region_amplicons": 0,
+      "genome_offtarget_amplicons": 0,
+      "screen_status": "sequence_screen_only_laboratory_specificity_unvalidated"
+    },
+    {
+      "assay_id": "short_upstream_bypass",
+      "architecture": "short_probe_based",
+      "left_query_id": "Od0e787fb83f703a9",
+      "right_query_id": "Oc37c768fd971b824",
+      "expected_upstream_bp": "",
+      "expected_full_DEL_bp": "",
+      "transcriptome_SRL_amplicons": 2,
+      "transcriptome_offtarget_amplicons": 0,
+      "genome_SRL_region_amplicons": 0,
+      "genome_offtarget_amplicons": 0,
+      "screen_status": "sequence_screen_only_laboratory_specificity_unvalidated"
+    }
+  ],
+  "selected_probe_results": [
+    {
+      "probe": "full_exon_probe",
+      "query_id": "O9dd3ac420530f734",
+      "sequence_5_3": "CATTGTTGCCCAGGAAGAGACGGAG",
+      "transcriptome_SRL_hits": 1,
+      "transcriptome_non_SRL_hits": 0,
+      "genome_hits": 0,
+      "genome_non_SRL_region_hits": 0,
+      "hit_subjects": "transcriptome:ENST00000572111.1",
+      "interpretation": "Near-match sequence screen only; novel exon-exon junction probes may have no contiguous reference hit."
+    },
+    {
+      "probe": "upstream_bypass_probe",
+      "query_id": "O9b0bc7e4524a9891",
+      "sequence_5_3": "AGCCCCAGGAAGAAGAGACGGAG",
+      "transcriptome_SRL_hits": 0,
+      "transcriptome_non_SRL_hits": 0,
+      "genome_hits": 0,
+      "genome_non_SRL_region_hits": 0,
+      "hit_subjects": "none",
+      "interpretation": "Near-match sequence screen only; novel exon-exon junction probes may have no contiguous reference hit."
+    }
+  ],
+  "alternative_SRL_transcript_status": "Screened through GENCODE v47; hits are listed per oligo in srl_transcript_oligo_hits.csv. Absence of a hit does not establish amplification specificity.",
+  "interpretation_limit": "BLAST sequence hits and predicted amplicons are specificity screen results, not proof of assay exclusivity, RT efficiency, probe cross-reactivity or laboratory performance."
+}

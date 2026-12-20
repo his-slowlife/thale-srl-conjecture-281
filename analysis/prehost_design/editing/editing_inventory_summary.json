@@ -7,18 +7,32 @@
   },
   "verified_reference": "chr16:4206754 TC; chr16:4206755-4206759 CCCCC; HGVS deletion NC_000016.10:g.4206759del",
   "guide_rows": 47,
-  "pegrna_extension_rows": 180,
+  "pegrna_extension_rows": 171,
+  "full_haplotype_reconstruction": {
+    "passed": 165,
+    "failed_or_ambiguous": 6,
+    "method": "PBS target check; reverse-complemented RTT; unique longest exact terminal homology anchor; complete oriented target-prefix/RT-extension/target-suffix reconstruction; exact comparison with independently constructed desired haplotype.",
+    "synthetic_self_tests": {
+      "deletion_both_orientations": "passed",
+      "insertion_both_orientations": "passed",
+      "wrong_RTT_negative_control": "passed",
+      "wrong_PBS_negative_control": "passed",
+      "truncated_RTT_negative_control": "passed"
+    }
+  },
   "directions": [
     "DEL_to_INS_reference",
     "INS_reference_to_DEL"
   ],
   "cut_model": "SpCas9 nick 17 nt after protospacer start, three bases upstream of NGG PAM; oriented PAM-strand model.",
+  "ranking_limit": "Algorithmic screen rank uses only sequence geometry, distance, PBS/RTT length, polyT and terminal anchor. It is not an editing-efficiency prediction.",
   "not_performed": [
-    "genome-wide off-target search",
+    "genome-wide off-target alignment",
     "donor-specific haplotype check",
-    "PEG RNA secondary-structure review",
+    "independent prime-editing design tool comparison",
+    "pegRNA scaffold/secondary-structure review",
     "nickase-pair optimization",
     "laboratory editing efficiency or byproduct measurement"
   ],
-  "use_limit": "Candidates are design inputs for specialist review, not validated pegRNAs, off-target calls or editing predictions."
+  "use_limit": "Even full-haplotype-passing rows are algorithmic candidates for specialist review, not validated pegRNAs, off-target calls or editing predictions. Failed rows are archive-only and must not be ordered."
 }

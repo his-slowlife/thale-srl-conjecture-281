@@ -68,11 +68,23 @@ def common_pairs(templates, upstream, target, size_range):
         if any(a != 1 or b != 1 for a, b in occurrences.values()):
             continue
         products = {}
+        bindings = {}
         for name, seq in templates.items():
             start = seq.index(left)
-            end = seq.index(rc(right), start) + len(right)
+            right_start = seq.index(rc(right), start)
+            end = right_start + len(right)
             products[name] = end - start
+            bindings[name] = (start, right_start, end)
+        signature = "|".join(f"{name}:{bindings[name][0]}:{bindings[name][1]}:{products[name]}"
+                             for name in sorted(bindings))
+        size_signature = "|".join(str(products[name]) for name in sorted(products))
         row = {"rank": i + 1, "left_primer_5_3": left, "right_primer_and_rt_primer_5_3": right,
+               "binding_architecture_id": hashlib.sha1(signature.encode()).hexdigest()[:12],
+               "amplicon_size_signature": size_signature,
+               "left_binding_upstream_0based": bindings["SRL_upstream_bypass_IVT"][0],
+               "right_binding_upstream_0based": bindings["SRL_upstream_bypass_IVT"][1],
+               "left_binding_full_DEL_0based": bindings["SRL_full_exon_DEL_IVT"][0],
+               "right_binding_full_DEL_0based": bindings["SRL_full_exon_DEL_IVT"][1],
                "upstream_amplicon_bp": products["SRL_upstream_bypass_IVT"],
                "full_DEL_amplicon_bp": products["SRL_full_exon_DEL_IVT"],
                "reference_amplicon_bp": products["ENST00572111_INS_reference"],
@@ -81,6 +93,64 @@ def common_pairs(templates, upstream, target, size_range):
         row.update({f"right_{k}": v for k, v in oligomer_stats(right).items()})
         pairs.append(row)
     return pairs
+
+
+def architecture_summary(rows):
+    return {"rows": len(rows),
+            "unique_exact_binding_architectures": len({r["binding_architecture_id"] for r in rows}),
+            "unique_amplicon_size_signatures": len({r["amplicon_size_signature"] for r in rows}),
+            "unique_left_primers": len({r["left_primer_5_3"] for r in rows}),
+            "unique_right_primers": len({r["right_primer_and_rt_primer_5_3"] for r in rows})}
+
+
+def route_pairs(seq, boundary, route, size_range=(90, 180)):
+    """Separate short amplicons; route specificity is conferred by the probe."""
+    design = primer3.bindings.design_primers(
+        seq_args={"SEQUENCE_ID": route, "SEQUENCE_TEMPLATE": seq,
+                  "SEQUENCE_TARGET": [boundary - 25, 50]},
+        global_args={"PRIMER_NUM_RETURN": 50, "PRIMER_OPT_SIZE": 21, "PRIMER_MIN_SIZE": 19,
+                     "PRIMER_MAX_SIZE": 25, "PRIMER_OPT_TM": 60.0, "PRIMER_MIN_TM": 57.0,
+                     "PRIMER_MAX_TM": 64.0, "PRIMER_MIN_GC": 30.0, "PRIMER_MAX_GC": 70.0,
+                     "PRIMER_MAX_POLY_X": 4, "PRIMER_PRODUCT_SIZE_RANGE": [list(size_range)],
+                     "PRIMER_EXPLAIN_FLAG": 1})
+    rows = []
+    for i in range(design.get("PRIMER_PAIR_NUM_RETURNED", 0)):
+        left = design[f"PRIMER_LEFT_{i}_SEQUENCE"]
+        right = design[f"PRIMER_RIGHT_{i}_SEQUENCE"]
+        if seq.count(left) != 1 or seq.count(rc(right)) != 1:
+            continue
+        start = seq.index(left)
+        end = seq.index(rc(right), start) + len(right)
+        row = {"route": route, "source_rank": i + 1, "left_primer_5_3": left,
+               "right_primer_and_rt_primer_5_3": right, "amplicon_bp": end - start,
+               "left_binding_0based": start, "right_binding_0based": end - len(right),
+               "primer3_pair_penalty": round(design[f"PRIMER_PAIR_{i}_PENALTY"], 4)}
+        row.update({f"left_{k}": v for k, v in oligomer_stats(left).items()})
+        row.update({f"right_{k}": v for k, v in oligomer_stats(right).items()})
+        rows.append(row)
+    return rows
+
+
+def single_probe_fit(pair, probe, seq, boundary):
+    start = seq.index(pair["left_primer_5_3"])
+    right = pair["right_primer_and_rt_primer_5_3"]
+    end = seq.index(rc(right), start) + len(right)
+    probe_start = boundary - probe["junction_bases_left"]
+    probe_end = boundary + probe["junction_bases_right"]
+    return start <= probe_start < probe_end <= end
+
+
+def select_short_route(seq, boundary, route, probes):
+    for pair in route_pairs(seq, boundary, route):
+        if max(pair["left_hairpin_tm_C"], pair["right_hairpin_tm_C"],
+               pair["left_homodimer_tm_C"], pair["right_homodimer_tm_C"]) >= 45:
+            continue
+        for probe in probes:
+            if single_probe_fit(pair, probe, seq, boundary):
+                return {**pair, "probe_5_3": probe["probe_5_3"],
+                        "route_specificity_mechanism": "junction_probe; primers are not asserted allele- or route-specific",
+                        "architecture_role": "short_alternative_for_same_IVT_mixture_comparison"}
+    raise RuntimeError(f"No short route amplicon with a compatible probe: {route}")
 
 
 def probes_fit(pair, full_probe, bypass_probe, full_del, upstream):
@@ -142,6 +212,8 @@ def main():
                        if max(pair["left_hairpin_tm_C"], pair["right_hairpin_tm_C"],
                               pair["left_homodimer_tm_C"], pair["right_homodimer_tm_C"]) < 45
                        and probes_fit(pair, full_probes[0], bypass_probes[0], full_del, upstream))
+    short_routes = [select_short_route(full_del, 1446, "full_exon_DEL", full_probes),
+                    select_short_route(upstream, 1220, "upstream_bypass", bypass_probes)]
 
     import csv
     for filename, rows in (("dpcr_common_primer_pairs.csv", dpcr_pairs),
@@ -149,6 +221,9 @@ def main():
         with (OUT / filename).open("w", newline="") as handle:
             writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
             writer.writeheader(); writer.writerows(rows)
+    with (OUT / "short_route_amplicon_alternatives.csv").open("w", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=list(short_routes[0]), lineterminator="\n")
+        writer.writeheader(); writer.writerows(short_routes)
     with (OUT / "junction_probe_candidates.csv").open("w", newline="") as handle:
         rows = full_probes + bypass_probes
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
@@ -159,12 +234,19 @@ def main():
     fasta_write(OUT / "reference_transcript.fasta", [("ENST00000572111.1_INS_reference_length_5587", cdna)])
 
     report = {
-        "status": "reference_based_in_silico_candidates_not_laboratory_validated",
+        "status": "reference_based_two_route_long_transcript_candidates_not_laboratory_validated",
+        "primary_scope": "Homozygous two-route H1 pilot: full-exon route versus upstream-bypass route. This is not a complete four-isoform or allele-specific RNA panel.",
+        "expanded_panel_status": "INS/DEL allele-specific heterozygous ASE and a separate canonical 473 assay are optional expanded-panel work, not blockers for the primary homozygous two-route H1 pilot.",
         "transcript": "ENST00000572111.1",
         "template_lengths_nt": {"INS_reference": len(cdna), "full_exon_DEL": len(full_del), "upstream_bypass": len(upstream)},
         "length_differences_nt": {"INS_reference_minus_upstream": 226, "full_exon_DEL_minus_upstream": 225},
         "translation_lengths_aa": {"full_exon_DEL": 932, "upstream_bypass": 857},
         "common_primer_pairs_passing_exact_match": {"dpcr": len(dpcr_pairs), "targeted_rnaseq": len(rnaseq_pairs)},
+        "candidate_architecture_deduplication": {"dpcr": architecture_summary(dpcr_pairs),
+                                                  "targeted_rnaseq": architecture_summary(rnaseq_pairs)},
+        "short_route_alternatives": {r["route"]: {"amplicon_bp": r["amplicon_bp"], "probe_5_3": r["probe_5_3"],
+                                                   "route_specificity_mechanism": r["route_specificity_mechanism"]}
+                                      for r in short_routes},
         "probe_candidates": {"full_exon": len(full_probes), "upstream_bypass": len(bypass_probes)},
         "recommended_screening_set": {"dpcr_primer_pair_rank": dpcr_pair["rank"],
                                       "dpcr_amplicons_bp": {"upstream": dpcr_pair["upstream_amplicon_bp"], "full_DEL": dpcr_pair["full_DEL_amplicon_bp"]},
@@ -178,6 +260,14 @@ def main():
         "not_measured": ["LoD", "LoQ", "RT efficiency", "recovery", "probe cross-reactivity", "matrix effects", "donor-haplotype compatibility"],
         "ivt_production_note": "Sequences are reference payloads only. Cap, poly(A), promoter, purification and quantification designs require the selected production route."
     }
+    specificity_path = OUT / "specificity/specificity_summary.json"
+    if specificity_path.exists():
+        specificity = json.loads(specificity_path.read_text())
+        report["specificity_scope"] = "GENCODE v47 transcriptome and Ensembl 113 GRCh38 full-length BLAST near-match and primer-pair screen. Sequence screening only; no laboratory specificity claim."
+        report["reference_wide_specificity"] = {"summary": "specificity/specificity_summary.json",
+            "selected_assays": specificity["selected_assay_results"],
+            "selected_probes": specificity.get("selected_probe_results", []),
+            "alternative_SRL_transcripts": specificity["SRL_transcripts_with_oligo_hits"]}
     (OUT / "rna_design_summary.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2))
 
