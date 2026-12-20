@@ -206,6 +206,8 @@ Conjecture 281 was published **17 December 2026** and carried an active applicat
 - Completed exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice outputs with raw files and limitations.
 - Thirty-five-claim evidence audit, QRS source reconciliation, and public-data provenance.
 - Hierarchical simulations, calibration v2, shared-batch stress test, 64-scenario power sensitivity v3 including paired H3, and a proposed—not active—statistical addendum.
+- [Pre-host computational design package](../analysis/prehost_design/): RNA assay candidates, proteomics execution specifications, synthetic LC-MS pipeline tests, GRCh38 editing inventory, and sequence-based binder triage; none is laboratory validation.
+- [Executed single-fixture R/lmerTest check](../analysis/statistical_validation/); final-layout calibration remains host-dependent.
 - Cross-artifact consistency tests and open-science release rules.
 
 **Required from the host team before submission/activation**

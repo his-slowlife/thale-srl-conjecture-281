@@ -1,0 +1,52 @@
+{
+  "status": "reference_based_in_silico_candidates_not_laboratory_validated",
+  "transcript": "ENST00000572111.1",
+  "template_lengths_nt": {
+    "INS_reference": 5587,
+    "full_exon_DEL": 5586,
+    "upstream_bypass": 5361
+  },
+  "length_differences_nt": {
+    "INS_reference_minus_upstream": 226,
+    "full_exon_DEL_minus_upstream": 225
+  },
+  "translation_lengths_aa": {
+    "full_exon_DEL": 932,
+    "upstream_bypass": 857
+  },
+  "common_primer_pairs_passing_exact_match": {
+    "dpcr": 30,
+    "targeted_rnaseq": 30
+  },
+  "probe_candidates": {
+    "full_exon": 10,
+    "upstream_bypass": 10
+  },
+  "recommended_screening_set": {
+    "dpcr_primer_pair_rank": 17,
+    "dpcr_amplicons_bp": {
+      "upstream": 176,
+      "full_DEL": 401
+    },
+    "targeted_rnaseq_primer_pair_rank": 1,
+    "targeted_rnaseq_amplicons_bp": {
+      "upstream": 354,
+      "full_DEL": 579
+    },
+    "full_exon_probe": "CATTGTTGCCCAGGAAGAGACGGAG",
+    "upstream_bypass_probe": "AGCCCCAGGAAGAAGAGACGGAG",
+    "both_probes_inside_selected_amplicons": true,
+    "selected_primer_secondary_structure_filter": "hairpin and homodimer Tm below 45 C"
+  },
+  "specificity_scope": "Exact occurrence in the three locked SRL templates only. No transcriptome-wide or genome-wide specificity claim.",
+  "not_measured": [
+    "LoD",
+    "LoQ",
+    "RT efficiency",
+    "recovery",
+    "probe cross-reactivity",
+    "matrix effects",
+    "donor-haplotype compatibility"
+  ],
+  "ivt_production_note": "Sequences are reference payloads only. Cap, poly(A), promoter, purification and quantification designs require the selected production route."
+}

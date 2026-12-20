@@ -1,0 +1,52 @@
+{
+  "status": "synthetic_pipeline_benchmark_not_instrument_validation",
+  "n_runs": 75,
+  "resolution_summary": [
+    {
+      "resolution_FWHM": 10000,
+      "n_synthetic_runs": 15,
+      "max_absolute_fraction_error": 0.000439,
+      "rmse_fraction": 0.000243
+    },
+    {
+      "resolution_FWHM": 30000,
+      "n_synthetic_runs": 15,
+      "max_absolute_fraction_error": 0.00128,
+      "rmse_fraction": 0.000573
+    },
+    {
+      "resolution_FWHM": 60000,
+      "n_synthetic_runs": 15,
+      "max_absolute_fraction_error": 0.001276,
+      "rmse_fraction": 0.000669
+    },
+    {
+      "resolution_FWHM": 120000,
+      "n_synthetic_runs": 15,
+      "max_absolute_fraction_error": 0.002502,
+      "rmse_fraction": 0.001024
+    },
+    {
+      "resolution_FWHM": 240000,
+      "n_synthetic_runs": 15,
+      "max_absolute_fraction_error": 0.001556,
+      "rmse_fraction": 0.000976
+    }
+  ],
+  "model": "Sequence-derived carbon-13-only approximate isotope envelopes, Gaussian peaks, four products, fixed charge states and additive noise.",
+  "fixed_charge_states": {
+    "SRL_932": 30,
+    "SRL_857": 30,
+    "SRL_486": 20,
+    "SRL_473": 20
+  },
+  "not_modelled": [
+    "real chromatography",
+    "ion suppression",
+    "glycan occupancy",
+    "adducts",
+    "instrument transmission",
+    "native abundance"
+  ],
+  "interpretation_limit": "Recovery in synthetic data tests the fitting code under its own assumptions. It does not establish real LC-MS feasibility or resolution requirements."
+}

@@ -1,0 +1,17 @@
+{
+  "status": "in_silico_execution_specifications_no_assay_results",
+  "construct_rows": 8,
+  "mixture_rows": 6,
+  "theoretical_transition_rows": 621,
+  "preferred_standard": "untagged sequence-matched where production permits",
+  "tag_warning": "Tagged alternatives are method-development materials, not silent surrogates for donor protein.",
+  "not_demonstrated": [
+    "expression yield",
+    "solubility",
+    "digestion yield",
+    "ionisation",
+    "matrix performance",
+    "intact resolution",
+    "glycan occupancy"
+  ]
+}

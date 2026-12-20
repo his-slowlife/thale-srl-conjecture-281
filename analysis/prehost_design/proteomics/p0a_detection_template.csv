@@ -1,0 +1,1 @@
+run_id,date,operator,instrument,polarity,peptide,concentration,replicate,retention_time,mz,charge,signal,noise,blank_signal,assignment_confirmed,exclusion_reason

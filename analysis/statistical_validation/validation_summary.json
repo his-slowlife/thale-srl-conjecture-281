@@ -1,0 +1,25 @@
+{
+  "status": "single_fixture_R_implementation_check_completed_not_final_layout_calibration",
+  "fixture_rows": 48,
+  "clones": 12,
+  "batches": 24,
+  "normal_reference_estimate": 0.13088244723517595,
+  "normal_reference_se": 0.07123592337513412,
+  "normal_reference_t_squared": 3.3757066360541956,
+  "satterthwaite_denominator_df": 7.99992134996586,
+  "satterthwaite_p": 0.103469039686908,
+  "kenward_roger_denominator_df": 7.99999999999996,
+  "kenward_roger_p": 0.103468674169446,
+  "F_matches_normal_t_squared_within_0_1_percent": true,
+  "relative_F_difference": 1.829993915670518e-05,
+  "interpretation": "The R fit agrees with the fixture's point estimate and standard error through F approximately equal to t^2 (relative difference below 0.1 percent) and returns approximately eight denominator df. This validates the implementation on one balanced fixture only.",
+  "still_required": [
+    "additional fixtures and boundary cases",
+    "actual host batch layout",
+    "blinded variances",
+    "final-layout simulation calibration",
+    "prospective PI and biostatistician approval"
+  ],
+  "input_sha256": "333f8d97ab88066589b4c912c920bc7341937922d114d0cfc35be571f3bf1fd8",
+  "r_output_sha256": "8a0e2d4c3102e6d13220ae8f1fd16906104d8d3431814af92a2ef09036f80464"
+}

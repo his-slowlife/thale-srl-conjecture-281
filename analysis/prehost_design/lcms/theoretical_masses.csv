@@ -1,0 +1,5 @@
+product,residues,average_neutral_mass_Da,monoisotopic_neutral_mass_Da,simulated_charge,isotope_peaks_above_threshold
+SRL_932,932,100830.3493,100769.6886,30,1
+SRL_857,857,92783.9248,92728.0023,30,1
+SRL_486,486,49136.4208,49107.7582,20,1
+SRL_473,473,54430.1331,54396.1574,20,1

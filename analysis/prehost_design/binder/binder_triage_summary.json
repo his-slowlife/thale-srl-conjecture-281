@@ -1,0 +1,10 @@
+{
+  "status": "sequence_based_epitope_triage_not_binder_design_validation",
+  "junction_spanning_windows": 144,
+  "windows_absent_from_reviewed_proteome": 144,
+  "proteome_sha256": "96a0fc42f6dbba02386eaae1d0241407eef335876bf0ddc6b1aa91144cb961ae",
+  "metapredict_version": "3.1.1",
+  "full_length_structure_model_status": "not_run_no_structure_engine_or_weights_invoked",
+  "interpretation_limit": "Disorder is not structural accessibility. Exact peptide absence is not binder specificity. No affinity, developability or native-protein recognition is predicted.",
+  "next_experimental_step": "If separately resourced, use the table to choose epitopes for display/immunisation and test cross-reactivity against 932, 486 and 473."
+}

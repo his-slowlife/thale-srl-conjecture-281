@@ -130,8 +130,11 @@ secured when no one has yet shown it can be measured.
 
 **Provided:** the full in-silico screen with its provenance and checksums, all
 peptide candidates with their scores, predicted masses and sequon positions,
-protein sequences, and the reasoning for every exclusion. Everything is
-versioned and reproducible from a fixed snapshot.
+protein sequences, and the reasoning for every exclusion. The executable
+[proteomics execution pack](../analysis/prehost_design/proteomics/) adds
+construct specifications, recombinant-mixture layouts, theoretical transition
+candidates and empty result schemas. Everything is versioned and reproducible
+from a fixed snapshot.
 
 **Asked for:** instrument time and expertise for the two tasks above, and a
 frank assessment. A negative result is a useful result here and will be

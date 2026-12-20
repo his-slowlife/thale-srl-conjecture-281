@@ -34,9 +34,11 @@ the endpoint is a ratio rather than either junction's absolute abundance.
 
 It is **not** independent of reverse transcription. A gene-specific primer
 downstream of the shared acceptor gives both routes the same priming site, so
-first-strand synthesis starts identically, but the full-exon template is
-226 nt longer at that point and readthrough across it is not guaranteed to be
-as efficient. Differential RT is therefore a candidate bias, not an excluded
+first-strand synthesis starts identically, but the reference full-exon template
+is 226 nt longer than the bypass template; the allele-matched full-exon DEL
+template is 225 nt longer because the deleted base lies inside the bypassed
+block. Readthrough across the longer template is not guaranteed to be as
+efficient. Differential RT is therefore a candidate bias, not an excluded
 one, and the recovery gate below is what measures it. An earlier version of
 this plan asserted independence from RT efficiency; that assertion is
 withdrawn.
@@ -68,9 +70,12 @@ reads. This is deliberately targeted: the public data show three quarters of
 hiPSC-CM samples at four or fewer SRL junction reads, so untargeted sequencing
 spends most of its budget on the rest of the transcriptome.
 
-The full-exon product is 226 nt longer than the bypass product. Differential
+The reference full-exon product is 226 nt longer than the bypass product; the
+allele-matched full-exon DEL product is 225 nt longer. Differential
 amplification of the longer product is the dominant systematic error and is
-measured, not assumed away, in the accuracy gate below.
+measured, not assumed away, in the accuracy gate below. Exact allele-matched
+IVT sequences and candidate assays are in
+[`analysis/prehost_design/rna/`](../analysis/prehost_design/rna/).
 
 ### C. Minigene
 

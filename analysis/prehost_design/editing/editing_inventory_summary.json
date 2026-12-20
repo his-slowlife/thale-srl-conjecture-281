@@ -1,0 +1,24 @@
+{
+  "status": "GRCh38_reference_based_inventory_not_editing_evidence",
+  "source": {
+    "url": "https://rest.ensembl.org/sequence/region/human/16:4206300..4207200:1?content-type=text/x-fasta;coord_system_version=GRCh38",
+    "retrieved": "2026-12-20",
+    "sha256": "c45d4196f93da8f69fc2089755bfc56eb2b8e4155896b7912ed6c9965ad65768"
+  },
+  "verified_reference": "chr16:4206754 TC; chr16:4206755-4206759 CCCCC; HGVS deletion NC_000016.10:g.4206759del",
+  "guide_rows": 47,
+  "pegrna_extension_rows": 180,
+  "directions": [
+    "DEL_to_INS_reference",
+    "INS_reference_to_DEL"
+  ],
+  "cut_model": "SpCas9 nick 17 nt after protospacer start, three bases upstream of NGG PAM; oriented PAM-strand model.",
+  "not_performed": [
+    "genome-wide off-target search",
+    "donor-specific haplotype check",
+    "PEG RNA secondary-structure review",
+    "nickase-pair optimization",
+    "laboratory editing efficiency or byproduct measurement"
+  ],
+  "use_limit": "Candidates are design inputs for specialist review, not validated pegRNAs, off-target calls or editing predictions."
+}

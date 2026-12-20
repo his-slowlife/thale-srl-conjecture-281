@@ -1,0 +1,56 @@
+{
+  "status": "empty_result_schemas_no_laboratory_data",
+  "tables": {
+    "p0a_detection": [
+      "run_id",
+      "date",
+      "operator",
+      "instrument",
+      "polarity",
+      "peptide",
+      "concentration",
+      "replicate",
+      "retention_time",
+      "mz",
+      "charge",
+      "signal",
+      "noise",
+      "blank_signal",
+      "assignment_confirmed",
+      "exclusion_reason"
+    ],
+    "p0b_digestion": [
+      "run_id",
+      "substrate_lot",
+      "enzyme_lot",
+      "enzyme_to_substrate",
+      "time",
+      "temperature",
+      "replicate",
+      "target_peptide_peak_area",
+      "internal_standard_peak_area",
+      "missed_cleavage_fraction",
+      "recovery",
+      "exclusion_reason"
+    ],
+    "p1_intact": [
+      "run_id",
+      "product",
+      "construct",
+      "matrix",
+      "mixture",
+      "nominal_fraction",
+      "replicate",
+      "deglycosylation",
+      "observed_neutral_mass",
+      "theoretical_sequence_mass",
+      "mass_error_ppm",
+      "charge_state_range",
+      "signal",
+      "assignment",
+      "interference_flag",
+      "exclusion_reason"
+    ]
+  },
+  "rule": "No empty row is a zero, a non-detection or a validated assay. Acquisition metadata and exclusions are mandatory."
+}

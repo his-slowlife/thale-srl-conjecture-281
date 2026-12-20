@@ -9,6 +9,7 @@
 - **[Project overview](grant/project_overview.md)** — current partner-facing narrative; also available as an [11-page PDF](docs/project-overview.pdf).
 - **[Stage 0 public-RNA feasibility](analysis/stage0_feasibility/stage0_feasibility.md)** and **[assay plan](protocol/stage0_assay_plan_v1_0.md)** — exploratory public-data limits and the proposed junction-assay gates.
 - **[H2 proteoform-assay feasibility](protocol/proteoform_assay_feasibility_v1_0.md)** and **[proteomics facility brief](grant/proteomics_technical_brief.md)** — sequence-specific measurement limits and the two standards-first pilots.
+- **[Pre-host computational design package](analysis/prehost_design/)** — executable RNA/proteomics design packs, synthetic LC-MS benchmark, editing inventory, binder sequence triage, and the executed R fixture check.
 - **[Collaboration brief](grant/collaboration_brief.md)** — concise entry point for a Lead PI and host institution.
 - **[Stage-Gate application](grant/anthropic_application.md)** — scope, decision gates, timeline, risk register, and budget.
 - **[Exploratory triangulation](analysis/model_predictions/splice_triangulation/splice_triangulation.md)** — completed SpliceAI/Pangolin/MMSplice analysis, with AlphaGenome 2 linked separately.
@@ -60,7 +61,7 @@ python3 analysis/power_planning.py --simulations 500 --output results/power.json
 
 Under the planning scenario of three clones per background-genotype cell, two batches per clone, two technical measurements per batch, and clone/batch/technical SDs of 0.10/0.10/0.05, the original 500-fit normal-reference scenario gave **85% power** among valid fits. This is a historical preliminary scenario, not an empirical guarantee.
 
-The completed [power calibration v2](analysis/power_calibration_v2/power_calibration_v2.md) provides 5,000 actual REML fits per primary scenario and 10,000 clone-level simulations. It confirms anti-conservative normal inference: **8.00% null rejection and 92.00% coverage** for three clones. Balanced clone-level t(8) inference gave **5.10% null rejection**, **94.90% coverage**, and **77.84% power** for the homogeneous 20% reduction. Four clones gave **90.23% clone-level power** under the same hypothetical variances, but this does not alter the frozen blinded-review expansion rule. Shared-batch scenarios and parametric-bootstrap sensitivity are reported separately; Kenward–Roger external validation remains pending.
+The completed [power calibration v2](analysis/power_calibration_v2/power_calibration_v2.md) provides 5,000 actual REML fits per primary scenario and 10,000 clone-level simulations. It confirms anti-conservative normal inference: **8.00% null rejection and 92.00% coverage** for three clones. Balanced clone-level t(8) inference gave **5.10% null rejection**, **94.90% coverage**, and **77.84% power** for the homogeneous 20% reduction. Four clones gave **90.23% clone-level power** under the same hypothetical variances, but this does not alter the frozen blinded-review expansion rule. Shared-batch scenarios and parametric-bootstrap sensitivity are reported separately. A [single-fixture R/lmerTest check](analysis/statistical_validation/) has now run with Kenward–Roger denominator df = 8; final-layout KR calibration remains pending.
 
 The completed [power sensitivity v3](analysis/power_sensitivity_v3/power_sensitivity_v3.md) adds **64 scenarios × 20,000 simulations** across 20%/35%/50% effects, over a grid in which **clone SD and batch SD move together** from 0.10 to 0.25 at a fixed technical SD of 0.05. For a 20% H1/H2 effect, three-clone power falls from **76.86% at SD 0.10** to **28.27% at SD 0.20**; four-clone values are **90.73%** and **38.52%**. The paired H3 model removes clone/batch intercepts but retains response heterogeneity: a 20% interaction has **48.74%/63.70%** power for three/four clones at response SD 0.10. These exploratory results strengthen the case for blinded variance review; they do not change the registered design.
 
@@ -121,7 +122,7 @@ If intact-protein validation fails, the protein endpoint is **not evaluable**; R
 
 ## Proposed statistical analysis addendum
 
-The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_v1_0.md) is **proposed, not active**. It prospectively defines clone-level Student t inference as the primary method if approved before unblinding, retains the original normal mixed model as sensitivity, freezes batch/plate metadata and randomization, and specifies a blinded 80%-power rule for retaining three or expanding to four clones. Activation requires PI/biostatistician approval and an immutable timestamp before confirmatory unblinding. The actual laboratory batch layout, blinded variances, and external KR calibration remain pending.
+The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_v1_0.md) is **proposed, not active**. It prospectively defines clone-level Student t inference as the primary method if approved before unblinding, retains the original normal mixed model as sensitivity, freezes batch/plate metadata and randomization, and specifies a blinded 80%-power rule for retaining three or expanding to four clones. Activation requires PI/biostatistician approval and an immutable timestamp before confirmatory unblinding. The actual laboratory batch layout, blinded variances, and final-layout KR calibration remain pending; the single-fixture R implementation check is complete.
 
 ## Repository map
 
@@ -136,6 +137,8 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 - [`analysis/evidence_audit/data_request_conjecture_281.md`](analysis/evidence_audit/data_request_conjecture_281.md) — exact inputs still needed for conjecture-specific read-level reproduction.
 - [`analysis/stage0_feasibility/`](analysis/stage0_feasibility/) — dated exploratory Snaptron analysis, sensitivity analyses, committed sample-level CSV, and reproduction code.
 - [`analysis/proteoform_assay/`](analysis/proteoform_assay/) — proteome-backed peptide screen, candidate table, provenance, and reproduction code.
+- [`analysis/prehost_design/`](analysis/prehost_design/) — executable RNA/proteomics designs, synthetic LC-MS benchmark, PAM/pegRNA inventory, and sequence-based binder triage.
+- [`analysis/statistical_validation/`](analysis/statistical_validation/) — executed single-fixture R/lmerTest check; final-layout calibration remains pending.
 - [`analysis/derive_srl_products.py`](analysis/derive_srl_products.py) — offline reference reproduction.
 - [`analysis/power_planning.py`](analysis/power_planning.py) — full hierarchical mixed-model scenarios.
 - [`analysis/power_scenario_results.json`](analysis/power_scenario_results.json) — original 500-simulation normal-reference scenario results.

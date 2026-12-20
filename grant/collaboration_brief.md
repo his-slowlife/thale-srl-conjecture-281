@@ -13,7 +13,8 @@ Test whether the common SRL one-base variant **rs58255304** causally changes lon
 - **Offline sequence lock:** 932-, 857-, 486-, and 473-aa products reconstructed from version-locked Ensembl/RefSeq records with independent HGVS checks and SHA-256 manifests.
 - **Exploratory triangulation:** AlphaGenome 2, SpliceAI, Pangolin, and MMSplice outputs preserve raw files, exact versions, coordinate locks, and limitations. The upstream donor weakens for DEL at `+199`, while the full-exon donor strengthens at `−27`; model agreement is not biological confirmation.
 - **Systematic evidence audit:** 35 claims distinguish primary-source verification, computational reproducibility, and unresolved causality. QRS effect scales and ancestry-specific denominators are reconciled.
-- **Statistical calibration:** clone-level inference, shared-batch stress tests, and a 64-scenario effect/variance grid with 20,000 simulations per scenario, including paired H3 interaction power.
+- **Statistical calibration:** clone-level inference, shared-batch stress tests, and a 64-scenario effect/variance grid with 20,000 simulations per scenario, including paired H3 interaction power. A single-fixture R/lmerTest implementation check has run; final-layout calibration remains prospective.
+- **Executable pre-host designs:** RNA primer/probe and IVT candidates, proteomics construct/mixture/transition specifications, synthetic LC-MS tests, GRCh38 guide/pegRNA inventory, and sequence-based binder triage, with explicit non-validation limits.
 - **Prospective governance:** modular pre-host protocol, a proposed—not active—statistical addendum, batch/plate metadata template, cross-artifact consistency tests, and final external freezing with the Lead PI before Stage 1 and confirmatory unblinding.
 
 ## Stage-Gate plan and public outputs

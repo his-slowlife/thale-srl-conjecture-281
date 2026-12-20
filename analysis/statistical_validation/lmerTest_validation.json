@@ -1,0 +1,23 @@
+{
+  "status": "external_R_validation",
+  "fixture_rows": 48,
+  "clones": 12,
+  "batches": 24,
+  "satterthwaite": {
+    "Sum Sq": 0.00495531597629543,
+    "Mean Sq": 0.00495531597629543,
+    "NumDF": 1,
+    "DenDF": 7.99992134996586,
+    "F value": 3.37576841241074,
+    "Pr(>F)": 0.103469039686908
+  },
+  "kenward_roger": {
+    "Sum Sq": 0.00495531597629545,
+    "Mean Sq": 0.00495531597629545,
+    "NumDF": 1,
+    "DenDF": 7.99999999999996,
+    "F value": 3.37576841241075,
+    "Pr(>F)": 0.103468674169446
+  },
+  "sessionInfo": ["R version 4.2.2 Patched (2022-11-10 r83330)", "Platform: x86_64-pc-linux-gnu (64-bit)", "Running under: Debian GNU/Linux 12 (bookworm)", "", "Matrix products: default", "BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.11.0", "LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.11.0", "", "locale:", " [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       ", " [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   ", " [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          ", "[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   ", "", "attached base packages:", "[1] stats     graphics  grDevices utils     datasets  methods   base     ", "", "loaded via a namespace (and not attached):", " [1] Rcpp_1.0.10         pillar_1.8.1        compiler_4.2.2     ", " [4] nloptr_2.0.3        boot_1.3-28.1       lme4_1.1-31        ", " [7] jsonlite_1.8.4      lifecycle_1.0.3     tibble_3.1.8       ", "[10] gtable_0.3.1        nlme_3.1-162        lattice_0.20-45    ", "[13] pkgconfig_2.0.3     rlang_1.0.6         Matrix_1.5-3       ", "[16] DBI_1.1.3           cli_3.6.0           parallel_4.2.2     ", "[19] dplyr_1.0.10        generics_0.1.3      vctrs_0.5.2        ", "[22] lmerTest_3.1-3      grid_4.2.2          tidyselect_1.2.0   ", "[25] glue_1.6.2          R6_2.5.1            fansi_1.0.4        ", "[28] minqa_1.2.5         ggplot2_3.4.1       purrr_1.0.1        ", "[31] tidyr_1.3.0         magrittr_2.0.3      scales_1.2.1       ", "[34] backports_1.4.1     MASS_7.3-58.2       splines_4.2.2      ", "[37] assertthat_0.2.1    pbkrtest_0.5.2      colorspace_2.1-0   ", "[40] numDeriv_2016.8-1.1 utf8_1.2.3          munsell_0.5.0      ", "[43] broom_1.0.3        "]
+}

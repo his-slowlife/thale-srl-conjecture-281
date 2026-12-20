@@ -104,7 +104,8 @@ power:
     clone_t_nested_c3_homogeneous_20_percent_power: 0.7784
     clone_t_nested_c4_homogeneous_20_percent_power: 0.9023
     shared_batch_warning: "Naive independent-clone inference is invalid for shared batches; null rejection was 0.1696"
-    kenward_roger: "external_R_lmerTest_validation_pending_not_run_here"
+    kenward_roger: "single_fixture_R_lmerTest_check_completed; final_layout_calibration_pending"
+    r_validation: "analysis/statistical_validation/validation_summary.json"
     rule: "No sample-size or inference rule changes without a formal dated protocol amendment before unblinding"
   sensitivity_v3:
     path: "analysis/power_sensitivity_v3/power_sensitivity_v3.md"
@@ -227,6 +228,15 @@ proteoform_assay:
   primary_candidate: "intact or middle-down LC-MS after deglycosylation, pending experimental validation"
   gates: "P0a/P0b synthetic-peptide and digestion pilots; P1 recombinant-mixture and parental-background controls"
   rule: "Sequence calculations and candidate enumeration do not establish assay performance, proteoform abundance, or H2"
+
+prehost_design:
+  path: "analysis/prehost_design/README.md"
+  provenance: "analysis/prehost_design/provenance.json"
+  status: "computational_design_and_synthetic_validation_no_laboratory_results"
+  modules: ["RNA assay candidates", "proteomics execution specifications", "synthetic LC-MS benchmark", "GRCh38 editing inventory", "sequence-based binder triage"]
+  r_validation: "analysis/statistical_validation/validation_summary.json"
+  limits: "No transcriptome-wide assay claim, genome-wide off-target call, structural model, binding claim or laboratory performance result"
+  rule: "Design candidates and synthetic tests support preparation only and do not activate H1-H4 or replace pilot experiments"
 
 statistical_addendum:
   path: "protocol/statistical_analysis_addendum_v1_0.md"

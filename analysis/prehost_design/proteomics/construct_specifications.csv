@@ -1,0 +1,9 @@
+product,construct,native_length_aa,tag_length_aa,expressed_length_aa,native_average_mass_Da,expressed_average_mass_Da,tag_sequence,sequence_role,validation_note
+SRL_932,untagged_sequence_matched,932,0,932,100830.3493,100830.3493,none,recombinant_standard_or_interference_control,Preferred reference material; production feasibility is not asserted.
+SRL_932,N_His8_TEV_G_alternative,932,15,947,100830.3493,102779.3689,HHHHHHHHENLYFQG,recombinant_standard_or_interference_control,Alternative only. TEV Q-downarrow-G cleavage leaves an N-terminal Gly scar; cleavage and removal must be measured.
+SRL_857,untagged_sequence_matched,857,0,857,92783.9248,92783.9248,none,recombinant_standard_or_interference_control,Preferred reference material; production feasibility is not asserted.
+SRL_857,N_His8_TEV_G_alternative,857,15,872,92783.9248,94732.9444,HHHHHHHHENLYFQG,recombinant_standard_or_interference_control,Alternative only. TEV Q-downarrow-G cleavage leaves an N-terminal Gly scar; cleavage and removal must be measured.
+SRL_486,untagged_sequence_matched,486,0,486,49136.4208,49136.4208,none,recombinant_standard_or_interference_control,Preferred reference material; production feasibility is not asserted.
+SRL_486,N_His8_TEV_G_alternative,486,15,501,49136.4208,51085.4404,HHHHHHHHENLYFQG,recombinant_standard_or_interference_control,Alternative only. TEV Q-downarrow-G cleavage leaves an N-terminal Gly scar; cleavage and removal must be measured.
+SRL_473,untagged_sequence_matched,473,0,473,54430.1331,54430.1331,none,recombinant_standard_or_interference_control,Preferred reference material; production feasibility is not asserted.
+SRL_473,N_His8_TEV_G_alternative,473,15,488,54430.1331,56379.1527,HHHHHHHHENLYFQG,recombinant_standard_or_interference_control,Alternative only. TEV Q-downarrow-G cleavage leaves an N-terminal Gly scar; cleavage and removal must be measured.

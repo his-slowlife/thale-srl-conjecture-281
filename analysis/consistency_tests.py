@@ -404,6 +404,29 @@ def main():
     assert pf_prov["environment"]["rounding"].startswith("decimal ROUND_HALF_UP")
     print("PASS proteoform-assay checksums, 932/857 geometry, intact separation, and count coherence")
 
+    prehost_root = ROOT / "analysis/prehost_design"
+    prehost_prov = json.loads((prehost_root / "provenance.json").read_text())
+    assert prehost_prov["status"] == "computational_design_and_synthetic_validation_no_laboratory_results"
+    for section in ("code_sha256", "source_sha256", "output_sha256"):
+        for relative, expected in prehost_prov[section].items():
+            actual = hashlib.sha256((ROOT / relative).read_bytes()).hexdigest()
+            assert actual == expected, f"Pre-host {section} mismatch: {relative}"
+    rna = json.loads((prehost_root / "rna/rna_design_summary.json").read_text())
+    assert rna["length_differences_nt"] == {"INS_reference_minus_upstream": 226, "full_exon_DEL_minus_upstream": 225}
+    assert rna["translation_lengths_aa"] == {"full_exon_DEL": 932, "upstream_bypass": 857}
+    assert "No transcriptome-wide" in rna["specificity_scope"]
+    editing = json.loads((prehost_root / "editing/editing_inventory_summary.json").read_text())
+    assert "genome-wide off-target search" in editing["not_performed"]
+    lcms = json.loads((prehost_root / "lcms/lcms_benchmark_summary.json").read_text())
+    assert lcms["status"] == "synthetic_pipeline_benchmark_not_instrument_validation"
+    binder = json.loads((prehost_root / "binder/binder_triage_summary.json").read_text())
+    assert binder["full_length_structure_model_status"].startswith("not_run")
+    r_validation = json.loads((ROOT / "analysis/statistical_validation/validation_summary.json").read_text())
+    assert r_validation["status"] == "single_fixture_R_implementation_check_completed_not_final_layout_calibration"
+    assert abs(r_validation["kenward_roger_denominator_df"] - 8) < 1e-6
+    assert study["power"]["calibration_v2"]["kenward_roger"].startswith("single_fixture")
+    print("PASS pre-host design provenance, exact template lengths, synthetic limits, and executed R fixture")
+
     figure_prov = json.loads((ROOT / "analysis/figures/provenance.json").read_text())
     assert figure_prov["status"] == "generated_scientific_display_assets_no_new_results"
     assert hashlib.sha256((ROOT / "analysis/generate_figures.py").read_bytes()).hexdigest() == figure_prov["code_sha256"]
