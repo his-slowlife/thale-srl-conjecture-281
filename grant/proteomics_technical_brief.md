@@ -137,4 +137,4 @@ feasibility work. Those decisions follow the answer rather than precede it.
 Reagents to be arranged with the facility: a synthetic peptide standard
 (optionally heavy-labelled) and recombinant 932 and 857 protein.
 
-Contact: Sergio Goriachev, independent researcher, polza.serzh@gmail.com
+Contact: Sergei Goriachev, independent researcher, hello@sergeigoriachev.com
