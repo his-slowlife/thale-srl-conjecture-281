@@ -64,12 +64,15 @@ def main():
     for required in ["clone_code", "batch_id", "plate_id", "shared_batch_group",
                      "randomization_block", "inclusion_status", "metadata_sha256"]:
         assert required in batch_header
-    print("PASS frozen PREREG hash and proposed-not-active statistical addendum")
+    print("PASS PREREG v1.2 hash and proposed-not-active statistical addendum")
 
     readme = (ROOT / "README.md").read_text()
     registered = (ROOT / "paper/registered_report.md").read_text()
     grant_text = (ROOT / "grant/anthropic_application.md").read_text()
-    assert "Frozen v1.2 versus later supplements" in readme
+    assert "Protocol v1.2 versus later supplements" in readme
+    assert "pre-data working draft, not an externally registered freeze" in readme
+    for stale in ["remains immutable", "preregistered and immutable", "Frozen v1.2"]:
+        assert stale not in readme, f"v1.2 is a pre-data draft, not a sealed freeze: {stale}"
     assert "Preregistered Experimental Protocol version 1.2" in registered
     assert "Exploratory model triangulation is complete" in grant_text
     assert "H4 is excluded from the base $120,000 critical path" in grant_text
