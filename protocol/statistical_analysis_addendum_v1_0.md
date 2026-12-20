@@ -2,19 +2,20 @@
 
 **Date:** 18 December 2026  
 **Status:** **PROPOSED — NOT ACTIVE; prospective approval required before confirmatory unblinding**  
-**Parent protocol:** PREREG v1.2, immutable narrative SHA-1 `c7109b913c9294ac8b27ae7d123817f64ae1dd32`  
+**Active plan:** modular `2.0-pre-host`, summarized in `protocol/study.yml`  
+**Archived baseline:** [PREREG v1.2](../paper/archive/preregistered_protocol_v1.2.md), preserved at Git blob SHA-1 `c7109b913c9294ac8b27ae7d123817f64ae1dd32`  
 **Evidence used for this proposal:** computational calibration only; no confirmatory biological outcome was inspected.
 
 ## 1. Regulatory relationship and activation
 
-This addendum does not rewrite PREREG v1.2 retrospectively. It becomes effective only after all of the following are complete:
+This addendum is a prospective module of the active pre-host plan and leaves the archived v1.2 bytes unchanged. It becomes effective only after all of the following are complete:
 
 1. written approval by the responsible PI and an independent biostatistician;
 2. a dated public or immutable repository timestamp before genotype-linked confirmatory outcomes are unblinded;
 3. a frozen batch/plate manifest and documented randomization;
 4. a blinded variance review recorded without background- or genotype-specific effect estimates.
 
-Until then, the parent protocol remains unchanged and this document is a draft, not authorization to switch tests after seeing results. If the addendum is not activated before unblinding, the original normal-reference analysis and its demonstrated calibration limitation must both be reported; the clone-level result may not be substituted silently.
+Until then, this document is a draft, not authorization to switch tests after seeing results. If the addendum is not activated before unblinding, the original normal-reference analysis and its demonstrated calibration limitation must both be reported; the clone-level result may not be substituted silently.
 
 H1–H4, the primary molecular endpoint, effect scale, minimum clear effect, multiplicity families, and biological interpretation rules are not changed.
 

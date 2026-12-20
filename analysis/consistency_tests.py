@@ -38,7 +38,8 @@ def main():
     print("PASS reference SHA-256 manifest")
 
     study = yaml.safe_load((ROOT / "protocol/study.yml").read_text())
-    assert study["protocol"]["version"] == "1.2"
+    assert study["protocol"]["version"] == "2.0-pre-host"
+    assert study["protocol"]["status"] == "modular_pre_host_protocol_no_results"
     for key, product in study["products"].items():
         if isinstance(product, dict) and "fasta" in product:
             assert len(fasta_sequence(ROOT / product["fasta"])) == product["residues"]
@@ -51,28 +52,30 @@ def main():
     assert design["minimum_clones_per_background_genotype_cell"] == 3
     print("PASS explicit clone/batch design arithmetic")
 
-    narrative_bytes = (ROOT / "paper/preregistered_protocol.md").read_bytes()
+    narrative_path = ROOT / "paper/archive/preregistered_protocol_v1.2.md"
+    narrative_bytes = narrative_path.read_bytes()
     narrative_blob = b"blob " + str(len(narrative_bytes)).encode() + b"\0" + narrative_bytes
     assert hashlib.sha1(narrative_blob).hexdigest() == "c7109b913c9294ac8b27ae7d123817f64ae1dd32"
+    assert study["protocol"]["archived_baseline"]["path"] == str(narrative_path.relative_to(ROOT))
+    assert study["protocol"]["archived_baseline"]["git_blob_sha1"] == hashlib.sha1(narrative_blob).hexdigest()
     addendum = (ROOT / "protocol/statistical_analysis_addendum_v1_0.md").read_text()
     assert "PROPOSED — NOT ACTIVE" in addendum
     assert "PI name and written approval | Pending" in addendum
     assert study["statistical_addendum"]["status"] == "proposed_not_active_pending_prospective_approval"
-    assert study["statistical_addendum"]["parent_prereg_sha1"] == "c7109b913c9294ac8b27ae7d123817f64ae1dd32"
+    assert study["statistical_addendum"]["archived_v1_2_sha1"] == "c7109b913c9294ac8b27ae7d123817f64ae1dd32"
     with open(ROOT / "protocol/batch_manifest_template.csv", newline="") as handle:
         batch_header = next(csv.reader(handle))
     for required in ["clone_code", "batch_id", "plate_id", "shared_batch_group",
                      "randomization_block", "inclusion_status", "metadata_sha256"]:
         assert required in batch_header
-    print("PASS PREREG v1.2 hash and proposed-not-active statistical addendum")
+    print("PASS archived v1.2 integrity and proposed-not-active statistical addendum")
 
     readme = (ROOT / "README.md").read_text()
-    registered = (ROOT / "paper/registered_report.md").read_text()
+    registered = (ROOT / "paper/archive/registered_report_v1.0.md").read_text()
     grant_text = (ROOT / "grant/anthropic_application.md").read_text()
-    assert "Protocol v1.2 versus later supplements" in readme
-    assert "pre-data working draft, not an externally registered freeze" in readme
-    for stale in ["remains immutable", "preregistered and immutable", "Frozen v1.2"]:
-        assert stale not in readme, f"v1.2 is a pre-data draft, not a sealed freeze: {stale}"
+    assert "Archived pre-host protocol drafts" in readme
+    assert "paper/archive/preregistered_protocol_v1.2.md" in readme
+    assert "paper/preregistered_protocol.md" not in readme
     assert "Preregistered Experimental Protocol version 1.2" in registered
     assert "Exploratory model triangulation is complete" in grant_text
     assert "H4 is excluded from the base $120,000 critical path" in grant_text
@@ -150,7 +153,7 @@ def main():
     assert round(100 * homogeneous["power_equal_weight_average"]) == 85
     assert null["power_equal_weight_average"] <= 0.10
     assert null["coverage_95_percent"] < 0.95
-    for relative in ["README.md", "paper/preregistered_protocol.md", "grant/anthropic_application.md"]:
+    for relative in ["README.md", "grant/anthropic_application.md"]:
         text = (ROOT / relative).read_text()
         assert "85%" in text, f"Current hierarchical power summary missing in {relative}"
         assert "approximately 80%" not in text, f"Outdated power wording in {relative}"

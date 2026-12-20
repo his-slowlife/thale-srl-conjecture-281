@@ -1,10 +1,18 @@
 protocol:
-  title: "Preregistered causal test of a common human SRL frameshift"
-  version: "1.2"
-  date: "2026-12-18"
-  status: "preregistered_experimental_protocol_proposal_no_results"
-  narrative_source: "paper/preregistered_protocol.md"
-  yaml_role: "machine-readable summary, not the sole preregistration source"
+  title: "Experimental protocol for a causal test of a common human SRL frameshift"
+  version: "2.0-pre-host"
+  date: "2026-12-20"
+  status: "modular_pre_host_protocol_no_results"
+  active_plan_documents:
+    - "protocol/stage0_assay_plan_v1_0.md"
+    - "protocol/proteoform_assay_feasibility_v1_0.md"
+    - "protocol/statistical_analysis_addendum_v1_0.md"
+    - "grant/anthropic_application.md"
+  archived_baseline:
+    path: "paper/archive/preregistered_protocol_v1.2.md"
+    version: "1.2"
+    git_blob_sha1: "c7109b913c9294ac8b27ae7d123817f64ae1dd32"
+  yaml_role: "machine-readable summary of the active pre-host plan, not an externally timestamped preregistration"
   conjecture:
     catalog: "Genome Gazing"
     id: 281
@@ -225,12 +233,12 @@ statistical_addendum:
   batch_manifest_template: "protocol/batch_manifest_template.csv"
   status: "proposed_not_active_pending_prospective_approval"
   proposed_primary: "clone-level factorial model with two-sided Student t inference for the unchanged equal-weight contrast"
-  parent_prereg_sha1: "c7109b913c9294ac8b27ae7d123817f64ae1dd32"
+  archived_v1_2_sha1: "c7109b913c9294ac8b27ae7d123817f64ae1dd32"
   activation_required: "PI and independent biostatistician approval, immutable timestamp before unblinding, frozen batch layout, and blinded variance review"
   clone_choice: "Retain three clones if blinded final-layout simulation reaches at least 80% power; otherwise expand to four only when that reaches at least 80%; never exceed four"
   batch_rule: "Actual sharing must be documented and calibrated; within-cell sharing invalidates naive independent-clone inference"
   kenward_roger: "Single-fixture implementation checks are insufficient; final-layout simulation calibration is required"
-  rule: "This draft does not modify PREREG v1.2 or authorize outcome-driven test selection"
+  rule: "This draft requires prospective PI and independent-biostatistician approval before experimental unblinding and does not authorize outcome-driven test selection"
 
 grant_stage_gate:
   path: "grant/anthropic_application.md"

@@ -9,7 +9,7 @@
 
 ## Purpose
 
-We are preparing a preregistered causal test of Conjecture 281 by reciprocal isogenic editing of rs58255304 in human iPSC-cardiomyocytes. The conjecture is the scientific object under test, and we are asking for the inputs needed to reproduce its own new analyses before we commit a nine-month experimental critical path to them.
+We are preparing a pre-host causal test of Conjecture 281 by reciprocal isogenic editing of rs58255304 in human iPSC-cardiomyocytes. The conjecture is the scientific object under test, and we are asking for the inputs needed to reproduce its own new analyses before we commit a nine-month experimental critical path to them.
 
 This is a request for reproducibility artifacts, not a challenge to the conclusions. Where we were able to check the conjecture against primary sources, it held up well, including to the last significant figure.
 
@@ -80,7 +80,7 @@ For the four public SRA projects, run-level manifests carry no access restrictio
 - Any reanalysis will be labeled **computational reproducibility**, never independent biological replication, consistent with the policy already in this repository.
 - Reproduction code, frozen manifests, and results will be released publicly, including results that fail to reproduce.
 - Discrepancies will be reported to you before publication, with the underlying tables.
-- The confirmatory hypotheses H1–H4, endpoints, and decision rules are frozen at PREREG v1.2, blob SHA-1 `c7109b913c9294ac8b27ae7d123817f64ae1dd32`. Nothing received here can retroactively alter them; it can only inform feasibility gates and prospective amendments made before unblinding.
+- The active working hypotheses H1–H4, endpoints, and decision rules are recorded in `protocol/study.yml`; the earlier v1.2 narrative is archived unchanged at Git blob SHA-1 `c7109b913c9294ac8b27ae7d123817f64ae1dd32`. Nothing received here can retroactively alter a dated analysis. Any protocol amendment will be prospective and the final host-specific plan will be externally frozen before Stage 1 and confirmatory unblinding.
 
 ## Minimum viable subset
 
@@ -94,7 +94,7 @@ The conjecture page carries a citation block and a grant application route but n
 
 ### Cover note
 
-> We are preparing a preregistered causal test of Genome Gazing 281, reciprocal isogenic editing of rs58255304 in iPSC-cardiomyocytes, and have completed a 35-claim audit of the conjecture against primary sources. The third-party evidence reproduced exactly, including the gnomAD genotype counts, the Suhre plasma peptide association, the Young QRS effect and denominators, and the Open Targets colocalization, which we re-queried live.
+> We are preparing a pre-host causal test of Genome Gazing 281, reciprocal isogenic editing of rs58255304 in iPSC-cardiomyocytes, and have completed a 35-claim audit of the conjecture against primary sources. The third-party evidence reproduced exactly, including the gnomAD genotype counts, the Suhre plasma peptide association, the Young QRS effect and denominators, and the Open Targets colocalization, which we re-queried live.
 >
 > The results original to the conjecture are the ones we cannot check, because the page reports summary values without the sample manifest or allele-assignment code behind them. That includes the 0.39 long-exon allelic ratio, the 45/3,649 and 665/143 splice-read counts, the 6%/16% and 13%/32% in-frame percentages, and the 695/759 long-read classification.
 >

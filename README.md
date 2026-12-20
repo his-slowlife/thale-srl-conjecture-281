@@ -1,6 +1,6 @@
 # Thale × Claude Conjecture 281
 
-**Preregistered experimental protocol for a causal test of a common human SRL frameshift affecting sarcalumenin isoforms and cardiac calcium handling.**
+**Modular pre-host experimental protocol for a causal test of a common human SRL frameshift affecting sarcalumenin isoforms and cardiac calcium handling.**
 
 ## For prospective academic lab partners — start here
 
@@ -19,31 +19,13 @@
 
 ## Status
 
-**Protocol version 1.2.** The repository contains the scientific protocol, offline sequence snapshots, checksum manifests, full hierarchical power simulations, consistency tests, and scientific narrative for an Anthropic Exploration Grant. **No new biological results are reported.** Separate supplementary reports contain exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice predictions; these are not confirmatory evidence and are not incorporated into H1–H4. A systematic public-evidence audit separates verified source values, computational reproducibility, and unresolved claims.
+**Active protocol: modular `2.0-pre-host`.** The current plan consists of the [Stage 0 assay plan](protocol/stage0_assay_plan_v1_0.md), [H2 proteoform-assay plan](protocol/proteoform_assay_feasibility_v1_0.md), [proposed statistical addendum](protocol/statistical_analysis_addendum_v1_0.md), and [Stage-Gate application](grant/anthropic_application.md). The repository also contains offline sequence snapshots, checksum manifests, hierarchical power simulations, consistency tests, and scientific documentation for an Anthropic Exploration Grant. **No new biological results are reported.** Supplementary model predictions and public-data analyses remain exploratory and are not confirmatory evidence.
 
-Two dated feasibility supplements ask whether the study's two endpoints can be measured at all. [Stage 0](analysis/stage0_feasibility/stage0_feasibility.md) finds the long exon expressed in hiPSC-CM with depth as the binding constraint, and claims no equivalence with adult myocardium. The [proteoform assay screen](analysis/proteoform_assay/) finds no viable positive-mode junction peptide for the 857-aa product and moves H2 to intact or middle-down MS. **The computational package is validated; the experimental assays are not.** Nothing in this repository measures anything in a cell. The reviewed snapshot is tagged `v1.0.1-computational`.
+This is a **pre-host experimental protocol / Stage 1 Registered Report proposal**, not a formally accepted Registered Report. The host-specific protocol will be approved with the Lead PI and externally timestamped before Stage 1 and confirmatory unblinding. Formal Stage 1 status requires journal peer review before confirmatory results are known.
 
-This is a **preregistered experimental protocol / Stage 1 Registered Report proposal**, not a formally accepted Registered Report. Formal Stage 1 status requires journal peer review before confirmatory results are known. The protocol is version-controlled here and is **not deposited in an external registry**; that deposit belongs to the PI-approved revision described below.
+### Archived pre-host protocol drafts
 
-### Protocol v1.2 versus later supplements
-
-Protocol v1.2 is recorded at Git blob SHA-1 `c7109b913c9294ac8b27ae7d123817f64ae1dd32` and is not edited in place. Later work is published as dated supplements, so every divergence is visible rather than silent, and the crosswalk below is that record.
-
-It is a pre-data working draft, not an externally registered freeze. A freeze exists to stop hypotheses, endpoints and decision rules from moving once data could move them; no biological data exist here and no host PI has approved the design, so revision at this stage is ordinary pre-experimental work rather than a breach. The version deposited to an external registry is the one the PI co-signs before Stage 1, carrying the host's cell lines, assays and batch layout. Until then, statements in v1.2 must be read with this crosswalk rather than treated as current execution status.
-
-| v1.2 text | Current dated supplement | Status |
-|---|---|---|
-| AlphaGenome 2 “has not been run” | [AlphaGenome 2 report](analysis/model_predictions/alphagenome_results.md), 18 December 2026 | Completed exploratory predictions; no H1–H4 change and no biological replication |
-| Original 500-simulation, normal-reference power summary | [Power calibration v2](analysis/power_calibration_v2/power_calibration_v2.md) | Completed exploratory calibration; original 85% scenario is historical, not final calibrated power |
-| Single low-variance planning point | [Power sensitivity v3](analysis/power_sensitivity_v3/power_sensitivity_v3.md) | Completed 64-scenario effect/variance grid and paired-H3 analysis; no design-rule change |
-| Normal mixed-model contrast as primary inference | [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_v1_0.md) | Clone-level Student t inference is proposed, **not active**, pending prospective approval and final-layout calibration |
-| Broad H1–H4 experimental narrative | [Stage-Gate grant plan](grant/anthropic_application.md) | H1/H2 form the base molecular test; H3 is conditional; H4 is a separately resourced stretch aim |
-| “AspN-PRM is a candidate only” for the 857-aa junction | [Proteoform assay feasibility v1.0](protocol/proteoform_assay_feasibility_v1_0.md) and its [screen](analysis/proteoform_assay/) | A prespecified eight-protease screen finds **no** viable positive-mode junction peptide, AspN included, so bottom-up leaves the primary position; intact or middle-down becomes the justified strategy, supported by calculation and unvalidated in matrix. Frozen text already held that subtraction is not confirmatory; the screen shows it measures a different quantity, since `total − 932` equals `857 + 486 + 473`. Gates P0a, P0b and P1 need no edited clones |
-| Native long-exon expression in the model assumed, untested | [Stage 0 public RNA-seq feasibility](analysis/stage0_feasibility/stage0_feasibility.md) and its [assay plan](protocol/stage0_assay_plan_v1_0.md) | The long exon is expressed in hiPSC-CM and depth, not absence, is the binding constraint. **No equivalence with adult myocardium is claimed**, and the one interval excluding zero is not robust across endpoint definitions and sample inclusion rules. Assay plan with LoD, LoQ, recovery and six gates exists, unexecuted |
-| No systematic source-to-claim audit in the frozen text | [Conjecture 281 evidence audit](analysis/evidence_audit/conjecture_281_evidence_audit.md) and [35-row claim matrix](analysis/evidence_audit/claim_evidence_matrix.csv) | Completed computational source verification; unresolved causal claims remain unresolved |
-| No multi-model splice triangulation in the frozen text | [SpliceAI/Pangolin/MMSplice report](analysis/model_predictions/splice_triangulation/splice_triangulation.md) | Completed exploratory model comparison; no biological confirmation and no H1–H4 change |
-
-Later supplements do not silently alter the hypotheses, endpoints, or decision rules of v1.2; each divergence appears above with its date, and a revision that changes them must do the same. Any operational clarification, including the protein-denominator definition, requires prospective approval before confirmatory unblinding.
+[PREREG v1.2](paper/archive/preregistered_protocol_v1.2.md) is retained byte-for-byte as a historical baseline at Git blob SHA-1 `c7109b913c9294ac8b27ae7d123817f64ae1dd32`; the earlier Registered Report draft is archived alongside it. These documents are not the active execution plan. Later amendments must be explicit, prospective, and externally frozen before confirmatory data collection or unblinding.
 
 ## Scientific question
 
@@ -55,7 +37,7 @@ The project tests [Claude Conjecture Genome Gazing 281](https://conjectures.clau
 2. **Functional:** SERCA2a stability and calcium reuptake under basal and chronic-pacing conditions.
 3. **Geroscience interpretation:** possible relevance to cardiac resilience and age-related loss of reserve. This is not a demonstration of a geroprotector or clinical benefit.
 
-## Computational validation in version 1.2
+## Computational validation package
 
 ### Offline sequence lock
 
@@ -139,11 +121,11 @@ If intact-protein validation fails, the protein endpoint is **not evaluable**; R
 
 ## Proposed statistical analysis addendum
 
-The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_v1_0.md) is **proposed, not active**. It prospectively defines clone-level Student t inference as the primary method if approved before unblinding, retains the original normal mixed model as sensitivity, freezes batch/plate metadata and randomization, and specifies a blinded 80%-power rule for retaining three or expanding to four clones. It does not modify PREREG v1.2 without PI/biostatistician approval and an immutable timestamp. The actual laboratory batch layout, blinded variances, and external KR calibration remain pending.
+The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_v1_0.md) is **proposed, not active**. It prospectively defines clone-level Student t inference as the primary method if approved before unblinding, retains the original normal mixed model as sensitivity, freezes batch/plate metadata and randomization, and specifies a blinded 80%-power rule for retaining three or expanding to four clones. Activation requires PI/biostatistician approval and an immutable timestamp before confirmatory unblinding. The actual laboratory batch layout, blinded variances, and external KR calibration remain pending.
 
 ## Repository map
 
-- [`paper/preregistered_protocol.md`](paper/preregistered_protocol.md) — current narrative protocol v1.2.
+- [`paper/archive/`](paper/archive/) — archived pre-host drafts v1.0/v1.2; not the active execution plan.
 - [`protocol/study.yml`](protocol/study.yml) — machine-readable summary, not the sole preregistration source.
 - [`protocol/statistical_analysis_addendum_v1_0.md`](protocol/statistical_analysis_addendum_v1_0.md) — proposed, not active, prospective inference and batch-layout addendum.
 - [`protocol/batch_manifest_template.csv`](protocol/batch_manifest_template.csv) — required laboratory batch/plate/randomization metadata template.
@@ -159,24 +141,13 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 - [`analysis/power_scenario_results.json`](analysis/power_scenario_results.json) — original 500-simulation normal-reference scenario results.
 - [`analysis/power_calibration_v2/`](analysis/power_calibration_v2/) — 5,000-fit mixed-model calibration, 10,000-simulation clone-level inference, bootstrap and shared-batch sensitivity.
 - [`analysis/power_sensitivity_v3/`](analysis/power_sensitivity_v3/) — 64-scenario effect/variance grid and paired H3 interaction-power analysis.
-- [`analysis/stage0_feasibility/`](analysis/stage0_feasibility/) — public RNA-seq test of whether the long exon is expressed in the model, with depth, classification and denominator sensitivities.
-- [`analysis/proteoform_assay/`](analysis/proteoform_assay/) — prespecified eight-protease peptide screen against the reviewed human proteome, and the intact-mass arithmetic.
-- [`protocol/stage0_assay_plan_v1_0.md`](protocol/stage0_assay_plan_v1_0.md) — dPCR versus targeted RNA-seq versus minigene, with LoD, LoQ, recovery and six go/no-go gates.
-- [`protocol/proteoform_assay_feasibility_v1_0.md`](protocol/proteoform_assay_feasibility_v1_0.md) — how the 932 and 857 proteoforms would actually be measured, and the gates that decide it.
 - [`analysis/consistency_tests.py`](analysis/consistency_tests.py) — cross-artifact consistency tests.
 - [`analysis/model_predictions/`](analysis/model_predictions/) — exploratory model pipelines and supplementary results.
 - [`reference/`](reference/) — locked input and derived sequences with checksums.
 - [`grant/project_overview.md`](grant/project_overview.md) — current partner-facing project narrative.
 - [`grant/anthropic_application.md`](grant/anthropic_application.md) — scientific grant narrative and submission blockers.
-<<<<<<< HEAD
-- [`grant/collaboration_brief.md`](grant/collaboration_brief.md) — entry point for a prospective Lead PI.
-- [`grant/project_overview.md`](grant/project_overview.md) — partner-facing overview, source of the built page.
-- [`grant/proteomics_technical_brief.md`](grant/proteomics_technical_brief.md) — the ask to a proteomics facility.
-- [`docs/`](docs/) — the overview built as a self-contained page and an 11-page PDF.
-=======
 - [`grant/proteomics_technical_brief.md`](grant/proteomics_technical_brief.md) — two-pilot technical brief for a proteomics facility.
 - [`docs/project-overview.pdf`](docs/project-overview.pdf) — 11-page partner-ready overview.
->>>>>>> 7fe2c08 (Fix partner audit regressions and harden reproducibility)
 - [`data/datasets.yml`](data/datasets.yml) — data resources, audit statuses, and provenance rules.
 
 ## Consistency checks
@@ -185,7 +156,7 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 python3 analysis/consistency_tests.py
 ```
 
-The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, original and calibrated power summaries, exploratory splice-output consistency, evidence-audit checksums and key values, and an actual hierarchical mixed-model fit. An optional `--word` argument checks an external DOCX copy of the protocol against its original key values; no such copy is committed here, so the check runs only when a path is supplied. The DOCX is not claimed to contain the later supplementary audit or calibration.
+The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, original and calibrated power summaries, exploratory splice-output consistency, evidence-audit checksums and key values, and an actual hierarchical mixed-model fit. An optional `--word` argument checks the frozen DOCX against its original key values; the DOCX is not claimed to contain the later supplementary audit or calibration.
 
 ## Exploratory models
 

@@ -1,8 +1,10 @@
 # Stage 0 assay plan v1.0
 
-**Status:** new protocol document, drafted 2026-12-19. It does not modify
-PREREG v1.2, H1–H4, endpoints, or decision rules. It specifies how the Stage 0
-expression gate is measured and which assay becomes primary for Stage 1.
+**Status:** active module of the modular `2.0-pre-host` plan, drafted 2026-12-19 and
+updated 2026-12-20. The archived v1.2 baseline remains unchanged. This module
+specifies how the Stage 0 expression gate is measured and which assay becomes
+primary for Stage 1; final activation requires host-specific approval and an
+external timestamp before Stage 1 and confirmatory unblinding.
 **Prerequisite reading:** [`analysis/stage0_feasibility/stage0_feasibility.md`](../analysis/stage0_feasibility/stage0_feasibility.md).
 
 ## Why this document exists

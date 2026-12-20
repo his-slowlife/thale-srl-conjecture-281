@@ -1,4 +1,4 @@
-# Computational reproducibility — protocol v1.2
+# Computational reproducibility — modular pre-host protocol
 
 ## Validation layers
 
@@ -42,7 +42,7 @@ Key distinctions:
 - the conjecture-specific allele-specific RNA and long-read estimates remain not independently recomputed until exact sample manifests and read-level code are available, which are requested in [`evidence_audit/data_request_conjecture_281.md`](evidence_audit/data_request_conjecture_281.md);
 - Young et al. Supplementary Data 8 resolves the QRS sample sizes and scales: 142,414 is the multi-ancestry rs58255304 N, 172,518 is the European variant N, and 212,199 is the study-wide European maximum; DEL effects are +0.0267 SD and +0.2097 ms in separate analyses.
 
-Reproduction commands and source limitations are documented in the audit. These analyses do not modify PREREG v1.2 or H1–H4.
+Reproduction commands and source limitations are documented in the audit. These dated analyses leave the archived v1.2 baseline unchanged and do not independently confirm H1–H4.
 
 ## Stage 0 feasibility — is the long exon expressed in the model?
 
@@ -54,7 +54,7 @@ python3 analysis/stage0_feasibility/srl_junction_feasibility.py
 
 All three competing junctions are annotated, and 53.8% of 707 public hiPSC-CM samples carry at least one long-exon read, so the splice-route biology the conjecture describes is present in the model. Whether it is routed as in tissue is unresolved: conditioned on samples with at least 20 SRL junction reads, the per-sample long-exon share is 0.1985 against 0.1905, a difference of +0.008 with a 95% bootstrap interval of [−0.030, +0.054], while the mean bypass fraction differs by −0.117 with an interval excluding zero. That one interval is the least robust number in the analysis: its sign flips under a stricter sample labelling, and under the alternative endpoint definition that counts bypass against all SRL junction reads rather than long-exon reads only, the difference becomes +0.0066 with an interval covering zero. Those are two estimands over different sample sets, so neither refutes the other, but together they show the apparent difference is not robust across endpoint definitions and sample inclusion rules. No equivalence is claimed, and no population-level donor-routing claim is supported either. The constraint is depth: median SRL junction depth is 2 in hiPSC-CM against 82.5 in adult heart, and only 8.1% of hiPSC-CM samples reach a depth at which proportions are estimable. Fetal heart sits near adult tissue, so the shortfall is a property of the hiPSC-CM preparation rather than of developmental stage alone.
 
-This is exploratory analysis of third-party public data. It does not modify PREREG v1.2 or H1–H4, authorize a maturation protocol, or measure any donor line used here.
+This is exploratory analysis of third-party public data. It does not authorize a maturation protocol, measure any donor line used here, or provide confirmatory evidence for the active pre-host hypotheses.
 
 ## Full hierarchical power analysis
 

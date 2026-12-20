@@ -1,9 +1,11 @@
 # SRL proteoform assay feasibility (H2) v1.0
 
-**Status:** new protocol document, drafted 2026-12-20. It does not modify
-PREREG v1.2, H1–H4, endpoints, or decision rules. It identifies H2's binding
+**Status:** active module of the modular `2.0-pre-host` plan, drafted 2026-12-20.
+The archived v1.2 baseline remains unchanged. This module identifies H2's binding
 analytical risk, removes one measurement strategy from the primary position,
-and places the proposed replacement behind an early experimental gate.
+and places the proposed replacement behind an early experimental gate. Final
+activation requires host-specific approval and an external timestamp before
+Stage 1 and confirmatory unblinding.
 **Computed by:** [`analysis/proteoform_assay/srl_proteoform_assay.py`](../analysis/proteoform_assay/srl_proteoform_assay.py)
 against the checksum-locked UniProt reviewed human proteome.
 

@@ -1,8 +1,9 @@
 # Anthropic Exploration Grant — Thale / SRL Conjecture 281
 
 **Conjecture:** [Genome Gazing 281](https://conjectures.claude.com/genome-gazing/281)  
-**Project:** A preregistered causal test of a common human SRL frameshift, sarcalumenin proteoforms, and cardiac calcium handling  
-**Parent protocol:** Version 1.2, 18 December 2026, pre-data draft pending PI co-signature  
+**Project:** A pre-host causal test of a common human SRL frameshift, sarcalumenin proteoforms, and cardiac calcium handling  
+**Active protocol:** Modular `2.0-pre-host`; final host-specific protocol to be externally timestamped before Stage 1 and confirmatory unblinding  
+**Archived baseline:** [PREREG v1.2](../paper/archive/preregistered_protocol_v1.2.md), 18 December 2026; historical, not the active execution plan  
 **Application status:** Scientific draft for adaptation with an eligible host laboratory; no host capability, empirical assay performance, or funding outcome is asserted.  
 **Partner overview:** [11-page PDF](../docs/project-overview.pdf).
 
@@ -88,7 +89,7 @@ Run in parallel with host-line onboarding and initial editing design:
 - Direct full-exon and upstream-junction RNA assays, allele-specific RNA analysis where informative, long-read isoform structure, and explicit mapping-bias controls.
 - Independent 932-aa peptide and intact/size-resolved evidence; direct 857-junction detection and 486-aa search. RNA cannot substitute for a failed protein-identity endpoint.
 
-**Protein denominator clarification before activation.** The frozen v1.2 phrase “normalized to total SRL” will not be interpreted after seeing results. A prospective assay addendum must lock the operational denominator and any protocol amendment before unblinding. For planning, the panel distinguishes:
+**Protein denominator clarification before activation.** The archived v1.2 phrase “normalized to total SRL” will not be interpreted after seeing results. A prospective assay addendum must lock the operational denominator and any protocol amendment before unblinding. For planning, the panel distinguishes:
 
 1. absolute 932-aa abundance normalized to cardiomyocyte/SR markers and total protein;
 2. the within-long-form ratio **932/(932+857)**, measured independently of RNA amount;
@@ -200,7 +201,7 @@ Conjecture 281 was published **17 December 2026** and carried an active applicat
 
 **Ready in the repository**
 
-- Protocol v1.2 recorded at a fixed narrative hash and never edited in place; later work is separated into dated supplements, so every divergence is visible. External registration follows PI co-signature, before Stage 1.
+- Modular `2.0-pre-host` execution documents, with v1.2 preserved unchanged in `paper/archive/` and final external freezing required before Stage 1 and confirmatory unblinding.
 - Offline sequence lock and four-product FASTA resources.
 - Completed exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice outputs with raw files and limitations.
 - Thirty-five-claim evidence audit, QRS source reconciliation, and public-data provenance.
