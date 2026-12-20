@@ -77,7 +77,7 @@ No suitable zero- or one-missed-cleavage tryptic peptide unique to the 857-aa ju
 
 ## 5. Reviewed-proteome cross-check
 
-The audited reference is UniProt reviewed human proteins plus reviewed isoforms, 42,581 records, downloaded 18 December 2026. The dynamic URL, byte count, record count, and SHA-256 are locked in `reference/proteome_manifest.json`. The large FASTA is not committed to GitHub.
+The audited reference is UniProt reviewed human proteins plus reviewed isoforms, **42,560 sequence records**, downloaded 18 December 2026. The earlier value of 42,581 counted every `>` character; 21 protein descriptions contain an additional `>` and are not additional records. The dynamic URL, byte count, record count, and SHA-256 are locked in `reference/proteome_manifest.json`. The large FASTA is not committed to GitHub.
 
 Download and verify the matching snapshot:
 

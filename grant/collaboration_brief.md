@@ -62,4 +62,9 @@ The third question is self-contained and needs no cells and no editing. It is wr
 - [SRL/proteoform figure](../analysis/figures/srl_locus_proteoforms.svg)
 - [Power heatmap](../analysis/figures/power_sensitivity_v3_heatmap.svg)
 
+## Contact
+
+**Sergei Goriachev**, independent researcher  
+[hello@sergeigoriachev.com](mailto:hello@sergeigoriachev.com)
+
 All confirmatory outcomes, including negative and inconclusive results, are intended for public release with dated deviations. No laboratory capability, empirical assay performance, or funding outcome is asserted in this brief.

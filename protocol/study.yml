@@ -190,12 +190,35 @@ evidence_audit:
   path: "analysis/evidence_audit/conjecture_281_evidence_audit.md"
   matrix: "analysis/evidence_audit/claim_evidence_matrix.csv"
   manifest: "analysis/evidence_audit/source_manifest.json"
+  data_request: "analysis/evidence_audit/data_request_conjecture_281.md"
   status: "completed_computational_reproducibility"
   scope: "gnomAD, GTEx/Open Targets summaries, GWAS Catalog, plasma proteomics, public RNA-seq inventory, and mechanistic literature"
   causal_limit: "QRS/exon H4 does not identify rs58255304 as causal; PIP and CLPP must be reported"
   qrs_reconciliation: "Young Data 8 verifies +0.0267 SD and +0.2097 ms per DEL; multi-ancestry variant N=142414, European variant N=172518, conditional-table N=171334, and study-wide European maximum N=212199 are distinct"
   unresolved: "The 0.39 allele-specific RNA estimate, splice-read counts, homozygote percentages, and long-read classifications require a frozen sample manifest and read-level code"
   rule: "Evidence-audit results do not modify H1-H4, endpoints, or decision rules"
+
+stage0_feasibility:
+  path: "analysis/stage0_feasibility/stage0_feasibility.md"
+  code: "analysis/stage0_feasibility/srl_junction_feasibility.py"
+  assay_plan: "protocol/stage0_assay_plan_v1_0.md"
+  status: "exploratory_public_data_analysis_no_prereg_change"
+  evidence_label: "computational_reproducibility"
+  query_date: "2026-12-19"
+  primary_ratio: "bypass/(full+bypass), the mechanistic donor-choice ratio"
+  sensitivity_ratio: "bypass/(full+bypass+short), including exon skipping and a different sample set"
+  equivalence_claimed: false
+  rule: "Public third-party junction data are feasibility context, not donor-line evidence, population-level equivalence, or a change to H1-H4"
+
+proteoform_assay:
+  path: "protocol/proteoform_assay_feasibility_v1_0.md"
+  code: "analysis/proteoform_assay/srl_proteoform_assay.py"
+  results: "analysis/proteoform_assay/proteoform_assay_feasibility.json"
+  facility_brief: "grant/proteomics_technical_brief.md"
+  status: "exploratory_in_silico_assay_feasibility_no_prereg_change"
+  primary_candidate: "intact or middle-down LC-MS after deglycosylation, pending experimental validation"
+  gates: "P0a/P0b synthetic-peptide and digestion pilots; P1 recombinant-mixture and parental-background controls"
+  rule: "Sequence calculations and candidate enumeration do not establish assay performance, proteoform abundance, or H2"
 
 statistical_addendum:
   path: "protocol/statistical_analysis_addendum_v1_0.md"

@@ -16,6 +16,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "analysis/figures"
+RUN_DATE = "2026-12-20"
 COLORS = {
     "ink": "#18313B", "teal": "#2F6F73", "light_teal": "#8FB8B5",
     "gold": "#C58B3A", "maroon": "#8D4C5C", "gray": "#78858A",
@@ -63,7 +64,7 @@ def wrap_embedded_pngs(path, width=76):
 def save(fig, stem, png_dir=None):
     OUT.mkdir(parents=True, exist_ok=True)
     svg = OUT / f"{stem}.svg"
-    fig.savefig(svg, format="svg", bbox_inches="tight", metadata={"Date": "2026-12-18"})
+    fig.savefig(svg, format="svg", bbox_inches="tight", metadata={"Date": RUN_DATE})
     wrap_embedded_pngs(svg)
     if png_dir:
         png_dir.mkdir(parents=True, exist_ok=True)
@@ -95,13 +96,17 @@ def proteoform_figure(png_dir=None):
         locus.plot([x, x], [-.35, .65], color=color, lw=2)
         locus.scatter([x], [0], s=55, color=color, zorder=4, edgecolor="white", linewidth=.8)
         locus.text(x, y, label, ha="center", va="center", fontsize=11, color=color)
-    locus.annotate("DEL: full-exon route", xy=(4207900, -.05), xytext=(4207850, -.72),
+    locus.annotate("DEL: full-exon route", xy=(4206727, -.05), xytext=(4207850, -.72),
                    arrowprops={"arrowstyle": "->", "color": COLORS["teal"], "lw": 1.8},
                    color=COLORS["teal"], fontsize=11, ha="center")
     locus.annotate("INS/reference: upstream bypass route", xy=(4206953, -.05),
-                   xytext=(4206100, -.72),
+                   xytext=(4206600, -.72),
                    arrowprops={"arrowstyle": "->", "color": COLORS["gold"], "lw": 1.8},
                    color=COLORS["gold"], fontsize=11, ha="left")
+    locus.annotate("", xy=(4206600, 1.95), xytext=(4208200, 1.95),
+                   arrowprops={"arrowstyle": "->", "color": COLORS["gray"], "lw": 1.4})
+    locus.text(4207400, 2.08, "transcription 5′→3′ (minus strand)",
+               ha="center", fontsize=10, color=COLORS["gray"])
 
     ax = fig.add_subplot(grid[1])
     products = [
@@ -210,7 +215,7 @@ def main():
     ]
     provenance = {
         "status": "generated_scientific_display_assets_no_new_results",
-        "run_date": "2026-12-18",
+        "run_date": RUN_DATE,
         "font": font_description,
         "code_sha256": sha256(Path(__file__)),
         "source_sha256": {

@@ -1,0 +1,13 @@
+# Hash-locked scientific artifacts must have identical bytes on every checkout.
+* text=auto eol=lf
+
+# Binary assets must never pass through end-of-line conversion.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
+*.docx binary
+*.zip binary

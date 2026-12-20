@@ -92,13 +92,34 @@ def main():
     brief = (ROOT / "grant/collaboration_brief.md").read_text()
     assert "https://conjectures.claude.com/genome-gazing/281" in brief
     assert "conjectures.claude.com/c/281" not in brief
+    assert "## Contact" in brief and "Sergei Goriachev" in brief
+    assert "hello@sergeigoriachev.com" in brief
+    assert "splice-route proportions match adult myocardium" not in grant_text
+    assert "tissue equivalence remains unresolved" in grant_text
+    assert "../analysis/figures/srl_locus_proteoforms.svg" in grant_text
+    assert "../analysis/figures/power_sensitivity_v3_heatmap.svg" in grant_text
+    assert "../docs/project-overview.pdf" in grant_text
+    for relative in (
+        "analysis/stage0_feasibility/", "analysis/proteoform_assay/",
+        "protocol/stage0_assay_plan_v1_0.md",
+        "protocol/proteoform_assay_feasibility_v1_0.md",
+        "analysis/evidence_audit/data_request_conjecture_281.md",
+        "grant/project_overview.md", "grant/proteomics_technical_brief.md",
+        "docs/project-overview.pdf",
+    ):
+        assert relative in readme, f"README omits current module: {relative}"
+    assert study["stage0_feasibility"]["equivalence_claimed"] is False
+    assert study["proteoform_assay"]["status"] == "exploratory_in_silico_assay_feasibility_no_prereg_change"
+    sequence_audit_text = (ROOT / "analysis/sequence_audit.md").read_text()
+    assert "42,560 sequence records" in sequence_audit_text
+    assert "42,581 records" not in sequence_audit_text
     workflow = (ROOT / ".github/workflows/consistency.yml").read_text()
     assert "analysis/derive_srl_products.py" in workflow
     assert "analysis/consistency_tests.py" in workflow
     assert (ROOT / "LICENSE").is_file()
-    for snapshot_copy in (ROOT / "reference/snapshots").glob("SRL_*.fasta"): 
-        canonical = ROOT / "reference/derived" / snapshot_copy.name
-        assert canonical.is_file() and snapshot_copy.read_bytes() == canonical.read_bytes()
+    assert not list((ROOT / "reference/snapshots").glob("SRL_*.fasta")), (
+        "Derived SRL FASTAs belong only in reference/derived; snapshot copies are forbidden"
+    )
     print("PASS version crosswalk, Stage-Gate grant, license, and derived-FASTA consistency")
 
     ensembl = json.loads((ROOT / "reference/snapshots/rs58255304.variant_lock.json").read_text())
@@ -263,6 +284,10 @@ def main():
     for relative, expected in stage0_prov["output_sha256"].items():
         actual = hashlib.sha256((stage0_root / relative).read_bytes()).hexdigest()
         assert actual == expected, f"Stage-0 feasibility output checksum mismatch: {relative}"
+    assert "* text=auto eol=lf" in (ROOT / ".gitattributes").read_text()
+    for relative in ("depth_distribution.csv", "group_summary.csv", "srl_junction_samples.csv"):
+        assert b"\r" not in (stage0_root / relative).read_bytes(), f"Non-LF CSV: {relative}"
+    assert 'csv.writer(handle, lineterminator="\\n")' in (stage0_root / "srl_junction_feasibility.py").read_text()
     stage0 = json.loads((stage0_root / "junction_feasibility.json").read_text())
     assert stage0["evidence_label"] == "computational_reproducibility"
     assert {"J_full_exon", "J_bypass", "J_short_form"} == set(stage0["junctions"])
@@ -385,6 +410,10 @@ def main():
         path = ROOT / relative
         assert path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == expected
         assert path.read_text().startswith("<?xml") and "<svg" in path.read_text()
+    figure_code = (ROOT / "analysis/generate_figures.py").read_text()
+    assert 'locus.annotate("DEL: full-exon route", xy=(4206727, -.05)' in figure_code
+    assert "xytext=(4206100" not in figure_code
+    assert "transcription 5′→3′ (minus strand)" in figure_code
     print("PASS partner brief, CI template, and reproducible SVG figure checksums")
 
     power_module = load_module("power", "analysis/power_planning.py")

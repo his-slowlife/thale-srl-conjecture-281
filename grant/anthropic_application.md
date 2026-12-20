@@ -3,7 +3,8 @@
 **Conjecture:** [Genome Gazing 281](https://conjectures.claude.com/genome-gazing/281)  
 **Project:** A preregistered causal test of a common human SRL frameshift, sarcalumenin proteoforms, and cardiac calcium handling  
 **Parent protocol:** Version 1.2, 18 December 2026, pre-data draft pending PI co-signature  
-**Application status:** Scientific draft for adaptation with an eligible host laboratory; no host capability, empirical assay performance, or funding outcome is asserted.
+**Application status:** Scientific draft for adaptation with an eligible host laboratory; no host capability, empirical assay performance, or funding outcome is asserted.  
+**Partner overview:** [11-page PDF](../docs/project-overview.pdf).
 
 ## Executive proposal
 
@@ -18,6 +19,8 @@ The project is designed to produce a useful public result at each stage: a mecha
 ### Sequence-locked molecular reconstruction
 
 The offline sequence audit reconstructs four reference-relative products: **932, 857, 486, and 473 aa**. Saved Ensembl/RefSeq records, CDS-aware translation, independent HGVS checks, and SHA-256 manifests lock the exact inputs. The 857-aa reconstruction matches `NP_001422369.1`. The audit identifies diagnostic 932-aa and 486-aa peptides and shows why the 857-aa junction needs a separate analytical strategy. These are sequence reconstructions, not measurements of abundance or stability.
+
+![SRL locus, competing splice routes, and four sequence-locked proteoforms](../analysis/figures/srl_locus_proteoforms.svg)
 
 ### Exploratory model triangulation is complete
 
@@ -57,6 +60,8 @@ The sensitivity 76.86% and the calibration-v2 77.84% are **two independent Monte
 **The 20% effect is a conservative detection floor, not the predicted effect.** The conjecture's own human RNA estimate is a long-exon allelic ratio of 0.39, roughly a 61% reduction, with 92% of reference-assigned adult long reads encoding a shortened product. Against effects of that magnitude the registered design is not the binding constraint: at a 50% reduction, three-clone power is **98.88% at SD 0.20** and **92.49% at SD 0.25**, and four clones give **99.90%** and **98.53%**. The design is therefore underpowered only for effects far smaller than the conjecture predicts, which is the intended direction of conservatism. No protein effect size is assumed from an RNA ratio, and the registered minimum effect is unchanged.
 
 **H3 is the power-limited hypothesis, and H2 is limited by analytical feasibility rather than power.** H1 is well powered for the effects the conjecture implies. H2 carries an additional analytical-feasibility constraint, and its final power is **undetermined** until the protein effect size and between-batch assay variance are measured. A prespecified screen (eight protease rules, 108 scored candidates) finds no 857 junction peptide that passes it, so positive-mode targeted bottom-up MS is not supported as a reliable primary readout; the subtraction workaround measures the wrong quantity, since the 932/857 shared prefix lies inside the 486-aa product and the shared suffix inside the 473-aa product, making `total − 932` equal `857 + 486 + 473`. All four products separate by intact mass, so the proposed primary readout is intact or middle-down LC-MS after deglycosylation, with PRM on `AEEPEEGHQGR` as the orthogonal 932 anchor. That is demonstrated in principle and unvalidated in practice; gates P0 and P1 of the [proteoform assay feasibility plan](../protocol/proteoform_assay_feasibility_v1_0.md) are answerable on recombinant standards and unedited parental lines, before submission. No protein effect size is inferred from the RNA ratio. Under the paired H3 response model, a 20% interaction has only **48.74%/63.70%** power for three/four clones at response SD 0.10; a 50% interaction at response SD 0.20 reaches **85.52%/95.39%**. Pairing removes intercept variation but not stress-response heterogeneity. Before confirmatory unblinding, the host team must complete blinded variance review, final-layout simulations, and prospective approval of the [statistical addendum](../protocol/statistical_analysis_addendum_v1_0.md). A single Kenward–Roger fixture is only an implementation check, not calibration.
+
+![Power sensitivity across H1/H2 and paired H3 scenarios](../analysis/figures/power_sensitivity_v3_heatmap.svg)
 
 ## Stage-Gate experimental plan
 
@@ -154,7 +159,7 @@ All AI-assisted outputs used scientifically will be versioned, checked against r
 
 | Risk | Early indicator | Prespecified mitigation |
 |---|---|---|
-| Long SRL exon inadequately expressed in hiPSC-CM | Junction below validated LoQ across maturation conditions | Quantified against public RNA-seq in [Stage 0 feasibility](../analysis/stage0_feasibility/stage0_feasibility.md): splice-route proportions match adult myocardium, but median depth is 2 junction reads per hiPSC-CM sample, so junction dPCR rather than RNA-seq is required. Stage 0 maturation series; sequence-confirmed junction assays; minigene run in parallel; stop native-locus claim if expression remains inadequate |
+| Long SRL exon inadequately expressed in hiPSC-CM | Junction below validated LoQ across maturation conditions | Quantified against public RNA-seq in [Stage 0 feasibility](../analysis/stage0_feasibility/stage0_feasibility.md): all three competing junctions are detected in public hiPSC-CM RNA-seq and 53.8% of 707 samples have a long-exon read, but tissue equivalence remains unresolved; median depth is 2 junction reads per hiPSC-CM sample, so junction dPCR rather than bulk RNA-seq is the primary assay plan. Stage 0 maturation series; sequence-confirmed junction assays; minigene run in parallel; stop native-locus claim if expression remains inadequate |
 | Immature SR/calcium phenotype | Low SR-marker context or unreliable pacing response | Lock maturation and purity; characterize SERCA2a/RYR2/CASQ2/NCX context; do not generalize to adult myocardium |
 | 932/857 protein ambiguity | Missing junction evidence or discordant intact result | Independent methods, heavy standards, alternative proteases/middle-down routes, and deglycosylation; endpoint non-evaluable if identity fails |
 | Homopolymer editing byproducts | Mixed indels, second-allele changes, rearrangements | pegRNA/PAM feasibility review, deep on-target and structural QC, independent clones; ASE as supportive evidence only |

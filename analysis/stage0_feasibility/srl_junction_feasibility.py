@@ -333,7 +333,7 @@ def main():
 
     sample_path = args.output_dir / "srl_junction_samples.csv"
     with open(sample_path, "w", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(["rail_id", "study_key", "group", "group_sample_level",
                          "maturation_keyword", "j_full_exon", "j_bypass",
                          "j_short_form", "srl_junction_depth"])
@@ -348,7 +348,7 @@ def main():
 
     group_path = args.output_dir / "group_summary.csv"
     with open(group_path, "w", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(["group", "n_samples", "n_studies", "pct_with_long_exon_read",
                          "median_depth", "pct_depth_ge_20",
                          "mean_long_exon_share_depth_ge_20", "mean_bypass_fraction_depth_ge_20"])
@@ -369,7 +369,7 @@ def main():
 
     depth_path = args.output_dir / "depth_distribution.csv"
     with open(depth_path, "w", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(["group", "depth_bin", "n_samples", "pct_of_group"])
         for group in [IPSC_GROUP, HEART_GROUP, "skeletal muscle", "fetal heart"]:
             rows = by_group.get(group, [])

@@ -6,9 +6,10 @@
 
 **Goal:** a reciprocal isogenic test of SRL RNA processing and 932/857/486-aa proteoforms, followed by conditional SERCA2a/calcium analysis under chronic tachycardic stress.
 
+- **[Project overview](grant/project_overview.md)** — current partner-facing narrative; also available as an [11-page PDF](docs/project-overview.pdf).
+- **[Stage 0 public-RNA feasibility](analysis/stage0_feasibility/stage0_feasibility.md)** and **[assay plan](protocol/stage0_assay_plan_v1_0.md)** — exploratory public-data limits and the proposed junction-assay gates.
+- **[H2 proteoform-assay feasibility](protocol/proteoform_assay_feasibility_v1_0.md)** and **[proteomics facility brief](grant/proteomics_technical_brief.md)** — sequence-specific measurement limits and the two standards-first pilots.
 - **[Collaboration brief](grant/collaboration_brief.md)** — concise entry point for a Lead PI and host institution.
-- **[Partner-facing overview](grant/project_overview.md)** — what has been done and what remains, also as a [page and PDF](docs/).
-- **[Technical brief for a proteomics facility](grant/proteomics_technical_brief.md)** — two feasibility experiments on synthetic and recombinant material, no cells and no editing. The one open risk that can be retired before a full application exists.
 - **[Stage-Gate application](grant/anthropic_application.md)** — scope, decision gates, timeline, risk register, and budget.
 - **[Exploratory triangulation](analysis/model_predictions/splice_triangulation/splice_triangulation.md)** — completed SpliceAI/Pangolin/MMSplice analysis, with AlphaGenome 2 linked separately.
 - **Planning envelope:** $120,000 cash plus $100,000 Claude credits, subject to eligibility and competitive review.
@@ -39,6 +40,8 @@ It is a pre-data working draft, not an externally registered freeze. A freeze ex
 | Broad H1–H4 experimental narrative | [Stage-Gate grant plan](grant/anthropic_application.md) | H1/H2 form the base molecular test; H3 is conditional; H4 is a separately resourced stretch aim |
 | “AspN-PRM is a candidate only” for the 857-aa junction | [Proteoform assay feasibility v1.0](protocol/proteoform_assay_feasibility_v1_0.md) and its [screen](analysis/proteoform_assay/) | A prespecified eight-protease screen finds **no** viable positive-mode junction peptide, AspN included, so bottom-up leaves the primary position; intact or middle-down becomes the justified strategy, supported by calculation and unvalidated in matrix. Frozen text already held that subtraction is not confirmatory; the screen shows it measures a different quantity, since `total − 932` equals `857 + 486 + 473`. Gates P0a, P0b and P1 need no edited clones |
 | Native long-exon expression in the model assumed, untested | [Stage 0 public RNA-seq feasibility](analysis/stage0_feasibility/stage0_feasibility.md) and its [assay plan](protocol/stage0_assay_plan_v1_0.md) | The long exon is expressed in hiPSC-CM and depth, not absence, is the binding constraint. **No equivalence with adult myocardium is claimed**, and the one interval excluding zero is not robust across endpoint definitions and sample inclusion rules. Assay plan with LoD, LoQ, recovery and six gates exists, unexecuted |
+| No systematic source-to-claim audit in the frozen text | [Conjecture 281 evidence audit](analysis/evidence_audit/conjecture_281_evidence_audit.md) and [35-row claim matrix](analysis/evidence_audit/claim_evidence_matrix.csv) | Completed computational source verification; unresolved causal claims remain unresolved |
+| No multi-model splice triangulation in the frozen text | [SpliceAI/Pangolin/MMSplice report](analysis/model_predictions/splice_triangulation/splice_triangulation.md) | Completed exploratory model comparison; no biological confirmation and no H1–H4 change |
 
 Later supplements do not silently alter the hypotheses, endpoints, or decision rules of v1.2; each divergence appears above with its date, and a revision that changes them must do the same. Any operational clarification, including the protein-denominator definition, requires prospective approval before confirmatory unblinding.
 
@@ -144,8 +147,13 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 - [`protocol/study.yml`](protocol/study.yml) — machine-readable summary, not the sole preregistration source.
 - [`protocol/statistical_analysis_addendum_v1_0.md`](protocol/statistical_analysis_addendum_v1_0.md) — proposed, not active, prospective inference and batch-layout addendum.
 - [`protocol/batch_manifest_template.csv`](protocol/batch_manifest_template.csv) — required laboratory batch/plate/randomization metadata template.
+- [`protocol/stage0_assay_plan_v1_0.md`](protocol/stage0_assay_plan_v1_0.md) — proposed RNA-assay qualification and Stage 0 gates.
+- [`protocol/proteoform_assay_feasibility_v1_0.md`](protocol/proteoform_assay_feasibility_v1_0.md) — H2 analytical-feasibility results and standards-first decision gates.
 - [`analysis/sequence_audit.md`](analysis/sequence_audit.md) — sequence and proteoform audit.
 - [`analysis/evidence_audit/`](analysis/evidence_audit/) — systematic public-evidence audit, claim matrix, raw source snapshots, and verification scripts.
+- [`analysis/evidence_audit/data_request_conjecture_281.md`](analysis/evidence_audit/data_request_conjecture_281.md) — exact inputs still needed for conjecture-specific read-level reproduction.
+- [`analysis/stage0_feasibility/`](analysis/stage0_feasibility/) — dated exploratory Snaptron analysis, sensitivity analyses, committed sample-level CSV, and reproduction code.
+- [`analysis/proteoform_assay/`](analysis/proteoform_assay/) — proteome-backed peptide screen, candidate table, provenance, and reproduction code.
 - [`analysis/derive_srl_products.py`](analysis/derive_srl_products.py) — offline reference reproduction.
 - [`analysis/power_planning.py`](analysis/power_planning.py) — full hierarchical mixed-model scenarios.
 - [`analysis/power_scenario_results.json`](analysis/power_scenario_results.json) — original 500-simulation normal-reference scenario results.
@@ -158,11 +166,17 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 - [`analysis/consistency_tests.py`](analysis/consistency_tests.py) — cross-artifact consistency tests.
 - [`analysis/model_predictions/`](analysis/model_predictions/) — exploratory model pipelines and supplementary results.
 - [`reference/`](reference/) — locked input and derived sequences with checksums.
+- [`grant/project_overview.md`](grant/project_overview.md) — current partner-facing project narrative.
 - [`grant/anthropic_application.md`](grant/anthropic_application.md) — scientific grant narrative and submission blockers.
+<<<<<<< HEAD
 - [`grant/collaboration_brief.md`](grant/collaboration_brief.md) — entry point for a prospective Lead PI.
 - [`grant/project_overview.md`](grant/project_overview.md) — partner-facing overview, source of the built page.
 - [`grant/proteomics_technical_brief.md`](grant/proteomics_technical_brief.md) — the ask to a proteomics facility.
 - [`docs/`](docs/) — the overview built as a self-contained page and an 11-page PDF.
+=======
+- [`grant/proteomics_technical_brief.md`](grant/proteomics_technical_brief.md) — two-pilot technical brief for a proteomics facility.
+- [`docs/project-overview.pdf`](docs/project-overview.pdf) — 11-page partner-ready overview.
+>>>>>>> 7fe2c08 (Fix partner audit regressions and harden reproducibility)
 - [`data/datasets.yml`](data/datasets.yml) — data resources, audit statuses, and provenance rules.
 
 ## Consistency checks

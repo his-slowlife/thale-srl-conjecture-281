@@ -85,7 +85,7 @@ python3 analysis/generate_figures.py --font-dir /path/to/cormorant-garamond
 
 The generator writes both SVGs **and** `analysis/figures/provenance.json` in one run. Commit them together: a figure committed without its regenerated manifest breaks the provenance chain and now fails CI.
 
-The committed SVGs were produced with local static Cormorant Garamond 400/700 instances, recorded in the manifest's `font` field. **Those font files are not redistributed in this repository**, and `svg.fonttype: none` keeps text as text rather than paths, so the committed SVGs reference the family by name. Without `--font-dir` the generator falls back to the Matplotlib serif family and produces different bytes and a different `font` field. Byte-identical regeneration therefore requires the same fonts and the pinned Matplotlib version; the committed manifest remains verifiable by checksum regardless.
+The committed SVGs were produced with local static Cormorant Garamond 400/700 instances, recorded in the manifest's `font` field. **Those static instance files are not redistributed in this repository.** The variable TTF and WOFF2 subsets in `docs/assets/fonts/` serve the documentation track and are not the static Regular/Bold inputs expected by `--font-dir`. In the SVGs, `svg.fonttype: none` keeps text as text rather than paths, so the committed files reference the family by name. Without `--font-dir` the generator falls back to the Matplotlib serif family and produces different bytes and a different `font` field. Byte-identical regeneration therefore requires the same static font instances and the pinned Matplotlib version; the committed manifest remains verifiable by checksum regardless.
 
 ## Consistency tests
 

@@ -5,12 +5,13 @@
   "query_date": "2026-12-19",
   "bootstrap_seed": 20261219,
   "bootstrap_seeding": "Each analysis seeds its own generator from 'thale-stage0:<seed>:<label>', so results do not depend on the order the analyses are called in.",
-  "code_sha256": "a8cbbb7875d70d169b0a1d1621b437d3fcd57600dd1d06ada95a6462d89ec26a",
+  "code_sha256": "10306474f2da7dbced2b5535d3c3408470b71755111d36fd2a63bbf95d963532",
   "output_sha256": {
-    "srl_junction_samples.csv": "cdb7ba7c80b01eac214d792c5bd653dbdaf1f50f06d6e0a822b2cd113719af3d",
-    "group_summary.csv": "4e8bb478a42c291250d1762d91f08873551f1bb27c158fbfcc728ed75c4806ca",
-    "depth_distribution.csv": "be0191ab32f43bd2a6446d9eee10d91082dad932470f4e40ffbdc8d4cbb35748",
+    "srl_junction_samples.csv": "944ea328a30e0557c95f67c5c0bca7816a85f147c45d6459199016358898877f",
+    "group_summary.csv": "06060f4dc8930e10ef99f0daab17aefd883c3e99cf4a4880619745c0406d32ed",
+    "depth_distribution.csv": "0d558c2f768c7d2181de61fe347c48f29b48560a886e80afaa9e803ce008799a",
     "junction_feasibility.json": "c06d3b3e7d8e6054d061e305a9c02a76c257aa4aef887354a9b9277e2b6827bc"
   },
-  "interpretation_limit": "Feasibility context for the Stage 0 expression gate. Not a measurement of study donor lines, not confirmatory evidence, and not a demonstration that the two cell types use the donors in the same proportions."
+  "interpretation_limit": "Feasibility context for the Stage 0 expression gate. Not a measurement of study donor lines, not confirmatory evidence, and not a demonstration that the two cell types use the donors in the same proportions.",
+  "line_endings": "LF in committed CSV and generated CSV; enforced by .gitattributes and csv.writer lineterminator"
 }

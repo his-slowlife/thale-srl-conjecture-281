@@ -158,9 +158,9 @@ depth filter), which measures both cell types under one protocol.
 - Samples within a study share donors, protocol and library preparation.
 - Group labels are approximate; see "Classification sensitivity".
 - Studies are grouped by `study_key` throughout, including the study-level
-  comparison and the group summary. On this snapshot that gives the same
-  numbers as grouping by title; the key exists so a later snapshot with title
-  variations cannot diverge silently.
+  comparison and the group summary. On this snapshot the study-level
+  comparison is unchanged from grouping by title; title normalisation reduces
+  the `other` group from 1,209 to 1,207 study keys.
 - `study_key` is a hash of the study title, not an
   accession. Snaptron's `study` and `external_id` fields are empty throughout
   this snapshot and only 47 of 13,393 samples carry an SRP-style accession
