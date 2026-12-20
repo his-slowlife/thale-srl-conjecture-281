@@ -290,6 +290,41 @@ def main():
     assert len(stage0["limits"]) >= 6
     print("PASS Stage-0 snapshot reproducibility, interval coherence, and stated limits")
 
+    pf_root = ROOT / "analysis/proteoform_assay"
+    pf_prov = json.loads((pf_root / "provenance.json").read_text())
+    assert pf_prov["status"] == "exploratory_in_silico_assay_feasibility_no_prereg_change"
+    assert hashlib.sha256((pf_root / "srl_proteoform_assay.py").read_bytes()).hexdigest() == pf_prov["code_sha256"]
+    for relative, expected in pf_prov["output_sha256"].items():
+        actual = hashlib.sha256((pf_root / relative).read_bytes()).hexdigest()
+        assert actual == expected, f"Proteoform assay output checksum mismatch: {relative}"
+    proteome_manifest = json.loads((ROOT / "reference/proteome_manifest.json").read_text())
+    assert pf_prov["proteome_sha256"] == proteome_manifest["sha256"]
+    # The record count must be a count of sequences, not of ">" characters: 21 UniProt
+    # descriptions contain an arrow, and the earlier value double-counted them.
+    assert proteome_manifest["records"] == 42560
+    assert proteome_manifest["angle_bracket_characters"] == 42581
+    pf = json.loads((pf_root / "proteoform_assay_feasibility.json").read_text())
+    # Geometry is a fact about the committed sequences, so it is safe to pin.
+    geometry = pf["geometry"]
+    assert geometry["shared_prefix_aa"] == 404
+    assert geometry["shared_suffix_aa"] == 453
+    assert geometry["block_932_only_aa"] == 75
+    assert geometry["shared_prefix_aa"] + geometry["shared_suffix_aa"] == 857
+    assert geometry["block_932_positions"] == [405, 479]
+    intact = pf["intact_mass_route"]
+    assert intact["difference_Da"] == 8046.5
+    assert intact["sequons_inside_the_block"] == 0
+    assert len(intact["n_glycosylation_sequons_932"]) == len(intact["n_glycosylation_sequons_857"])
+    # Internal coherence, not a required conclusion: the headline counts must match
+    # the candidate list they summarise, whichever way the analysis comes out.
+    assert pf["counts"]["857_junction_candidates"] == len(pf["857_junction_candidates"])
+    assert pf["counts"]["857_junction_viable"] == sum(
+        1 for c in pf["857_junction_candidates"] if c["verdict"] == "viable")
+    assert pf["counts"]["857_junction_marginal"] == sum(
+        1 for c in pf["857_junction_candidates"] if c["verdict"] == "marginal")
+    assert len(pf["limits"]) >= 5
+    print("PASS proteoform-assay checksums, 932/857 geometry, intact separation, and count coherence")
+
     figure_prov = json.loads((ROOT / "analysis/figures/provenance.json").read_text())
     assert figure_prov["status"] == "generated_scientific_display_assets_no_new_results"
     assert hashlib.sha256((ROOT / "analysis/generate_figures.py").read_bytes()).hexdigest() == figure_prov["code_sha256"]

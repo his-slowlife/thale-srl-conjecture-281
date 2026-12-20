@@ -6,8 +6,9 @@
   "compressed": true,
   "url": "https://rest.uniprot.org/uniprotkb/stream?compressed=true&format=fasta&query=%28organism_id%3A9606%29%20AND%20%28reviewed%3Atrue%29&includeIsoform=true",
   "retrieved": "2026-12-18",
-  "records": 42581,
+  "records": 42560,
   "bytes": 12833093,
   "sha256": "96a0fc42f6dbba02386eaae1d0241407eef335876bf0ddc6b1aa91144cb961ae",
-  "note": "Dynamic API URL; checksum locks the audited snapshot. The large reference proteome is not committed to GitHub."
+  "note": "Dynamic API URL; checksum locks the audited snapshot. The large reference proteome is not committed to GitHub. The earlier 'records' value of 42581 counted every '>' character, which 21 protein descriptions such as 'Delta 5-->4-isomerase' inflate; the true number of sequences is 42560. The SHA-256 pins the snapshot and is unchanged.",
+  "angle_bracket_characters": 42581
 }

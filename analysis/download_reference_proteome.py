@@ -24,7 +24,9 @@ def main():
             "The current UniProt response differs from the audited snapshot. "
             f"Expected {manifest['sha256']}, observed {observed}. Do not overwrite the audit; version a new snapshot instead."
         )
-    records = gzip.decompress(data).decode().count(">")
+    text = gzip.decompress(data).decode()
+    # Count header LINES, not ">" characters: 21 descriptions contain an arrow.
+    records = sum(1 for line in text.splitlines() if line.startswith(">"))
     if records != manifest["records"]:
         raise ValueError(f"Unexpected record count: {records}")
     args.output.parent.mkdir(parents=True, exist_ok=True)
