@@ -11,7 +11,7 @@ The public-data analysis establishes that the long exon is expressed in
 hiPSC-cardiomyocytes and that junction depth there is low. It does **not**
 establish the bypass fraction in any line this study will use, and it does not
 establish that hiPSC-CMs route the donor as tissue does: the per-sample
-difference carries a 95% interval of [−0.032, +0.053] on the long-exon share,
+difference carries a 95% interval of [−0.030, +0.054] on the long-exon share,
 and the sign of the bypass difference flips under a stricter sample labelling.
 
 Stage 0 therefore **measures** the quantity, it does not confirm it. Every
@@ -26,10 +26,18 @@ One ratio, defined on molecules that share the acceptor at chr16:4,204,634:
 bypass fraction = bypass / (full long exon + bypass)
 ```
 
-Both routes are read from the same RNA molecules through the same shared
-acceptor, so the ratio is internally controlled and independent of input
-amount, RT efficiency, and library size. This is the reason the endpoint is a
-ratio rather than either junction's absolute abundance.
+Both routes are read through the same shared acceptor, so the ratio is
+internally controlled against input amount and library size, and that is why
+the endpoint is a ratio rather than either junction's absolute abundance.
+
+It is **not** independent of reverse transcription. A gene-specific primer
+downstream of the shared acceptor gives both routes the same priming site, so
+first-strand synthesis starts identically, but the full-exon template is
+226 nt longer at that point and readthrough across it is not guaranteed to be
+as efficient. Differential RT is therefore a candidate bias, not an excluded
+one, and the recovery gate below is what measures it. An earlier version of
+this plan asserted independence from RT efficiency; that assertion is
+withdrawn.
 
 ## Three candidate assays
 
@@ -74,9 +82,16 @@ chromatin, native intron length, and the endogenous regulatory context.
 
 ### Reference materials
 
-A synthetic template set: one gBlock per junction spanning at least 80 nt
-either side of the boundary, quantified independently (dPCR against a
-single-copy reference, not absorbance). Three mixtures: 1:1, 1:4, 4:1.
+**Full-length, allele-matched in-vitro transcripts** of the two routes,
+quantified independently (dPCR against a single-copy reference, not
+absorbance). Three mixtures: 1:1, 1:4, 4:1.
+
+Short synthetic templates are not sufficient here and must not be used for the
+recovery gate. A gBlock spanning only the junction removes the 226-nt length
+difference that is the whole source of the suspected bias, so it would return
+a clean recovery while leaving the real bias unmeasured. Short templates
+remain useful for probe specificity and for the no-template and RT-minus
+controls, where length is irrelevant.
 
 ### Limit of detection
 

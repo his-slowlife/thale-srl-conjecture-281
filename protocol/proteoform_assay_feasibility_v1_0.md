@@ -93,9 +93,14 @@ is **not currently supported as a reliable primary readout for SRL-857**.
 **But one specific experiment is worth running before concluding more.**
 `GGAPQEGGEPQEE` misses on charge alone. Strongly acidic peptides are sometimes
 analysed in **negative-mode ESI** on purpose, and the N-terminal amine still
-carries a charge in positive mode. A single negative-mode GluC experiment on a
-synthetic standard of this peptide is cheap, fast, and would either restore a
-bottom-up option or close it properly. It is listed as gate P0 below.
+carries a charge in positive mode.
+
+That experiment has to be two experiments, because they answer different
+questions. A synthetic standard shows whether the peptide can be *seen*. It
+says nothing about whether GluC actually *produces* it from sarcalumenin at a
+usable and reproducible yield, and a peptide that cannot be liberated is no
+more usable than one that cannot be detected. Gates **P0a** and **P0b** below
+separate them, and both must pass before bottom-up returns as a candidate.
 
 ## Result 3: the subtraction route is broken, and not by peptide choice
 
@@ -138,6 +143,25 @@ over the peptide routes: an intact or middle-down measurement is **not subject
 to the shared-peptide problem that defeats subtraction**, because it does not
 rely on a region being unique to a pair.
 
+The 932/857 pair is the comfortable case. **486 and 473 are separated by only
+5,293.8 Da**, about a tenth of either mass, which is a far harder assignment
+at 50 kDa with glycan heterogeneity present. Note also that the 473-residue
+product is the heavier of the two, so residue count is not a safe proxy for
+mass order anywhere in this system.
+
+A further caution for any recombinant standard: the sequon at residue 294 is
+present in the GRCh38-derived sequence, which reads `N-Q-S` at 294 to 296, and
+absent from reviewed UniProt `Q86TD4-1`, which carries S294 and A296. A
+construct ordered against the UniProt entry carries three sequons rather than
+four and will not have the same glycan load or intact mass as the donor
+protein it is standing in for. The two sequences also differ at these
+positions in the published sequence audit, so this is a known divergence
+rather than a new one, but it reaches the intact measurement directly. That does not affect the primary
+endpoint, but it matters in two places: if the four-assay fallback of Result 3
+is ever used, and if the intact method is also relied on to control the other
+two products. The laboratory should therefore demonstrate resolution of **all
+four** forms, not only the pair, before either of those is planned on.
+
 Both proteoforms carry the **same four N-X-S/T sequons**, and none lies inside
 the deleted block, so no glycosylation site is lost with the block. That is a
 reason to expect deglycosylation to behave comparably on the two forms. It is
@@ -175,8 +199,9 @@ This moves bottom-up targeted proteomics out of the primary position.
 
 | Gate | Criterion | On failure |
 | --- | --- | --- |
-| **P0** | Negative-mode ESI response and fragmentation for synthetic `GGAPQEGGEPQEE` sufficient for quantitation | Bottom-up is closed for 857 and the intact route carries the endpoint alone. Cheap enough to run first. |
-| **P1** | Both intact masses resolved and assigned on a **recombinant 932/857 mixture**, and the intact workflow applied to **both parental backgrounds** | The intact workflow does not resolve the forms. Revisit modality before any editing. |
+| **P0a** | Synthetic `GGAPQEGGEPQEE`: response, retention and fragmentation in positive **and** negative mode, a concentration series in a matrix-matched sample, repeatability and a preliminary LoQ, preferably against a heavy-labelled standard | The peptide cannot be detected. Bottom-up is closed for 857 regardless of digestion, and P0b need not be run. |
+| **P0b** | **Digestion yield**: the same peptide liberated by GluC from recombinant SRL or an equivalent substrate, with yield and between-digest reproducibility quantified | The peptide can be seen but not reliably produced, so bottom-up is still not a usable readout. A positive P0a alone does not give a working assay. |
+| **P1** | Both intact masses resolved and assigned on a **recombinant 932/857 mixture**, and the intact workflow applied to **both parental backgrounds**, with 486 and 473 included as interference and specificity controls so neither is mis-assigned as 932 or 857 | The intact workflow does not resolve the forms. Revisit modality before any editing. |
 | **P2** | Deglycosylation completeness verified **separately for each form**, and enrichment recovery measured rather than assumed | The ratio is biased by an unmeasured step. Not quantitative until fixed. |
 | **P3** | Recovery within 0.90–1.10 across 1:1, 1:4 and 4:1 recombinant mixtures; LoQ at 25% CV reached at native abundance, not only in standards | Enrichment or input must increase before Stage 1; sample numbers recalculated. |
 | **P4** | PRM on `AEEPEEGHQGR` agrees with the intact 932 arm within ±15% | One of the two is wrong; resolve before use. |
@@ -190,9 +215,9 @@ Resolution is therefore demonstrated on a recombinant mixture, where both
 forms are known to be present, and the workflow is then applied to both
 backgrounds.
 
-P0 and P1 are answerable **on recombinant standards and the unedited parental
-lines, with no editing**, and should be answered before a full application is
-submitted.
+P0a, P0b and P1 are answerable **on synthetic standards, recombinant protein
+and the unedited parental lines, with no editing**, and should be answered
+before a full application is submitted.
 
 ## What this changes in the application
 
@@ -210,7 +235,8 @@ No protein effect size is inferred from the RNA ratio.
 | --- | --- |
 | Computational sequence screen | done |
 | Candidate measurement modality selected | done, in silico |
-| Negative-mode check on the best junction peptide | not done |
+| P0a, negative-mode check on the best junction peptide | not done |
+| P0b, GluC digestion yield for that peptide | not done |
 | Resolution on recombinant mixture and parental lines | not done |
 | Recovery, LoQ and reproducibility validated | not done |
 | 932/857 measured in experimental cells | no data |

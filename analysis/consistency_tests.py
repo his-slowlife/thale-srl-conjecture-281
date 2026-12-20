@@ -288,6 +288,19 @@ def main():
         "Some public hiPSC-CM samples do reach high junction depth; the report must "
         "not claim RNA-seq is unusable at any sequencing budget.")
     assert len(stage0["limits"]) >= 6
+    # The bypass fraction depends on what it is a fraction of, so both denominators
+    # must stay in the report. Their values are not asserted: that would pin a
+    # conclusion rather than the snapshot.
+    denominators = stage0["denominator_sensitivity"]
+    assert {"bypass_of_long_exon_reads", "bypass_of_all_srl_junction_reads"} <= set(denominators)
+    for name, entry in denominators.items():
+        if name == "note":
+            continue
+        lo, hi = entry["ci95"]
+        assert lo <= entry["difference_of_means"] <= hi, name
+    # study_key is a surrogate and must never be published as an accession.
+    assert stage0["study_identifier"]["accession_available"] is False
+    assert stage0_prov["bootstrap_seeding"].startswith("Each analysis seeds its own")
     print("PASS Stage-0 snapshot reproducibility, interval coherence, and stated limits")
 
     pf_root = ROOT / "analysis/proteoform_assay"
@@ -314,6 +327,10 @@ def main():
     intact = pf["intact_mass_route"]
     assert intact["difference_932_857_Da"] == 8046.5
     assert intact["sequons_inside_the_block"] == 0
+    # The brief tells a facility that one of the four sequons is sequence-dependent,
+    # so the positions it rests on are pinned to the snapshot.
+    assert intact["n_glycosylation_sequons"]["SRL_932"] == [99, 294, 740, 848]
+    assert intact["n_glycosylation_sequons"]["SRL_857"] == [99, 294, 665, 773]
     sequons = intact["n_glycosylation_sequons"]
     assert len(sequons["SRL_932"]) == len(sequons["SRL_857"]) == 4
     # The intact section must keep stating what it does not support: equal sequon

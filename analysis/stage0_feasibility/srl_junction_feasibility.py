@@ -186,10 +186,17 @@ def classify(meta, fields):
     return "other"
 
 
-def bootstrap_diff(a, b, rng, n=BOOTSTRAP):
-    """Percentile bootstrap interval for the difference in means."""
+def bootstrap_diff(a, b, label, n=BOOTSTRAP):
+    """Percentile bootstrap interval for the difference in means.
+
+    Each analysis seeds its own generator from its label, so adding or removing
+    an analysis cannot shift another one's numbers. A single shared generator
+    makes every result depend on the order the analyses happen to be called in,
+    which is a silent reproducibility trap.
+    """
     if not a or not b:
         return {}
+    rng = random.Random(f"thale-stage0:{SEED}:{label}")
     diffs = []
     for _ in range(n):
         sa = sum(a[rng.randrange(len(a))] for _ in a) / len(a)
@@ -210,7 +217,7 @@ def describe(values):
             "median": round(statistics.median(values), 5)}
 
 
-def compare(ipsc, heart, rng):
+def compare(ipsc, heart, label):
     """Per-sample comparison of the two routes, with intervals."""
     from scipy import stats
 
@@ -223,10 +230,49 @@ def compare(ipsc, heart, rng):
         a = [v for v in (extract(r) for r in ipsc) if v is not None]
         b = [v for v in (extract(r) for r in heart) if v is not None]
         entry = {"ipsc_cm": describe(a), "adult_heart": describe(b)}
-        entry.update(bootstrap_diff(a, b, rng))
+        entry.update(bootstrap_diff(a, b, f"{label}:{name}"))
         if a and b:
             _, p = stats.mannwhitneyu(a, b, alternative="two-sided")
             entry["mann_whitney_p"] = round(float(p), 5)
+        out[name] = entry
+    return out
+
+
+def study_key(title):
+    """Stable surrogate identifier for a study.
+
+    Snaptron's `study` and `external_id` fields are empty throughout this
+    snapshot, and only 47 of 13393 samples carry an SRP-style accession anywhere
+    in their metadata, so a real study accession is not available. The title is
+    therefore hashed into a short deterministic key: stable across runs and
+    across machines, usable as a join key and as a grouping factor, and honest
+    about not being an accession.
+    """
+    normalised = " ".join(str(title).split()).lower()
+    return "ST_" + hashlib.sha256(normalised.encode()).hexdigest()[:12]
+
+
+def denominator_sensitivity(ipsc, heart):
+    """The bypass fraction depends on what it is a fraction OF.
+
+    The headline denominator counts only the two long-exon routes, since those
+    are the ones competing for the same donor. Taking all three junctions
+    instead folds in exon skipping, which is a different decision. Both are
+    reported, because a conclusion that holds under one denominator and not the
+    other is a conclusion about the denominator.
+    """
+    out = {}
+    for name, extract in (
+        ("bypass_of_long_exon_reads",
+         lambda r: (r["bypass"] / (r["full"] + r["bypass"])
+                    if r["full"] + r["bypass"] else None)),
+        ("bypass_of_all_srl_junction_reads",
+         lambda r: r["bypass"] / r["depth"] if r["depth"] else None),
+    ):
+        a = [v for v in (extract(r) for r in ipsc) if v is not None]
+        b = [v for v in (extract(r) for r in heart) if v is not None]
+        entry = {"ipsc_cm": describe(a), "adult_heart": describe(b)}
+        entry.update(bootstrap_diff(a, b, f"denominator:{name}"))
         out[name] = entry
     return out
 
@@ -249,7 +295,6 @@ def main():
     args = parser.parse_args()
     args.cache_dir.mkdir(parents=True, exist_ok=True)
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    rng = random.Random(SEED)
 
     print(f"Querying Snaptron {COMPILATION} for {REGION} ...", flush=True)
     counts, junction_meta = parse_junctions(load_junctions(args.cache_dir / "snaptron_region.tsv"))
@@ -273,6 +318,7 @@ def main():
         records.append({
             "rail_id": rid,
             "study": str(meta.get(STUDY_FIELD, ""))[:120],
+            "study_key": study_key(str(meta.get(STUDY_FIELD, ""))[:120]),
             "group": classify(meta, [STUDY_FIELD] + SAMPLE_FIELDS),
             "group_sample_level": classify(meta, SAMPLE_FIELDS),
             "maturation_keyword": int(any(k in all_text for k in MATURATION_TERMS)),
@@ -283,12 +329,13 @@ def main():
     sample_path = args.output_dir / "srl_junction_samples.csv"
     with open(sample_path, "w", newline="") as handle:
         writer = csv.writer(handle)
-        writer.writerow(["rail_id", "group", "group_sample_level", "maturation_keyword",
-                         "j_full_exon", "j_bypass", "j_short_form", "srl_junction_depth"])
+        writer.writerow(["rail_id", "study_key", "group", "group_sample_level",
+                         "maturation_keyword", "j_full_exon", "j_bypass",
+                         "j_short_form", "srl_junction_depth"])
         for r in records:
-            writer.writerow([r["rail_id"], r["group"], r["group_sample_level"],
-                             r["maturation_keyword"], r["full"], r["bypass"],
-                             r["short"], r["depth"]])
+            writer.writerow([r["rail_id"], r["study_key"], r["group"],
+                             r["group_sample_level"], r["maturation_keyword"],
+                             r["full"], r["bypass"], r["short"], r["depth"]])
 
     by_group = collections.defaultdict(list)
     for r in records:
@@ -330,20 +377,22 @@ def main():
     # Primary comparison, depth-conditioned so library size cancels within SRL.
     ipsc = [r for r in by_group[IPSC_GROUP] if r["depth"] >= ANALYSIS_DEPTH]
     heart = [r for r in by_group[HEART_GROUP] if r["depth"] >= ANALYSIS_DEPTH]
-    primary = compare(ipsc, heart, rng)
+    primary = compare(ipsc, heart, "primary")
+    denominators = denominator_sensitivity(ipsc, heart)
 
     # Sensitivity: the same comparison under sample-level-only classification.
     alt = collections.defaultdict(list)
     for r in records:
         alt[r["group_sample_level"]].append(r)
     sensitivity = compare([r for r in alt[IPSC_GROUP] if r["depth"] >= ANALYSIS_DEPTH],
-                          [r for r in alt[HEART_GROUP] if r["depth"] >= ANALYSIS_DEPTH], rng)
+                          [r for r in alt[HEART_GROUP] if r["depth"] >= ANALYSIS_DEPTH],
+                          "sample_level_labelling")
     reassigned = [r for r in records
                   if r["group"] == IPSC_GROUP and r["group_sample_level"] != IPSC_GROUP]
 
     ipsc_studies = study_means(records, IPSC_GROUP)
     heart_studies = study_means(records, HEART_GROUP)
-    study_cmp = dict(bootstrap_diff(ipsc_studies, heart_studies, rng), unit="study")
+    study_cmp = dict(bootstrap_diff(ipsc_studies, heart_studies, "study_level"), unit="study")
     study_cmp["ipsc_cm"] = {"k_studies": len(ipsc_studies),
                             "mean": round(statistics.mean(ipsc_studies), 5)}
     study_cmp["adult_heart"] = {"k_studies": len(heart_studies),
@@ -397,6 +446,23 @@ def main():
             "per_sample": sensitivity,
             "note": "The sign of the bypass difference is not stable across the two labellings.",
         },
+        "denominator_sensitivity": dict(
+            denominators,
+            note=("The headline bypass fraction is a fraction of long-exon reads only. "
+                  "Taken as a fraction of all SRL junction reads it folds in exon "
+                  "skipping, a different splice decision. Neither denominator is "
+                  "privileged; a conclusion that survives only one of them is a "
+                  "conclusion about the denominator.")),
+        "study_identifier": {
+            "field_used": STUDY_FIELD,
+            "key_scheme": "ST_ + first 12 hex of sha256 of the whitespace-normalised, "
+                          "lower-cased, 120-character-truncated study title",
+            "accession_available": False,
+            "note": ("Snaptron's study and external_id fields are empty throughout this "
+                     "snapshot and only 47 of 13393 samples carry an SRP-style accession "
+                     "anywhere in their metadata, so study_key is a surrogate, not an "
+                     "accession, and must not be published as one."),
+        },
         "study_level_comparison": study_cmp,
         "hipsc_cm_depth_reach": depth_reach,
         "limits": [
@@ -410,6 +476,9 @@ def main():
             "effective unit count is the study count, not the sample count.",
             "Group labels come from keyword matching over free-text metadata and are "
             "approximate; see classification_sensitivity.",
+            "Studies are identified by a hash of their title, not by an accession, "
+            "because the snapshot carries no usable accession. Two studies sharing a "
+            "title would collapse into one key.",
             "These are third-party lines and protocols, not the donor backgrounds of this study.",
         ],
     }
@@ -423,6 +492,9 @@ def main():
         "endpoint": BASE,
         "query_date": QUERY_DATE,
         "bootstrap_seed": SEED,
+        "bootstrap_seeding": ("Each analysis seeds its own generator from "
+                              "'thale-stage0:<seed>:<label>', so results do not depend on "
+                              "the order the analyses are called in."),
         "code_sha256": sha256(Path(__file__)),
         "output_sha256": {p.name: sha256(p) for p in outputs},
         "interpretation_limit": ("Feasibility context for the Stage 0 expression gate. Not a "
@@ -440,6 +512,9 @@ def main():
     print(f"  bypass fraction  diff {bf['difference_of_means']:+.4f}  95% CI {bf['ci95']}")
     print(f"  study-level      diff {study_cmp['difference_of_means']:+.4f}  "
           f"95% CI {study_cmp['ci95']}")
+    for name, entry in denominators.items():
+        print(f"  denominator {name:<34} diff {entry['difference_of_means']:+.4f}  "
+              f"95% CI {entry['ci95']}")
     print(f"  sample-level labelling flips the bypass sign to "
           f"{sensitivity['bypass_fraction']['difference_of_means']:+.4f}")
     print("\nWrote:")
