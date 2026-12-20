@@ -7,6 +7,8 @@
 **Goal:** a reciprocal isogenic test of SRL RNA processing and 932/857/486-aa proteoforms, followed by conditional SERCA2a/calcium analysis under chronic tachycardic stress.
 
 - **[Collaboration brief](grant/collaboration_brief.md)** — concise entry point for a Lead PI and host institution.
+- **[Partner-facing overview](grant/project_overview.md)** — what has been done and what remains, also as a [page and PDF](docs/).
+- **[Technical brief for a proteomics facility](grant/proteomics_technical_brief.md)** — two feasibility experiments on synthetic and recombinant material, no cells and no editing. The one open risk that can be retired before a full application exists.
 - **[Stage-Gate application](grant/anthropic_application.md)** — scope, decision gates, timeline, risk register, and budget.
 - **[Exploratory triangulation](analysis/model_predictions/splice_triangulation/splice_triangulation.md)** — completed SpliceAI/Pangolin/MMSplice analysis, with AlphaGenome 2 linked separately.
 - **Planning envelope:** $120,000 cash plus $100,000 Claude credits, subject to eligibility and competitive review.
@@ -17,6 +19,8 @@
 ## Status
 
 **Protocol version 1.2.** The repository contains the scientific protocol, offline sequence snapshots, checksum manifests, full hierarchical power simulations, consistency tests, and scientific narrative for an Anthropic Exploration Grant. **No new biological results are reported.** Separate supplementary reports contain exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice predictions; these are not confirmatory evidence and are not incorporated into H1–H4. A systematic public-evidence audit separates verified source values, computational reproducibility, and unresolved claims.
+
+Two dated feasibility supplements ask whether the study's two endpoints can be measured at all. [Stage 0](analysis/stage0_feasibility/stage0_feasibility.md) finds the long exon expressed in hiPSC-CM with depth as the binding constraint, and claims no equivalence with adult myocardium. The [proteoform assay screen](analysis/proteoform_assay/) finds no viable positive-mode junction peptide for the 857-aa product and moves H2 to intact or middle-down MS. **The computational package is validated; the experimental assays are not.** Nothing in this repository measures anything in a cell. The reviewed snapshot is tagged `v1.0.1-computational`.
 
 This is a **preregistered experimental protocol / Stage 1 Registered Report proposal**, not a formally accepted Registered Report. Formal Stage 1 status requires journal peer review before confirmatory results are known.
 
@@ -31,6 +35,8 @@ PREREG v1.2 remains immutable at Git blob SHA-1 `c7109b913c9294ac8b27ae7d123817f
 | Single low-variance planning point | [Power sensitivity v3](analysis/power_sensitivity_v3/power_sensitivity_v3.md) | Completed 64-scenario effect/variance grid and paired-H3 analysis; no design-rule change |
 | Normal mixed-model contrast as primary inference | [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_v1_0.md) | Clone-level Student t inference is proposed, **not active**, pending prospective approval and final-layout calibration |
 | Broad H1–H4 experimental narrative | [Stage-Gate grant plan](grant/anthropic_application.md) | H1/H2 form the base molecular test; H3 is conditional; H4 is a separately resourced stretch aim |
+| “AspN-PRM is a candidate only” for the 857-aa junction | [Proteoform assay feasibility v1.0](protocol/proteoform_assay_feasibility_v1_0.md) and its [screen](analysis/proteoform_assay/) | A prespecified eight-protease screen finds **no** viable positive-mode junction peptide, AspN included, so bottom-up leaves the primary position; intact or middle-down becomes the justified strategy, supported by calculation and unvalidated in matrix. Frozen text already held that subtraction is not confirmatory; the screen shows it measures a different quantity, since `total − 932` equals `857 + 486 + 473`. Gates P0a, P0b and P1 need no edited clones |
+| Native long-exon expression in the model assumed, untested | [Stage 0 public RNA-seq feasibility](analysis/stage0_feasibility/stage0_feasibility.md) and its [assay plan](protocol/stage0_assay_plan_v1_0.md) | The long exon is expressed in hiPSC-CM and depth, not absence, is the binding constraint. **No equivalence with adult myocardium is claimed**, and the one interval excluding zero is not robust across endpoint definitions and sample inclusion rules. Assay plan with LoD, LoQ, recovery and six gates exists, unexecuted |
 
 Later supplements cannot silently alter the frozen hypotheses, endpoints, or decision rules. Any operational clarification, including the protein-denominator definition, requires prospective approval before confirmatory unblinding.
 
@@ -143,10 +149,18 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 - [`analysis/power_scenario_results.json`](analysis/power_scenario_results.json) — original 500-simulation normal-reference scenario results.
 - [`analysis/power_calibration_v2/`](analysis/power_calibration_v2/) — 5,000-fit mixed-model calibration, 10,000-simulation clone-level inference, bootstrap and shared-batch sensitivity.
 - [`analysis/power_sensitivity_v3/`](analysis/power_sensitivity_v3/) — 64-scenario effect/variance grid and paired H3 interaction-power analysis.
+- [`analysis/stage0_feasibility/`](analysis/stage0_feasibility/) — public RNA-seq test of whether the long exon is expressed in the model, with depth, classification and denominator sensitivities.
+- [`analysis/proteoform_assay/`](analysis/proteoform_assay/) — prespecified eight-protease peptide screen against the reviewed human proteome, and the intact-mass arithmetic.
+- [`protocol/stage0_assay_plan_v1_0.md`](protocol/stage0_assay_plan_v1_0.md) — dPCR versus targeted RNA-seq versus minigene, with LoD, LoQ, recovery and six go/no-go gates.
+- [`protocol/proteoform_assay_feasibility_v1_0.md`](protocol/proteoform_assay_feasibility_v1_0.md) — how the 932 and 857 proteoforms would actually be measured, and the gates that decide it.
 - [`analysis/consistency_tests.py`](analysis/consistency_tests.py) — cross-artifact consistency tests.
 - [`analysis/model_predictions/`](analysis/model_predictions/) — exploratory model pipelines and supplementary results.
 - [`reference/`](reference/) — locked input and derived sequences with checksums.
 - [`grant/anthropic_application.md`](grant/anthropic_application.md) — scientific grant narrative and submission blockers.
+- [`grant/collaboration_brief.md`](grant/collaboration_brief.md) — entry point for a prospective Lead PI.
+- [`grant/project_overview.md`](grant/project_overview.md) — partner-facing overview, source of the built page.
+- [`grant/proteomics_technical_brief.md`](grant/proteomics_technical_brief.md) — the ask to a proteomics facility.
+- [`docs/`](docs/) — the overview built as a self-contained page and an 11-page PDF.
 - [`data/datasets.yml`](data/datasets.yml) — data resources, audit statuses, and provenance rules.
 
 ## Consistency checks

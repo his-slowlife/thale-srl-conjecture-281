@@ -32,7 +32,7 @@ The month-6 public package targets Stage 0 results, validated assays, verified i
 1. Eligible Lead PI, institutional signatory, and an eligible Claude Team/Enterprise organization.
 2. Two suitable donor hiPSC backgrounds, local haplotype sequencing, precision-editing and structural-QC capability.
 3. Reproducible hiPSC-CM differentiation and maturation, cardiac-purity assessment, and chronic-pacing/calcium-imaging platform.
-4. Targeted and independent intact/size-resolved proteomics, including junction-aware 857 detection and deglycosylation assessment.
+4. Intact or middle-down proteomics as the primary 932/857 readout, with targeted PRM as the orthogonal 932 anchor, and deglycosylation assessment established per proteoform rather than assumed common. A prespecified peptide screen does not support positive-mode bottom-up MS as a reliable primary readout for 857, so junction-aware bottom-up detection is now a gated question rather than an assumed capability; see the [proteoform assay feasibility plan](../protocol/proteoform_assay_feasibility_v1_0.md).
 5. Blinded variance estimates, final batch/plate manifest, prospective statistical approval, vendor quotations, and laboratory personnel.
 
 ## Funding and collaboration value
@@ -43,15 +43,21 @@ The host receives a sequence-locked and statistically calibrated experimental pa
 
 ## Immediate feasibility discussion
 
-A first technical meeting can focus on two questions: whether the long SRL exon and upstream junction are detectable in the host's maturing hiPSC-CMs, and which precision-editing route is cleanest around the homopolymer. The project then proceeds through the locked Stage 0 gates rather than committing to the full H1–H4 scope upfront.
+A first technical meeting can focus on three questions: whether the long SRL exon and upstream junction are detectable in the host's maturing hiPSC-CMs; which precision-editing route is cleanest around the homopolymer; and whether the two long proteoforms can be told apart in real material at all, which is the one risk the computational work could not retire. The project then proceeds through the locked Stage 0 gates rather than committing to the full H1–H4 scope upfront.
+
+The third question is self-contained and needs no cells and no editing. It is written up for a proteomics facility as a [technical brief](proteomics_technical_brief.md) asking for two experiments, and either can be run before a full application exists.
 
 ## Key links
 
+- [Partner-facing overview](project_overview.md), also built as a [page and PDF](../docs/)
+- [Technical brief for a proteomics facility](proteomics_technical_brief.md)
 - [Stage-Gate grant narrative](anthropic_application.md)
 - [Frozen PREREG v1.2](../paper/preregistered_protocol.md)
 - [Systematic evidence audit](../analysis/evidence_audit/conjecture_281_evidence_audit.md)
 - [Exploratory splice triangulation](../analysis/model_predictions/splice_triangulation/splice_triangulation.md)
 - [Power sensitivity v3](../analysis/power_sensitivity_v3/power_sensitivity_v3.md)
+- [Stage 0 public RNA-seq feasibility](../analysis/stage0_feasibility/stage0_feasibility.md) and its [assay plan](../protocol/stage0_assay_plan_v1_0.md)
+- [SRL proteoform assay screen](../analysis/proteoform_assay/) and its [feasibility plan](../protocol/proteoform_assay_feasibility_v1_0.md)
 - [SRL/proteoform figure](../analysis/figures/srl_locus_proteoforms.svg)
 - [Power heatmap](../analysis/figures/power_sensitivity_v3_heatmap.svg)
 
