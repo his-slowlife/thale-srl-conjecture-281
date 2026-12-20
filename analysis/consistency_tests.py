@@ -312,9 +312,30 @@ def main():
     assert geometry["shared_prefix_aa"] + geometry["shared_suffix_aa"] == 857
     assert geometry["block_932_positions"] == [405, 479]
     intact = pf["intact_mass_route"]
-    assert intact["difference_Da"] == 8046.5
+    assert intact["difference_932_857_Da"] == 8046.5
     assert intact["sequons_inside_the_block"] == 0
-    assert len(intact["n_glycosylation_sequons_932"]) == len(intact["n_glycosylation_sequons_857"])
+    sequons = intact["n_glycosylation_sequons"]
+    assert len(sequons["SRL_932"]) == len(sequons["SRL_857"]) == 4
+    # The intact section must keep stating what it does not support: equal sequon
+    # count is not equal glycosylation, and separation on paper is not a measurement.
+    assert "not" in intact["does_not_support"]
+    # The subtraction trap. These are facts about the committed sequences.
+    diff = pf["difference_architecture"]
+    assert diff["answer"] == "no"
+    assert diff["shared_prefix_932_486"] == 470
+    assert diff["shared_suffix_857_473"] == 453
+    assert diff["regions_unique_to_the_932_857_pair"] == 0
+    # The screen must keep declaring its own scope, so a later reader cannot take
+    # "not supported" for "impossible".
+    assert pf["screen_scope"]["ionisation_mode_assumed"].startswith("positive")
+    assert "negative-mode ESI" in pf["screen_scope"]["not_covered"]
+    assert "NOT SUPPORTED" in pf["conclusion_857"]
+    assert "not a proof" in pf["conclusion_857"]
+    # Both sides land in the same bucket, so the report must carry the burden
+    # comparison rather than reading one bucket two ways.
+    burden = pf["flag_burden"]
+    assert set(burden) >= {"932_block", "857_junction"}
+    assert pf["counts"]["932_block_viable"] == pf["counts"]["857_junction_viable"] == 0
     # Internal coherence, not a required conclusion: the headline counts must match
     # the candidate list they summarise, whichever way the analysis comes out.
     assert pf["counts"]["857_junction_candidates"] == len(pf["857_junction_candidates"])
@@ -322,7 +343,8 @@ def main():
         1 for c in pf["857_junction_candidates"] if c["verdict"] == "viable")
     assert pf["counts"]["857_junction_marginal"] == sum(
         1 for c in pf["857_junction_candidates"] if c["verdict"] == "marginal")
-    assert len(pf["limits"]) >= 5
+    assert len(pf["limits"]) >= 7
+    assert pf_prov["environment"]["rounding"].startswith("decimal ROUND_HALF_UP")
     print("PASS proteoform-assay checksums, 932/857 geometry, intact separation, and count coherence")
 
     figure_prov = json.loads((ROOT / "analysis/figures/provenance.json").read_text())

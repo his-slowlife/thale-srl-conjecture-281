@@ -2,10 +2,16 @@
   "status": "exploratory_in_silico_assay_feasibility_no_prereg_change",
   "source": "UniProt reviewed human proteome, checksum-locked snapshot",
   "proteome_sha256": "96a0fc42f6dbba02386eaae1d0241407eef335876bf0ddc6b1aa91144cb961ae",
-  "code_sha256": "5afee8cc884ffc76584b9402cf842f66b8e8509a99cb3357b1ab3684908df520",
+  "code_sha256": "b0b7743460450930982db7aa3c76372ffbe64f2a489eb7d175cde6a849b5661c",
   "output_sha256": {
-    "proteoform_peptides.tsv": "40a11668a4834aff81c6e8f14025701efb7d6e71c640706586318213da1a9eeb",
-    "proteoform_assay_feasibility.json": "6bbf168e669e5040b606a03ceaf7a3eb8f0679753842088807fe3c43b76965c5"
+    "proteoform_peptides.tsv": "bd82177eaf6926f7601d570ec1cccc19aaeb0f77e06a546fa636e15a7d203300",
+    "proteoform_assay_feasibility.json": "2267264d262e6f5fa302dc4b51b565ed8bd213748bb1e7e13c80828edd2c0080"
   },
-  "interpretation_limit": "Predicted observability from sequence. Not a measurement, and not a substitute for a synthetic-peptide response check on the instrument that will be used."
+  "environment": {
+    "python": "3.9.6",
+    "platform": "Darwin",
+    "rounding": "decimal ROUND_HALF_UP on repr(), sums via math.fsum"
+  },
+  "determinism_note": "All written numbers are rounded half-up on their decimal representation and all sums use math.fsum, so the outputs do not depend on float summation order or on the platform's round-half-to-even behaviour.",
+  "interpretation_limit": "Predicted observability within a prespecified screen. Not a measurement, and not a substitute for a synthetic-standard response check on the instrument that will be used."
 }
