@@ -17,7 +17,7 @@ run before it was written:
 1. **Pooling weights by depth.** The two-decimal agreement was a property of
    read-pooled ratios, in which a few deep samples dominate. Computed per
    sample, the long-exon share difference is +0.008 with a 95% bootstrap
-   interval of [−0.032, +0.053].
+   interval of [−0.030, +0.054].
 2. **A non-significant rank test is not equivalence.** No equivalence margin
    was prespecified, so none can be claimed. Worse, the choice of test drove
    the conclusion: the per-sample *mean* bypass fraction differs by −0.117
@@ -68,16 +68,40 @@ Restricted to samples at depth ≥ 20, per sample:
 
 | Metric | hiPSC-CM | Adult heart | Difference of means | 95% CI |
 | --- | ---: | ---: | ---: | --- |
-| Long-exon share | 0.1985 (n=57) | 0.1905 (n=1,377) | +0.0080 | [−0.0320, +0.0531] |
-| Bypass fraction | 0.3103 (n=54) | 0.4273 (n=1,330) | −0.1170 | [−0.1920, −0.0336] |
+| Long-exon share | 0.1985 (n=57) | 0.1905 (n=1,377) | +0.0080 | [−0.0300, +0.0538] |
+| Bypass fraction | 0.3103 (n=54) | 0.4273 (n=1,330) | −0.1170 | [−0.1903, −0.0345] |
 
 The long-exon interval spans roughly four percentage points either way, which
 excludes nothing of interest. The bypass interval excludes zero. Neither
 result supports a claim that the two systems route the donor alike; the first
 is uninformative and the second points the other way.
 
+### The one interval that excluded zero does not survive its denominator
+
+The bypass fraction above is a fraction of long-exon reads only, since those
+are the two routes competing for the same donor. Taken instead as a fraction
+of **all** SRL junction reads, which folds in exon skipping, the same
+comparison gives **+0.0066** with a 95% interval of **[−0.0100, +0.0253]**:
+the sign flips and the interval covers zero.
+
+| Denominator | hiPSC-CM | Adult heart | Difference | 95% CI |
+| --- | ---: | ---: | ---: | --- |
+| Long-exon reads only (n = 54 / 1,330) | 0.3103 | 0.4273 | −0.1170 | [−0.1949, −0.0348] |
+| All SRL junction reads (n = 57 / 1,377) | 0.0596 | 0.0530 | +0.0066 | [−0.0100, +0.0253] |
+
+The two rows also differ in n, because a sample with no long-exon read at all
+has no bypass fraction under the first denominator but does under the second.
+
+Neither denominator is privileged. What this shows is that the only difference
+in the whole analysis whose interval excluded zero is a property of the
+denominator rather than a robust feature of the data, so it should not be
+carried forward as a finding. Combined with the sign flip under sample-level
+labelling and the eight-study effective sample size, nothing here establishes a
+difference in how the two systems route the donor, and nothing establishes
+their equivalence either.
+
 Collapsing to one value per study, the bypass difference is −0.1404 with a 95%
-interval of [−0.2944, +0.0178] across 8 hiPSC-CM studies and 41 heart studies.
+interval of [−0.2957, +0.0196] across 8 hiPSC-CM studies and 41 heart studies.
 
 ### Classification sensitivity
 
@@ -124,6 +148,11 @@ depth filter), which measures both cell types under one protocol.
   preparations: 57 of 707 hiPSC-CM and 1,377 of 1,546 adult heart samples.
 - Samples within a study share donors, protocol and library preparation.
 - Group labels are approximate; see "Classification sensitivity".
+- Studies are identified by `study_key`, a hash of the study title, not by an
+  accession. Snaptron's `study` and `external_id` fields are empty throughout
+  this snapshot and only 47 of 13,393 samples carry an SRP-style accession
+  anywhere in their metadata, so no real accession is available. Two studies
+  sharing a title would collapse into one key.
 - These are third-party lines and protocols, not this study's donor
   backgrounds. Nothing here measures a line the project will use.
 - Snaptron is dynamic. A later re-run may index more samples; treat a changed

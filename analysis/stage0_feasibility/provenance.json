@@ -4,12 +4,13 @@
   "endpoint": "https://snaptron.cs.jhu.edu/srav3h",
   "query_date": "2026-12-19",
   "bootstrap_seed": 20261219,
-  "code_sha256": "8ed35602fc94c684e83c98261d075415029e123eaf1630de1675720c6a699ae5",
+  "bootstrap_seeding": "Each analysis seeds its own generator from 'thale-stage0:<seed>:<label>', so results do not depend on the order the analyses are called in.",
+  "code_sha256": "da76c4ff66fc6e3af6e87ef19e92860f2b53be8abb96abb61191efc3b9250585",
   "output_sha256": {
-    "srl_junction_samples.csv": "a4e31adfdec959285ea256f19f5c8e1e6614e58e7f5bd7edb06a877c5d82cd3c",
+    "srl_junction_samples.csv": "cdb7ba7c80b01eac214d792c5bd653dbdaf1f50f06d6e0a822b2cd113719af3d",
     "group_summary.csv": "3dd90d703641d58233706543a689836c21bf87da83aa660046d680892bbe7907",
     "depth_distribution.csv": "be0191ab32f43bd2a6446d9eee10d91082dad932470f4e40ffbdc8d4cbb35748",
-    "junction_feasibility.json": "6485afecd887a6657833b80e9edb74a83d5b8d96d9574e752bf4c14ceb4ab572"
+    "junction_feasibility.json": "cfcff4167d43553c5363aee7b18d9f66e9bae7e37362bac2828a41d0c3e8312c"
   },
   "interpretation_limit": "Feasibility context for the Stage 0 expression gate. Not a measurement of study donor lines, not confirmatory evidence, and not a demonstration that the two cell types use the donors in the same proportions."
 }

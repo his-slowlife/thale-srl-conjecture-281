@@ -54,12 +54,12 @@
         },
         "difference_of_means": 0.00799,
         "ci95": [
-          -0.03198,
-          0.05313
+          -0.02995,
+          0.05375
         ],
         "ci90": [
-          -0.0257,
-          0.04563
+          -0.02457,
+          0.04454
         ],
         "mann_whitney_p": 0.40872
       },
@@ -76,12 +76,12 @@
         },
         "difference_of_means": -0.11701,
         "ci95": [
-          -0.19198,
-          -0.03356
+          -0.1903,
+          -0.0345
         ],
         "ci90": [
-          -0.1808,
-          -0.04743
+          -0.17996,
+          -0.04703
         ],
         "mann_whitney_p": 0.15444
       }
@@ -107,12 +107,12 @@
         },
         "difference_of_means": 0.05636,
         "ci95": [
-          -0.03296,
-          0.16293
+          -0.03325,
+          0.16432
         ],
         "ci90": [
-          -0.02088,
-          0.14558
+          -0.02067,
+          0.14288
         ],
         "mann_whitney_p": 0.29817
       },
@@ -129,27 +129,78 @@
         },
         "difference_of_means": 0.01565,
         "ci95": [
-          -0.14748,
-          0.17957
+          -0.14817,
+          0.17956
         ],
         "ci90": [
-          -0.12082,
-          0.15395
+          -0.12343,
+          0.15354
         ],
         "mann_whitney_p": 0.455
       }
     },
     "note": "The sign of the bypass difference is not stable across the two labellings."
   },
+  "denominator_sensitivity": {
+    "bypass_of_long_exon_reads": {
+      "ipsc_cm": {
+        "n": 54,
+        "mean": 0.31027,
+        "median": 0.25
+      },
+      "adult_heart": {
+        "n": 1330,
+        "mean": 0.42728,
+        "median": 0.25
+      },
+      "difference_of_means": -0.11701,
+      "ci95": [
+        -0.19488,
+        -0.03482
+      ],
+      "ci90": [
+        -0.18312,
+        -0.04757
+      ]
+    },
+    "bypass_of_all_srl_junction_reads": {
+      "ipsc_cm": {
+        "n": 57,
+        "mean": 0.05961,
+        "median": 0.04615
+      },
+      "adult_heart": {
+        "n": 1377,
+        "mean": 0.05304,
+        "median": 0.04098
+      },
+      "difference_of_means": 0.00657,
+      "ci95": [
+        -0.00995,
+        0.02526
+      ],
+      "ci90": [
+        -0.00766,
+        0.0222
+      ]
+    },
+    "note": "The headline bypass fraction is a fraction of long-exon reads only. Taken as a fraction of all SRL junction reads it folds in exon skipping, a different splice decision. Neither denominator is privileged; a conclusion that survives only one of them is a conclusion about the denominator."
+  },
+  "study_identifier": {
+    "field_used": "study_title",
+    "key_scheme": "ST_ + first 12 hex of sha256 of the whitespace-normalised, lower-cased, 120-character-truncated study title",
+    "accession_available": false,
+    "note": "Snaptron's study and external_id fields are empty throughout this snapshot and only 47 of 13393 samples carry an SRP-style accession anywhere in their metadata, so study_key is a surrogate, not an accession, and must not be published as one."
+  },
   "study_level_comparison": {
     "difference_of_means": -0.14043,
     "ci95": [
-      -0.29441,
-      0.01775
+      -0.29569,
+      0.01964
     ],
     "ci90": [
-      -0.27179,
-      -0.01422
+      -0.27019,
+      -0.0069
     ],
     "unit": "study",
     "ipsc_cm": {
@@ -175,6 +226,7 @@
     "The depth filter selects a subset, not a representative sample of preparations.",
     "Samples within a study share donors, protocol and library preparation, so the effective unit count is the study count, not the sample count.",
     "Group labels come from keyword matching over free-text metadata and are approximate; see classification_sensitivity.",
+    "Studies are identified by a hash of their title, not by an accession, because the snapshot carries no usable accession. Two studies sharing a title would collapse into one key.",
     "These are third-party lines and protocols, not the donor backgrounds of this study."
   ]
 }

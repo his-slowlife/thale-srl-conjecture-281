@@ -5,7 +5,7 @@ A single-page overview of Project Thale for prospective host laboratories, in th
 | File | What it is |
 |---|---|
 | [`index.html`](index.html) | The document. Self-contained: the webfont is inlined, so it opens from disk and sends as one attachment with no external request. |
-| [`project-overview.pdf`](project-overview.pdf) | A4 print version, 8 pages, text selectable and searchable. |
+| [`project-overview.pdf`](project-overview.pdf) | A4 print version, 11 pages, text selectable and searchable. |
 | [`build.py`](build.py) | Inlines the font and renders the PDF. Idempotent. |
 | `assets/fonts/` | Cormorant Garamond under the SIL Open Font License 1.1, plus the subset ranges as `cormorant-garamond.css` for reference. |
 
@@ -34,3 +34,15 @@ The prose is maintained as [`grant/project_overview.md`](../grant/project_overvi
 | 4 · stage plan | [`grant/anthropic_application.md`](../grant/anthropic_application.md) |
 
 Changing a number in an analysis means changing it in the figure by hand. The consistency tests do not cover this directory.
+
+## Things that drift
+
+Three values live in more than one place and have to be moved together. None is checked by CI.
+
+| Value | Where it appears |
+|---|---|
+| Page count | the table above, after every `build.py` run that changes the length |
+| Contact name and address | the closing line of `index.html` and of [`grant/project_overview.md`](../grant/project_overview.md) |
+| Figure numbers | the inline SVGs here and the analyses they come from |
+
+`build.py` reports the page count it produced, so check it against the table whenever the prose changes.
