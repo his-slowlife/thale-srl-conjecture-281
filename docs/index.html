@@ -279,7 +279,7 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
 
   <p class="byline">
     Object under test: <a href="https://conjectures.claude.com/genome-gazing/281">Conjecture 281, Genome Gazing</a>,
-    published by Anthropic, 17 December 2026 · Preregistered protocol v1.2, frozen at
+    published by Anthropic, 17 December 2026 · Pre-data protocol v1.2 at
     <span class="mono">c7109b9</span> · Repository
     <a href="https://github.com/his-slowlife/thale-srl-conjecture-281">his-slowlife/thale-srl-conjecture-281</a>
   </p>
@@ -295,7 +295,7 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
 
   <p>Thale tests whether the insertion allele of <strong>rs58255304</strong>, relative to the one-base deletion, reduces full-length 932-residue sarcalumenin and reroutes production toward an 857-residue product in human cardiomyocytes. The design is reciprocal precision editing in two donor hiPSC backgrounds, with sequence-specific RNA and protein assays and clone-level inference. A conditional second stage asks whether that molecular change alters SERCA2a abundance and calcium reuptake under chronic tachycardic stress.</p>
 
-  <p>The protocol is preregistered and immutable, fixed before any experiment was designed around a result. Every later analysis is a dated supplement that cannot alter it.</p>
+  <p>The protocol was written before any result could shape it, and version 1.2 is recorded at a fixed commit, so every later change appears as a dated diff rather than a silent revision. It is a working draft and not a sealed one. A freeze protects a design from the data that come after it, and no data exist yet: the version that goes to an external registry is the one the host PI co-signs, carrying their cell lines, assays and batch layout, before Stage 1 begins.</p>
 
   <p>The computational groundwork is complete and, more unusually, it has been audited against its own source. Thirty-five claims from the conjecture were traced to primary data and re-derived where possible. Seven were recomputed from public data and twelve were verified in primary publications or supplements, but <strong>eight could not be independently reproduced</strong> because the read-level inputs are not public. One claim, the causal interpretation of the colocalization signal, is <strong>not supported</strong> by its own cited evidence: the lead variant carries a posterior inclusion probability of 0.2401, so the locus colocalizes while the variant does not.</p>
 
@@ -672,7 +672,7 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
     <div class="idx">7</div>
     <div>
       <h3>The computational package is self-verifying.</h3>
-      <p>Continuous integration runs cross-artifact consistency tests on every change. They assert the preregistration's immutable hash, every recorded checksum across figures, evidence files and derived outputs, and that the dated Stage 0 snapshot reproduces. They deliberately assert no scientific conclusion: an earlier version of this gate required the Stage 0 rank test not to reject, which would have failed the build precisely when new data overturned a favourable reading. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently.</p>
+      <p>Continuous integration runs cross-artifact consistency tests on every change. They assert the protocol's recorded hash, every recorded checksum across figures, evidence files and derived outputs, and that the dated Stage 0 snapshot reproduces. They deliberately assert no scientific conclusion: an earlier version of this gate required the Stage 0 rank test not to reject, which would have failed the build precisely when new data overturned a favourable reading. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently.</p>
       <p class="limit">Both of those defect classes were found in this repository during audit, and closed. Tests constrain consistency, not correctness.</p>
     </div>
   </div>
@@ -801,7 +801,7 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
   <div class="block">
     <h2>Status</h2>
     <p>Computational package complete</p>
-    <p>Protocol frozen, v1.2</p>
+    <p>Protocol v1.2, pre-data draft</p>
     <p style="color:var(--brand)">Awaiting host laboratory</p>
   </div>
   <div class="block">

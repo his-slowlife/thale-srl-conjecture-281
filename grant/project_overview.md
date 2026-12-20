@@ -13,7 +13,7 @@ Muscle makes a short and a long form of sarcalumenin, a calcium-binding protein 
 
 Conjecture 281 proposes that these people make less long-form sarcalumenin, and that most of what they do make is missing an internal segment. The proposal is unusually tractable: it names a specific base, a specific splice site, and a specific protein length. It is also unresolved in the way that matters, because thirteen to twenty linked variants travel with the one in question, and association data cannot separate them.
 
-Only one class of experiment can. Change that single base, change nothing else, and measure what the cell does. Project Thale is the protocol for that experiment, written and frozen before any data exist.
+Only one class of experiment can. Change that single base, change nothing else, and measure what the cell does. Project Thale is the protocol for that experiment, written in full before any data exist.
 
 ---
 
@@ -21,7 +21,7 @@ Only one class of experiment can. Change that single base, change nothing else, 
 
 Thale tests whether the insertion allele of **rs58255304**, relative to the one-base deletion, reduces full-length 932-residue sarcalumenin and reroutes production toward an 857-residue product in human cardiomyocytes. The design is reciprocal precision editing in two donor hiPSC backgrounds, with sequence-specific RNA and protein assays and clone-level inference. A conditional second stage asks whether that molecular change alters SERCA2a abundance and calcium reuptake under chronic tachycardic stress.
 
-The protocol is preregistered and immutable, fixed at git blob `c7109b9` before any experiment was designed around a result. Every later analysis is a dated supplement that cannot alter it.
+The protocol was written before any result could shape it, and version 1.2 is recorded at git blob `c7109b9`, so every later change appears as a dated diff rather than a silent revision. It is a working draft and not a sealed one. A freeze protects a design from the data that come after it, and no data exist yet: the version that goes to an external registry is the one the host PI co-signs, carrying their cell lines, assays and batch layout, before Stage 1 begins.
 
 The computational groundwork is complete and, more unusually, it has been audited against its own source. Thirty-five claims from the conjecture were traced to primary data and re-derived where possible. Seven were recomputed from public data, twelve were verified in primary publications or supplements, and **eight could not be independently reproduced** because the read-level inputs are not public. One claim, the causal interpretation of the colocalization signal, is **not supported** by its own cited evidence: the lead variant carries a posterior inclusion probability of 0.2401, so the locus colocalizes while the variant does not.
 
@@ -102,7 +102,7 @@ Two consequences follow. Junction-specific digital PCR is the right primary assa
 
 ### 7. The computational package is self-verifying.
 
-Continuous integration runs cross-artifact consistency tests on every change. They assert the preregistration's immutable hash, every recorded checksum across figures, evidence files, and derived outputs, and that the dated Stage 0 snapshot reproduces. They deliberately assert no scientific conclusion: an earlier version of this gate required the Stage 0 rank test not to reject, which would have failed the build precisely when new data overturned a favourable reading. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently. Both defect classes were found and closed during audit.
+Continuous integration runs cross-artifact consistency tests on every change. They assert the protocol's recorded hash, every recorded checksum across figures, evidence files, and derived outputs, and that the dated Stage 0 snapshot reproduces. They deliberately assert no scientific conclusion: an earlier version of this gate required the Stage 0 rank test not to reject, which would have failed the build precisely when new data overturned a favourable reading. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently. Both defect classes were found and closed during audit.
 
 ---
 

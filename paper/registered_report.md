@@ -4,4 +4,4 @@ The original Stage 1 Registered Report draft has been superseded by **[Preregist
 
 The previous title and design are retained in Git history. Version 1.2 corrected the proteoform assay, clone-level replication, statistical model, chronic-pacing interpretation, rescue validation, timeline, and Registered Report terminology. No biological results are reported in the frozen protocol.
 
-The frozen v1.2 narrative is supplemented, without retrospective edits, by the systematic public-evidence audit, exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice reports, power calibration v2, power sensitivity v3, and the proposed—not active—statistical analysis addendum. The repository README provides a crosswalk between frozen v1.2 statements and those later packages.
+The v1.2 narrative is supplemented, without retrospective edits, by the systematic public-evidence audit, exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice reports, power calibration v2, power sensitivity v3, and the proposed—not active—statistical analysis addendum. The repository README provides a crosswalk between frozen v1.2 statements and those later packages.

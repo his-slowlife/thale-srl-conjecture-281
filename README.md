@@ -22,13 +22,15 @@
 
 Two dated feasibility supplements ask whether the study's two endpoints can be measured at all. [Stage 0](analysis/stage0_feasibility/stage0_feasibility.md) finds the long exon expressed in hiPSC-CM with depth as the binding constraint, and claims no equivalence with adult myocardium. The [proteoform assay screen](analysis/proteoform_assay/) finds no viable positive-mode junction peptide for the 857-aa product and moves H2 to intact or middle-down MS. **The computational package is validated; the experimental assays are not.** Nothing in this repository measures anything in a cell. The reviewed snapshot is tagged `v1.0.1-computational`.
 
-This is a **preregistered experimental protocol / Stage 1 Registered Report proposal**, not a formally accepted Registered Report. Formal Stage 1 status requires journal peer review before confirmatory results are known.
+This is a **preregistered experimental protocol / Stage 1 Registered Report proposal**, not a formally accepted Registered Report. Formal Stage 1 status requires journal peer review before confirmatory results are known. The protocol is version-controlled here and is **not deposited in an external registry**; that deposit belongs to the PI-approved revision described below.
 
-### Frozen v1.2 versus later supplements
+### Protocol v1.2 versus later supplements
 
-PREREG v1.2 remains immutable at Git blob SHA-1 `c7109b913c9294ac8b27ae7d123817f64ae1dd32`. Statements in that historical document must be read with this crosswalk rather than treated as current execution status.
+Protocol v1.2 is recorded at Git blob SHA-1 `c7109b913c9294ac8b27ae7d123817f64ae1dd32` and is not edited in place. Later work is published as dated supplements, so every divergence is visible rather than silent, and the crosswalk below is that record.
 
-| Frozen v1.2 text | Current dated supplement | Status |
+It is a pre-data working draft, not an externally registered freeze. A freeze exists to stop hypotheses, endpoints and decision rules from moving once data could move them; no biological data exist here and no host PI has approved the design, so revision at this stage is ordinary pre-experimental work rather than a breach. The version deposited to an external registry is the one the PI co-signs before Stage 1, carrying the host's cell lines, assays and batch layout. Until then, statements in v1.2 must be read with this crosswalk rather than treated as current execution status.
+
+| v1.2 text | Current dated supplement | Status |
 |---|---|---|
 | AlphaGenome 2 “has not been run” | [AlphaGenome 2 report](analysis/model_predictions/alphagenome_results.md), 18 December 2026 | Completed exploratory predictions; no H1–H4 change and no biological replication |
 | Original 500-simulation, normal-reference power summary | [Power calibration v2](analysis/power_calibration_v2/power_calibration_v2.md) | Completed exploratory calibration; original 85% scenario is historical, not final calibrated power |
@@ -38,7 +40,7 @@ PREREG v1.2 remains immutable at Git blob SHA-1 `c7109b913c9294ac8b27ae7d123817f
 | “AspN-PRM is a candidate only” for the 857-aa junction | [Proteoform assay feasibility v1.0](protocol/proteoform_assay_feasibility_v1_0.md) and its [screen](analysis/proteoform_assay/) | A prespecified eight-protease screen finds **no** viable positive-mode junction peptide, AspN included, so bottom-up leaves the primary position; intact or middle-down becomes the justified strategy, supported by calculation and unvalidated in matrix. Frozen text already held that subtraction is not confirmatory; the screen shows it measures a different quantity, since `total − 932` equals `857 + 486 + 473`. Gates P0a, P0b and P1 need no edited clones |
 | Native long-exon expression in the model assumed, untested | [Stage 0 public RNA-seq feasibility](analysis/stage0_feasibility/stage0_feasibility.md) and its [assay plan](protocol/stage0_assay_plan_v1_0.md) | The long exon is expressed in hiPSC-CM and depth, not absence, is the binding constraint. **No equivalence with adult myocardium is claimed**, and the one interval excluding zero is not robust across endpoint definitions and sample inclusion rules. Assay plan with LoD, LoQ, recovery and six gates exists, unexecuted |
 
-Later supplements cannot silently alter the frozen hypotheses, endpoints, or decision rules. Any operational clarification, including the protein-denominator definition, requires prospective approval before confirmatory unblinding.
+Later supplements do not silently alter the hypotheses, endpoints, or decision rules of v1.2; each divergence appears above with its date, and a revision that changes them must do the same. Any operational clarification, including the protein-denominator definition, requires prospective approval before confirmatory unblinding.
 
 ## Scientific question
 
@@ -169,7 +171,7 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 python3 analysis/consistency_tests.py
 ```
 
-The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, original and calibrated power summaries, exploratory splice-output consistency, evidence-audit checksums and key values, and an actual hierarchical mixed-model fit. An optional `--word` argument checks the frozen DOCX against its original key values; the DOCX is not claimed to contain the later supplementary audit or calibration.
+The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, original and calibrated power summaries, exploratory splice-output consistency, evidence-audit checksums and key values, and an actual hierarchical mixed-model fit. An optional `--word` argument checks an external DOCX copy of the protocol against its original key values; no such copy is committed here, so the check runs only when a path is supplied. The DOCX is not claimed to contain the later supplementary audit or calibration.
 
 ## Exploratory models
 

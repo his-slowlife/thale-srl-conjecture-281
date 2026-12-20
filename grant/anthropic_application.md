@@ -2,7 +2,7 @@
 
 **Conjecture:** [Genome Gazing 281](https://conjectures.claude.com/genome-gazing/281)  
 **Project:** A preregistered causal test of a common human SRL frameshift, sarcalumenin proteoforms, and cardiac calcium handling  
-**Frozen parent protocol:** Version 1.2, 18 December 2026  
+**Parent protocol:** Version 1.2, 18 December 2026, pre-data draft pending PI co-signature  
 **Application status:** Scientific draft for adaptation with an eligible host laboratory; no host capability, empirical assay performance, or funding outcome is asserted.
 
 ## Executive proposal
@@ -195,7 +195,7 @@ Conjecture 281 was published **17 December 2026** and carried an active applicat
 
 **Ready in the repository**
 
-- Frozen PREREG v1.2 and its immutable narrative hash; later work is separated into dated supplements.
+- Protocol v1.2 recorded at a fixed narrative hash and never edited in place; later work is separated into dated supplements, so every divergence is visible. External registration follows PI co-signature, before Stage 1.
 - Offline sequence lock and four-product FASTA resources.
 - Completed exploratory AlphaGenome 2 and SpliceAI/Pangolin/MMSplice outputs with raw files and limitations.
 - Thirty-five-claim evidence audit, QRS source reconciliation, and public-data provenance.
