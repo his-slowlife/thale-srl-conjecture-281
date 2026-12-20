@@ -1,0 +1,744 @@
+{
+  "status": "exploratory_in_silico_assay_feasibility_no_prereg_change",
+  "evidence_label": "computational_reproducibility",
+  "proteome_snapshot": {
+    "retrieved": "2026-12-18",
+    "records": 42560,
+    "sha256": "96a0fc42f6dbba02386eaae1d0241407eef335876bf0ddc6b1aa91144cb961ae"
+  },
+  "geometry": {
+    "shared_prefix_aa": 404,
+    "shared_suffix_aa": 453,
+    "block_932_only_aa": 75,
+    "block_932_positions": [
+      405,
+      479
+    ],
+    "block_sequence": "GGDPQEAREPQEAREPQEGAELPEATGTTSHRDRGAQPGPEELNTESMGSETLDMKAEEPEEGHQGRESPIIVAQ",
+    "junction_context_857": "QEAEEPQEGGAPQEGGEPQE|EETEDANEEAPLRDRSHIEK",
+    "note": "857 is 932 with one block removed, so every 857 sequence except the junction itself is also present in 932. Exactly one peptide per protease can be 857-specific."
+  },
+  "counts": {
+    "candidates_examined": 108,
+    "932_specific_usable_specific_protease": 9,
+    "932_specific_viable": 0,
+    "932_specific_tryptic": 3,
+    "857_junction_candidates": 15,
+    "857_junction_viable": 0,
+    "857_junction_marginal": 2,
+    "857_junction_from_specific_protease_and_usable": 1
+  },
+  "fully_tryptic_857_junction_peptide": {
+    "peptide": null,
+    "length": null,
+    "verdict": "absent from the 6-40 residue window; the fully tryptic peptide spanning the junction is far longer than routine bottom-up MS can handle, because the sequence upstream of the junction carries no lysine or arginine"
+  },
+  "conclusion_932": "Direct measurement of 932 is feasible: 9 peptides from specific proteases lie inside the 75-residue block and are unique in the reviewed human proteome. They are hydrophilic and acidic, as nearly everything in this glutamate-rich protein is, so they need a retentive gradient rather than a different peptide.",
+  "conclusion_857": "NO protease tested yields an 857 junction peptide that passes the observability screen. Direct detection of 857 by bottom-up MS is therefore not established, and H2 must either adopt a different measurement modality or be restated as a difference measurement in which 857 is inferred rather than observed.",
+  "intact_mass_route": {
+    "average_mass_932_Da": 100831.4,
+    "average_mass_857_Da": 92784.9,
+    "difference_Da": 8046.5,
+    "difference_pct_of_intact": 7.98,
+    "n_glycosylation_sequons_932": [
+      99,
+      294,
+      740,
+      848
+    ],
+    "n_glycosylation_sequons_857": [
+      99,
+      294,
+      665,
+      773
+    ],
+    "sequons_inside_the_block": 0,
+    "conclusion": "The two proteoforms differ by 8.0% of the intact mass, which any high-resolution intact measurement separates comfortably. Both carry the same four N-glycosylation sequons and none lies inside the deleted block, so deglycosylation treats the two forms identically and cannot bias the ratio. Intact or middle-down mass measurement is therefore the credible route to 857, and bottom-up is not."
+  },
+  "857_junction_candidates": [
+    {
+      "product": "SRL_857",
+      "protease": "AspN",
+      "peptide": "DPQEAEEPQEGGAPQEGGEPQEEETEDANEEAPLR",
+      "start": 383,
+      "end": 417,
+      "missed_cleavages": 1,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "too long for routine targeted MS",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 35,
+      "monoisotopic_mass": 3790.5837,
+      "mz_2plus": 1896.2991,
+      "basic_residues_KRH": 1,
+      "acidic_residues_DE": 14,
+      "acidic_fraction": 0.4,
+      "gravy": -2.009,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_857",
+      "protease": "elastase_like",
+      "peptide": "EPQEEETEDANEEAPLRDRSHI",
+      "start": 401,
+      "end": 422,
+      "missed_cleavages": 2,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention"
+      ],
+      "protease_is_specific": false,
+      "length": 22,
+      "monoisotopic_mass": 2593.1528,
+      "mz_2plus": 1297.5837,
+      "basic_residues_KRH": 3,
+      "acidic_residues_DE": 9,
+      "acidic_fraction": 0.409,
+      "gravy": -1.977,
+      "liabilities": [
+        "N_terminal_E_pyroglutamate"
+      ]
+    },
+    {
+      "product": "SRL_857",
+      "protease": "elastase_like",
+      "peptide": "EPQEEETEDA",
+      "start": 401,
+      "end": 410,
+      "missed_cleavages": 0,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": false,
+      "length": 10,
+      "monoisotopic_mass": 1175.4466,
+      "mz_2plus": 588.7306,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 6,
+      "acidic_fraction": 0.6,
+      "gravy": -2.5,
+      "liabilities": [
+        "N_terminal_E_pyroglutamate"
+      ]
+    },
+    {
+      "product": "SRL_857",
+      "protease": "AspN",
+      "peptide": "DPQEAEEPQEGGAPQEGGEPQEEETE",
+      "start": 383,
+      "end": 408,
+      "missed_cleavages": 0,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 26,
+      "monoisotopic_mass": 2795.1165,
+      "mz_2plus": 1398.5655,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 11,
+      "acidic_fraction": 0.423,
+      "gravy": -2.215,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_857",
+      "protease": "GluC_ammonium_bicarbonate",
+      "peptide": "GGEPQEE",
+      "start": 399,
+      "end": 405,
+      "missed_cleavages": 1,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 7,
+      "monoisotopic_mass": 744.2926,
+      "mz_2plus": 373.1536,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 3,
+      "acidic_fraction": 0.429,
+      "gravy": -2.343,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_857",
+      "protease": "GluC_phosphate",
+      "peptide": "GGEPQEE",
+      "start": 399,
+      "end": 405,
+      "missed_cleavages": 1,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 7,
+      "monoisotopic_mass": 744.2926,
+      "mz_2plus": 373.1536,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 3,
+      "acidic_fraction": 0.429,
+      "gravy": -2.343,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_857",
+      "protease": "elastase_like",
+      "peptide": "GEPQEEETEDA",
+      "start": 400,
+      "end": 410,
+      "missed_cleavages": 1,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": false,
+      "length": 11,
+      "monoisotopic_mass": 1232.468,
+      "mz_2plus": 617.2413,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 6,
+      "acidic_fraction": 0.545,
+      "gravy": -2.309,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_857",
+      "protease": "elastase_like",
+      "peptide": "EPQEEETEDANEEAPL",
+      "start": 401,
+      "end": 416,
+      "missed_cleavages": 1,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention"
+      ],
+      "protease_is_specific": false,
+      "length": 16,
+      "monoisotopic_mass": 1828.7486,
+      "mz_2plus": 915.3816,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 8,
+      "acidic_fraction": 0.5,
+      "gravy": -1.969,
+      "liabilities": [
+        "N_terminal_E_pyroglutamate"
+      ]
+    },
+    {
+      "product": "SRL_857",
+      "protease": "AspN",
+      "peptide": "DLQEAEESQEGGDPQEAEEPQEGGAPQEGGEPQEEETE",
+      "start": 371,
+      "end": 408,
+      "missed_cleavages": 1,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "too long for routine targeted MS",
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 38,
+      "monoisotopic_mass": 4067.6271,
+      "mz_2plus": 2034.8208,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 16,
+      "acidic_fraction": 0.421,
+      "gravy": -2.055,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_857",
+      "protease": "GluC_ammonium_bicarbonate",
+      "peptide": "GGEPQEEE",
+      "start": 399,
+      "end": 406,
+      "missed_cleavages": 2,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 8,
+      "monoisotopic_mass": 873.3352,
+      "mz_2plus": 437.6749,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 4,
+      "acidic_fraction": 0.5,
+      "gravy": -2.487,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_857",
+      "protease": "GluC_phosphate",
+      "peptide": "GGEPQEEE",
+      "start": 399,
+      "end": 406,
+      "missed_cleavages": 2,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 8,
+      "monoisotopic_mass": 873.3352,
+      "mz_2plus": 437.6749,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 4,
+      "acidic_fraction": 0.5,
+      "gravy": -2.487,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_857",
+      "protease": "GluC_ammonium_bicarbonate",
+      "peptide": "GGAPQEGGEPQEE",
+      "start": 393,
+      "end": 405,
+      "missed_cleavages": 2,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI"
+      ],
+      "protease_is_specific": true,
+      "length": 13,
+      "monoisotopic_mass": 1283.5266,
+      "mz_2plus": 642.7706,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 4,
+      "acidic_fraction": 0.308,
+      "gravy": -1.846,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_857",
+      "protease": "GluC_phosphate",
+      "peptide": "GGAPQEGGEPQEE",
+      "start": 393,
+      "end": 405,
+      "missed_cleavages": 2,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI"
+      ],
+      "protease_is_specific": true,
+      "length": 13,
+      "monoisotopic_mass": 1283.5266,
+      "mz_2plus": 642.7706,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 4,
+      "acidic_fraction": 0.308,
+      "gravy": -1.846,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_857",
+      "protease": "elastase_like",
+      "peptide": "APQEGGEPQEEETEDA",
+      "start": 395,
+      "end": 410,
+      "missed_cleavages": 2,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": false,
+      "length": 16,
+      "monoisotopic_mass": 1714.6805,
+      "mz_2plus": 858.3475,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 7,
+      "acidic_fraction": 0.438,
+      "gravy": -2.038,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_857",
+      "protease": "elastase_like",
+      "peptide": "GEPQEEETEDANEEAPL",
+      "start": 400,
+      "end": 416,
+      "missed_cleavages": 2,
+      "role": "857_junction",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "not viable",
+      "reasons": [
+        "no internal basic residue, so it ionises weakly and fragments poorly in positive-mode ESI",
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention"
+      ],
+      "protease_is_specific": false,
+      "length": 17,
+      "monoisotopic_mass": 1885.7701,
+      "mz_2plus": 943.8923,
+      "basic_residues_KRH": 0,
+      "acidic_residues_DE": 8,
+      "acidic_fraction": 0.471,
+      "gravy": -1.876,
+      "liabilities": []
+    }
+  ],
+  "932_specific_best": [
+    {
+      "product": "SRL_932",
+      "protease": "ArgC",
+      "peptide": "GAQPGPEELNTESMGSETLDMKAEEPEEGHQGR",
+      "start": 439,
+      "end": 471,
+      "missed_cleavages": 0,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "too long for routine targeted MS"
+      ],
+      "protease_is_specific": true,
+      "length": 33,
+      "monoisotopic_mass": 3539.5416,
+      "mz_2plus": 1770.7781,
+      "basic_residues_KRH": 3,
+      "acidic_residues_DE": 9,
+      "acidic_fraction": 0.273,
+      "gravy": -1.467,
+      "liabilities": [
+        "Met_oxidation"
+      ]
+    },
+    {
+      "product": "SRL_932",
+      "protease": "trypsin",
+      "peptide": "AEEPEEGHQGR",
+      "start": 461,
+      "end": 471,
+      "missed_cleavages": 0,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 11,
+      "monoisotopic_mass": 1237.5323,
+      "mz_2plus": 619.7734,
+      "basic_residues_KRH": 2,
+      "acidic_residues_DE": 4,
+      "acidic_fraction": 0.364,
+      "gravy": -2.345,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_932",
+      "protease": "ArgC",
+      "peptide": "DRGAQPGPEELNTESMGSETLDMKAEEPEEGHQGR",
+      "start": 437,
+      "end": 471,
+      "missed_cleavages": 1,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "too long for routine targeted MS"
+      ],
+      "protease_is_specific": true,
+      "length": 35,
+      "monoisotopic_mass": 3810.6697,
+      "mz_2plus": 1906.3421,
+      "basic_residues_KRH": 4,
+      "acidic_residues_DE": 10,
+      "acidic_fraction": 0.286,
+      "gravy": -1.611,
+      "liabilities": [
+        "Met_oxidation"
+      ]
+    },
+    {
+      "product": "SRL_932",
+      "protease": "trypsin",
+      "peptide": "GAQPGPEELNTESMGSETLDMKAEEPEEGHQGR",
+      "start": 439,
+      "end": 471,
+      "missed_cleavages": 1,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "too long for routine targeted MS"
+      ],
+      "protease_is_specific": true,
+      "length": 33,
+      "monoisotopic_mass": 3539.5416,
+      "mz_2plus": 1770.7781,
+      "basic_residues_KRH": 3,
+      "acidic_residues_DE": 9,
+      "acidic_fraction": 0.273,
+      "gravy": -1.467,
+      "liabilities": [
+        "Met_oxidation"
+      ]
+    },
+    {
+      "product": "SRL_932",
+      "protease": "GluC_ammonium_bicarbonate",
+      "peptide": "EGHQGRE",
+      "start": 466,
+      "end": 472,
+      "missed_cleavages": 1,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 7,
+      "monoisotopic_mass": 811.3573,
+      "mz_2plus": 406.6859,
+      "basic_residues_KRH": 2,
+      "acidic_residues_DE": 2,
+      "acidic_fraction": 0.286,
+      "gravy": -2.714,
+      "liabilities": [
+        "N_terminal_E_pyroglutamate"
+      ]
+    },
+    {
+      "product": "SRL_932",
+      "protease": "GluC_phosphate",
+      "peptide": "EGHQGRE",
+      "start": 466,
+      "end": 472,
+      "missed_cleavages": 1,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 7,
+      "monoisotopic_mass": 811.3573,
+      "mz_2plus": 406.6859,
+      "basic_residues_KRH": 2,
+      "acidic_residues_DE": 2,
+      "acidic_fraction": 0.286,
+      "gravy": -2.714,
+      "liabilities": [
+        "N_terminal_E_pyroglutamate"
+      ]
+    },
+    {
+      "product": "SRL_932",
+      "protease": "trypsin",
+      "peptide": "DRGAQPGPEELNTESMGSETLDMKAEEPEEGHQGR",
+      "start": 437,
+      "end": 471,
+      "missed_cleavages": 2,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "too long for routine targeted MS"
+      ],
+      "protease_is_specific": true,
+      "length": 35,
+      "monoisotopic_mass": 3810.6697,
+      "mz_2plus": 1906.3421,
+      "basic_residues_KRH": 4,
+      "acidic_residues_DE": 10,
+      "acidic_fraction": 0.286,
+      "gravy": -1.611,
+      "liabilities": [
+        "Met_oxidation"
+      ]
+    },
+    {
+      "product": "SRL_932",
+      "protease": "GluC_ammonium_bicarbonate",
+      "peptide": "EPEEGHQGRE",
+      "start": 463,
+      "end": 472,
+      "missed_cleavages": 2,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 10,
+      "monoisotopic_mass": 1166.4952,
+      "mz_2plus": 584.2549,
+      "basic_residues_KRH": 2,
+      "acidic_residues_DE": 4,
+      "acidic_fraction": 0.4,
+      "gravy": -2.76,
+      "liabilities": [
+        "N_terminal_E_pyroglutamate"
+      ]
+    },
+    {
+      "product": "SRL_932",
+      "protease": "GluC_phosphate",
+      "peptide": "EPEEGHQGRE",
+      "start": 463,
+      "end": 472,
+      "missed_cleavages": 2,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "strongly acidic, which suppresses positive-mode response and gives poor C18 retention",
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 10,
+      "monoisotopic_mass": 1166.4952,
+      "mz_2plus": 584.2549,
+      "basic_residues_KRH": 2,
+      "acidic_residues_DE": 4,
+      "acidic_fraction": 0.4,
+      "gravy": -2.76,
+      "liabilities": [
+        "N_terminal_E_pyroglutamate"
+      ]
+    }
+  ],
+  "932_specific_tryptic": [
+    {
+      "product": "SRL_932",
+      "protease": "trypsin",
+      "peptide": "AEEPEEGHQGR",
+      "start": 461,
+      "end": 471,
+      "missed_cleavages": 0,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "very hydrophilic, likely to elute in the void volume"
+      ],
+      "protease_is_specific": true,
+      "length": 11,
+      "monoisotopic_mass": 1237.5323,
+      "mz_2plus": 619.7734,
+      "basic_residues_KRH": 2,
+      "acidic_residues_DE": 4,
+      "acidic_fraction": 0.364,
+      "gravy": -2.345,
+      "liabilities": []
+    },
+    {
+      "product": "SRL_932",
+      "protease": "trypsin",
+      "peptide": "GAQPGPEELNTESMGSETLDMKAEEPEEGHQGR",
+      "start": 439,
+      "end": 471,
+      "missed_cleavages": 1,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "too long for routine targeted MS"
+      ],
+      "protease_is_specific": true,
+      "length": 33,
+      "monoisotopic_mass": 3539.5416,
+      "mz_2plus": 1770.7781,
+      "basic_residues_KRH": 3,
+      "acidic_residues_DE": 9,
+      "acidic_fraction": 0.273,
+      "gravy": -1.467,
+      "liabilities": [
+        "Met_oxidation"
+      ]
+    },
+    {
+      "product": "SRL_932",
+      "protease": "trypsin",
+      "peptide": "DRGAQPGPEELNTESMGSETLDMKAEEPEEGHQGR",
+      "start": 437,
+      "end": 471,
+      "missed_cleavages": 2,
+      "role": "932_vs_857_block",
+      "proteome_hits_excluding_SRL": [],
+      "verdict": "marginal",
+      "reasons": [
+        "too long for routine targeted MS"
+      ],
+      "protease_is_specific": true,
+      "length": 35,
+      "monoisotopic_mass": 3810.6697,
+      "mz_2plus": 1906.3421,
+      "basic_residues_KRH": 4,
+      "acidic_residues_DE": 10,
+      "acidic_fraction": 0.286,
+      "gravy": -1.611,
+      "liabilities": [
+        "Met_oxidation"
+      ]
+    }
+  ],
+  "limits": [
+    "Observability is predicted from sequence, not measured. A peptide passing this screen can still fail in the matrix, and a marginal one can occasionally work.",
+    "Uniqueness is tested against reviewed human entries and their isoforms only. Unreviewed entries, contaminants and variant peptides are not covered.",
+    "No post-translational modification is modelled beyond flagging liabilities. Sarcalumenin is glycosylated, and glycosylation can mask a peptide entirely.",
+    "Protease specificity is treated as perfect, which it is not.",
+    "Intact masses are unmodified averages. The real measurement carries glycans, disulfides and other modifications, so the observed masses will differ; what the calculation supports is the SEPARATION between the two forms, not either absolute value.",
+    "Semi-tryptic and non-specific peptides are not enumerated."
+  ]
+}

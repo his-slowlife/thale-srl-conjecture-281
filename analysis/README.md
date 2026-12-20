@@ -109,3 +109,11 @@ Key analyses require independent implementation from raw data and locked biologi
 ## Exploratory models
 
 See `analysis/model_predictions/README.md`. AlphaGenome 2 and SpliceAI/Pangolin/MMSplice have been run as exploratory analyses with committed reports and outputs. SimpleFold2 files are sequence-locked inputs only; SimpleFold2 has not been run. Structural predictions do not demonstrate binding, affinity, stability, or physiological function.
+
+## `proteoform_assay/` — can 932 and 857 be told apart?
+
+An exhaustive in-silico screen over eight proteases, up to two missed cleavages, and every 6- to 40-residue peptide in the four reconstructed products, scored for uniqueness among the products, uniqueness in the checksum-locked reviewed human proteome, and observability.
+
+857 is 932 with a single 75-residue block removed, so exactly one peptide per protease can be 857-specific: the one spanning the junction. None of the fifteen junction candidates is viable, and the fully tryptic one is 53 residues, because the sequence upstream of the junction contains no lysine or arginine. Bottom-up detection of 857 is therefore not available.
+
+The intact route is. The forms differ by 8,046.5 Da, 7.98% of the intact mass, and carry the same four N-glycosylation sequons with none inside the deleted block, so deglycosylation cannot bias the ratio. The resulting assay architecture and its go/no-go gates are in [`protocol/proteoform_assay_feasibility_v1_0.md`](../protocol/proteoform_assay_feasibility_v1_0.md).

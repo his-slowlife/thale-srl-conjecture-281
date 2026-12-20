@@ -1,0 +1,11 @@
+{
+  "status": "exploratory_in_silico_assay_feasibility_no_prereg_change",
+  "source": "UniProt reviewed human proteome, checksum-locked snapshot",
+  "proteome_sha256": "96a0fc42f6dbba02386eaae1d0241407eef335876bf0ddc6b1aa91144cb961ae",
+  "code_sha256": "5afee8cc884ffc76584b9402cf842f66b8e8509a99cb3357b1ab3684908df520",
+  "output_sha256": {
+    "proteoform_peptides.tsv": "40a11668a4834aff81c6e8f14025701efb7d6e71c640706586318213da1a9eeb",
+    "proteoform_assay_feasibility.json": "6bbf168e669e5040b606a03ceaf7a3eb8f0679753842088807fe3c43b76965c5"
+  },
+  "interpretation_limit": "Predicted observability from sequence. Not a measurement, and not a substitute for a synthetic-peptide response check on the instrument that will be used."
+}

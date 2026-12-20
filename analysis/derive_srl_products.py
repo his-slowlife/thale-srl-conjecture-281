@@ -31,16 +31,26 @@ def sha256(path):
 
 
 def fasta_records(text):
-    records = []
-    for record in text.split(">"):
-        if record:
-            lines = record.splitlines()
-            records.append((lines[0], re.sub(r"\s+", "", "".join(lines[1:])).upper()))
+    """Parse by header LINES. Splitting on ">" breaks the 21 UniProt entries whose
+    description contains an arrow, such as 'Delta 5-->4-isomerase'."""
+    records, header, chunks = [], None, []
+    for line in text.splitlines():
+        if line.startswith(">"):
+            if header is not None:
+                records.append((header, re.sub(r"\s+", "", "".join(chunks)).upper()))
+            header, chunks = line[1:], []
+        elif line.strip():
+            chunks.append(line)
+    if header is not None:
+        records.append((header, re.sub(r"\s+", "", "".join(chunks)).upper()))
     return records
 
 
 def read_fasta(path):
-    text = gzip.open(path, "rt").read() if path.suffix == ".gz" else path.read_text()
+    # Sniff the gzip magic number: the audited snapshot is stored compressed
+    # under a .fasta name, so the suffix does not say how to read it.
+    compressed = path.read_bytes()[:2] == b"\x1f\x8b"
+    text = gzip.open(path, "rt").read() if compressed else path.read_text()
     return fasta_records(text)
 
 
