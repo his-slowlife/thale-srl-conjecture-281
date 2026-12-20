@@ -152,11 +152,14 @@ mass order anywhere in this system.
 A further caution for any recombinant standard: the sequon at residue 294 is
 present in the GRCh38-derived sequence, which reads `N-Q-S` at 294 to 296, and
 absent from reviewed UniProt `Q86TD4-1`, which carries S294 and A296. A
-construct ordered against the UniProt entry carries three sequons rather than
-four and will not have the same glycan load or intact mass as the donor
-protein it is standing in for. The two sequences also differ at these
-positions in the published sequence audit, so this is a known divergence
-rather than a new one, but it reaches the intact measurement directly. That does not affect the primary
+construct ordered against the UniProt entry therefore carries **three
+potential N-glycosylation sequons instead of four**, and the two substitutions
+change the unmodified sequence mass as well. Actual site occupancy, glycan
+composition and intact mass must be measured rather than inferred from the
+sequon count. The divergence at these positions is already recorded in the
+sequence audit, so it is known rather than new, but it reaches the intact
+measurement directly and decides whether a standard and the donor protein are
+interchangeable. That does not affect the primary
 endpoint, but it matters in two places: if the four-assay fallback of Result 3
 is ever used, and if the intact method is also relied on to control the other
 two products. The laboratory should therefore demonstrate resolution of **all

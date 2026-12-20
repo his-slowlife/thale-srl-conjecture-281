@@ -76,28 +76,37 @@ excludes nothing of interest. The bypass interval excludes zero. Neither
 result supports a claim that the two systems route the donor alike; the first
 is uninformative and the second points the other way.
 
-### The one interval that excluded zero does not survive its denominator
+### The one interval that excluded zero is not robust across endpoint definitions
 
 The bypass fraction above is a fraction of long-exon reads only, since those
 are the two routes competing for the same donor. Taken instead as a fraction
-of **all** SRL junction reads, which folds in exon skipping, the same
-comparison gives **+0.0066** with a 95% interval of **[−0.0100, +0.0253]**:
-the sign flips and the interval covers zero.
+of **all** SRL junction reads, which folds in exon skipping, the comparison
+gives **+0.0066** with a 95% interval of **[−0.0100, +0.0253]**: the sign
+flips and the interval covers zero.
 
 | Denominator | hiPSC-CM | Adult heart | Difference | 95% CI |
 | --- | ---: | ---: | ---: | --- |
-| Long-exon reads only (n = 54 / 1,330) | 0.3103 | 0.4273 | −0.1170 | [−0.1949, −0.0348] |
+| Long-exon reads only (n = 54 / 1,330) | 0.3103 | 0.4273 | −0.1170 | [−0.1903, −0.0345] |
 | All SRL junction reads (n = 57 / 1,377) | 0.0596 | 0.0530 | +0.0066 | [−0.0100, +0.0253] |
 
-The two rows also differ in n, because a sample with no long-exon read at all
-has no bypass fraction under the first denominator but does under the second.
+The first row **is** the primary result above, reused rather than
+re-estimated. Only the second is an independent estimate. The two rows also
+differ in n, because a sample with no long-exon read at all has no bypass
+fraction under the first denominator but does have one under the second.
 
-Neither denominator is privileged. What this shows is that the only difference
-in the whole analysis whose interval excluded zero is a property of the
-denominator rather than a robust feature of the data, so it should not be
-carried forward as a finding. Combined with the sign flip under sample-level
-labelling and the eight-study effective sample size, nothing here establishes a
-difference in how the two systems route the donor, and nothing establishes
+**These are two estimands, not one estimand measured two ways.** The long-exon
+denominator asks which of the two routes competing for the same donor is
+taken, which is the mechanistic question, and it remains the natural primary
+ratio. The all-junction denominator additionally folds in exon skipping, a
+different splice decision, across a different set of samples. The second
+therefore does not refute the first.
+
+What the disagreement does establish is weaker and still worth stating: **the
+apparent difference is not robust across endpoint definitions and sample
+inclusion rules, and neither analysis supports a population-level
+donor-routing claim.** Combined with the sign flip under sample-level
+labelling and the eight-study effective sample size, nothing here establishes
+a difference in how the two systems route the donor, and nothing establishes
 their equivalence either.
 
 Collapsing to one value per study, the bypass difference is −0.1404 with a 95%
@@ -148,7 +157,11 @@ depth filter), which measures both cell types under one protocol.
   preparations: 57 of 707 hiPSC-CM and 1,377 of 1,546 adult heart samples.
 - Samples within a study share donors, protocol and library preparation.
 - Group labels are approximate; see "Classification sensitivity".
-- Studies are identified by `study_key`, a hash of the study title, not by an
+- Studies are grouped by `study_key` throughout, including the study-level
+  comparison and the group summary. On this snapshot that gives the same
+  numbers as grouping by title; the key exists so a later snapshot with title
+  variations cannot diverge silently.
+- `study_key` is a hash of the study title, not an
   accession. Snaptron's `study` and `external_id` fields are empty throughout
   this snapshot and only 47 of 13,393 samples carry an SRP-style accession
   anywhere in their metadata, so no real accession is available. Two studies

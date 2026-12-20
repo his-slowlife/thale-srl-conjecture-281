@@ -293,6 +293,15 @@ def main():
     # conclusion rather than the snapshot.
     denominators = stage0["denominator_sensitivity"]
     assert {"bypass_of_long_exon_reads", "bypass_of_all_srl_junction_reads"} <= set(denominators)
+    # The long-exon row must BE the primary result, not a second estimate of it.
+    # Two bootstraps over the same numbers print two intervals for one result.
+    assert (denominators["bypass_of_long_exon_reads"]["ci95"]
+            == primary["per_sample"]["bypass_fraction"]["ci95"])
+    assert (denominators["bypass_of_long_exon_reads"]["source"]
+            == "primary analysis, reused rather than re-estimated")
+    assert denominators["bypass_of_all_srl_junction_reads"]["source"] == "independent estimate"
+    # Each row says which estimand it is, so the two are not read as one.
+    assert all("estimand" in e for k, e in denominators.items() if k != "note")
     for name, entry in denominators.items():
         if name == "note":
             continue
