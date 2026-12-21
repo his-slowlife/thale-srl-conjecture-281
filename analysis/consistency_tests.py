@@ -485,6 +485,14 @@ def main():
     assert r_validation["status"] == "single_fixture_R_implementation_check_completed_not_final_layout_calibration"
     assert abs(r_validation["kenward_roger_denominator_df"] - 8) < 1e-6
     assert study["power"]["calibration_v2"]["kenward_roger"].startswith("single_fixture")
+    exp_val = json.loads((ROOT / "analysis/statistical_validation/expanded_validation_summary.json").read_text())
+    assert exp_val["status"] == "pre_host_computational_calibration_not_host_approved_final_layout"
+    assert exp_val["fixtures_count"] == 8 and exp_val["scenarios_count"] == 10
+    exp_hashes = {'run_expanded_kr_validation.R': '61a4524fc95b1029c4e534b105f19c38d8e26160edb6142d55462cb5e5c947fa', 'expanded_fixtures_results.csv': '2c32d0dea0967eb3cb8b9dae3e679403d84846d8e455f72859892faeea476e07', 'expanded_kr_calibration.csv': '283863e30457819f5d09a2c497751a68868ea90d3557e307e9b01ef05a40efe8', 'expanded_validation_summary.json': 'c9b2c1790acf52d3da0e87579e320076f3285c7df33056a9937228ecd70c0897', 'expanded_validation_report.md': '21c7e609bd94992e2053aadee9fe0ec59230366bd47ec224305c87cfe61da047'}
+    for fname, expected in exp_hashes.items():
+        actual = hashlib.sha256((ROOT / "analysis/statistical_validation" / fname).read_bytes()).hexdigest()
+        assert actual == expected, f"Expanded R validation hash mismatch: {fname}"
+
     print("PASS pre-host provenance, BLAST specificity, full-haplotype editing reconstruction, mass/RFQ and LC-MS robustness")
 
     figure_prov = json.loads((ROOT / "analysis/figures/provenance.json").read_text())

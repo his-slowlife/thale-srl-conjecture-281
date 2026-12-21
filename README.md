@@ -145,7 +145,7 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 - [`analysis/stage0_feasibility/`](analysis/stage0_feasibility/) — dated exploratory Snaptron analysis, sensitivity analyses, committed sample-level CSV, and reproduction code.
 - [`analysis/proteoform_assay/`](analysis/proteoform_assay/) — proteome-backed peptide screen, candidate table, provenance, and reproduction code.
 - [`analysis/prehost_design/`](analysis/prehost_design/) — executable RNA/proteomics designs, synthetic LC-MS benchmark, PAM/pegRNA inventory, and sequence-based binder triage.
-- [`analysis/statistical_validation/`](analysis/statistical_validation/) — executed single-fixture R/lmerTest check; final-layout calibration remains pending.
+- [`analysis/statistical_validation/`](analysis/statistical_validation/) — executed R/lmerTest/pbkrtest checks: single-fixture baseline plus [expanded 8-fixture / 10-scenario Kenward–Roger calibration](analysis/statistical_validation/expanded_validation_report.md) (pre-host computational calibration; host final-layout calibration remains pending; R is not rerun in CI).
 - [`analysis/derive_srl_products.py`](analysis/derive_srl_products.py) — offline reference reproduction.
 - [`analysis/power_planning.py`](analysis/power_planning.py) — full hierarchical mixed-model scenarios.
 - [`analysis/power_scenario_results.json`](analysis/power_scenario_results.json) — original 500-simulation normal-reference scenario results.
