@@ -507,6 +507,11 @@ def main():
     for fname, expected in binder_struct_hashes.items():
         actual = hashlib.sha256((ROOT / "analysis/binder_structural_triage" / fname).read_bytes()).hexdigest()
         assert actual == expected, f"Binder structural triage hash mismatch: {fname}"
+    ed_ot = json.loads((ROOT / "analysis/prehost_design/editing/offtarget/editing_offtarget_summary.json").read_text())
+    assert ed_ot["status"] == "computational_offtarget_and_secondary_structure_triage_not_cellular_validation"
+    assert ed_ot["counts"]["passing_pegrna_candidates"] == 165
+    assert ed_ot["counts"]["unique_spacers_screened"] == 10
+    assert ed_ot["counts"]["spacers_with_zero_ngg_le2mm_offtargets"] == 1
     print("PASS pre-host provenance, BLAST specificity, full-haplotype editing reconstruction, mass/RFQ and LC-MS robustness")
 
     figure_prov = json.loads((ROOT / "analysis/figures/provenance.json").read_text())

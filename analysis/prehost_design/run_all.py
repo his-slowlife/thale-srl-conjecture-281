@@ -30,7 +30,7 @@ def main():
                 # Reference-wide RNA BLAST outputs are preserved by default:
                 # their multi-gigabyte source FASTAs are intentionally external.
                 # Re-run build_rna_specificity.py explicitly to replace them.
-                if "specificity" in path.parts:
+                if "specificity" in path.parts or "offtarget" in path.parts:
                     continue
                 path.unlink()
     modules = ["build_rna_assay", "build_proteomics_execution", "synthetic_lcms_benchmark",
@@ -45,7 +45,7 @@ def main():
 
     code = [HERE / name for name in (
         "build_rna_assay.py", "build_rna_specificity.py", "build_proteomics_execution.py", "synthetic_lcms_benchmark.py",
-        "synthetic_lcms_robustness.py", "build_editing_inventory.py", "editing_reconstruction.py", "sequence_epitope_triage.py", "run_all.py")]
+        "synthetic_lcms_robustness.py", "build_editing_inventory.py", "build_editing_offtarget.py", "editing_reconstruction.py", "sequence_epitope_triage.py", "run_all.py")]
     code.append(ROOT / "analysis/statistical_validation/validate_fixture.py")
     code.append(ROOT / "analysis/power_calibration_v2/run_lmerTest_validation.R")
     sources = [ROOT / "reference/snapshots/ENST00000572111.1.cdna.fasta",
@@ -73,7 +73,7 @@ def main():
                         "pyteomics": importlib.metadata.version("pyteomics"),
                         "metapredict": importlib.metadata.version("metapredict")},
         "proteome_sha256": "96a0fc42f6dbba02386eaae1d0241407eef335876bf0ddc6b1aa91144cb961ae",
-        "not_run": ["full-length structural model", "genome-wide off-target search", "donor haplotyping", "all laboratory assays"],
+        "not_run": ["857-aa experimental/de-novo structural model", "cellular off-target validation & nicking-sgRNA screen", "donor cell-line Sanger/long-read phasing", "all laboratory assays"],
         "interpretation_limit": "Candidates, simulations and fixture checks support preparation only; none is assay validation, editing evidence, binding evidence or a biological result."
     }
     (HERE / "provenance.json").write_text(json.dumps(provenance, indent=2) + "\n")

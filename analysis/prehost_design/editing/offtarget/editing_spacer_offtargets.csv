@@ -1,0 +1,11 @@
+spacer_5_3,directions,passing_pegrna_candidates,on_target_hits_mm0_ngg,on_target_hits_mm1_ngg,ot_ngg_mm0,ot_ngg_mm1,ot_ngg_mm2,ot_ngg_mm3,ot_nag_mm0,ot_nag_mm1,ot_nag_mm2,ot_nag_mm3,ot_ngg_seed0_mm_le3,top_offtargets,offtarget_total_le3_ngg_nag
+AAGGCAGAGGAGCCCGAGGA,DEL_to_INS_reference;INS_reference_to_DEL,18,1,0,0,0,4,15,0,0,5,15,2,"chr15:28024147(-,NGG,mm=2,seed_mm=1); chr16:54909551(+,NGG,mm=2,seed_mm=1); chr16:54972699(-,NGG,mm=2,seed_mm=1)",39
+AGCCCGAGGAGGGACATCAG,DEL_to_INS_reference;INS_reference_to_DEL,18,1,0,0,0,0,1,0,0,1,1,1,"chr13:59128596(+,NGG,mm=3,seed_mm=0); chr8:93877861(-,NAG,mm=2,seed_mm=1); chr7:2888078(+,NAG,mm=3,seed_mm=2)",3
+CCTACCCTGGGCAACAATGA,DEL_to_INS_reference;INS_reference_to_DEL,18,1,0,0,1,0,5,0,0,3,115,1,"chr16:50262173(-,NGG,mm=1,seed_mm=1); chr5:85250063(-,NGG,mm=3,seed_mm=0); chr3:115696864(-,NGG,mm=3,seed_mm=1)",124
+CTACCCTGGGCAACAATGAT,DEL_to_INS_reference;INS_reference_to_DEL,18,1,0,0,0,3,6,0,0,3,14,3,"chr18:21943936(-,NGG,mm=2,seed_mm=0); chr3:115696863(-,NGG,mm=2,seed_mm=1); chr12:78106787(+,NGG,mm=2,seed_mm=2)",26
+GAAGGCAGAGGAGCCCGAGG,DEL_to_INS_reference;INS_reference_to_DEL,18,1,0,0,1,3,21,0,0,1,13,5,"chr9:87664142(-,NGG,mm=1,seed_mm=1); chr1:154544132(-,NGG,mm=2,seed_mm=1); chr19:36257534(-,NGG,mm=2,seed_mm=2)",39
+GACCCTGGATATGAAGGCAG,DEL_to_INS_reference;INS_reference_to_DEL,12,1,0,0,0,3,4,0,1,0,9,0,"chr10:48707414(-,NGG,mm=2,seed_mm=1); chr3:6144932(+,NGG,mm=2,seed_mm=1); chr6:38043690(-,NGG,mm=2,seed_mm=2)",17
+GAGCCCGAGGAGGGACATCA,DEL_to_INS_reference;INS_reference_to_DEL,18,1,0,0,0,1,7,0,0,1,4,1,"chr11:36114255(-,NGG,mm=2,seed_mm=1); chr7:128240999(+,NGG,mm=3,seed_mm=0); chr12:117215172(+,NGG,mm=3,seed_mm=2)",13
+GCCCGAGGAGGGACATCAGG,INS_reference_to_DEL,9,1,0,0,0,1,4,0,0,0,3,0,"chr8:93877860(-,NGG,mm=2,seed_mm=1); chr11:67610728(-,NGG,mm=3,seed_mm=1); chr14:94371856(-,NGG,mm=3,seed_mm=1)",8
+GGAGCCCGAGGAGGGACATC,DEL_to_INS_reference;INS_reference_to_DEL,18,1,0,0,0,2,7,0,0,2,4,0,"chr3:123378569(-,NGG,mm=2,seed_mm=2); chr4:10064132(-,NGG,mm=2,seed_mm=2); chr11:70171137(-,NGG,mm=3,seed_mm=1)",15
+TATGAAGGCAGAGGAGCCCG,DEL_to_INS_reference;INS_reference_to_DEL,18,1,0,0,0,2,11,0,0,3,10,2,"chr16:81586717(-,NGG,mm=2,seed_mm=0); chr8:74713022(+,NGG,mm=2,seed_mm=1); chr7:151731651(+,NGG,mm=3,seed_mm=0)",26

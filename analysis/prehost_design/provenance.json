@@ -7,9 +7,10 @@
     "analysis/prehost_design/synthetic_lcms_benchmark.py": "ec62cca4626266765a669f1c45417165ac76a125c52b3ed4a6e6f8490ff629d8",
     "analysis/prehost_design/synthetic_lcms_robustness.py": "e4a233abf314c7cdb3f8a5a1727197481389a7e8dc65f54c75a96131a69f267f",
     "analysis/prehost_design/build_editing_inventory.py": "e55f37f047439fde5c403b919681b8b000a371d84e3268372f1a822f581d48da",
+    "analysis/prehost_design/build_editing_offtarget.py": "655e44fad21dad0e0773c0457e28d64777c8d4a972ab560a18d14cda6e4919c8",
     "analysis/prehost_design/editing_reconstruction.py": "7515d319df8f733d7597372be7897c0a5069e517816c8e0c82169eb790c58497",
     "analysis/prehost_design/sequence_epitope_triage.py": "ca37f7743ba7b00135b34a4c35de629960fc2cf59880304ae5bc8708bacd3cee",
-    "analysis/prehost_design/run_all.py": "9202405a462cd923266fec7244c9ed9f9913496c18ec87b3f9fcc79fc0ceb0df",
+    "analysis/prehost_design/run_all.py": "f52bb0f562de73bf843717e856dbed2db6ffba07e6425f55755f19dff919f527",
     "analysis/statistical_validation/validate_fixture.py": "27854400eeb9526ded6eac276b8ee32ab5b83caf358c6fb0613c2ff1c65c543e",
     "analysis/power_calibration_v2/run_lmerTest_validation.R": "7932b7d1e739899fc700a5bcd03aca7261c0d127784a2c56f74f9e49a7feb5af"
   },
@@ -29,6 +30,10 @@
     "analysis/prehost_design/binder/junction_epitope_sequence_triage.csv": "338b07ec9d02e1da2e9ec57f7486fa5cdd35113b63d11e36a7d8fb2e0e153a8b",
     "analysis/prehost_design/binder/srl857_disorder_profile.csv": "ba34d76975a42393aeca32a744b906d2d0d13f6db1138f36cf7b8ddac04d5c5b",
     "analysis/prehost_design/editing/editing_inventory_summary.json": "6a5657c3cb59ce1192a436015493c0461041f00af02afaad134515547188ea6b",
+    "analysis/prehost_design/editing/offtarget/editing_offtarget_and_structure.csv": "dd075c317a4faea18367d6b942e96029f48e5c002a4a6da1f6091165b8386378",
+    "analysis/prehost_design/editing/offtarget/editing_offtarget_report.md": "7a759b6ac335234a9b67a5058e3f4adedd9665b12bde8df36a2b33c0f459f9d3",
+    "analysis/prehost_design/editing/offtarget/editing_offtarget_summary.json": "0c4323b0cf5f616a3dbaf3c78d1aaa57d676375317795dca1d193404cf5d5815",
+    "analysis/prehost_design/editing/offtarget/editing_spacer_offtargets.csv": "a2b180b0d140b59a078715a4ae8dbe3e8b60cb37f53dda07342e7011220ff240",
     "analysis/prehost_design/editing/pegrna_algorithmic_candidates.csv": "00f968ac8a5c7b772379c9da8cb407af3900c4a26cb4a910e8cedd19d5237e11",
     "analysis/prehost_design/editing/spcas9_pam_inventory.csv": "45a261373d742bb1891e399d4d7aa93c2b913f14f187d4337620e787801b1485",
     "analysis/prehost_design/lcms/example_synthetic_spectrum.csv": "65869df55d86ad1f64d6a5c8310201986cc40b721c2e408458ca096dab2c8c66",
@@ -69,17 +74,17 @@
     "analysis/statistical_validation/validation_summary.json": "53ee81993b6e99e55e6f1feaf91bbeb330190378c474c39a7adcf722e61fd168"
   },
   "environment": {
-    "python": "3.12.12",
-    "platform": "Linux-6.18.62-x86_64-with-glibc2.36",
+    "python": "3.12.16",
+    "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
     "primer3_py": "2.4.0",
     "pyteomics": "5.0.2",
     "metapredict": "3.1.1"
   },
   "proteome_sha256": "96a0fc42f6dbba02386eaae1d0241407eef335876bf0ddc6b1aa91144cb961ae",
   "not_run": [
-    "full-length structural model",
-    "genome-wide off-target search",
-    "donor haplotyping",
+    "857-aa experimental/de-novo structural model",
+    "cellular off-target validation & nicking-sgRNA screen",
+    "donor cell-line Sanger/long-read phasing",
     "all laboratory assays"
   ],
   "interpretation_limit": "Candidates, simulations and fixture checks support preparation only; none is assay validation, editing evidence, binding evidence or a biological result."

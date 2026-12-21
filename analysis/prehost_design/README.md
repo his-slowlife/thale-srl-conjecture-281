@@ -87,3 +87,7 @@ CI runs `python3 analysis/prehost_design/check_rebuild.py`, which verifies the c
 ## What remains experimental
 
 LoD, LoQ, RT/recovery, probe cross-reactivity, digestion yield, intact/middle-down performance, glycan occupancy, donor haplotypes, genome-wide editing off-targets, independent prime-editing tool comparison, editing byproducts, binder affinity and all causal endpoints remain open.
+
+## Editing Genome-Wide Off-Target & Secondary-Structure Triage
+
+- [`editing/offtarget/editing_offtarget_report.md`](editing/offtarget/editing_offtarget_report.md) — GRCh38 `blastn-short` spacer off-target screen (NCBI `GCA_000001405.15_GRCh38_no_alt_analysis_set`) and `ViennaRNA` secondary-structure folding across all 165 reconstructed pegRNA candidates. Not rerun in CI (multi-GB genome reference is external); committed outputs are hash-checked in `provenance.json` and `analysis/consistency_tests.py`.
