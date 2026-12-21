@@ -96,7 +96,7 @@ python3 analysis/consistency_tests.py --word /path/to/protocol.docx
 
 These run in CI on every push and pull request via [`.github/workflows/consistency.yml`](../.github/workflows/consistency.yml).
 
-The tests cover checksum manifests, YAML/FASTA product lengths, design arithmetic, independent variant locks, diagnostic-peptide positions, original power summaries, completed calibration-v2 outputs, exploratory splice outputs, evidence-audit source checksums and causal-claim limits, and an actual hierarchical mixed-model fit. The optional DOCX mode checks the frozen document against its original key values, not later supplementary additions.
+The tests cover checksum manifests, YAML/FASTA product lengths, design arithmetic, independent variant locks, diagnostic-peptide positions, original power summaries, completed calibration-v2 outputs, exploratory splice outputs, evidence-audit source checksums and causal-claim limits, the pre-host design outputs, the absence of git merge-conflict markers in tracked text files, resolution of relative links in Markdown files, and an actual hierarchical mixed-model fit. CI also rebuilds the pre-host design package with [`check_rebuild.py`](prehost_design/check_rebuild.py), which runs `run_all --skip-r` and requires every regenerated code, source and output hash to match the committed provenance. The committed reference-wide BLAST results and the committed R fixture output are reused by that rebuild, so BLAST and R/lmerTest are not rerun in CI and those outputs are hash-checked only. The optional DOCX mode checks the frozen document against its original key values, not later supplementary additions.
 
 ## Public-data analysis rules
 

@@ -271,7 +271,7 @@ python3 analysis/download_reference_proteome.py --output <path>/uniprot_human.fa
 python3 analysis/proteoform_assay/srl_proteoform_assay.py --proteome <path>/uniprot_human.fasta
 ```
 
-The proteome is checksum-locked and not committed. All written numbers are
+The proteome is checksum-locked and committed as `reference/snapshots/uniprot_human_reviewed.fasta.gz`. All written numbers are
 rounded half-up on their decimal representation with sums via `math.fsum`, so
 outputs do not depend on summation order or on the platform's
 round-half-to-even behaviour. Outputs, the code hash and the interpreter

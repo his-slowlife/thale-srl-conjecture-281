@@ -82,6 +82,8 @@ python3 -m analysis.prehost_design.build_rna_specificity \
 
 `run_all.py` reruns R when Rscript, lmerTest, pbkrtest and jsonlite are installed. `--skip-r` reuses the committed R output while rerunning independent consistency assertions. All generated hashes are recorded in `provenance.json` and checked by the repository consistency suite.
 
+CI runs `python3 analysis/prehost_design/check_rebuild.py`, which verifies the committed copy of the checksum-locked reviewed proteome (`reference/snapshots/uniprot_human_reviewed.fasta.gz`, SHA-256 as in `reference/proteome_manifest.json`), rebuilds the package with `run_all --skip-r`, and fails if any regenerated code, source or output hash differs from the committed provenance. The only tolerated difference is the `environment.python` and `environment.platform` record in `provenance.json`; the committed provenance is restored after the check. CI does not rerun the reference-wide BLAST screen or the R fixture fit, so those committed outputs are hash-checked, not regenerated.
+
 ## What remains experimental
 
 LoD, LoQ, RT/recovery, probe cross-reactivity, digestion yield, intact/middle-down performance, glycan occupancy, donor haplotypes, genome-wide editing off-targets, independent prime-editing tool comparison, editing byproducts, binder affinity and all causal endpoints remain open.
