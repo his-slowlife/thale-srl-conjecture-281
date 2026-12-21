@@ -91,4 +91,6 @@ The current P1 gate requires no 932/857 assignment in blanks or 486/473-only con
 
 The quotation should itemise production, standards, P0a, P0b, P1, deglycosylation, repeats and failure/decision points. Return raw vendor files, converted open-format spectra where feasible, acquisition methods, sequence/construct lots, sample-tracking sheets, transition lists, integration parameters, exclusions and completed versions of `p0a_detection_template.csv`, `p0b_digestion_template.csv` and `p1_intact_template.csv`.
 
+**Quote tracking:** Record returned written quotations in [`proteomics_pilot_vendor_comparison.csv`](proteomics_pilot_vendor_comparison.csv) using the rubric in [`proteomics_pilot_vendor_comparison.md`](proteomics_pilot_vendor_comparison.md).
+
 **Decision rule:** P0a failure stops the current bottom-up junction route; P0b failure prevents its use as a quantitative protein endpoint; P1 failure prevents intact/middle-down quantitation from becoming primary. None of these failures is replaced by RNA evidence or by a structural prediction.
