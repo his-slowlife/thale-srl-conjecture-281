@@ -500,6 +500,13 @@ def main():
     for fname, expected in donor_hashes.items():
         actual = hashlib.sha256((ROOT / "analysis/donor_haplotype_screening" / fname).read_bytes()).hexdigest()
         assert actual == expected, f"Donor haplotype screening hash mismatch: {fname}"
+    binder_struct = json.loads((ROOT / "analysis/binder_structural_triage/binder_structural_triage_summary.json").read_text())
+    assert binder_struct["status"] == "optional_computational_structural_triage_no_857aa_structure_or_affinity_claim"
+    assert binder_struct["windows_evaluated"] == 144
+    binder_struct_hashes = {'triage_857_binders.py': 'a431287796ad25c45496f4bc5490f8248b2a94a7dc7f3ef47c84e43eab4dd5db', 'binder_structural_triage.csv': 'abbd7bca8538731a1923523f60b3bf78f97729a61cc31feff4dfeec6f466110a', 'binder_structural_triage_summary.json': '645106b0539e298d064c1351e6c39f8df38c5d8d276fd4895f79acd703163346', 'binder_structural_triage_report.md': 'bca8f97b9981892be82d1082637415e751104389dcb0723547574851e899d2d7'}
+    for fname, expected in binder_struct_hashes.items():
+        actual = hashlib.sha256((ROOT / "analysis/binder_structural_triage" / fname).read_bytes()).hexdigest()
+        assert actual == expected, f"Binder structural triage hash mismatch: {fname}"
     print("PASS pre-host provenance, BLAST specificity, full-haplotype editing reconstruction, mass/RFQ and LC-MS robustness")
 
     figure_prov = json.loads((ROOT / "analysis/figures/provenance.json").read_text())
