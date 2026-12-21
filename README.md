@@ -28,6 +28,13 @@ This is a **pre-host experimental protocol / Stage 1 Registered Report proposal*
 
 [PREREG v1.2](paper/archive/preregistered_protocol_v1.2.md) is retained byte-for-byte as a historical baseline at Git blob SHA-1 `c7109b913c9294ac8b27ae7d123817f64ae1dd32`; the earlier Registered Report draft is archived alongside it. These documents are not the active execution plan. Later amendments must be explicit, prospective, and externally frozen before confirmatory data collection or unblinding.
 
+### Feasibility status of the two endpoints
+
+Two dated feasibility supplements ask whether the study's two endpoints can be measured at all. Both are exploratory and neither changes H1–H4. **The computational package is checked for consistency; the experimental assays are not validated.** Nothing in this repository measures anything in a cell.
+
+- **Stage 0 (H1, RNA).** [Public RNA-seq feasibility](analysis/stage0_feasibility/stage0_feasibility.md) finds the long exon expressed in hiPSC-CM, with sequencing depth, not absence, as the binding constraint. **No equivalence with adult myocardium is claimed**: the earlier equivalence statement was withdrawn, and the one interval excluding zero is not robust across endpoint definitions and sample inclusion rules. The [Stage 0 assay plan](protocol/stage0_assay_plan_v1_0.md) (LoD, LoQ, recovery and six gates) exists and is unexecuted.
+- **H2 (protein).** The [proteoform assay screen](analysis/proteoform_assay/) finds no viable positive-mode junction peptide for the 857-aa product, and the subtraction route measures the wrong quantity, because `total − 932` equals `857 + 486 + 473`. H2 therefore moves to intact or middle-down MS, supported by mass calculation and unvalidated in matrix. The [synthetic LC-MS robustness benchmark](analysis/prehost_design/lcms/lcms_robustness_summary.json) gave a false-identification rate of 1.0 in 486/473-only and blank mixtures under the carryover/suppression/coelution and combined-mismatch scenarios, and unequal response shifted fitted fractions by up to about 0.11. Resolving carryover, blank and negative-control behaviour and response-factor calibration with the proteomics core is a pre-pilot gating item; the [Proteomics Pilot RFQ](grant/proteomics_pilot_RFQ_v1_0.md) asks for these checks.
+
 ## Scientific question
 
 Does the common human SRL variant **rs58255304** causally reduce intact 932-aa long-form sarcalumenin, increase the predicted 857-aa proteoform, and alter **SERCA2a-dependent calcium handling under chronic tachycardic stress**?
@@ -159,7 +166,7 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 python3 analysis/consistency_tests.py
 ```
 
-The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, original and calibrated power summaries, exploratory splice-output consistency, evidence-audit checksums and key values, and an actual hierarchical mixed-model fit. An optional `--word` argument checks the frozen DOCX against its original key values; the DOCX is not claimed to contain the later supplementary audit or calibration.
+The tests verify reference checksums, product lengths, design arithmetic, independent variant locks, diagnostic peptides, original and calibrated power summaries, exploratory splice-output consistency, evidence-audit checksums and key values, the pre-host design outputs, the absence of git merge-conflict markers in tracked text files, resolution of relative links in Markdown files, and an actual hierarchical mixed-model fit. CI additionally rebuilds the pre-host design package with `run_all.py --skip-r` and compares every regenerated output and provenance hash with the committed files. That rebuild reuses the committed reference-wide BLAST results and the committed R fixture output: CI does not rerun BLAST (its multi-gigabyte source FASTAs are external) or R/lmerTest (not installed in CI), so those outputs are hash-checked, not regenerated. An optional `--word` argument checks the frozen DOCX against its original key values; the DOCX is not claimed to contain the later supplementary audit or calibration.
 
 ## Exploratory models
 

@@ -523,6 +523,53 @@ def main():
             assert peptide in text
         print("PASS Word/Markdown/YAML key-result consistency")
 
+    # Repository hygiene: no unresolved git merge-conflict markers in tracked text files.
+    # Marker strings are built by repetition so this test file cannot match itself.
+    import re
+    import subprocess
+    tracked = subprocess.run(
+        ["git", "ls-files", "-z"], cwd=ROOT, check=True, capture_output=True
+    ).stdout.decode().split("\0")
+    conflict_starts = ("<" * 7, ">" * 7, "|" * 7)
+    conflict_separator = "=" * 7
+    conflict_hits = []
+    checked_files = 0
+    for relative in filter(None, tracked):
+        path = ROOT / relative
+        if not path.is_file():
+            continue
+        data = path.read_bytes()
+        if b"\0" in data:
+            continue  # binary
+        try:
+            text = data.decode("utf-8")
+        except UnicodeDecodeError:
+            continue
+        checked_files += 1
+        for number, line in enumerate(text.splitlines(), 1):
+            if line.startswith(conflict_starts) or line.rstrip() == conflict_separator:
+                conflict_hits.append(f"{relative}:{number}")
+    assert checked_files > 0
+    assert not conflict_hits, f"Unresolved merge-conflict markers: {conflict_hits}"
+    print(f"PASS no merge-conflict markers in {checked_files} tracked text files")
+
+    # Every relative Markdown link resolves to an existing path.
+    broken_links = []
+    checked_links = 0
+    for relative in filter(None, tracked):
+        if not relative.endswith(".md"):
+            continue
+        text = (ROOT / relative).read_text(encoding="utf-8")
+        for target in re.findall(r"\]\(([^)\s]+)\)", text):
+            if re.match(r"^(https?:|mailto:|#)", target):
+                continue
+            checked_links += 1
+            path_part = target.split("#", 1)[0]
+            if path_part and not ((ROOT / relative).parent / path_part).exists():
+                broken_links.append(f"{relative} -> {target}")
+    assert not broken_links, f"Broken relative Markdown links: {broken_links}"
+    print(f"PASS {checked_links} relative Markdown links resolve")
+
     print("\nAll consistency checks passed.")
 
 

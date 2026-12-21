@@ -19,7 +19,9 @@ jobs:
           python-version: "3.12"
 
       - name: Install analysis dependencies
-        run: python3 -m pip install -r analysis/requirements.txt
+        run: |
+          python3 -m pip install -r analysis/requirements.txt
+          python3 -m pip install -r analysis/prehost_design/requirements.txt
 
       # Fully offline: snapshots, SHA-256 manifests, CDS-aware translation,
       # independent Ensembl/NCBI HGVS records, four products, diagnostic peptides.
@@ -29,6 +31,20 @@ jobs:
       # Cross-artifact gate. This also re-hashes every committed figure against
       # analysis/figures/provenance.json, so an artifact committed without
       # re-running analysis/generate_figures.py fails the build instead of
-      # silently breaking the provenance chain.
+      # silently breaking the provenance chain. It also rejects unresolved git
+      # merge-conflict markers and broken relative Markdown links.
       - name: Run cross-artifact consistency tests
         run: python3 analysis/consistency_tests.py
+
+      # The reviewed UniProt snapshot is not committed; the download is refused
+      # unless its SHA-256 matches reference/proteome_manifest.json.
+      - name: Download checksum-locked reference proteome
+        run: python3 analysis/download_reference_proteome.py --output .cache/uniprot_human_reviewed.fasta.gz
+
+      # Rebuilds the pre-host design package and requires every regenerated
+      # code, source and output hash to equal the committed provenance.
+      # --skip-r reuses the committed R fixture output, and run_all keeps the
+      # committed reference-wide BLAST results, so BLAST and R/lmerTest are
+      # NOT rerun in CI; those outputs are hash-checked only.
+      - name: Rebuild pre-host design package and compare hashes
+        run: python3 analysis/prehost_design/check_rebuild.py --proteome .cache/uniprot_human_reviewed.fasta.gz

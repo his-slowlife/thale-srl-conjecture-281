@@ -74,6 +74,19 @@ These gates are proposed starting criteria, not externally locked protocol amend
 - LoQ, response factors, charge-state range, glycoforms/adducts, carryover, suppression and interference reported for every condition;
 - failure of an interference condition is reported as such, not removed as an outlier.
 
+### P1 carryover, blanks and interference negative controls
+
+The [synthetic LC-MS robustness benchmark](../analysis/prehost_design/lcms/lcms_robustness_summary.json) is a stress test of the fitting procedure, not measured instrument performance. In its carryover/suppression/coelution and combined-mismatch scenarios, the 486/473-only and blank mixtures were falsely identified as containing the 932/857 pair in every synthetic run (false-identification rate 1.0). In the matched-model scenario the rate was 0.0. In the unequal-response scenario, fitted fractions differed from nominal by up to about 0.11 without false identifications in those negative controls. The carryover scenarios add a fixed synthetic carryover component of the 932 profile to every injection, so they show sensitivity to carryover; they do not estimate carryover on any instrument.
+
+The current P1 gate requires no 932/857 assignment in blanks or 486/473-only controls, but it does not yet specify how carryover is measured. The facility is asked to propose, in writing and before acquisition:
+
+- **Injection order and wash/blank injections.** The planned order of P1 injections, and where solvent blank or wash injections are placed (for example after high-level 932/857 samples and before blanks and 486/473-only controls).
+- **Carryover measurement.** How carryover into the following blank or wash injection is quantified, reported relative to the 1:1 932/857 reference signal, separately for 932 and 857.
+- **Carryover acceptance limit.** A proposed numeric limit for carryover in blank/wash injections, with its justification. This RFQ does not set an instrument specification; the facility's proposed limit is reviewed and then locked prospectively before acquisition.
+- **Negative-control acceptance.** Blanks and 486/473-only controls are evaluated both for the fitted 932/857 pair signal and for carryover from preceding injections. A 932/857 assignment in these controls, or carryover above the locked limit, is reported as a failed control, not removed as an outlier. Injection order is returned with the raw files so that carryover can be checked.
+- **Response factors.** How response differences between 932 and 857 are estimated from single-product controls and whether fitted mixture fractions are corrected; uncorrected and corrected values are both reported.
+- **Coeluting interference.** Whether background or coeluting species near the 932/857 masses are observed in blanks and single-product controls, and how they are handled in deconvolution.
+
 ## 6. Required quotation and data return
 
 The quotation should itemise production, standards, P0a, P0b, P1, deglycosylation, repeats and failure/decision points. Return raw vendor files, converted open-format spectra where feasible, acquisition methods, sequence/construct lots, sample-tracking sheets, transition lists, integration parameters, exclusions and completed versions of `p0a_detection_template.csv`, `p0b_digestion_template.csv` and `p1_intact_template.csv`.
