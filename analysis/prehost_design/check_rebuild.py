@@ -38,7 +38,7 @@ def tracked_hashes():
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--proteome", type=Path,
-                        default=ROOT / ".cache/uniprot_human_reviewed.fasta.gz")
+                        default=ROOT / "reference/snapshots/uniprot_human_reviewed.fasta.gz")
     args = parser.parse_args()
     if not args.proteome.is_file():
         sys.exit(f"Reference proteome not found: {args.proteome}. Run "

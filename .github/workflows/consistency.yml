@@ -36,10 +36,11 @@ jobs:
       - name: Run cross-artifact consistency tests
         run: python3 analysis/consistency_tests.py
 
-      # The reviewed UniProt snapshot is not committed; the download is refused
-      # unless its SHA-256 matches reference/proteome_manifest.json.
-      - name: Download checksum-locked reference proteome
-        run: python3 analysis/download_reference_proteome.py --output .cache/uniprot_human_reviewed.fasta.gz
+      # Uses the committed copy of the reviewed UniProt snapshot, verified against
+      # reference/proteome_manifest.json, so CI does not depend on the UniProt API.
+      - name: Verify committed reference proteome
+        run: |
+          echo "96a0fc42f6dbba02386eaae1d0241407eef335876bf0ddc6b1aa91144cb961ae  reference/snapshots/uniprot_human_reviewed.fasta.gz" | sha256sum -c -
 
       # Rebuilds the pre-host design package and requires every regenerated
       # code, source and output hash to equal the committed provenance.
@@ -47,4 +48,4 @@ jobs:
       # committed reference-wide BLAST results, so BLAST and R/lmerTest are
       # NOT rerun in CI; those outputs are hash-checked only.
       - name: Rebuild pre-host design package and compare hashes
-        run: python3 analysis/prehost_design/check_rebuild.py --proteome .cache/uniprot_human_reviewed.fasta.gz
+        run: python3 analysis/prehost_design/check_rebuild.py --proteome reference/snapshots/uniprot_human_reviewed.fasta.gz

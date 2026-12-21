@@ -9,6 +9,6 @@
   "records": 42560,
   "bytes": 12833093,
   "sha256": "96a0fc42f6dbba02386eaae1d0241407eef335876bf0ddc6b1aa91144cb961ae",
-  "note": "Dynamic API URL; checksum locks the audited snapshot. The large reference proteome is not committed to GitHub. The earlier 'records' value of 42581 counted every '>' character, which 21 protein descriptions such as 'Delta 5-->4-isomerase' inflate; the true number of sequences is 42560. The SHA-256 pins the snapshot and is unchanged.",
+  "note": "Dynamic API URL; checksum locks the audited snapshot. The snapshot is committed as reference/snapshots/uniprot_human_reviewed.fasta.gz with the same SHA-256, so the pre-host rebuild in CI does not depend on the dynamic UniProt API. The earlier 'records' value of 42581 counted every '>' character, which 21 protein descriptions such as 'Delta 5-->4-isomerase' inflate; the true number of sequences is 42560. The SHA-256 pins the snapshot and is unchanged.",
   "angle_bracket_characters": 42581
 }
