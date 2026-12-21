@@ -281,7 +281,7 @@ def main():
             **ot_by_spacer[sp],
         })
     with (OUT_DIR / "editing_spacer_offtargets.csv").open("w", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=list(sp_rows[0].keys()))
+        w = csv.DictWriter(fh, lineterminator="\n", fieldnames=list(sp_rows[0].keys()))
         w.writeheader()
         w.writerows(sp_rows)
 
@@ -327,7 +327,7 @@ def main():
 
     combined_rows.sort(key=lambda x: (x["direction"], x["triage_flag_count"], x["ot_ngg_mm0"] + x["ot_ngg_mm1"] + x["ot_ngg_mm2"], -x["pbs_mean_unpaired_prob_pf"], x["algorithmic_screen_rank"]))
     with (OUT_DIR / "editing_offtarget_and_structure.csv").open("w", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=list(combined_rows[0].keys()))
+        w = csv.DictWriter(fh, lineterminator="\n", fieldnames=list(combined_rows[0].keys()))
         w.writeheader()
         w.writerows(combined_rows)
 
