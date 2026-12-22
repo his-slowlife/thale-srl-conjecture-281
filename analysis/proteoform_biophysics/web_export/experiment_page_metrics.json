@@ -1,0 +1,936 @@
+{
+  "schema_version": "1.0",
+  "generated_from": "analysis/proteoform_biophysics/build_web_export.py",
+  "scientific_status": "Computational pre-host design, biophysics, structural context, and evolutionary audit. No wet-lab measurements yet.",
+  "repo_url": "https://github.com/his-slowlife/thale-srl-conjecture-281",
+  "proteoform_biophysics": {
+    "source_file": "analysis/proteoform_biophysics/proteoform_biophysics_summary.json",
+    "signal_peptide_aa": "1-20",
+    "sr_lumen_ph_used": 7.2,
+    "proteoforms": {
+      "SRL_932": {
+        "fasta_sha256": "48a0ebe23bd74ffcb78e1d8e498a7e965bc86b3ede520b5df5ed90c13b6423e5",
+        "signal_peptide_1based": "1-20 (MRALVLLGCLLASLLFSGQA)",
+        "full_length": {
+          "length_aa": 932,
+          "mw_average_da": 100830.3493,
+          "mw_monoisotopic_da": 100769.6886,
+          "count_D": 51,
+          "count_E": 136,
+          "count_D_plus_E": 187,
+          "fraction_D_plus_E_pct": 20.064,
+          "count_K": 42,
+          "count_R": 36,
+          "count_H": 15,
+          "count_C": 6,
+          "count_K_plus_R": 78,
+          "net_acidic_excess_DE_minus_KR": 109,
+          "net_charge_pH7_0_biopython": -107.873,
+          "net_charge_pH7_2_biopython": -108.674,
+          "net_charge_pH7_4_biopython": -109.291,
+          "net_charge_pH7_0_emboss": -105.415,
+          "net_charge_pH7_2_emboss": -106.73,
+          "net_charge_pH7_4_emboss": -107.794,
+          "net_charge_pH7_0_ipc2": -107.583,
+          "net_charge_pH7_2_ipc2": -108.366,
+          "net_charge_pH7_4_ipc2": -109.029,
+          "pI_biopython": 4.337,
+          "pI_emboss": 4.043,
+          "pI_ipc2": 4.196,
+          "delta_mw_average_vs_932_da": 0.0,
+          "delta_mw_monoisotopic_vs_932_da": 0.0
+        },
+        "mature": {
+          "length_aa": 912,
+          "mw_average_da": 98771.7928,
+          "mw_monoisotopic_da": 98712.5357,
+          "count_D": 51,
+          "count_E": 136,
+          "count_D_plus_E": 187,
+          "fraction_D_plus_E_pct": 20.504,
+          "count_K": 42,
+          "count_R": 35,
+          "count_H": 15,
+          "count_C": 5,
+          "count_K_plus_R": 77,
+          "net_acidic_excess_DE_minus_KR": 110,
+          "net_charge_pH7_0_biopython": -108.53,
+          "net_charge_pH7_2_biopython": -109.285,
+          "net_charge_pH7_4_biopython": -109.885,
+          "net_charge_pH7_0_emboss": -106.384,
+          "net_charge_pH7_2_emboss": -107.683,
+          "net_charge_pH7_4_emboss": -108.72,
+          "net_charge_pH7_0_ipc2": -108.535,
+          "net_charge_pH7_2_ipc2": -109.292,
+          "net_charge_pH7_4_ipc2": -109.917,
+          "pI_biopython": 4.327,
+          "pI_emboss": 4.034,
+          "pI_ipc2": 4.186,
+          "delta_mw_average_vs_932_da": 0.0,
+          "delta_mw_monoisotopic_vs_932_da": 0.0
+        },
+        "acidic_idr_segment": {
+          "length_aa": 459,
+          "count_D": 26,
+          "count_E": 97,
+          "count_D_plus_E": 123,
+          "sidechain_net_charge_pH7_2_emboss": -101.917
+        },
+        "cterm_structured_segment": {
+          "length_aa": 453,
+          "count_D_plus_E": 64
+        },
+        "retention_vs_932": {
+          "mature_DE_retained_count": 187,
+          "mature_DE_lost_count": 0,
+          "mature_DE_retained_pct": 100.0,
+          "mature_net_neg_charge_pH7_2_emboss_retained_pct": 100.0,
+          "acidic_idr_aa_retained_pct": 100.0,
+          "acidic_idr_DE_retained_count": 123,
+          "acidic_idr_DE_lost_count": 0,
+          "acidic_idr_DE_retained_pct": 100.0,
+          "acidic_idr_neg_charge_pH7_2_retained_pct": 100.0,
+          "cterm_structured_aa_retained_pct": 100.0,
+          "charge_based_ca2_upper_bound_ratio_vs_932": 1.0
+        }
+      },
+      "SRL_857": {
+        "fasta_sha256": "08f2eedcd7b380998a54a6951ce2bc95e52a62088ee1697124391ad6638dea6f",
+        "signal_peptide_1based": "1-20 (MRALVLLGCLLASLLFSGQA)",
+        "full_length": {
+          "length_aa": 857,
+          "mw_average_da": 92783.9248,
+          "mw_monoisotopic_da": 92728.0023,
+          "count_D": 48,
+          "count_E": 120,
+          "count_D_plus_E": 168,
+          "fraction_D_plus_E_pct": 19.603,
+          "count_K": 41,
+          "count_R": 31,
+          "count_H": 13,
+          "count_C": 6,
+          "count_K_plus_R": 72,
+          "net_acidic_excess_DE_minus_KR": 96,
+          "net_charge_pH7_0_biopython": -95.095,
+          "net_charge_pH7_2_biopython": -95.816,
+          "net_charge_pH7_4_biopython": -96.381,
+          "net_charge_pH7_0_emboss": -92.917,
+          "net_charge_pH7_2_emboss": -94.077,
+          "net_charge_pH7_4_emboss": -95.026,
+          "net_charge_pH7_0_ipc2": -94.807,
+          "net_charge_pH7_2_ipc2": -95.512,
+          "net_charge_pH7_4_ipc2": -96.122,
+          "pI_biopython": 4.347,
+          "pI_emboss": 4.056,
+          "pI_ipc2": 4.206,
+          "delta_mw_average_vs_932_da": -8046.4245,
+          "delta_mw_monoisotopic_vs_932_da": -8041.6863
+        },
+        "mature": {
+          "length_aa": 837,
+          "mw_average_da": 90725.3684,
+          "mw_monoisotopic_da": 90670.8493,
+          "count_D": 48,
+          "count_E": 120,
+          "count_D_plus_E": 168,
+          "fraction_D_plus_E_pct": 20.072,
+          "count_K": 41,
+          "count_R": 30,
+          "count_H": 13,
+          "count_C": 5,
+          "count_K_plus_R": 71,
+          "net_acidic_excess_DE_minus_KR": 97,
+          "net_charge_pH7_0_biopython": -95.751,
+          "net_charge_pH7_2_biopython": -96.428,
+          "net_charge_pH7_4_biopython": -96.975,
+          "net_charge_pH7_0_emboss": -93.887,
+          "net_charge_pH7_2_emboss": -95.029,
+          "net_charge_pH7_4_emboss": -95.953,
+          "net_charge_pH7_0_ipc2": -95.759,
+          "net_charge_pH7_2_ipc2": -96.438,
+          "net_charge_pH7_4_ipc2": -97.01,
+          "pI_biopython": 4.337,
+          "pI_emboss": 4.045,
+          "pI_ipc2": 4.195,
+          "delta_mw_average_vs_932_da": -8046.4244,
+          "delta_mw_monoisotopic_vs_932_da": -8041.6864
+        },
+        "acidic_idr_segment": {
+          "length_aa": 384,
+          "count_D": 23,
+          "count_E": 81,
+          "count_D_plus_E": 104,
+          "sidechain_net_charge_pH7_2_emboss": -89.264
+        },
+        "cterm_structured_segment": {
+          "length_aa": 453,
+          "count_D_plus_E": 64
+        },
+        "retention_vs_932": {
+          "mature_DE_retained_count": 168,
+          "mature_DE_lost_count": 19,
+          "mature_DE_retained_pct": 89.84,
+          "mature_net_neg_charge_pH7_2_emboss_retained_pct": 88.25,
+          "acidic_idr_aa_retained_pct": 83.66,
+          "acidic_idr_DE_retained_count": 104,
+          "acidic_idr_DE_lost_count": 19,
+          "acidic_idr_DE_retained_pct": 84.55,
+          "acidic_idr_neg_charge_pH7_2_retained_pct": 87.58,
+          "cterm_structured_aa_retained_pct": 100.0,
+          "charge_based_ca2_upper_bound_ratio_vs_932": 0.882
+        }
+      },
+      "SRL_486": {
+        "fasta_sha256": "027d455ecb6d9057345f66102c101ef407a7e6c53a5da309f88cbade9c0b59f5",
+        "signal_peptide_1based": "1-20 (MRALVLLGCLLASLLFSGQA)",
+        "full_length": {
+          "length_aa": 486,
+          "mw_average_da": 49136.4208,
+          "mw_monoisotopic_da": 49107.7582,
+          "count_D": 27,
+          "count_E": 98,
+          "count_D_plus_E": 125,
+          "fraction_D_plus_E_pct": 25.72,
+          "count_K": 11,
+          "count_R": 11,
+          "count_H": 8,
+          "count_C": 4,
+          "count_K_plus_R": 22,
+          "net_acidic_excess_DE_minus_KR": 103,
+          "net_charge_pH7_0_biopython": -102.549,
+          "net_charge_pH7_2_biopython": -103.048,
+          "net_charge_pH7_4_biopython": -103.431,
+          "net_charge_pH7_0_emboss": -101.083,
+          "net_charge_pH7_2_emboss": -101.812,
+          "net_charge_pH7_4_emboss": -102.41,
+          "net_charge_pH7_0_ipc2": -102.221,
+          "net_charge_pH7_2_ipc2": -102.674,
+          "net_charge_pH7_4_ipc2": -103.062,
+          "pI_biopython": 4.05,
+          "pI_emboss": 3.562,
+          "pI_ipc2": 3.706,
+          "delta_mw_average_vs_932_da": -51693.9285,
+          "delta_mw_monoisotopic_vs_932_da": -51661.9304
+        },
+        "mature": {
+          "length_aa": 466,
+          "mw_average_da": 47077.8644,
+          "mw_monoisotopic_da": 47050.6052,
+          "count_D": 27,
+          "count_E": 98,
+          "count_D_plus_E": 125,
+          "fraction_D_plus_E_pct": 26.824,
+          "count_K": 11,
+          "count_R": 10,
+          "count_H": 8,
+          "count_C": 3,
+          "count_K_plus_R": 21,
+          "net_acidic_excess_DE_minus_KR": 104,
+          "net_charge_pH7_0_biopython": -103.206,
+          "net_charge_pH7_2_biopython": -103.66,
+          "net_charge_pH7_4_biopython": -104.025,
+          "net_charge_pH7_0_emboss": -102.053,
+          "net_charge_pH7_2_emboss": -102.765,
+          "net_charge_pH7_4_emboss": -103.336,
+          "net_charge_pH7_0_ipc2": -103.173,
+          "net_charge_pH7_2_ipc2": -103.6,
+          "net_charge_pH7_4_ipc2": -103.949,
+          "pI_biopython": 4.05,
+          "pI_emboss": 3.543,
+          "pI_ipc2": 3.686,
+          "delta_mw_average_vs_932_da": -51693.9284,
+          "delta_mw_monoisotopic_vs_932_da": -51661.9305
+        },
+        "acidic_idr_segment": {
+          "length_aa": 450,
+          "count_D": 26,
+          "count_E": 96,
+          "count_D_plus_E": 122,
+          "sidechain_net_charge_pH7_2_emboss": -101.918
+        },
+        "cterm_structured_segment": {
+          "length_aa": 0,
+          "count_D_plus_E": 0
+        },
+        "retention_vs_932": {
+          "mature_DE_retained_count": 125,
+          "mature_DE_lost_count": 62,
+          "mature_DE_retained_pct": 66.84,
+          "mature_net_neg_charge_pH7_2_emboss_retained_pct": 95.43,
+          "acidic_idr_aa_retained_pct": 98.04,
+          "acidic_idr_DE_retained_count": 122,
+          "acidic_idr_DE_lost_count": 1,
+          "acidic_idr_DE_retained_pct": 99.19,
+          "acidic_idr_neg_charge_pH7_2_retained_pct": 100.0,
+          "cterm_structured_aa_retained_pct": 0.0,
+          "charge_based_ca2_upper_bound_ratio_vs_932": 0.954
+        }
+      },
+      "SRL_473": {
+        "fasta_sha256": "554d55638b5d3047216e40cd53401259a759f073988e92b5c4a1e063ec131ef4",
+        "signal_peptide_1based": "1-20 (MRALVLLGCLLASLLFSGQA)",
+        "full_length": {
+          "length_aa": 473,
+          "mw_average_da": 54430.1331,
+          "mw_monoisotopic_da": 54396.1574,
+          "count_D": 25,
+          "count_E": 39,
+          "count_D_plus_E": 64,
+          "fraction_D_plus_E_pct": 13.531,
+          "count_K": 32,
+          "count_R": 26,
+          "count_H": 9,
+          "count_C": 6,
+          "count_K_plus_R": 58,
+          "net_acidic_excess_DE_minus_KR": 6,
+          "net_charge_pH7_0_biopython": -5.686,
+          "net_charge_pH7_2_biopython": -6.186,
+          "net_charge_pH7_4_biopython": -6.601,
+          "net_charge_pH7_0_emboss": -3.996,
+          "net_charge_pH7_2_emboss": -4.813,
+          "net_charge_pH7_4_emboss": -5.514,
+          "net_charge_pH7_0_ipc2": -5.366,
+          "net_charge_pH7_2_ipc2": -5.869,
+          "net_charge_pH7_4_ipc2": -6.344,
+          "pI_biopython": 5.959,
+          "pI_emboss": 6.269,
+          "pI_ipc2": 5.94,
+          "delta_mw_average_vs_932_da": -46400.2162,
+          "delta_mw_monoisotopic_vs_932_da": -46373.5312
+        },
+        "mature": {
+          "length_aa": 453,
+          "mw_average_da": 52371.5766,
+          "mw_monoisotopic_da": 52339.0045,
+          "count_D": 25,
+          "count_E": 39,
+          "count_D_plus_E": 64,
+          "fraction_D_plus_E_pct": 14.128,
+          "count_K": 32,
+          "count_R": 25,
+          "count_H": 9,
+          "count_C": 5,
+          "count_K_plus_R": 57,
+          "net_acidic_excess_DE_minus_KR": 7,
+          "net_charge_pH7_0_biopython": -6.342,
+          "net_charge_pH7_2_biopython": -6.798,
+          "net_charge_pH7_4_biopython": -7.195,
+          "net_charge_pH7_0_emboss": -4.965,
+          "net_charge_pH7_2_emboss": -5.766,
+          "net_charge_pH7_4_emboss": -6.44,
+          "net_charge_pH7_0_ipc2": -6.318,
+          "net_charge_pH7_2_ipc2": -6.794,
+          "net_charge_pH7_4_ipc2": -7.232,
+          "pI_biopython": 5.854,
+          "pI_emboss": 6.092,
+          "pI_ipc2": 5.816,
+          "delta_mw_average_vs_932_da": -46400.2162,
+          "delta_mw_monoisotopic_vs_932_da": -46373.5312
+        },
+        "acidic_idr_segment": {
+          "length_aa": 0,
+          "count_D": 0,
+          "count_E": 0,
+          "count_D_plus_E": 0,
+          "sidechain_net_charge_pH7_2_emboss": 0.0
+        },
+        "cterm_structured_segment": {
+          "length_aa": 453,
+          "count_D_plus_E": 64
+        },
+        "retention_vs_932": {
+          "mature_DE_retained_count": 64,
+          "mature_DE_lost_count": 123,
+          "mature_DE_retained_pct": 34.22,
+          "mature_net_neg_charge_pH7_2_emboss_retained_pct": 5.35,
+          "acidic_idr_aa_retained_pct": 0.0,
+          "acidic_idr_DE_retained_count": 0,
+          "acidic_idr_DE_lost_count": 123,
+          "acidic_idr_DE_retained_pct": 0.0,
+          "acidic_idr_neg_charge_pH7_2_retained_pct": -0.0,
+          "cterm_structured_aa_retained_pct": 100.0,
+          "charge_based_ca2_upper_bound_ratio_vs_932": 0.054
+        }
+      }
+    },
+    "del857_segment_405_479": null,
+    "fs_tail_486_471_486": null,
+    "sr_lumen_motifs": {
+      "source_file": "analysis/proteoform_biophysics/sr_lumen_motif_inventory.json",
+      "caveat": "Sequence-based SR-lumen motif audit only. An odd number of cysteines and a vicinal CC motif in the oxidizing SR lumen (SRL-486 frameshift tail) is a biophysical/sequence observation, NOT experimental proof of disulfide mispairing, misfolding, or ERAD degradation.",
+      "proteoforms": {
+        "SRL_932": {
+          "cysteine_mature_count": 5,
+          "cysteine_mature_parity": "odd",
+          "cysteine_acidic_idr_positions": [],
+          "cysteine_cterm_domain_positions": [
+            670,
+            879,
+            885,
+            916,
+            921
+          ],
+          "cysteine_frameshift_tail_positions": [],
+          "has_vicinal_CC_in_mature": false,
+          "nglyc_sequons_mature_count": 4,
+          "nglyc_sequons_mature": [
+            {
+              "pos_1based": 99,
+              "motif": "NAS",
+              "uniprot_Q86TD4_annotated": false
+            },
+            {
+              "pos_1based": 294,
+              "motif": "NQS",
+              "uniprot_Q86TD4_annotated": false
+            },
+            {
+              "pos_1based": 740,
+              "motif": "NVT",
+              "uniprot_Q86TD4_annotated": true
+            },
+            {
+              "pos_1based": 848,
+              "motif": "NVS",
+              "uniprot_Q86TD4_annotated": true
+            }
+          ]
+        },
+        "SRL_857": {
+          "cysteine_mature_count": 5,
+          "cysteine_mature_parity": "odd",
+          "cysteine_acidic_idr_positions": [],
+          "cysteine_cterm_domain_positions": [
+            595,
+            804,
+            810,
+            841,
+            846
+          ],
+          "cysteine_frameshift_tail_positions": [],
+          "has_vicinal_CC_in_mature": false,
+          "nglyc_sequons_mature_count": 4,
+          "nglyc_sequons_mature": [
+            {
+              "pos_1based": 99,
+              "motif": "NAS",
+              "uniprot_Q86TD4_annotated": false
+            },
+            {
+              "pos_1based": 294,
+              "motif": "NQS",
+              "uniprot_Q86TD4_annotated": false
+            },
+            {
+              "pos_1based": 665,
+              "motif": "NVT",
+              "uniprot_Q86TD4_annotated": true
+            },
+            {
+              "pos_1based": 773,
+              "motif": "NVS",
+              "uniprot_Q86TD4_annotated": true
+            }
+          ]
+        },
+        "SRL_486": {
+          "cysteine_mature_count": 3,
+          "cysteine_mature_parity": "odd",
+          "cysteine_acidic_idr_positions": [],
+          "cysteine_cterm_domain_positions": [],
+          "cysteine_frameshift_tail_positions": [
+            477,
+            478,
+            485
+          ],
+          "has_vicinal_CC_in_mature": true,
+          "nglyc_sequons_mature_count": 2,
+          "nglyc_sequons_mature": [
+            {
+              "pos_1based": 99,
+              "motif": "NAS",
+              "uniprot_Q86TD4_annotated": false
+            },
+            {
+              "pos_1based": 294,
+              "motif": "NQS",
+              "uniprot_Q86TD4_annotated": false
+            }
+          ]
+        },
+        "SRL_473": {
+          "cysteine_mature_count": 5,
+          "cysteine_mature_parity": "odd",
+          "cysteine_acidic_idr_positions": [],
+          "cysteine_cterm_domain_positions": [
+            211,
+            420,
+            426,
+            457,
+            462
+          ],
+          "cysteine_frameshift_tail_positions": [],
+          "has_vicinal_CC_in_mature": false,
+          "nglyc_sequons_mature_count": 2,
+          "nglyc_sequons_mature": [
+            {
+              "pos_1based": 281,
+              "motif": "NVT",
+              "uniprot_Q86TD4_annotated": true
+            },
+            {
+              "pos_1based": 389,
+              "motif": "NVS",
+              "uniprot_Q86TD4_annotated": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "structural_context_alphafold_v6": {
+    "source_file": "analysis/proteoform_biophysics/structural_comparison_summary.json",
+    "alphafold_models": {
+      "AF-Q86TD4-1-F1": {
+        "entry_id": "AF-Q86TD4-1-F1",
+        "proteoform": "SRL_932",
+        "model_version": 6,
+        "license": "CC-BY-4.0 (AlphaFold Protein Structure Database)",
+        "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q86TD4-1-F1-model_v6.pdb",
+        "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q86TD4-1-F1-predicted_aligned_error_v6.json",
+        "pdb_sha256": "bb26f65b0dea9b706edee0ddc82f20a032bd3d1d518fd864796e5e493e00581c",
+        "pae_sha256": "4a8ce40c8d2069e43f5435c6a48669f40e5eba0ea2d62299ee25cf47a9b693f5",
+        "length_aa": 932,
+        "sequence_identity_to_canonical": "930/932",
+        "sequence_diffs": [
+          {
+            "pos_1based": 294,
+            "afdb": "S",
+            "canonical": "N"
+          },
+          {
+            "pos_1based": 296,
+            "afdb": "A",
+            "canonical": "S"
+          }
+        ],
+        "global_stats": {
+          "n_residues": 932,
+          "mean_pLDDT": 59.28,
+          "median_pLDDT": 42.92,
+          "min_pLDDT": 25.16,
+          "max_pLDDT": 97.62,
+          "pct_ge_70": 42.49,
+          "pct_ge_90": 22.64,
+          "pct_lt_50": 53.22
+        },
+        "mature_stats": {
+          "n_residues": 912,
+          "mean_pLDDT": 59.46,
+          "median_pLDDT": 42.39,
+          "min_pLDDT": 25.16,
+          "max_pLDDT": 97.62,
+          "pct_ge_70": 43.42,
+          "pct_ge_90": 23.14,
+          "pct_lt_50": 53.73
+        },
+        "domain_pLDDT": {
+          "signal_peptide_1_20": {
+            "n_residues": 20,
+            "mean_pLDDT": 51.38,
+            "median_pLDDT": 53.66,
+            "min_pLDDT": 36.47,
+            "max_pLDDT": 58.88,
+            "pct_ge_70": 0.0,
+            "pct_ge_90": 0.0,
+            "pct_lt_50": 30.0
+          },
+          "acidic_idr_21_479": {
+            "n_residues": 459,
+            "mean_pLDDT": 35.31,
+            "median_pLDDT": 34.88,
+            "min_pLDDT": 25.16,
+            "max_pLDDT": 50.59,
+            "pct_ge_70": 0.0,
+            "pct_ge_90": 0.0,
+            "pct_lt_50": 99.78
+          },
+          "deleted_in_857_405_479": {
+            "n_residues": 75,
+            "mean_pLDDT": 33.63,
+            "median_pLDDT": 33.66,
+            "min_pLDDT": 27.58,
+            "max_pLDDT": 44.03,
+            "pct_ge_70": 0.0,
+            "pct_ge_90": 0.0,
+            "pct_lt_50": 100.0
+          },
+          "cterm_structured_480_932": {
+            "n_residues": 453,
+            "mean_pLDDT": 83.92,
+            "median_pLDDT": 89.5,
+            "min_pLDDT": 29.69,
+            "max_pLDDT": 97.62,
+            "pct_ge_70": 87.42,
+            "pct_ge_90": 46.58,
+            "pct_lt_50": 7.06
+          },
+          "dynamin_G_core_549_790": {
+            "n_residues": 242,
+            "mean_pLDDT": 89.17,
+            "median_pLDDT": 91.0,
+            "min_pLDDT": 57.25,
+            "max_pLDDT": 97.62,
+            "pct_ge_70": 96.69,
+            "pct_ge_90": 58.26,
+            "pct_lt_50": 0.0
+          }
+        },
+        "pae_summary": {
+          "intra_idr_mean_A": 27.43,
+          "intra_del857_mean_A": 19.57,
+          "intra_cterm_mean_A": 9.25,
+          "intra_dynamin_G_mean_A": 4.86,
+          "inter_idr_cterm_mean_A": 30.27
+        }
+      },
+      "AF-Q86TD4-F1": {
+        "entry_id": "AF-Q86TD4-F1",
+        "proteoform": "SRL_473",
+        "model_version": 6,
+        "license": "CC-BY-4.0 (AlphaFold Protein Structure Database)",
+        "pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q86TD4-F1-model_v6.pdb",
+        "pae_url": "https://alphafold.ebi.ac.uk/files/AF-Q86TD4-F1-predicted_aligned_error_v6.json",
+        "pdb_sha256": "75b285eb51a350c5095ae60eeb5d06268af2ce50ed88617e5246416cc63cb3ab",
+        "pae_sha256": "c57ef6efc38741522589f16e7b47d5d4a4e09feb183e08129be595d209b29da3",
+        "length_aa": 473,
+        "sequence_identity_to_canonical": "473/473",
+        "sequence_diffs": [],
+        "global_stats": {
+          "n_residues": 473,
+          "mean_pLDDT": 84.21,
+          "median_pLDDT": 91.62,
+          "min_pLDDT": 28.17,
+          "max_pLDDT": 98.25,
+          "pct_ge_70": 84.78,
+          "pct_ge_90": 59.62,
+          "pct_lt_50": 10.78
+        },
+        "mature_stats": {
+          "n_residues": 453,
+          "mean_pLDDT": 86.12,
+          "median_pLDDT": 91.81,
+          "min_pLDDT": 29.55,
+          "max_pLDDT": 98.25,
+          "pct_ge_70": 88.52,
+          "pct_ge_90": 62.25,
+          "pct_lt_50": 7.06
+        },
+        "domain_pLDDT": {
+          "signal_peptide_1_20": {
+            "n_residues": 20,
+            "mean_pLDDT": 40.96,
+            "median_pLDDT": 42.72,
+            "min_pLDDT": 28.17,
+            "max_pLDDT": 51.59,
+            "pct_ge_70": 0.0,
+            "pct_ge_90": 0.0,
+            "pct_lt_50": 95.0
+          },
+          "cterm_structured_21_473": {
+            "n_residues": 453,
+            "mean_pLDDT": 86.12,
+            "median_pLDDT": 91.81,
+            "min_pLDDT": 29.55,
+            "max_pLDDT": 98.25,
+            "pct_ge_70": 88.52,
+            "pct_ge_90": 62.25,
+            "pct_lt_50": 7.06
+          },
+          "dynamin_G_core_90_331": {
+            "n_residues": 242,
+            "mean_pLDDT": 90.05,
+            "median_pLDDT": 92.16,
+            "min_pLDDT": 58.19,
+            "max_pLDDT": 98.25,
+            "pct_ge_70": 96.28,
+            "pct_ge_90": 68.6,
+            "pct_lt_50": 0.0
+          }
+        },
+        "pae_summary": {
+          "intra_mature_mean_A": 9.32,
+          "intra_dynamin_G_mean_A": 4.88
+        }
+      }
+    },
+    "superposition_932_vs_473": null,
+    "metapredict_v3_disorder": {
+      "SRL_932": {
+        "length_aa": 932,
+        "mean_disorder": 0.5849,
+        "pct_disordered_ge_0_5": 57.3,
+        "mature_mean_disorder": 0.5786,
+        "mature_pct_disordered_ge_0_5": 56.36,
+        "mean_predicted_pLDDT": 55.43,
+        "mature_mean_predicted_pLDDT": 55.61
+      },
+      "SRL_857": {
+        "length_aa": 857,
+        "mean_disorder": 0.5505,
+        "pct_disordered_ge_0_5": 53.68,
+        "mature_mean_disorder": 0.5427,
+        "mature_pct_disordered_ge_0_5": 52.57,
+        "mean_predicted_pLDDT": 57.19,
+        "mature_mean_predicted_pLDDT": 57.44
+      },
+      "SRL_486": {
+        "length_aa": 486,
+        "mean_disorder": 0.9561,
+        "pct_disordered_ge_0_5": 100.0,
+        "mature_mean_disorder": 0.969,
+        "mature_pct_disordered_ge_0_5": 100.0,
+        "mean_predicted_pLDDT": 35.25,
+        "mature_mean_predicted_pLDDT": 34.73
+      },
+      "SRL_473": {
+        "length_aa": 473,
+        "mean_disorder": 0.1918,
+        "pct_disordered_ge_0_5": 15.43,
+        "mature_mean_disorder": 0.1597,
+        "mature_pct_disordered_ge_0_5": 11.7,
+        "mean_predicted_pLDDT": 77.52,
+        "mature_mean_predicted_pLDDT": 79.01
+      }
+    }
+  },
+  "ortholog_conservation_and_ancestry": {
+    "source_file": "analysis/proteoform_biophysics/ortholog_conservation_summary.json",
+    "n_mammalian_orthologs_vs_human": 9,
+    "n_nonprimate_mammals": 6,
+    "outgroup": "Gallus gallus (Chicken, Q90577-2, 790 aa, Swiss-Prot)",
+    "region_identity_9_mammals_vs_human_pct": {
+      "signal_1_20_canonical_7_mammals": {
+        "mean": 77.14,
+        "sd": 8.09,
+        "min": 70.0,
+        "max": 95.0
+      },
+      "signal_1_20_all_9_mammals": {
+        "mean": 67.22,
+        "sd": 20.93,
+        "min": 30.0,
+        "max": 95.0
+      },
+      "acidic_idr_core_21_404": {
+        "mean": 64.93,
+        "sd": 21.22,
+        "min": 48.44,
+        "max": 98.18
+      },
+      "del857_segment_405_479": {
+        "mean": 52.45,
+        "sd": 33.44,
+        "min": 17.33,
+        "max": 100.0
+      },
+      "acidic_idr_all_21_479": {
+        "mean": 62.89,
+        "sd": 23.11,
+        "min": 43.36,
+        "max": 98.47
+      },
+      "cterm_domain_480_932": {
+        "mean": 97.7,
+        "sd": 1.65,
+        "min": 96.25,
+        "max": 100.0
+      },
+      "dynamin_g_core_549_790": {
+        "mean": 98.67,
+        "sd": 1.09,
+        "min": 97.11,
+        "max": 100.0
+      },
+      "g1_g5_motifs_17aa": {
+        "mean": 100.0,
+        "sd": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      }
+    },
+    "region_identity_6_nonprimate_mammals_vs_human_pct": {
+      "signal_1_20": {
+        "mean": 74.17,
+        "sd": 2.04,
+        "min": 70.0,
+        "max": 75.0
+      },
+      "acidic_idr_core_21_404": {
+        "mean": 50.96,
+        "sd": 2.29,
+        "min": 48.44,
+        "max": 53.91
+      },
+      "del857_segment_405_479": {
+        "mean": 30.67,
+        "sd": 8.68,
+        "min": 17.33,
+        "max": 42.67
+      },
+      "cterm_domain_480_932": {
+        "mean": 96.62,
+        "sd": 0.39,
+        "min": 96.25,
+        "max": 97.35
+      },
+      "dynamin_g_core_549_790": {
+        "mean": 98.0,
+        "sd": 0.55,
+        "min": 97.11,
+        "max": 98.76
+      },
+      "g1_g5_motifs_17aa": {
+        "mean": 100.0,
+        "sd": 0.0,
+        "min": 100.0,
+        "max": 100.0
+      }
+    },
+    "chicken_outgroup_identity_pct": {
+      "signal_1_20": 55.0,
+      "acidic_idr_core_21_404": 25.0,
+      "del857_segment_405_479": 26.67,
+      "cterm_domain_480_932": 90.29,
+      "dynamin_g_core_549_790": 94.63,
+      "g1_g5_motifs_17aa": 100.0
+    },
+    "acidic_idr_charge_conservation_10_mammals": {
+      "idr_len_aa": {
+        "mean": 421.7,
+        "sd": 54.34,
+        "min": 331.0,
+        "max": 501.0
+      },
+      "idr_de_pct": {
+        "mean": 27.19,
+        "sd": 1.19,
+        "min": 25.0,
+        "max": 28.97
+      },
+      "idr_q72_emboss": {
+        "mean": -96.05,
+        "sd": 10.38,
+        "min": -117.82,
+        "max": -81.31
+      },
+      "idr_q72_per_100aa": {
+        "mean": -22.89,
+        "sd": 1.58,
+        "min": -24.87,
+        "max": -20.29
+      },
+      "chicken_idr_len_aa": 306,
+      "chicken_idr_de_pct": 28.43,
+      "chicken_idr_q72_emboss": -68.07,
+      "chicken_idr_q72_per_100aa": -22.25
+    },
+    "rs58255304_primate_ancestral_audit": {
+      "grch38_region": "chr16:4206735-4206775 (+ strand; SRL gene is on - strand)",
+      "human_grch38_c_count_plus": 5,
+      "non_human_primates_total": 9,
+      "non_human_primates_with_4G_DEL": 9,
+      "ancestral_nodes_total": 9,
+      "ancestral_nodes_with_4G_DEL": 9,
+      "conclusion": "All 9/9 non-human primates (bonobo, chimpanzee, gorilla, orangutan, gibbon, vervet, crab-eating macaque, rhesus macaque, gray mouse lemur) and 9/9 Ensembl EPO ancestral primate nodes carry 4 C's (+ strand) / 4 G's (coding - strand) = DEL (intact 932-aa reading frame). The GRCh38 human reference 5-G INS allele (rs58255304, frameshifting to 486 aa) is the human-derived insertion."
+    }
+  },
+  "editing_specificity_funnel": {
+    "source_files": [
+      "analysis/prehost_design/editing/editing_inventory_summary.json",
+      "analysis/prehost_design/editing/offtarget/editing_offtarget_summary.json"
+    ],
+    "pegrna_extension_candidates_initial": 171,
+    "full_haplotype_reconstruction_passed": 165,
+    "full_haplotype_reconstruction_failed": 6,
+    "unique_spacers_screened": 10,
+    "spacers_with_zero_ngg_le2mm_offtargets": 1,
+    "clean_spacer": "AGCCCGAGGAGGGACATCAG",
+    "clean_spacer_offtarget_counts": {
+      "ot_ngg_mm0": 0,
+      "ot_ngg_mm1": 0,
+      "ot_ngg_mm2": 0,
+      "ot_ngg_mm3": 1,
+      "ot_nag_mm2": 1,
+      "ot_nag_mm3": 1
+    },
+    "clean_spacer_max_scaffold_preserved_pct": 95.24,
+    "candidates_with_intact_scaffold_ge_80pct": 120,
+    "candidates_with_high_spacer_pbs_pairing_ge_6bp": 165
+  },
+  "donor_haplotype_and_primer_overlap": {
+    "source_file": "analysis/donor_haplotype_screening/donor_haplotype_summary.json",
+    "locus_grch38": "chr16:4204000-4207500",
+    "total_ensembl_variants_in_locus": 1742,
+    "variants_overlapping_editing_or_rna_oligos": 168,
+    "common_variants_maf_ge_1pct": 12,
+    "rs76859811": {
+      "grch38_pos": 4206753,
+      "alleles": "C/A",
+      "max_any_maf": 0.157407,
+      "distance_to_rs58255304_anchor_bp": 1
+    },
+    "rs9924822": {
+      "grch38_pos": 4207285,
+      "alleles": "T/A/C",
+      "max_any_maf": 0.498203,
+      "overlaps_rna_oligos": true
+    }
+  },
+  "synthetic_lcms_stress_test": {
+    "source_file": "analysis/prehost_design/lcms/lcms_robustness_summary.json",
+    "n_synthetic_runs": 126,
+    "nominal_resolution_fwhm": 60000,
+    "matched_model_max_abs_error": 0.003344,
+    "matched_model_null_false_id_rate": 0.0,
+    "unequal_response_max_abs_error": 0.107655,
+    "carryover_suppression_coelution_max_abs_error": 0.144187,
+    "carryover_suppression_coelution_null_false_id_rate": 1.0,
+    "carryover_suppression_coelution_blank_false_id_rate": 1.0,
+    "rfq_mitigation": "Explicit carryover blank gates, standards-first response calibration, and negative-control checks in grant/proteomics_pilot_RFQ_v1_0.md."
+  },
+  "statistical_validation_r_kenward_roger": {
+    "source_file": "analysis/statistical_validation/expanded_validation_summary.json",
+    "r_version": "R version 4.5.0 (2025-04-11)",
+    "simulations_per_scenario": 400,
+    "singular_zero_clone_var_fixture_F3": {
+      "satterthwaite_df": 20,
+      "satterthwaite_p": 0.0001,
+      "kenward_roger_df": 8,
+      "kenward_roger_p": 0.0009
+    },
+    "h1_eff020_sd010_power_3_clones_kr": 0.685,
+    "h1_eff020_sd010_power_4_clones_kr": 0.8375,
+    "h3_paired_eff020_sd010_power_3_clones_kr": 0.695,
+    "h3_paired_eff020_sd010_power_4_clones_kr": 0.8625,
+    "h3_paired_c3_null_type1_kr": 0.0475
+  },
+  "figures": {
+    "domain_charge_profile": {
+      "png": "analysis/proteoform_biophysics/figures/proteoform_domain_charge_profile.png",
+      "svg": "analysis/proteoform_biophysics/figures/proteoform_domain_charge_profile.svg"
+    },
+    "ca_buffer_summary": {
+      "png": "analysis/proteoform_biophysics/figures/proteoform_ca_buffer_summary.png",
+      "svg": "analysis/proteoform_biophysics/figures/proteoform_ca_buffer_summary.svg"
+    },
+    "alphafold_pae_domain_map": {
+      "png": "analysis/proteoform_biophysics/figures/alphafold_pae_domain_map.png",
+      "svg": "analysis/proteoform_biophysics/figures/alphafold_pae_domain_map.svg"
+    },
+    "ortholog_conservation": {
+      "png": "analysis/proteoform_biophysics/figures/srl_ortholog_conservation.png",
+      "svg": "analysis/proteoform_biophysics/figures/srl_ortholog_conservation.svg"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+accession,common_name,clade,is_mammal,reviewed,canonical_signal_exon,length_aa,id_signal_1_20_pct,id_acidic_core_21_404_pct,id_del857_405_479_pct,id_acidic_all_21_479_pct,id_cterm_480_932_pct,id_dynamin_g_549_790_pct,id_g1_g5_motifs_pct,cov_del857_405_479_pct,idr_len_aa,idr_de_count,idr_de_pct,idr_q72_emboss,idr_q72_per_100aa,mature_de_pct,mature_q72_emboss
+SRL_932_ref,Human,primate,True,True,True,932,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,459,123,26.8,-101.96,-22.21,20.5,-107.68
+A0A2I3TJ62,Chimpanzee,primate,True,False,False,931,35.0,98.18,100.0,98.47,99.78,100.0,100.0,100.0,459,123,26.8,-102.95,-22.43,20.5,-107.68
+G3R6R0,Gorilla,primate,True,False,False,923,30.0,93.23,96.0,93.68,100.0,100.0,100.0,100.0,447,121,27.07,-98.79,-22.1,20.56,-104.52
+A0A1D5QA18,Rhesus macaque,primate,True,False,True,974,95.0,87.24,92.0,88.02,99.78,100.0,100.0,100.0,501,140,27.94,-117.82,-23.52,21.38,-123.55
+Q7TQ48-1,Mouse,rodent,True,True,True,910,75.0,53.12,28.0,49.02,96.69,98.35,100.0,69.33,437,112,25.63,-91.8,-21.01,19.89,-96.53
+F1LWG8,Rat,rodent,True,False,True,904,75.0,51.56,34.67,48.8,96.25,97.93,100.0,66.67,431,120,27.84,-99.46,-23.08,20.93,-104.19
+P13666-1,Rabbit,lagomorph,True,True,True,908,75.0,53.91,34.67,50.76,97.35,98.76,100.0,69.33,436,109,25.0,-88.47,-20.29,19.46,-92.19
+F6WRB4,Horse,laurasiatheria,True,False,True,832,75.0,48.7,42.67,47.71,96.47,97.11,100.0,70.67,359,104,28.97,-89.13,-24.83,20.69,-93.03
+A0ABI7WE53,Cat,laurasiatheria,True,False,True,830,70.0,50.0,26.67,46.19,96.47,97.93,100.0,49.33,357,100,28.01,-88.8,-24.87,20.25,-92.7
+F1RK48,Pig,laurasiatheria,True,False,True,804,75.0,48.44,17.33,43.36,96.47,97.93,100.0,40.0,331,92,27.79,-81.31,-24.56,19.9,-85.2
+Q90577-2,Chicken,bird_outgroup,False,True,True,790,55.0,25.0,26.67,25.27,90.29,94.63,100.0,74.67,306,87,28.43,-68.07,-22.25,19.87,-72.64

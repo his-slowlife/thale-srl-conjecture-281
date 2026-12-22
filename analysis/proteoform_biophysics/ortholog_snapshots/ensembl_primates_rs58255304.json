@@ -1,0 +1,184 @@
+{
+  "source_url": "https://rest.ensembl.org/alignment/region/human/16:4206735-4206775:1?species_set_group=primates;content-type=application/json",
+  "fetched_utc": "2026-12-22T17:30:00Z",
+  "grch38_region": "chr16:4206735-4206775 (+ strand; SRL gene is on - strand)",
+  "rs58255304_grch38_pos": "chr16:4206755-4206759 (+ strand C5/C4 homopolymer = - strand G5/G4 coding homopolymer; GRCh38 REF=C5/G5 INS frameshift, ALT=C4/G4 DEL intact 932-aa ORF)",
+  "raw_response": [
+    {
+      "tree": "((((((homo_sapiens_16_4206735_4206775[+]:0.00659621,(pan_paniscus_16_4297663_4297702[+]:0.00332827,pan_troglodytes_16_4475422_4475461[+]:0.00221173)Ppan-Ptro[2]:0.00431379)Hsap-Ppan-Ptro[3]:0.00185825,gorilla_gorilla_16_4358377_4358416[+]:0.00857049)Ggor-Hsap-Ppan-Ptro[4]:0.00847976,pongo_abelii_16_4537008_4537047[+]:0.016068)Ggor-Hsap-Pabe-Ppan-Ptro[5]:0.00267331,nomascus_leucogenys_18_100798767_100798806[-]:0.0196815)Ggor-Hsap-Nleu-Pabe-Ppan-Ptro[6]:0.0109481,(chlorocebus_sabaeus_5_3880310_3880349[+]:0.0117108,(macaca_fascicularis_20_4158997_4159036[+]:0.00312302,macaca_mulatta_20_4261807_4261846[+]:0.00254698)Mfas-Mmul[2]:0.0090058)Csab-Mfas-Mmul[3]:0.01846908)Csab-Ggor-Hsap-Mfas-Mmul-Nleu-Pabe-Ppan-Ptro[9]:0.0454214526,microcebus_murinus_17_4044942_4044981[+]:0.07593699)Csab-Ggor-Hsap-Mfas-Mmul-Mmur-Nleu-Pabe-Ppan-Ptro[10];",
+      "alignments": [
+        {
+          "end": 4206775,
+          "start": 4206735,
+          "species": "homo_sapiens",
+          "strand": 1,
+          "seq_region": "16",
+          "description": "",
+          "seq": "ACAATGATGGGACTCTCCCTCCCCCTGATGTCCCTCCTCGG"
+        },
+        {
+          "species": "Hsap-Ppan-Ptro[3]",
+          "strand": 1,
+          "seq": "ACAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG",
+          "description": "",
+          "seq_region": "Ancestor_2006_112187",
+          "start": 253065,
+          "end": 253104
+        },
+        {
+          "end": 4297702,
+          "start": 4297663,
+          "species": "pan_paniscus",
+          "description": "",
+          "seq": "ACAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG",
+          "seq_region": "16",
+          "strand": 1
+        },
+        {
+          "species": "Ppan-Ptro[2]",
+          "seq_region": "Ancestor_2006_112192",
+          "description": "",
+          "seq": "ACAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG",
+          "strand": 1,
+          "end": 249166,
+          "start": 249127
+        },
+        {
+          "start": 4475422,
+          "end": 4475461,
+          "strand": 1,
+          "seq": "ACAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG",
+          "description": "",
+          "seq_region": "16",
+          "species": "pan_troglodytes"
+        },
+        {
+          "species": "Ggor-Hsap-Ppan-Ptro[4]",
+          "description": "",
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG",
+          "seq_region": "Ancestor_2006_112182",
+          "strand": 1,
+          "start": 246846,
+          "end": 246885
+        },
+        {
+          "start": 4358377,
+          "end": 4358416,
+          "species": "gorilla_gorilla",
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCAG",
+          "description": "",
+          "seq_region": "16",
+          "strand": 1
+        },
+        {
+          "species": "Ggor-Hsap-Pabe-Ppan-Ptro[5]",
+          "strand": 1,
+          "description": "",
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG",
+          "seq_region": "Ancestor_2006_112178",
+          "end": 247065,
+          "start": 247026
+        },
+        {
+          "end": 4537047,
+          "start": 4537008,
+          "strand": 1,
+          "description": "",
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG",
+          "seq_region": "16",
+          "species": "pongo_abelii"
+        },
+        {
+          "species": "Ggor-Hsap-Nleu-Pabe-Ppan-Ptro[6]",
+          "description": "",
+          "seq_region": "Ancestor_2006_112174",
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG",
+          "strand": 1,
+          "end": 208688,
+          "start": 208649
+        },
+        {
+          "species": "nomascus_leucogenys",
+          "strand": -1,
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTTGG",
+          "description": "",
+          "seq_region": "18",
+          "end": 100798806,
+          "start": 100798767
+        },
+        {
+          "species": "Csab-Ggor-Hsap-Mfas-Mmul-Nleu-Pabe-Ppan-Ptro[9]",
+          "strand": 1,
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG",
+          "description": "",
+          "seq_region": "Ancestor_2006_112170",
+          "end": 183259,
+          "start": 183220
+        },
+        {
+          "species": "chlorocebus_sabaeus",
+          "description": "",
+          "seq_region": "5",
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG",
+          "strand": 1,
+          "start": 3880310,
+          "end": 3880349
+        },
+        {
+          "start": 229447,
+          "end": 229486,
+          "species": "Csab-Mfas-Mmul[3]",
+          "strand": 1,
+          "description": "",
+          "seq_region": "Ancestor_2006_112171",
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+        },
+        {
+          "start": 4158997,
+          "end": 4159036,
+          "description": "",
+          "seq_region": "20",
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCAG",
+          "strand": 1,
+          "species": "macaca_fascicularis"
+        },
+        {
+          "end": 262433,
+          "start": 262394,
+          "species": "Mfas-Mmul[2]",
+          "description": "",
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCAG",
+          "seq_region": "Ancestor_2006_112172",
+          "strand": 1
+        },
+        {
+          "species": "macaca_mulatta",
+          "description": "",
+          "seq_region": "20",
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCAG",
+          "strand": 1,
+          "end": 4261846,
+          "start": 4261807
+        },
+        {
+          "species": "Csab-Ggor-Hsap-Mfas-Mmul-Mmur-Nleu-Pabe-Ppan-Ptro[10]",
+          "strand": 1,
+          "seq_region": "Ancestor_2006_112169",
+          "description": "",
+          "seq": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG",
+          "end": 151563,
+          "start": 151524
+        },
+        {
+          "start": 4044942,
+          "end": 4044981,
+          "species": "microcebus_murinus",
+          "seq_region": "17",
+          "description": "",
+          "seq": "GCAGTTGTGGAAGTCCCCTTCC-CCTGAAGTCCCTCCTCCA",
+          "strand": 1
+        }
+      ]
+    }
+  ]
+}

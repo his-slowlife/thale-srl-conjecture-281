@@ -1,0 +1,189 @@
+{
+  "scientific_caveat": "Sequence-based SR-lumen motif audit only. An odd number of cysteines and a vicinal CC motif in the oxidizing SR lumen (SRL-486 frameshift tail) is a biophysical/sequence observation, NOT experimental proof of disulfide mispairing, misfolding, or ERAD degradation.",
+  "uniprot_Q86TD4_annotated_N_glycosylation_473_coords": [
+    281,
+    389
+  ],
+  "uniprot_Q86TD4_annotated_N_glycosylation_932_coords": [
+    740,
+    848
+  ],
+  "proteoforms": {
+    "SRL_932": {
+      "length_aa": 932,
+      "mature_length_aa": 912,
+      "cysteine_total": 6,
+      "cysteine_signal_positions": [
+        9
+      ],
+      "cysteine_mature_count": 5,
+      "cysteine_mature_parity": "odd",
+      "cysteine_mature_positions": [
+        670,
+        879,
+        885,
+        916,
+        921
+      ],
+      "cysteine_acidic_idr_positions": [],
+      "cysteine_cterm_domain_positions": [
+        670,
+        879,
+        885,
+        916,
+        921
+      ],
+      "cysteine_frameshift_tail_positions": [],
+      "has_vicinal_CC_in_mature": false,
+      "nglyc_sequons_mature_count": 4,
+      "nglyc_sequons_mature": [
+        {
+          "pos_1based": 99,
+          "motif": "NAS",
+          "uniprot_Q86TD4_annotated": false
+        },
+        {
+          "pos_1based": 294,
+          "motif": "NQS",
+          "uniprot_Q86TD4_annotated": false
+        },
+        {
+          "pos_1based": 740,
+          "motif": "NVT",
+          "uniprot_Q86TD4_annotated": true
+        },
+        {
+          "pos_1based": 848,
+          "motif": "NVS",
+          "uniprot_Q86TD4_annotated": true
+        }
+      ]
+    },
+    "SRL_857": {
+      "length_aa": 857,
+      "mature_length_aa": 837,
+      "cysteine_total": 6,
+      "cysteine_signal_positions": [
+        9
+      ],
+      "cysteine_mature_count": 5,
+      "cysteine_mature_parity": "odd",
+      "cysteine_mature_positions": [
+        595,
+        804,
+        810,
+        841,
+        846
+      ],
+      "cysteine_acidic_idr_positions": [],
+      "cysteine_cterm_domain_positions": [
+        595,
+        804,
+        810,
+        841,
+        846
+      ],
+      "cysteine_frameshift_tail_positions": [],
+      "has_vicinal_CC_in_mature": false,
+      "nglyc_sequons_mature_count": 4,
+      "nglyc_sequons_mature": [
+        {
+          "pos_1based": 99,
+          "motif": "NAS",
+          "uniprot_Q86TD4_annotated": false
+        },
+        {
+          "pos_1based": 294,
+          "motif": "NQS",
+          "uniprot_Q86TD4_annotated": false
+        },
+        {
+          "pos_1based": 665,
+          "motif": "NVT",
+          "uniprot_Q86TD4_annotated": true
+        },
+        {
+          "pos_1based": 773,
+          "motif": "NVS",
+          "uniprot_Q86TD4_annotated": true
+        }
+      ]
+    },
+    "SRL_486": {
+      "length_aa": 486,
+      "mature_length_aa": 466,
+      "cysteine_total": 4,
+      "cysteine_signal_positions": [
+        9
+      ],
+      "cysteine_mature_count": 3,
+      "cysteine_mature_parity": "odd",
+      "cysteine_mature_positions": [
+        477,
+        478,
+        485
+      ],
+      "cysteine_acidic_idr_positions": [],
+      "cysteine_cterm_domain_positions": [],
+      "cysteine_frameshift_tail_positions": [
+        477,
+        478,
+        485
+      ],
+      "has_vicinal_CC_in_mature": true,
+      "nglyc_sequons_mature_count": 2,
+      "nglyc_sequons_mature": [
+        {
+          "pos_1based": 99,
+          "motif": "NAS",
+          "uniprot_Q86TD4_annotated": false
+        },
+        {
+          "pos_1based": 294,
+          "motif": "NQS",
+          "uniprot_Q86TD4_annotated": false
+        }
+      ]
+    },
+    "SRL_473": {
+      "length_aa": 473,
+      "mature_length_aa": 453,
+      "cysteine_total": 6,
+      "cysteine_signal_positions": [
+        9
+      ],
+      "cysteine_mature_count": 5,
+      "cysteine_mature_parity": "odd",
+      "cysteine_mature_positions": [
+        211,
+        420,
+        426,
+        457,
+        462
+      ],
+      "cysteine_acidic_idr_positions": [],
+      "cysteine_cterm_domain_positions": [
+        211,
+        420,
+        426,
+        457,
+        462
+      ],
+      "cysteine_frameshift_tail_positions": [],
+      "has_vicinal_CC_in_mature": false,
+      "nglyc_sequons_mature_count": 2,
+      "nglyc_sequons_mature": [
+        {
+          "pos_1based": 281,
+          "motif": "NVT",
+          "uniprot_Q86TD4_annotated": true
+        },
+        {
+          "pos_1based": 389,
+          "motif": "NVS",
+          "uniprot_Q86TD4_annotated": true
+        }
+      ]
+    }
+  }
+}

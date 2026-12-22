@@ -1,0 +1,132 @@
+{
+  "snapshot_date_utc": "2026-12-22T17:30:00Z",
+  "human_reference_fasta": "reference/derived/SRL_932.fasta",
+  "orthologs": [
+    {
+      "accession": "A0A2I3TJ62",
+      "common_name": "Chimpanzee",
+      "clade": "primate",
+      "reviewed": false,
+      "length_aa": 931,
+      "source_url": "https://rest.uniprot.org/uniprotkb/A0A2I3TJ62.fasta",
+      "raw_header": ">tr|A0A2I3TJ62|A0A2I3TJ62_PANTR Sarcalumenin OS=Pan troglodytes OX=9598 GN=SRL PE=3 SV=1",
+      "fetched_utc": "2026-12-22T17:30:00Z",
+      "note": "TrEMBL automated alternative N-terminal signal exon annotation; mature sequence starting at ELQVSASGGTED... is full-length and intact.",
+      "sha256": "72503ed425189055ace86b5e9f851998289d1d074fb0f6d67857013ba035a36e"
+    },
+    {
+      "accession": "G3R6R0",
+      "common_name": "Gorilla",
+      "clade": "primate",
+      "reviewed": false,
+      "length_aa": 923,
+      "source_url": "https://rest.uniprot.org/uniprotkb/G3R6R0.fasta",
+      "raw_header": ">tr|G3R6R0|G3R6R0_GORGO Sarcalumenin OS=Gorilla gorilla gorilla OX=9595 GN=SRL PE=3 SV=2",
+      "fetched_utc": "2026-12-22T17:30:00Z",
+      "note": "TrEMBL automated alternative N-terminal signal exon annotation; mature sequence starting at ELQVSASGGTED... is full-length and intact.",
+      "sha256": "806f7ee0e7c4117118871d7f4f7615390dbeb6d95edf64205aa75252d5749dc5"
+    },
+    {
+      "accession": "A0A1D5QA18",
+      "common_name": "Rhesus macaque",
+      "clade": "primate",
+      "reviewed": false,
+      "length_aa": 974,
+      "source_url": "https://rest.uniprot.org/uniprotkb/A0A1D5QA18.fasta",
+      "raw_header": ">tr|A0A1D5QA18|A0A1D5QA18_MACMU Sarcalumenin OS=Macaca mulatta OX=9544 GN=SRL PE=3 SV=2",
+      "fetched_utc": "2026-12-22T17:30:00Z",
+      "note": "Canonical N-terminal signal peptide and full-length acidic IDR + C-terminal Dynamin-type G domain.",
+      "sha256": "7b749482ae7e6da8bf156b7a25a969771424c301b764e82d743315e2aa501181"
+    },
+    {
+      "accession": "Q7TQ48-1",
+      "common_name": "Mouse",
+      "clade": "rodent",
+      "reviewed": true,
+      "length_aa": 910,
+      "source_url": "https://rest.uniprot.org/uniprotkb/Q7TQ48-1.fasta",
+      "raw_header": ">sp|Q7TQ48-1|SRCA_MOUSE Isoform 2 of Sarcalumenin OS=Mus musculus OX=10090 GN=Srl",
+      "fetched_utc": "2026-12-22T17:30:00Z",
+      "note": "Canonical N-terminal signal peptide and full-length acidic IDR + C-terminal Dynamin-type G domain.",
+      "sha256": "67d2100c5af82777c4d11ea70509fd984ec48b314d935a6285b96bbcc497ee90"
+    },
+    {
+      "accession": "F1LWG8",
+      "common_name": "Rat",
+      "clade": "rodent",
+      "reviewed": false,
+      "length_aa": 904,
+      "source_url": "https://rest.uniprot.org/uniprotkb/F1LWG8.fasta",
+      "raw_header": ">tr|F1LWG8|F1LWG8_RAT Sarcalumenin OS=Rattus norvegicus OX=10116 GN=Srl PE=1 SV=3",
+      "fetched_utc": "2026-12-22T17:30:00Z",
+      "note": "Canonical N-terminal signal peptide and full-length acidic IDR + C-terminal Dynamin-type G domain.",
+      "sha256": "5e1cd33d99a31746ded2ab72688dc0bcf5145c2b586e4dbe0101bfde106920d1"
+    },
+    {
+      "accession": "P13666-1",
+      "common_name": "Rabbit",
+      "clade": "lagomorph",
+      "reviewed": true,
+      "length_aa": 908,
+      "source_url": "https://rest.uniprot.org/uniprotkb/P13666-1.fasta",
+      "raw_header": ">sp|P13666-1|SRCA_RABIT Isoform 2 of Sarcalumenin OS=Oryctolagus cuniculus OX=9986 GN=SRL",
+      "fetched_utc": "2026-12-22T17:30:00Z",
+      "note": "Canonical N-terminal signal peptide and full-length acidic IDR + C-terminal Dynamin-type G domain.",
+      "sha256": "1ec3959a1ad0a0c7c86fb9c9f5e5f81446f8366bacdc626a93c2b78606a0d64e"
+    },
+    {
+      "accession": "F6WRB4",
+      "common_name": "Horse",
+      "clade": "laurasiatheria",
+      "reviewed": false,
+      "length_aa": 832,
+      "source_url": "https://rest.uniprot.org/uniprotkb/F6WRB4.fasta",
+      "raw_header": ">tr|F6WRB4|F6WRB4_HORSE Sarcalumenin OS=Equus caballus OX=9796 GN=SRL PE=1 SV=3",
+      "fetched_utc": "2026-12-22T17:30:00Z",
+      "note": "Canonical N-terminal signal peptide and full-length acidic IDR + C-terminal Dynamin-type G domain.",
+      "sha256": "0527abd1216f680ec8d3ca805cbe39cd09560fb0d7c532a0de917be84b0007d4"
+    },
+    {
+      "accession": "A0ABI7WE53",
+      "common_name": "Cat",
+      "clade": "laurasiatheria",
+      "reviewed": false,
+      "length_aa": 830,
+      "source_url": "https://rest.uniprot.org/uniprotkb/A0ABI7WE53.fasta",
+      "raw_header": ">tr|A0ABI7WE53|A0ABI7WE53_FELCA Sarcalumenin OS=Felis catus OX=9685 GN=SRL PE=3 SV=1",
+      "fetched_utc": "2026-12-22T17:30:00Z",
+      "note": "Canonical N-terminal signal peptide and full-length acidic IDR + C-terminal Dynamin-type G domain.",
+      "sha256": "d81c1313dd3ae29db1971a31e6d3ae6f8b5b2d23542d0f27711a57166d3075fe"
+    },
+    {
+      "accession": "F1RK48",
+      "common_name": "Pig",
+      "clade": "laurasiatheria",
+      "reviewed": false,
+      "length_aa": 804,
+      "source_url": "https://rest.uniprot.org/uniprotkb/F1RK48.fasta",
+      "raw_header": ">tr|F1RK48|F1RK48_PIG Sarcalumenin OS=Sus scrofa OX=9823 GN=SRL PE=1 SV=3",
+      "fetched_utc": "2026-12-22T17:30:00Z",
+      "note": "Canonical N-terminal signal peptide and full-length acidic IDR + C-terminal Dynamin-type G domain.",
+      "sha256": "841c09a6d2bb7003d428fd3bf7a44e322a9fc15a6890a05bc18084043f736051"
+    },
+    {
+      "accession": "Q90577-2",
+      "common_name": "Chicken",
+      "clade": "bird_outgroup",
+      "reviewed": true,
+      "length_aa": 790,
+      "source_url": "https://rest.uniprot.org/uniprotkb/Q90577-2.fasta",
+      "raw_header": ">sp|Q90577-2|SRCA_CHICK Isoform 2 of Sarcalumenin OS=Gallus gallus OX=9031 GN=SRL",
+      "fetched_utc": "2026-12-22T17:30:00Z",
+      "note": "Canonical N-terminal signal peptide and full-length acidic IDR + C-terminal Dynamin-type G domain.",
+      "sha256": "8d6065c683adfc3741afd08de1789f92e0239b79146468000fe233755bebb31e"
+    }
+  ],
+  "excluded_species_notes": [
+    "Bos taurus (cow): UniProt gene_exact:SRL contains only short isoforms (F1MJW7 473 aa, A0AAA9TLQ6 431 aa); excluded rather than mixing short and long isoforms.",
+    "Canis lupus familiaris (dog): No UniProt SRL/Sarcalumenin record returned under taxonomy_id:9615.",
+    "Danio rerio (zebrafish): UniProt gene_exact:SRL contains only short isoforms (A0AUR2 482 aa, A0A0R4IRI3 470 aa); excluded."
+  ],
+  "human_reference_sha256": "cc0e6d2bd6f6651a734105e3652ecb693144618f9a695611b3a89df6d8fdf0f8"
+}

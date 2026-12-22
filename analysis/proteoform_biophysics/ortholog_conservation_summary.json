@@ -1,0 +1,612 @@
+{
+  "n_mammalian_orthologs_vs_human": 9,
+  "n_nonprimate_mammals": 6,
+  "n_total_mammals_incl_human": 10,
+  "outgroup": "Gallus gallus (Chicken, Q90577-2, 790 aa, Swiss-Prot)",
+  "uniprot_Q86TD4_g_motifs_932_coords": {
+    "G1": {
+      "start_932": 559,
+      "end_932": 566,
+      "seq": "GPWSVGKS"
+    },
+    "G2": {
+      "start_932": 587,
+      "end_932": 588,
+      "seq": "EP"
+    },
+    "G3": {
+      "start_932": 649,
+      "end_932": 652,
+      "seq": "DTPG"
+    },
+    "G4": {
+      "start_932": 714,
+      "end_932": 717,
+      "seq": "NKAD"
+    },
+    "G5": {
+      "start_932": 737,
+      "end_932": 737,
+      "seq": "P"
+    }
+  },
+  "region_identity_9_mammals_vs_human_pct": {
+    "signal_1_20_canonical_7_mammals": {
+      "mean": 77.14,
+      "sd": 8.09,
+      "min": 70.0,
+      "max": 95.0
+    },
+    "signal_1_20_all_9_mammals": {
+      "mean": 67.22,
+      "sd": 20.93,
+      "min": 30.0,
+      "max": 95.0
+    },
+    "acidic_idr_core_21_404": {
+      "mean": 64.93,
+      "sd": 21.22,
+      "min": 48.44,
+      "max": 98.18
+    },
+    "del857_segment_405_479": {
+      "mean": 52.45,
+      "sd": 33.44,
+      "min": 17.33,
+      "max": 100.0
+    },
+    "acidic_idr_all_21_479": {
+      "mean": 62.89,
+      "sd": 23.11,
+      "min": 43.36,
+      "max": 98.47
+    },
+    "cterm_domain_480_932": {
+      "mean": 97.7,
+      "sd": 1.65,
+      "min": 96.25,
+      "max": 100.0
+    },
+    "dynamin_g_core_549_790": {
+      "mean": 98.67,
+      "sd": 1.09,
+      "min": 97.11,
+      "max": 100.0
+    },
+    "g1_g5_motifs_17aa": {
+      "mean": 100.0,
+      "sd": 0.0,
+      "min": 100.0,
+      "max": 100.0
+    }
+  },
+  "region_identity_6_nonprimate_mammals_vs_human_pct": {
+    "signal_1_20": {
+      "mean": 74.17,
+      "sd": 2.04,
+      "min": 70.0,
+      "max": 75.0
+    },
+    "acidic_idr_core_21_404": {
+      "mean": 50.96,
+      "sd": 2.29,
+      "min": 48.44,
+      "max": 53.91
+    },
+    "del857_segment_405_479": {
+      "mean": 30.67,
+      "sd": 8.68,
+      "min": 17.33,
+      "max": 42.67
+    },
+    "cterm_domain_480_932": {
+      "mean": 96.62,
+      "sd": 0.39,
+      "min": 96.25,
+      "max": 97.35
+    },
+    "dynamin_g_core_549_790": {
+      "mean": 98.0,
+      "sd": 0.55,
+      "min": 97.11,
+      "max": 98.76
+    },
+    "g1_g5_motifs_17aa": {
+      "mean": 100.0,
+      "sd": 0.0,
+      "min": 100.0,
+      "max": 100.0
+    }
+  },
+  "chicken_outgroup_identity_pct": {
+    "signal_1_20": 55.0,
+    "acidic_idr_core_21_404": 25.0,
+    "del857_segment_405_479": 26.67,
+    "cterm_domain_480_932": 90.29,
+    "dynamin_g_core_549_790": 94.63,
+    "g1_g5_motifs_17aa": 100.0
+  },
+  "acidic_idr_charge_conservation_10_mammals": {
+    "idr_len_aa": {
+      "mean": 421.7,
+      "sd": 54.34,
+      "min": 331.0,
+      "max": 501.0
+    },
+    "idr_de_pct": {
+      "mean": 27.19,
+      "sd": 1.19,
+      "min": 25.0,
+      "max": 28.97
+    },
+    "idr_q72_emboss": {
+      "mean": -96.05,
+      "sd": 10.38,
+      "min": -117.82,
+      "max": -81.31
+    },
+    "idr_q72_per_100aa": {
+      "mean": -22.89,
+      "sd": 1.58,
+      "min": -24.87,
+      "max": -20.29
+    },
+    "chicken_idr_len_aa": 306,
+    "chicken_idr_de_pct": 28.43,
+    "chicken_idr_q72_emboss": -68.07,
+    "chicken_idr_q72_per_100aa": -22.25
+  },
+  "rs58255304_primate_ancestral_audit": {
+    "source_url": "https://rest.ensembl.org/alignment/region/human/16:4206735-4206775:1?species_set_group=primates;content-type=application/json",
+    "fetched_utc": "2026-12-22T17:30:00Z",
+    "grch38_region": "chr16:4206735-4206775 (+ strand; SRL gene is on - strand)",
+    "rs58255304_grch38_pos": "chr16:4206755-4206759 (+ strand C5/C4 homopolymer = - strand G5/G4 coding homopolymer; GRCh38 REF=C5/G5 INS frameshift, ALT=C4/G4 DEL intact 932-aa ORF)",
+    "human_grch38_c_count_plus": 5,
+    "non_human_primates_total": 9,
+    "non_human_primates_with_4G_DEL": 9,
+    "ancestral_nodes_total": 9,
+    "ancestral_nodes_with_4G_DEL": 9,
+    "conclusion": "All 9/9 non-human primates (bonobo, chimpanzee, gorilla, orangutan, gibbon, vervet, crab-eating macaque, rhesus macaque, gray mouse lemur) and 9/9 Ensembl EPO ancestral primate nodes carry 4 C's (+ strand) / 4 G's (coding - strand) = DEL (intact 932-aa reading frame). The GRCh38 human reference 5-G INS allele (rs58255304, frameshifting to 486 aa) is the human-derived insertion.",
+    "extant_primates": [
+      {
+        "species": "homo_sapiens",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CCCCC",
+        "ungapped_plus": "CCCCC",
+        "c_count_plus_eq_g_count_coding": 5,
+        "inferred_allele": "INS_5G_frameshift_486aa",
+        "window_seq_plus": "ACAATGATGGGACTCTCCCTCCCCCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "pan_paniscus",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "ACAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "pan_troglodytes",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "ACAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "gorilla_gorilla",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCAG"
+      },
+      {
+        "species": "pongo_abelii",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "nomascus_leucogenys",
+        "strand": -1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTTGG"
+      },
+      {
+        "species": "chlorocebus_sabaeus",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "macaca_fascicularis",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCAG"
+      },
+      {
+        "species": "macaca_mulatta",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCAG"
+      },
+      {
+        "species": "microcebus_murinus",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAGTTGTGGAAGTCCCCTTCC-CCTGAAGTCCCTCCTCCA"
+      }
+    ],
+    "ancestral_nodes": [
+      {
+        "species": "Hsap-Ppan-Ptro[3]",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "ACAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "Ppan-Ptro[2]",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "ACAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "Ggor-Hsap-Ppan-Ptro[4]",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "Ggor-Hsap-Pabe-Ppan-Ptro[5]",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "Ggor-Hsap-Nleu-Pabe-Ppan-Ptro[6]",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "Csab-Ggor-Hsap-Mfas-Mmul-Nleu-Pabe-Ppan-Ptro[9]",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "Csab-Mfas-Mmul[3]",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      },
+      {
+        "species": "Mfas-Mmul[2]",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCAG"
+      },
+      {
+        "species": "Csab-Ggor-Hsap-Mfas-Mmul-Mmur-Nleu-Pabe-Ppan-Ptro[10]",
+        "strand": 1,
+        "aligned_homopolymer_plus": "CC-CC",
+        "ungapped_plus": "CCCC",
+        "c_count_plus_eq_g_count_coding": 4,
+        "inferred_allele": "DEL_4G_intact_932aa",
+        "window_seq_plus": "GCAATGATGGGACTCTCCCTCC-CCTGATGTCCCTCCTCGG"
+      }
+    ]
+  },
+  "ortholog_rows": [
+    {
+      "accession": "SRL_932_ref",
+      "common_name": "Human",
+      "clade": "primate",
+      "is_mammal": true,
+      "reviewed": true,
+      "canonical_signal_exon": true,
+      "length_aa": 932,
+      "id_signal_1_20_pct": 100.0,
+      "id_acidic_core_21_404_pct": 100.0,
+      "id_del857_405_479_pct": 100.0,
+      "id_acidic_all_21_479_pct": 100.0,
+      "id_cterm_480_932_pct": 100.0,
+      "id_dynamin_g_549_790_pct": 100.0,
+      "id_g1_g5_motifs_pct": 100.0,
+      "cov_del857_405_479_pct": 100.0,
+      "idr_len_aa": 459,
+      "idr_de_count": 123,
+      "idr_de_pct": 26.8,
+      "idr_q72_emboss": -101.96,
+      "idr_q72_per_100aa": -22.21,
+      "mature_de_pct": 20.5,
+      "mature_q72_emboss": -107.68
+    },
+    {
+      "accession": "A0A2I3TJ62",
+      "common_name": "Chimpanzee",
+      "clade": "primate",
+      "is_mammal": true,
+      "reviewed": false,
+      "canonical_signal_exon": false,
+      "length_aa": 931,
+      "id_signal_1_20_pct": 35.0,
+      "id_acidic_core_21_404_pct": 98.18,
+      "id_del857_405_479_pct": 100.0,
+      "id_acidic_all_21_479_pct": 98.47,
+      "id_cterm_480_932_pct": 99.78,
+      "id_dynamin_g_549_790_pct": 100.0,
+      "id_g1_g5_motifs_pct": 100.0,
+      "cov_del857_405_479_pct": 100.0,
+      "idr_len_aa": 459,
+      "idr_de_count": 123,
+      "idr_de_pct": 26.8,
+      "idr_q72_emboss": -102.95,
+      "idr_q72_per_100aa": -22.43,
+      "mature_de_pct": 20.5,
+      "mature_q72_emboss": -107.68
+    },
+    {
+      "accession": "G3R6R0",
+      "common_name": "Gorilla",
+      "clade": "primate",
+      "is_mammal": true,
+      "reviewed": false,
+      "canonical_signal_exon": false,
+      "length_aa": 923,
+      "id_signal_1_20_pct": 30.0,
+      "id_acidic_core_21_404_pct": 93.23,
+      "id_del857_405_479_pct": 96.0,
+      "id_acidic_all_21_479_pct": 93.68,
+      "id_cterm_480_932_pct": 100.0,
+      "id_dynamin_g_549_790_pct": 100.0,
+      "id_g1_g5_motifs_pct": 100.0,
+      "cov_del857_405_479_pct": 100.0,
+      "idr_len_aa": 447,
+      "idr_de_count": 121,
+      "idr_de_pct": 27.07,
+      "idr_q72_emboss": -98.79,
+      "idr_q72_per_100aa": -22.1,
+      "mature_de_pct": 20.56,
+      "mature_q72_emboss": -104.52
+    },
+    {
+      "accession": "A0A1D5QA18",
+      "common_name": "Rhesus macaque",
+      "clade": "primate",
+      "is_mammal": true,
+      "reviewed": false,
+      "canonical_signal_exon": true,
+      "length_aa": 974,
+      "id_signal_1_20_pct": 95.0,
+      "id_acidic_core_21_404_pct": 87.24,
+      "id_del857_405_479_pct": 92.0,
+      "id_acidic_all_21_479_pct": 88.02,
+      "id_cterm_480_932_pct": 99.78,
+      "id_dynamin_g_549_790_pct": 100.0,
+      "id_g1_g5_motifs_pct": 100.0,
+      "cov_del857_405_479_pct": 100.0,
+      "idr_len_aa": 501,
+      "idr_de_count": 140,
+      "idr_de_pct": 27.94,
+      "idr_q72_emboss": -117.82,
+      "idr_q72_per_100aa": -23.52,
+      "mature_de_pct": 21.38,
+      "mature_q72_emboss": -123.55
+    },
+    {
+      "accession": "Q7TQ48-1",
+      "common_name": "Mouse",
+      "clade": "rodent",
+      "is_mammal": true,
+      "reviewed": true,
+      "canonical_signal_exon": true,
+      "length_aa": 910,
+      "id_signal_1_20_pct": 75.0,
+      "id_acidic_core_21_404_pct": 53.12,
+      "id_del857_405_479_pct": 28.0,
+      "id_acidic_all_21_479_pct": 49.02,
+      "id_cterm_480_932_pct": 96.69,
+      "id_dynamin_g_549_790_pct": 98.35,
+      "id_g1_g5_motifs_pct": 100.0,
+      "cov_del857_405_479_pct": 69.33,
+      "idr_len_aa": 437,
+      "idr_de_count": 112,
+      "idr_de_pct": 25.63,
+      "idr_q72_emboss": -91.8,
+      "idr_q72_per_100aa": -21.01,
+      "mature_de_pct": 19.89,
+      "mature_q72_emboss": -96.53
+    },
+    {
+      "accession": "F1LWG8",
+      "common_name": "Rat",
+      "clade": "rodent",
+      "is_mammal": true,
+      "reviewed": false,
+      "canonical_signal_exon": true,
+      "length_aa": 904,
+      "id_signal_1_20_pct": 75.0,
+      "id_acidic_core_21_404_pct": 51.56,
+      "id_del857_405_479_pct": 34.67,
+      "id_acidic_all_21_479_pct": 48.8,
+      "id_cterm_480_932_pct": 96.25,
+      "id_dynamin_g_549_790_pct": 97.93,
+      "id_g1_g5_motifs_pct": 100.0,
+      "cov_del857_405_479_pct": 66.67,
+      "idr_len_aa": 431,
+      "idr_de_count": 120,
+      "idr_de_pct": 27.84,
+      "idr_q72_emboss": -99.46,
+      "idr_q72_per_100aa": -23.08,
+      "mature_de_pct": 20.93,
+      "mature_q72_emboss": -104.19
+    },
+    {
+      "accession": "P13666-1",
+      "common_name": "Rabbit",
+      "clade": "lagomorph",
+      "is_mammal": true,
+      "reviewed": true,
+      "canonical_signal_exon": true,
+      "length_aa": 908,
+      "id_signal_1_20_pct": 75.0,
+      "id_acidic_core_21_404_pct": 53.91,
+      "id_del857_405_479_pct": 34.67,
+      "id_acidic_all_21_479_pct": 50.76,
+      "id_cterm_480_932_pct": 97.35,
+      "id_dynamin_g_549_790_pct": 98.76,
+      "id_g1_g5_motifs_pct": 100.0,
+      "cov_del857_405_479_pct": 69.33,
+      "idr_len_aa": 436,
+      "idr_de_count": 109,
+      "idr_de_pct": 25.0,
+      "idr_q72_emboss": -88.47,
+      "idr_q72_per_100aa": -20.29,
+      "mature_de_pct": 19.46,
+      "mature_q72_emboss": -92.19
+    },
+    {
+      "accession": "F6WRB4",
+      "common_name": "Horse",
+      "clade": "laurasiatheria",
+      "is_mammal": true,
+      "reviewed": false,
+      "canonical_signal_exon": true,
+      "length_aa": 832,
+      "id_signal_1_20_pct": 75.0,
+      "id_acidic_core_21_404_pct": 48.7,
+      "id_del857_405_479_pct": 42.67,
+      "id_acidic_all_21_479_pct": 47.71,
+      "id_cterm_480_932_pct": 96.47,
+      "id_dynamin_g_549_790_pct": 97.11,
+      "id_g1_g5_motifs_pct": 100.0,
+      "cov_del857_405_479_pct": 70.67,
+      "idr_len_aa": 359,
+      "idr_de_count": 104,
+      "idr_de_pct": 28.97,
+      "idr_q72_emboss": -89.13,
+      "idr_q72_per_100aa": -24.83,
+      "mature_de_pct": 20.69,
+      "mature_q72_emboss": -93.03
+    },
+    {
+      "accession": "A0ABI7WE53",
+      "common_name": "Cat",
+      "clade": "laurasiatheria",
+      "is_mammal": true,
+      "reviewed": false,
+      "canonical_signal_exon": true,
+      "length_aa": 830,
+      "id_signal_1_20_pct": 70.0,
+      "id_acidic_core_21_404_pct": 50.0,
+      "id_del857_405_479_pct": 26.67,
+      "id_acidic_all_21_479_pct": 46.19,
+      "id_cterm_480_932_pct": 96.47,
+      "id_dynamin_g_549_790_pct": 97.93,
+      "id_g1_g5_motifs_pct": 100.0,
+      "cov_del857_405_479_pct": 49.33,
+      "idr_len_aa": 357,
+      "idr_de_count": 100,
+      "idr_de_pct": 28.01,
+      "idr_q72_emboss": -88.8,
+      "idr_q72_per_100aa": -24.87,
+      "mature_de_pct": 20.25,
+      "mature_q72_emboss": -92.7
+    },
+    {
+      "accession": "F1RK48",
+      "common_name": "Pig",
+      "clade": "laurasiatheria",
+      "is_mammal": true,
+      "reviewed": false,
+      "canonical_signal_exon": true,
+      "length_aa": 804,
+      "id_signal_1_20_pct": 75.0,
+      "id_acidic_core_21_404_pct": 48.44,
+      "id_del857_405_479_pct": 17.33,
+      "id_acidic_all_21_479_pct": 43.36,
+      "id_cterm_480_932_pct": 96.47,
+      "id_dynamin_g_549_790_pct": 97.93,
+      "id_g1_g5_motifs_pct": 100.0,
+      "cov_del857_405_479_pct": 40.0,
+      "idr_len_aa": 331,
+      "idr_de_count": 92,
+      "idr_de_pct": 27.79,
+      "idr_q72_emboss": -81.31,
+      "idr_q72_per_100aa": -24.56,
+      "mature_de_pct": 19.9,
+      "mature_q72_emboss": -85.2
+    },
+    {
+      "accession": "Q90577-2",
+      "common_name": "Chicken",
+      "clade": "bird_outgroup",
+      "is_mammal": false,
+      "reviewed": true,
+      "canonical_signal_exon": true,
+      "length_aa": 790,
+      "id_signal_1_20_pct": 55.0,
+      "id_acidic_core_21_404_pct": 25.0,
+      "id_del857_405_479_pct": 26.67,
+      "id_acidic_all_21_479_pct": 25.27,
+      "id_cterm_480_932_pct": 90.29,
+      "id_dynamin_g_549_790_pct": 94.63,
+      "id_g1_g5_motifs_pct": 100.0,
+      "cov_del857_405_479_pct": 74.67,
+      "idr_len_aa": 306,
+      "idr_de_count": 87,
+      "idr_de_pct": 28.43,
+      "idr_q72_emboss": -68.07,
+      "idr_q72_per_100aa": -22.25,
+      "mature_de_pct": 19.87,
+      "mature_q72_emboss": -72.64
+    }
+  ]
+}
