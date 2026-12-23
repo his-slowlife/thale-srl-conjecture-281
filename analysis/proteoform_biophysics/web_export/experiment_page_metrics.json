@@ -855,8 +855,8 @@
     "full_haplotype_reconstruction_failed": 6,
     "unique_spacers_screened": 10,
     "spacers_with_zero_ngg_le2mm_offtargets": 1,
-    "clean_spacer": "AGCCCGAGGAGGGACATCAG",
-    "clean_spacer_offtarget_counts": {
+    "lowest_offtarget_spacer": "AGCCCGAGGAGGGACATCAG",
+    "lowest_offtarget_spacer_offtarget_counts": {
       "ot_ngg_mm0": 0,
       "ot_ngg_mm1": 0,
       "ot_ngg_mm2": 0,
@@ -864,7 +864,7 @@
       "ot_nag_mm2": 1,
       "ot_nag_mm3": 1
     },
-    "clean_spacer_max_scaffold_preserved_pct": 95.24,
+    "lowest_offtarget_spacer_max_scaffold_preserved_pct": 95.24,
     "candidates_with_intact_scaffold_ge_80pct": 120,
     "candidates_with_high_spacer_pbs_pairing_ge_6bp": 165
   },

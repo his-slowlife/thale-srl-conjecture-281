@@ -133,7 +133,8 @@
           "discrepant_frequencies"
         ]
       },
-      "homopolymer_note": "Despite lying in a 5-C/4-C (+ strand) homopolymer (HRun=5 in GATK), rs58255304 passes all gnomAD v4.1 exome, genome, and joint QC filters (filters=[], flags=[]). Global exome vs genome AF difference (45.7% vs 54.5% DEL) reflects cohort ancestry composition, not a calling artifact, as per-ancestry exome and genome AFs agree closely (NFE 48.5% vs 48.7%, AFR 74.2% vs 75.5%, EAS 27.6% vs 27.9%)."
+      "allele_representation_note": "rs58255304 is a homopolymer indel. Ensembl/dbSNP catalogue a third allele (CCC, CCCCC>CCC) with no observed frequency in the queried population datasets (Ensembl population records list only CCCCC and CCCC), so the cross-database frequency comparison is effectively biallelic (5-C/4-C). Homopolymer indel alleles can be normalized differently across callers and catalogues.",
+      "homopolymer_note": "Despite lying in a 5-C/4-C (+ strand) homopolymer (HRun=5 in GATK), rs58255304 has empty gnomAD v4.1 exome and genome filter lists (filters=[]), while the joint call carries filters=['discrepant_frequencies'] (variant-level flags=[]). Global exome vs genome AF difference (45.7% vs 54.5% DEL) reflects cohort ancestry composition, not a calling artifact, as per-ancestry exome and genome AFs agree closely (NFE 48.5% vs 48.7%, AFR 74.2% vs 75.5%, EAS 27.6% vs 27.9%)."
     },
     "gnomad_v4_1_rs9924822_proxy": {
       "variant_id": "16-4207285-T-C",

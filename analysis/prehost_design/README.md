@@ -46,7 +46,7 @@ A verified 901-bp GRCh38 Ensembl window reproduces the locked `TC` anchor and `C
 
 Reconstruction no longer checks `rc(rc(x)) == x`. For each candidate, an independent module verifies PBS geometry, reverse-complements RTT, finds a unique longest exact terminal homology anchor, reconstructs the complete oriented target-prefix/RT-extension/target-suffix haplotype and compares it exactly with the independently constructed desired sequence. Synthetic insertion/deletion tests cover both orientations and wrong-RTT, wrong-PBS and truncated-RTT controls. **165 rows pass full-haplotype reconstruction; six lack a sufficient terminal anchor and are archive-only.**
 
-Even passing rows are not validated pegRNAs. Ranking is sequence-geometric only. Genome-wide off-target alignment, donor haplotypes, independent prime-editing design-tool comparison, scaffold/secondary-structure review and editing efficiency/byproducts remain unrun.
+Even passing rows are not validated pegRNAs. Ranking is sequence-geometric only. Computational first-pass screens have since been completed: a genome-wide GRCh38 BLAST spacer off-target screen with ViennaRNA scaffold/secondary-structure folding ([`editing/offtarget/editing_offtarget_report.md`](editing/offtarget/editing_offtarget_report.md)), and an Ensembl/1000 Genomes/gnomAD public-reference donor-haplotype and primer-overlap screen ([`../donor_haplotype_screening/donor_haplotype_report.md`](../donor_haplotype_screening/donor_haplotype_report.md)). These are computational screens only. Still unrun: comparison with an independent prime-editing design tool, cellular/wet-lab off-target measurement, genotyping and phasing of the actual donor hiPSC lines, and editing efficiency/byproduct measurement.
 
 ## 5. Sequence-based binder triage — `binder/`
 
@@ -86,7 +86,7 @@ CI runs `python3 analysis/prehost_design/check_rebuild.py`, which verifies the c
 
 ## What remains experimental
 
-LoD, LoQ, RT/recovery, probe cross-reactivity, digestion yield, intact/middle-down performance, glycan occupancy, donor haplotypes, genome-wide editing off-targets, independent prime-editing tool comparison, editing byproducts, binder affinity and all causal endpoints remain open.
+LoD, LoQ, RT/recovery, probe cross-reactivity, digestion yield, intact/middle-down performance, glycan occupancy, donor hiPSC genotyping and phasing, cellular/wet-lab editing off-target measurement, independent prime-editing tool comparison, editing efficiency and byproducts, binder affinity and all causal endpoints remain open.
 
 ## Editing Genome-Wide Off-Target & Secondary-Structure Triage
 

@@ -6,7 +6,7 @@
 
 ## 1. Key findings for host donor screening
 
-Across `chr16:4,204,000–4,207,500` (GRCh38), Ensembl lists **1,539** variants, of which **168** overlap either the 140-bp editing window around `rs58255304` (`4206690–4206830`, containing all 10 unique passing pegRNA spacers) or the contiguously mapped RNA primer binding sites (`oligo_query_manifest.csv`). Of these, **12 variants have max population MAF ≥ 1%** in gnomAD or 1000 Genomes (full table: [`common_variants_maf_ge_1pct.csv`](common_variants_maf_ge_1pct.csv); all 168 overlapping variants: [`overlapping_variants_all.csv`](overlapping_variants_all.csv)).
+Across `chr16:4,204,000–4,207,500` (GRCh38), Ensembl lists **1,742** variants, of which **168** overlap either the 140-bp editing window around `rs58255304` (`4206690–4206830`, containing all 10 unique passing pegRNA spacers) or the contiguously mapped RNA primer binding sites (`oligo_query_manifest.csv`). Of these, **12 variants have max population MAF ≥ 1%** in gnomAD or 1000 Genomes (full table: [`common_variants_maf_ge_1pct.csv`](common_variants_maf_ge_1pct.csv); all 168 overlapping variants: [`overlapping_variants_all.csv`](overlapping_variants_all.csv)).
 
 ### Common variants (MAF ≥ 1%) affecting selected primers or the editing window
 
@@ -22,6 +22,8 @@ Across `chr16:4,204,000–4,207,500` (GRCh38), Ensembl lists **1,539** variants,
 | `rs558099301` | 4,206,794 | C/T | 0.0104 | `short_full_exon_DEL` left primer & spacer `GACCCTGGATATGAAGGCAG` | Check donor genotype before using this spacer or short-route primer |
 | `rs9924822` | 4,207,285 | T/A/C | 0.4982 | Candidate RNA-seq left primers (`rank_13`, `rank_14`; **not** `rank_1`) | In near-perfect LD with `rs58255304` (`r² = 0.988–1.000`); avoid primer architectures overlapping this site |
 | `rs9922726` | 4,207,280 | A/C | 0.5000 | Candidate RNA-seq left primers (`rank_7/8/24/28`; **not** `rank_1`) | Avoid primer architectures overlapping this site |
+| `rs186123843` | 4,204,546 | G/A | 0.0192 | Candidate targeted RNA-seq right primers (`rank_15/16/23/24/25/26`; **not** the selected common right/RT primer) | Check donor genotype if one of these candidate right primers is used |
+| `rs60969882` | 4,207,221 | A/G | 0.0164 | Candidate targeted RNA-seq left primers (`rank_9/10/11/12/25/26/29/30`; **not** `rank_1`) | Check donor genotype if one of these candidate left primers is used |
 
 ## 2. Local LD structure around `rs58255304` (1000 Genomes Phase 3)
 

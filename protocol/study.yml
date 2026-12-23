@@ -237,7 +237,7 @@ prehost_design:
   status: "computational_design_and_synthetic_validation_no_laboratory_results"
   modules: ["two-route RNA assay candidates and reference-wide BLAST specificity", "proteomics RFQ specifications and mass manifest", "matched-model and model-mismatch LC-MS benchmarks", "GRCh38 editing inventory with full-haplotype reconstruction", "sequence-based binder triage"]
   r_validation: "analysis/statistical_validation/validation_summary.json"
-  limits: "Reference-wide RNA sequence screens are not laboratory specificity; no genome-wide editing off-target call, structural model, binding claim or laboratory performance result"
+  limits: "Reference-wide RNA sequence screens are not laboratory specificity; a computational first-pass genome-wide GRCh38 BLAST off-target and ViennaRNA secondary-structure screen has been completed, but cellular off-target testing and comparison with an independent prime-editing design tool remain unrun; no structural model, binding claim or laboratory performance result"
   rule: "Design candidates and synthetic tests support preparation only and do not activate H1-H4 or replace pilot experiments"
 
 statistical_addendum:

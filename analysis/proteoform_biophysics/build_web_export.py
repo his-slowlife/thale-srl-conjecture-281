@@ -33,16 +33,16 @@ def main() -> None:
 
     # Pull exact scaffold pairing fraction for AGCCCGAGGAGGGACATCAG from editing_offtarget_and_structure.csv
     off_csv = ROOT / "analysis/prehost_design/editing/offtarget/editing_offtarget_and_structure.csv"
-    clean_spacer = "AGCCCGAGGAGGGACATCAG"
-    clean_spacer_scaffold_fracs = []
+    lowest_offtarget_spacer = "AGCCCGAGGAGGGACATCAG"
+    lowest_offtarget_spacer_scaffold_fracs = []
     with off_csv.open("r", encoding="utf-8") as fh:
         for row in csv.DictReader(fh):
-            if row.get("spacer_5_3") == clean_spacer:
+            if row.get("spacer_5_3") == lowest_offtarget_spacer:
                 val = row.get("scaffold_native_bp_retention")
                 if val is not None and val != "":
-                    clean_spacer_scaffold_fracs.append(float(val))
+                    lowest_offtarget_spacer_scaffold_fracs.append(float(val))
 
-    clean_spacer_row = next(r for r in edit_off["spacer_offtarget_table"] if r["spacer_5_3"] == clean_spacer)
+    lowest_offtarget_spacer_row = next(r for r in edit_off["spacer_offtarget_table"] if r["spacer_5_3"] == lowest_offtarget_spacer)
 
     # Pull rs76859811 & rs9924822 from donor_haplotype_summary
     common_by_rs = {r["rsid"]: r for r in donor["common_variants_summary"]}
@@ -116,16 +116,16 @@ def main() -> None:
             "full_haplotype_reconstruction_failed": edit_inv["full_haplotype_reconstruction"]["failed_or_ambiguous"],
             "unique_spacers_screened": edit_off["counts"]["unique_spacers_screened"],
             "spacers_with_zero_ngg_le2mm_offtargets": edit_off["counts"]["spacers_with_zero_ngg_le2mm_offtargets"],
-            "clean_spacer": clean_spacer,
-            "clean_spacer_offtarget_counts": {
-                "ot_ngg_mm0": clean_spacer_row["ot_ngg_mm0"],
-                "ot_ngg_mm1": clean_spacer_row["ot_ngg_mm1"],
-                "ot_ngg_mm2": clean_spacer_row["ot_ngg_mm2"],
-                "ot_ngg_mm3": clean_spacer_row["ot_ngg_mm3"],
-                "ot_nag_mm2": clean_spacer_row["ot_nag_mm2"],
-                "ot_nag_mm3": clean_spacer_row["ot_nag_mm3"],
+            "lowest_offtarget_spacer": lowest_offtarget_spacer,
+            "lowest_offtarget_spacer_offtarget_counts": {
+                "ot_ngg_mm0": lowest_offtarget_spacer_row["ot_ngg_mm0"],
+                "ot_ngg_mm1": lowest_offtarget_spacer_row["ot_ngg_mm1"],
+                "ot_ngg_mm2": lowest_offtarget_spacer_row["ot_ngg_mm2"],
+                "ot_ngg_mm3": lowest_offtarget_spacer_row["ot_ngg_mm3"],
+                "ot_nag_mm2": lowest_offtarget_spacer_row["ot_nag_mm2"],
+                "ot_nag_mm3": lowest_offtarget_spacer_row["ot_nag_mm3"],
             },
-            "clean_spacer_max_scaffold_preserved_pct": round(100.0 * max(clean_spacer_scaffold_fracs), 2) if clean_spacer_scaffold_fracs else None,
+            "lowest_offtarget_spacer_max_scaffold_preserved_pct": round(100.0 * max(lowest_offtarget_spacer_scaffold_fracs), 2) if lowest_offtarget_spacer_scaffold_fracs else None,
             "candidates_with_intact_scaffold_ge_80pct": edit_off["counts"]["candidates_with_intact_scaffold_ge_0_80"],
             "candidates_with_high_spacer_pbs_pairing_ge_6bp": edit_off["counts"]["candidates_with_high_spacer_pbs_pairing_ge_6bp"],
         },
@@ -199,7 +199,7 @@ def main() -> None:
     out_path = WEB_DIR / "experiment_page_metrics.json"
     out_path.write_text(json.dumps(metrics, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {out_path} ({out_path.stat().st_size} bytes)")
-    print("Clean spacer max scaffold preserved %:", metrics["editing_specificity_funnel"]["clean_spacer_max_scaffold_preserved_pct"])
+    print("Lowest-off-target spacer max scaffold preserved %:", metrics["editing_specificity_funnel"]["lowest_offtarget_spacer_max_scaffold_preserved_pct"])
 
 
 if __name__ == "__main__":
