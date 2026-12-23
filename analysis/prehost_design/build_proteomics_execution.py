@@ -10,6 +10,14 @@ from pyteomics import mass
 from analysis.derive_srl_products import read_fasta
 
 ROOT = Path(__file__).resolve().parents[2]
+
+# Standard bottom-up preparations reduce and alkylate cysteine (iodoacetamide, IAA).
+# Carbamidomethyl (C) = C2H3NO, +57.02146372 Da per cysteine (Unimod: Carbamidomethyl).
+CAM_CYS_DA = mass.calculate_mass(formula="C2H3NO")
+FIXED_MODIFICATION = "Carbamidomethyl (C): +57.021464 Da per Cys (IAA alkylation)"
+TRANSITION_MZ_CONVENTION = (
+    "theoretical_columns_are_CAM_alkylated; unmodified_sequence_only_columns_retained"
+)
 OUT = ROOT / "analysis/prehost_design/proteomics"
 
 
@@ -100,20 +108,34 @@ def main():
     transitions = []
     for product, protease, peptide, role in peptide_sources:
         assert peptide in products[product]
+        peptide_cys = peptide.count("C")
         for charge in (2, 3, 4):
             precursor = mass.calculate_mass(sequence=peptide, ion_type="M", charge=charge)
+            precursor_cam = precursor + peptide_cys * CAM_CYS_DA / charge
             for ion_type in ("b", "y"):
                 for length in range(2, len(peptide)):
                     fragment = peptide[:length] if ion_type == "b" else peptide[-length:]
+                    fragment_cys = fragment.count("C")
                     for frag_charge in (1, 2):
                         mz = mass.calculate_mass(sequence=fragment, ion_type=ion_type, charge=frag_charge)
+                        mz_cam = mz + fragment_cys * CAM_CYS_DA / frag_charge
+                        # The 250-1800 m/z window stays defined on the unmodified fragment m/z,
+                        # so the candidate row set is identical to the original table.
                         if 250 <= mz <= 1800:
                             transitions.append({"product": product, "role": role, "protease": protease,
                                                 "peptide": peptide, "precursor_charge": charge,
-                                                "precursor_mz_theoretical": round(precursor, 5),
+                                                "precursor_mz_theoretical": round(precursor_cam, 5),
                                                 "fragment_type": ion_type, "fragment_length_aa": length,
                                                 "fragment_sequence": fragment, "fragment_charge": frag_charge,
-                                                "fragment_mz_theoretical": round(mz, 5),
+                                                "fragment_mz_theoretical": round(mz_cam, 5),
+                                                "peptide_cysteines": peptide_cys,
+                                                "fragment_cysteines": fragment_cys,
+                                                "fixed_modification": FIXED_MODIFICATION,
+                                                "transition_mz_convention": TRANSITION_MZ_CONVENTION,
+                                                "precursor_mz_unmodified": round(precursor, 5),
+                                                "fragment_mz_unmodified": round(mz, 5),
+                                                "precursor_mz_cam_iaa": round(precursor_cam, 5),
+                                                "fragment_mz_cam_iaa": round(mz_cam, 5),
                                                 "collision_energy": "facility_to_optimize_on_standards",
                                                 "cross_interference_status": "not_excluded_theoretical_fragment_only",
                                                 "intensity_rank": "not_predicted; experimental selection required"})
@@ -137,6 +159,10 @@ def main():
                "construct_rows": len(constructs), "mixture_rows": len(mixtures),
                "theoretical_transition_rows": len(transitions),
                "mass_manifest": "theoretical_mass_manifest.csv",
+               "transition_fixed_modification": FIXED_MODIFICATION,
+               "transition_mz_convention": TRANSITION_MZ_CONVENTION,
+               "transition_mz_convention_detail": "precursor_mz_theoretical and fragment_mz_theoretical assume fixed Carbamidomethyl (C) on every cysteine of the precursor or b/y fragment (no effect for Cys-free ions); the unmodified sequence-only values previously stored in those columns are retained in precursor_mz_unmodified and fragment_mz_unmodified; precursor_mz_cam_iaa and fragment_mz_cam_iaa repeat the alkylated values explicitly. Applies to the Cys-containing interference-control peptides SRL_486 AEEPEEGHQGEGESHHCCPGR (C17, C18; 2 Cys) and SRL_473 ALVLLGCLLASLLFSGQAEETEDANEEAPLR (C7; 1 Cys). The facility must confirm the alkylation reagent actually used and adjust masses if it is not IAA.",
+               "transition_fragment_window": "Fragments are kept when the unmodified fragment m/z is within 250-1800, unchanged from the original table.",
                "mass_convention_status": "Average and monoisotopic neutral unmodified sequence masses are separate columns; acquisition-specific convention and tolerance remain to be locked with facility.",
                "preferred_standard": "untagged sequence-matched where production permits",
                "expression_status": "Host, construct production, signal-peptide/tag processing and glycosylation strategy require facility proposal and prospective lock.",

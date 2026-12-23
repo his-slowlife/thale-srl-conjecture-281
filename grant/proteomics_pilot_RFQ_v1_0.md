@@ -21,6 +21,22 @@ The exact untagged and N-His8-TEV-G sequences are in `analysis/prehost_design/pr
 
 These are **unmodified sequence-only neutral masses**, without protons, adducts, glycans or other PTMs. The average 932/857 gap is 8046.4245 Da; the monoisotopic gap is 8041.6863 Da. The facility must state whether each observed/deconvolved mass is average, monoisotopic or another defined convention and must lock a Da/ppm assignment window appropriate to the calibrated acquisition. These conventions must not be mixed.
 
+### Cys alkylation and diagnostic-peptide masses (revision note, 2026-12-24)
+
+Standard bottom-up sample preparation reduces disulfides and alkylates cysteine, usually with iodoacetamide (IAA), which adds a fixed **carbamidomethyl (CAM, C2H3NO) group of +57.021464 Da per Cys**. The theoretical transition table [`analysis/prehost_design/proteomics/theoretical_transition_candidates.csv`](../analysis/prehost_design/proteomics/theoretical_transition_candidates.csv) previously stored unmodified sequence-only m/z values. Since 2026-12-24, `precursor_mz_theoretical` and `fragment_mz_theoretical` assume fixed Carbamidomethyl (C); the unmodified values are kept in `precursor_mz_unmodified` and `fragment_mz_unmodified`, and the alkylated values are repeated in `precursor_mz_cam_iaa` and `fragment_mz_cam_iaa`. Every Cys-containing b/y fragment is shifted as well. The table still lists 621 theoretical fragments, not ready-made transitions.
+
+| Peptide | Role | Cys | Unmodified neutral, Da | CAM neutral, Da | Unmodified [M+2H]2+ / [M+3H]3+ | CAM [M+2H]2+ / [M+3H]3+ |
+|---|---|---:|---:|---:|---|---|
+| `AEEPEEGHQGEGESHHCCPGR` (SRL_486, 461–481) | tryptic frameshift-junction interference control | 2 (C477, C478) | 2273.8814 | 2387.9244 | 1137.9480 / 758.9678 | **1194.9695 / 796.9821** |
+| `DGGCK` (SRL_486, 482–486) | C-terminal tryptic fragment | 1 (C485) | 478.1846 | 535.2060 | 240.0996 / 160.4021 | 268.6103 / 179.4093 |
+| `AEEPEEGHQGEGESHHCCPGRDGGCK` (SRL_486, 461–486) | Lys-C alternative, full tail | 3 (C477, C478, C485) | 2734.0555 | 2905.1199 | 1368.0350 / 912.3591 | 1453.5672 / 969.3806 |
+| `ALVLLGCLLASLLFSGQAEETEDANEEAPLR` (SRL_473, 3–33) | precursor-only interference control | 1 (C9, inside signal peptide 1–20) | 3271.6646 | 3328.6861 | 1636.8396 / 1091.5621 | 1665.3503 / 1110.5693 |
+
+- **SRL-486.** The tryptic junction peptide carries two ectopic cysteines, so IAA alkylation adds +114.0429 Da: the precursor moves from unmodified `[M+2H]2+ = 1137.9480` to **`1194.9695`**, and from `[M+3H]3+ = 758.9678` to **`796.9821`**. A method set to the unmodified values would monitor the wrong ion. `DGGCK` is too short and hydrophilic for standard bottom-up RP-LC-MS/MS, so `AEEPEEGHQGEGESHHCCPGR` (2× CAM-Cys) is the practical tryptic target for SRL-486. If Lys-C is used instead, the 26-aa peptide carries 3× CAM-Cys (+171.0644 Da).
+- **SRL-473.** The precursor-only peptide contains one cysteine in the cleaved signal peptide and shifts by +57.0215 Da under IAA. It is relevant only if this peptide is included as a negative/interference control; the mature SRL-473 N-terminus after signal-peptide cleavage (`EETEDANEEAPLR`) has no cysteine.
+- **Alkylation reagent.** The facility must state the alkylation reagent actually used (for example IAA, chloroacetamide or N-ethylmaleimide) and adjust precursor and fragment masses for the synthetic standards accordingly. Incomplete or off-target alkylation should be checked on the standards.
+- **SRL-857.** The 404/405 deletion junction lies inside a 53-aa hyper-acidic tryptic peptide (`EPQEGGDLQEAEESQEGGDPQEAEEPQEGGAPQEGGEPQEEETEDANEEAPLR`), which supports keeping the Glu-C peptide `GGAPQEGGEPQEE` for junction detection. `GGAPQEGGEPQEE` has no cysteine, so its masses are unchanged.
+
 ## 3. Production parameters the facility must propose
 
 - expression host and rationale;

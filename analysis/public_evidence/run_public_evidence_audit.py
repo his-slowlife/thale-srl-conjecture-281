@@ -91,10 +91,21 @@ def build_proteomics_audit() -> Tuple[dict, List[dict]]:
     q486_tail_hits = [f for f in q486_feats if f["end"] >= 465]
 
     repo_precursors: Dict[str, float] = {}
+    repo_precursors_unmod: Dict[str, float] = {}
     tcsv = REPO / "analysis" / "prehost_design" / "proteomics" / "theoretical_transition_candidates.csv"
     with tcsv.open() as fh:
         for row in csv.DictReader(fh):
+            # The transition table lists each peptide at precursor charges 2, 3 and 4.
+            # Up to commit a970735 the last row won, so repo_theoretical_mz_2plus held the
+            # [M+4H]4+ value (e.g. 569.47764 for SRL_486) although the column says 2plus.
+            # Select precursor_charge == 2 explicitly. Since 2026-12-24,
+            # precursor_mz_theoretical assumes fixed Carbamidomethyl (C) and the original
+            # unmodified value is kept in precursor_mz_unmodified.
+            if row["precursor_charge"] != "2":
+                continue
             repo_precursors[row["peptide"]] = float(row["precursor_mz_theoretical"])
+            repo_precursors_unmod[row["peptide"]] = float(
+                row.get("precursor_mz_unmodified") or row["precursor_mz_theoretical"])
 
     diag_specs = [
         ("SRL_932", "Trypsin", "AEEPEEGHQGR", "461-471", "unique_to_SRL_932",
@@ -126,7 +137,7 @@ def build_proteomics_audit() -> Tuple[dict, List[dict]]:
             assert pep in seqs[form], f"{pep} not found in {form}!"
         m = peptide_masses(pep)
         in_repo_mz = repo_precursors.get(pep)
-        repo_cam_gap = round(m["mz_2plus_cam"] - in_repo_mz, 4) if in_repo_mz is not None else None
+        repo_cam_gap = round(m["mz_2plus_cam"] - in_repo_mz, 4) + 0.0 if in_repo_mz is not None else None
         diag_rows.append({
             "proteoform": form,
             "enzyme": enz,
@@ -135,6 +146,7 @@ def build_proteomics_audit() -> Tuple[dict, List[dict]]:
             "role": role,
             "detected_in_public_atlas": pep in observed_seqs_all,
             "repo_theoretical_mz_2plus": in_repo_mz if in_repo_mz is not None else "",
+            "repo_unmodified_mz_2plus": repo_precursors_unmod.get(pep, ""),
             "cam_minus_repo_mz_2plus": repo_cam_gap if repo_cam_gap is not None else "",
             **m,
             "analytical_note": note,
@@ -460,7 +472,7 @@ def write_report(prot: dict, pop: dict, pop_rows: List[dict]) -> None:
         "",
         f"### 3. Critical Proteomics-RFQ Finding: Carbamidomethyl-Cys (+57.0215 Da) Alkylation on {bt}SRL-486{bt}",
         f"In silico tryptic and Lys-C digestion of {bt}SRL-486{bt}'s novel 16-aa frameshift tail ({bt}EGESHHCCPGRDGGCK{bt}, **3 ectopic cysteines** at C477, C478, C485) reveals two actionable facts for the proteomics RFQ (full table in {bt}tryptic_alkylated_diagnostic_peptides.csv{bt}):",
-        f"1. **Mass-shift correction for {bt}theoretical_transition_candidates.csv{bt}:** The locked transition table currently lists the **unmodified** precursor {bt}[M+2H]2+ = 1137.9480{bt} (neutral {bt}2273.8814 Da{bt}) for {bt}AEEPEEGHQGEGESHHCCPGR{bt}. Under standard DTT/TCEP reduction + IAA alkylation (**2x Carbamidomethyl-Cys = +114.0429 Da**), the true precursor shifts to **neutral {bt}2387.9244 Da{bt}**, **{bt}[M+2H]2+ = 1194.9695{bt}** (+57.0215 m/z) and **{bt}[M+3H]3+ = 796.9821{bt}** (+38.0143 m/z).",
+        f"1. **Mass-shift correction for {bt}theoretical_transition_candidates.csv{bt}:** When this audit was committed ({bt}a970735{bt}), the locked transition table listed the **unmodified** precursor {bt}[M+2H]2+ = 1137.9480{bt} (neutral {bt}2273.8814 Da{bt}) for {bt}AEEPEEGHQGEGESHHCCPGR{bt}. Since 2026-12-24, {bt}precursor_mz_theoretical{bt} and {bt}fragment_mz_theoretical{bt} in that table assume fixed Carbamidomethyl (C) (+57.021464 Da per Cys, IAA), and the unmodified values are retained in {bt}precursor_mz_unmodified{bt} / {bt}fragment_mz_unmodified{bt}. Under standard DTT/TCEP reduction + IAA alkylation (**2x Carbamidomethyl-Cys = +114.0429 Da**), the true precursor shifts to **neutral {bt}2387.9244 Da{bt}**, **{bt}[M+2H]2+ = 1194.9695{bt}** (+57.0215 m/z) and **{bt}[M+3H]3+ = 796.9821{bt}** (+38.0143 m/z).",
         f"2. **Sole usable tryptic target:** Trypsin cleaves after R481, leaving C-terminal {bt}DGGCK{bt} (5 aa, 1 Cys, CAM {bt}535.2060 Da{bt}, {bt}[M+2H]2+ = 268.6103{bt}), which is too short/hydrophilic for standard bottom-up RP-LC-MS/MS. Thus {bt}AEEPEEGHQGEGESHHCCPGR{bt} (21 aa, 2x CAM-Cys) is the sole practical tryptic PRM/SRM target for {bt}SRL-486{bt} (while Lys-C yields the 26-aa 3x CAM-Cys peptide {bt}AEEPEEGHQGEGESHHCCPGRDGGCK{bt}, +171.0644 Da).",
         "",
         "---",
