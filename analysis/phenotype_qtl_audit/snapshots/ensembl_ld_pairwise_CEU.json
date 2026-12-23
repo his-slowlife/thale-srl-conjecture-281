@@ -1,0 +1,19 @@
+{
+ "content_type": "application/json",
+ "data": [
+  {
+   "d_prime": "1.000000",
+   "population_name": "1000GENOMES:phase_3:CEU",
+   "r2": "0.979775",
+   "variation1": "rs58255304",
+   "variation2": "rs9924822"
+  }
+ ],
+ "fetched_at_utc": "2026-12-23T16:41:14Z",
+ "http_status": 200,
+ "method": "GET",
+ "response_bytes": 135,
+ "sha256_response_body": "f3a753aa0bad6ac6062c8cc3be717f11e639084922d88edacb197a413c82fd7b",
+ "snapshot": "ensembl_ld_pairwise_CEU",
+ "source_url": "https://rest.ensembl.org/ld/human/pairwise/rs58255304/rs9924822?population_name=1000GENOMES:phase_3:CEU&content-type=application/json"
+}

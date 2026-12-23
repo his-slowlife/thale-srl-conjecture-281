@@ -1,0 +1,2983 @@
+{
+ "count": 89,
+ "method": "POST",
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:36:58Z",
+   "http_status": 200,
+   "request_body": {
+    "query": "{ target(ensemblId: \"ENSG00000185739\") { credibleSets(page:{index:0,size:25}) { count rows { studyLocusId studyId studyType beta pValueMantissa pValueExponent finemappingMethod qtlGeneId variant { id rsIds referenceAllele alternateAllele } study { id projectId studyType traitFromSource nSamples biosample { biosampleName } target { id approvedSymbol } diseases { id name } } } } } }"
+   },
+   "response_bytes": 17418,
+   "sha256_response_body": "cedc83c050927af0b8bf3654582c2734399fd08e66c4511cae2dcf1db5d775a9"
+  },
+  {
+   "fetched_at_utc": "2026-12-23T16:36:58Z",
+   "http_status": 200,
+   "request_body": {
+    "query": "{ target(ensemblId: \"ENSG00000185739\") { credibleSets(page:{index:1,size:25}) { count rows { studyLocusId studyId studyType beta pValueMantissa pValueExponent finemappingMethod qtlGeneId variant { id rsIds referenceAllele alternateAllele } study { id projectId studyType traitFromSource nSamples biosample { biosampleName } target { id approvedSymbol } diseases { id name } } } } } }"
+   },
+   "response_bytes": 17130,
+   "sha256_response_body": "c804434fd638bb5bd9b53a6337626ca9bf75bc96d2bfb308e5f153ae48000127"
+  },
+  {
+   "fetched_at_utc": "2026-12-23T16:36:59Z",
+   "http_status": 200,
+   "request_body": {
+    "query": "{ target(ensemblId: \"ENSG00000185739\") { credibleSets(page:{index:2,size:25}) { count rows { studyLocusId studyId studyType beta pValueMantissa pValueExponent finemappingMethod qtlGeneId variant { id rsIds referenceAllele alternateAllele } study { id projectId studyType traitFromSource nSamples biosample { biosampleName } target { id approvedSymbol } diseases { id name } } } } } }"
+   },
+   "response_bytes": 17037,
+   "sha256_response_body": "792ddf846ed49231ffd5e46ee1a0736039aa85fe6b0720f443b960b7b5728cd5"
+  },
+  {
+   "fetched_at_utc": "2026-12-23T16:36:59Z",
+   "http_status": 200,
+   "request_body": {
+    "query": "{ target(ensemblId: \"ENSG00000185739\") { credibleSets(page:{index:3,size:25}) { count rows { studyLocusId studyId studyType beta pValueMantissa pValueExponent finemappingMethod qtlGeneId variant { id rsIds referenceAllele alternateAllele } study { id projectId studyType traitFromSource nSamples biosample { biosampleName } target { id approvedSymbol } diseases { id name } } } } } }"
+   },
+   "response_bytes": 9815,
+   "sha256_response_body": "737eb8bacea8ac1aa901e8046b458ce8c4e4e0c59eb70802dd3f1ba4f3af6c12"
+  }
+ ],
+ "rows": [
+  {
+   "beta": -0.788453,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -61,
+   "pValueMantissa": 5.144999980926514,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "tibial artery"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_artery_tibial_ensg00000185739_grp_2_contained_enst00000399609",
+    "nSamples": 736,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_artery_tibial_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "04bf0ca7ea0e65d49732058106e88a2f",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 0.240252,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -9,
+   "pValueMantissa": 3.430000066757202,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "adipose tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_adipose_subcutaneous_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 749,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_adipose_subcutaneous_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "09e0aec7b914fe936551a91bbb9a89b3",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 0.45638,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -14,
+   "pValueMantissa": 4.421000003814697,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "thyroid gland"
+    },
+    "diseases": [],
+    "id": "gtex-v10_ge_thyroid_ensg00000185739",
+    "nSamples": 724,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739"
+   },
+   "studyId": "gtex-v10_ge_thyroid_ensg00000185739",
+   "studyLocusId": "09e8e48f8b28457446d236d251561de8",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4216524_A_C",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs11866456"
+    ]
+   }
+  },
+  {
+   "beta": -0.819332,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -37,
+   "pValueMantissa": 3.059999942779541,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "fusion_leafcutter_muscle_naive_16_4204634_4213706_clu_26899__",
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4213706:clu_26899_+"
+   },
+   "studyId": "fusion_leafcutter_muscle_naive_16_4204634_4213706_clu_26899__",
+   "studyLocusId": "0a344d17f30f76475da6818d18f69050",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "CA",
+    "id": "16_4205945_C_CA",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs5815198"
+    ]
+   }
+  },
+  {
+   "beta": 0.598029,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -126,
+   "pValueMantissa": 1.3389999866485596,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_muscle_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_muscle_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "0c503a481bc5cd01d59755b5e228de4d",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 0.710061,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -30,
+   "pValueMantissa": 6.579999923706055,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4242007-4242080_4208104-4242007",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4242007-4242080:4208104-4242007"
+   },
+   "studyId": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4242007-4242080_4208104-4242007",
+   "studyLocusId": "0d1d45e91ef7267fa71989ea6f576e98",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": -0.344505,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -10,
+   "pValueMantissa": 6.119999885559082,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "upper lobe of left lung"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_lung_ensg00000185739_grp_2_contained_enst00000399609",
+    "nSamples": 652,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_lung_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "0dec4d7f708216c04ea3d2122d81141a",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4210790_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs7197155"
+    ]
+   }
+  },
+  {
+   "beta": 0.432024,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -52,
+   "pValueMantissa": 1.9889999628067017,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "left ventricle myocardium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_heart_left_ventricle_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_heart_left_ventricle_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "16c52d8911df92f9d93dd85747ee8810",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": -0.362757,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -12,
+   "pValueMantissa": 2.5840001106262207,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "thyroid gland"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_thyroid_ensg00000185739_grp_2_contained_enst00000399609",
+    "nSamples": 724,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_thyroid_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "16eaf9f3913e7ea7b2b0cc0013b507f2",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 0.429013,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -9,
+   "pValueMantissa": 1.9270000457763672,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "transverse colon"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_colon_transverse_enst00000572111",
+    "nSamples": 497,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_colon_transverse_enst00000572111",
+   "studyLocusId": "1803518fafa01f503675978eacea463a",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4206062_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs7203746"
+    ]
+   }
+  },
+  {
+   "beta": -0.756263,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -89,
+   "pValueMantissa": 5.216000080108643,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_heart_atrial_appendage_enst00000399609",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000399609"
+   },
+   "studyId": "gtex-v10_tx_heart_atrial_appendage_enst00000399609",
+   "studyLocusId": "181ef7ee5628c6611f8aa1a53aefc81b",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 0.265241,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -9,
+   "pValueMantissa": 1.430999994277954,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4213706-4213835_4211631-4213705",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4213706-4213835:4211631-4213705"
+   },
+   "studyId": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4213706-4213835_4211631-4213705",
+   "studyLocusId": "1a77ab45563d1607b924f9df149f81ab",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": -0.178835,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -11,
+   "pValueMantissa": 3.4690001010894775,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_s_4203166-4203261_4197916-4203165",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4203166-4203261:4197916-4203165"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_s_4203166-4203261_4197916-4203165",
+   "studyLocusId": "1d7cb50044a6ed672bb75689bd41f7ca",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": -0.601514,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -56,
+   "pValueMantissa": 3.930999994277954,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_t_4206727-4208104_4208105-4208415",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4206727-4208104:4208105-4208415"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_t_4206727-4208104_4208105-4208415",
+   "studyLocusId": "217ede6e11eafa49bb3bd6765d16cd62",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": 0.681019,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -41,
+   "pValueMantissa": 1.6169999837875366,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "tibial artery"
+    },
+    "diseases": [],
+    "id": "gtex-v10_leafcutter_artery_tibial_16_4204634_4206727_clu_1915_-",
+    "nSamples": 736,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4206727:clu_1915_-"
+   },
+   "studyId": "gtex-v10_leafcutter_artery_tibial_16_4204634_4206727_clu_1915_-",
+   "studyLocusId": "247be7645ebefc99f2d9df0e74e50efb",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205353_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs1862862"
+    ]
+   }
+  },
+  {
+   "beta": -0.666062,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -53,
+   "pValueMantissa": 1.715000033378601,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_s_4211630--1_4211516-4211629",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4211630--1:4211516-4211629"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_s_4211630--1_4211516-4211629",
+   "studyLocusId": "2a21cf8ad837ab2ac50db9af5ef4ffd1",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4212530_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs4074566"
+    ]
+   }
+  },
+  {
+   "beta": -0.845221,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -26,
+   "pValueMantissa": 1.4550000429153442,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "fusion_leafcutter_muscle_naive_16_4204634_4213706_clu_26899__",
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4213706:clu_26899_+"
+   },
+   "studyId": "fusion_leafcutter_muscle_naive_16_4204634_4213706_clu_26899__",
+   "studyLocusId": "2ed2d2906c87943ce0755679cab5ca8f",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4204757_A_T",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs62039298"
+    ]
+   }
+  },
+  {
+   "beta": -0.278738,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -7,
+   "pValueMantissa": 5.563000202178955,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4241589",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4241589"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4241589",
+   "studyLocusId": "35048144e986c33c5470c345077df615",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4254236_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs72766507"
+    ]
+   }
+  },
+  {
+   "beta": 0.157899,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -6,
+   "pValueMantissa": 5.914999961853027,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_muscle_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_muscle_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "373f5ddc071be471462bf5f72339c9ac",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4205087_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs7202310"
+    ]
+   }
+  },
+  {
+   "beta": 0.977426,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -118,
+   "pValueMantissa": 6.9730000495910645,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_s_4242007-4242080_4208104-4242007",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4242007-4242080:4208104-4242007"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_s_4242007-4242080_4208104-4242007",
+   "studyLocusId": "377d08c658b839da42bf782a830bc24c",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": -0.233213,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -11,
+   "pValueMantissa": 9.581999778747559,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_s_4203166-4203261_4197916-4203165",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4203166-4203261:4197916-4203165"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_s_4203166-4203261_4197916-4203165",
+   "studyLocusId": "384f32e2605a292d5e4879379eebcb85",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4202772_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs35059742"
+    ]
+   }
+  },
+  {
+   "beta": -1.09795,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -218,
+   "pValueMantissa": 7.783999919891357,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_muscle_ensg00000185739_grp_2_contained_enst00000399609",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_muscle_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "410e1fb8aa8349400151a71ca7ed3667",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": -1.331,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -7,
+   "pValueMantissa": 2.3929998874664307,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "natural killer cell"
+    },
+    "diseases": [],
+    "id": "gilchrist_2021_microarray_nk-cell_naive_ilmn_1736692",
+    "nSamples": 247,
+    "projectId": "Gilchrist_2021",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ILMN_1736692"
+   },
+   "studyId": "gilchrist_2021_microarray_nk-cell_naive_ilmn_1736692",
+   "studyLocusId": "424910bed2aaa5093f652c31954f773b",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4668540_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs116842267"
+    ]
+   }
+  },
+  {
+   "beta": 0.37266,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -22,
+   "pValueMantissa": 1.6339999437332153,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_s_4213706-4213835_4211631-4213705",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4213706-4213835:4211631-4213705"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_s_4213706-4213835_4211631-4213705",
+   "studyLocusId": "4322ed77533eaf9f4cb581ddc6114cce",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4221180_A_C",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs62037573"
+    ]
+   }
+  },
+  {
+   "beta": 0.278161,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -6,
+   "pValueMantissa": 1.437000036239624,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_s_4242007-4242080_4208104-4242007",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4242007-4242080:4208104-4242007"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_s_4242007-4242080_4208104-4242007",
+   "studyLocusId": "4575a173886940c8929de1d0d69bd071",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205499_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs7197434"
+    ]
+   }
+  },
+  {
+   "beta": -0.326548,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -7,
+   "pValueMantissa": 3.493000030517578,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "fusion_exon_muscle_naive_ensg00000185739_13_16_4195553_4195786",
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4195553_4195786"
+   },
+   "studyId": "fusion_exon_muscle_naive_ensg00000185739_13_16_4195553_4195786",
+   "studyLocusId": "460f00a35af32c97c12b88d1328d8370",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4187353_G_C",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs11641622"
+    ]
+   }
+  },
+  {
+   "beta": 0.277456,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -11,
+   "pValueMantissa": 3.2239999771118164,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "thyroid gland"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_thyroid_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 724,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_thyroid_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "4c607f9d030206efe1d211a24cae5899",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4208172_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs889807"
+    ]
+   }
+  },
+  {
+   "beta": 0.378892,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -8,
+   "pValueMantissa": 1.4539999961853027,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_heart_atrial_appendage_ensg00000185739_grp_1_upstream_ensg00000185739_cage1",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_1.upstream.ENSG00000185739_CAGE1"
+   },
+   "studyId": "gtex-v10_txrev_heart_atrial_appendage_ensg00000185739_grp_1_upstream_ensg00000185739_cage1",
+   "studyLocusId": "51ec12dcf666258c6748f87f6c091ea6",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4242001_C_A",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs77545585"
+    ]
+   }
+  },
+  {
+   "beta": -0.495958,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -11,
+   "pValueMantissa": 1.6740000247955322,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "coronary artery"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_artery_coronary_enst00000399609",
+    "nSamples": 279,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000399609"
+   },
+   "studyId": "gtex-v10_tx_artery_coronary_enst00000399609",
+   "studyLocusId": "548d3ed4dfe728faa465fa8595dfa93d",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 1.20024,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -243,
+   "pValueMantissa": 8.925999641418457,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4206727",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4206727"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4206727",
+   "studyLocusId": "5589579db35e8af8a24b4b9caf1f2d8a",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": -1.02691,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -71,
+   "pValueMantissa": 6.644000053405762,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "fusion_tx_muscle_naive_enst00000399609",
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000399609"
+   },
+   "studyId": "fusion_tx_muscle_naive_enst00000399609",
+   "studyLocusId": "56ca095ff9aa0ebca1fc6b498cc752c7",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205353_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs1862862"
+    ]
+   }
+  },
+  {
+   "beta": -0.440964,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -22,
+   "pValueMantissa": 2.7809998989105225,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4213706",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4213706"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4213706",
+   "studyLocusId": "5991c2b9c4bbf253eeabdc960ce582f7",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4206704_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs13334805"
+    ]
+   }
+  },
+  {
+   "beta": -0.798262,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -28,
+   "pValueMantissa": 7.544000148773193,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "fusion_leafcutter_muscle_naive_16_4204634_4206953_clu_2522_-",
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4206953:clu_2522_-"
+   },
+   "studyId": "fusion_leafcutter_muscle_naive_16_4204634_4206953_clu_2522_-",
+   "studyLocusId": "5f8a8d344f228b4a47747786a979d0e0",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": 0.400092,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -9,
+   "pValueMantissa": 7.796000003814697,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "adipose tissue"
+    },
+    "diseases": [],
+    "id": "fusion_exon_adipose_naive_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 271,
+    "projectId": "FUSION",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "fusion_exon_adipose_naive_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "608a9e74a2754f07dad1e645ae18dc89",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": -0.429623,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -15,
+   "pValueMantissa": 7.795000076293945,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "left ventricle myocardium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_s_4211630--1_4211515-4211630",
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4211630--1:4211515-4211630"
+   },
+   "studyId": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_s_4211630--1_4211515-4211630",
+   "studyLocusId": "624a7869b96958d4133acc3ae915fdf7",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4209186_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs62039300"
+    ]
+   }
+  },
+  {
+   "beta": 0.499296,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -19,
+   "pValueMantissa": 5.5920000076293945,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_leafcutter_muscle_16_4204634_4206727_clu_1745_-",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4206727:clu_1745_-"
+   },
+   "studyId": "gtex-v10_leafcutter_muscle_16_4204634_4206727_clu_1745_-",
+   "studyLocusId": "6745cf0ff31f893f4bc2f458c003d6a9",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4205087_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs7202310"
+    ]
+   }
+  },
+  {
+   "beta": -0.398395,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -10,
+   "pValueMantissa": 1.1109999418258667,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "tibial nerve"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_nerve_tibial_ensg00000185739_grp_2_contained_enst00000399609",
+    "nSamples": 708,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_nerve_tibial_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "6818d5e63c0b5184716f4f9febbe98c9",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4216029_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs62037572"
+    ]
+   }
+  },
+  {
+   "beta": 0.203254,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -8,
+   "pValueMantissa": 1.375,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "tibial nerve"
+    },
+    "diseases": [],
+    "id": "gtex-v10_ge_nerve_tibial_ensg00000185739",
+    "nSamples": 708,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739"
+   },
+   "studyId": "gtex-v10_ge_nerve_tibial_ensg00000185739",
+   "studyLocusId": "6a0fd00fcd5d745904f1f3fc34bd6eca",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4242001_C_A",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs77545585"
+    ]
+   }
+  },
+  {
+   "beta": 0.857833,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -74,
+   "pValueMantissa": 8.097999572753906,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "left ventricle myocardium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_heart_left_ventricle_ensg00000185739_grp_2_contained_enst00000572111",
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "gtex-v10_txrev_heart_left_ventricle_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "6ae42eeb102c0e1e2616535fe9c1673d",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 1.03015,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -95,
+   "pValueMantissa": 9.355999946594238,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "fusion_exon_muscle_naive_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "fusion_exon_muscle_naive_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "72950571eabf409616f54b1fd380a5dd",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": 0.527201,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -11,
+   "pValueMantissa": 8.406000137329102,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "thyroid gland"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_thyroid_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 724,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_thyroid_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "731d45332f493e754fda36d5b33c0934",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4218803_T_G",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs11864532"
+    ]
+   }
+  },
+  {
+   "beta": -0.270201,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -6,
+   "pValueMantissa": 2.4049999713897705,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "upper lobe of left lung"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_lung_enst00000399609",
+    "nSamples": 652,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000399609"
+   },
+   "studyId": "gtex-v10_tx_lung_enst00000399609",
+   "studyLocusId": "736b6376648e00b3533aca9edd37a3c3",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4209668_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs2386883"
+    ]
+   }
+  },
+  {
+   "beta": 0.494554,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -18,
+   "pValueMantissa": 2.4830000400543213,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4206727",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4206727"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4206727",
+   "studyLocusId": "78a758493dd69130590dce5341dccecd",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4205179_G_C",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs7195486"
+    ]
+   }
+  },
+  {
+   "beta": -0.402082,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -15,
+   "pValueMantissa": 3.062999963760376,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4211630--1_4211516-4211629",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4211630--1:4211516-4211629"
+   },
+   "studyId": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4211630--1_4211516-4211629",
+   "studyLocusId": "81d0824079d090dfada71c95743e8150",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4208004_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs1104968"
+    ]
+   }
+  },
+  {
+   "beta": 0.292566,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -8,
+   "pValueMantissa": 1.8070000410079956,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "testis"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_testis_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 424,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_testis_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "836c0657117f1f1fe2d6f9282b6cd5e3",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4221526_G_C",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs12929726"
+    ]
+   }
+  },
+  {
+   "beta": 0.917976,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -36,
+   "pValueMantissa": 5.361999988555908,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "fusion_exon_muscle_naive_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "fusion_exon_muscle_naive_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "862ace224fe9c04b591114bbed12b2fc",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205456_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs1862861"
+    ]
+   }
+  },
+  {
+   "beta": 0.140152,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -9,
+   "pValueMantissa": 2.808000087738037,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "left ventricle myocardium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_ge_heart_left_ventricle_ensg00000185739",
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739"
+   },
+   "studyId": "gtex-v10_ge_heart_left_ventricle_ensg00000185739",
+   "studyLocusId": "8bc18cdb5cbe09eba5ba5199d23cacee",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4206704_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs13334805"
+    ]
+   }
+  },
+  {
+   "beta": -0.732608,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -40,
+   "pValueMantissa": 3.6029999256134033,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_leafcutter_heart_atrial_appendage_16_4204634_4242007_clu_1818_-",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4242007:clu_1818_-"
+   },
+   "studyId": "gtex-v10_leafcutter_heart_atrial_appendage_16_4204634_4242007_clu_1818_-",
+   "studyLocusId": "922e1faa4c4627cad15b7ec7294de9d1",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": 1.22681,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -106,
+   "pValueMantissa": 8.987000465393066,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "fusion_txrev_muscle_naive_ensg00000185739_grp_2_contained_enst00000572111",
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "fusion_txrev_muscle_naive_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "94814abbb2e6882dcdbffb68dac29386",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": 0.13148,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -4,
+   "pValueMantissa": 2.9760000705718994,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "tibial artery"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_artery_tibial_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 736,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_artery_tibial_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "9704ca85bee4a1568ce5f21d2ef9826a",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4206004_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs882820"
+    ]
+   }
+  },
+  {
+   "beta": 0.545068,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -69,
+   "pValueMantissa": 5.820000171661377,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "left ventricle myocardium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_heart_left_ventricle_enst00000572111",
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_heart_left_ventricle_enst00000572111",
+   "studyLocusId": "98fb284559abf8142df5dd61b71d27e7",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 0.467613,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -8,
+   "pValueMantissa": 4.0279998779296875,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "adipose tissue"
+    },
+    "diseases": [],
+    "id": "fusion_txrev_adipose_naive_ensg00000185739_grp_2_contained_enst00000572111",
+    "nSamples": 271,
+    "projectId": "FUSION",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "fusion_txrev_adipose_naive_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "9c9ff58f08edce2ba6f9fd646dfc7ba8",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4208172_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs889807"
+    ]
+   }
+  },
+  {
+   "beta": -0.141645,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -13,
+   "pValueMantissa": 3.239000082015991,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_ge_heart_atrial_appendage_ensg00000185739",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739"
+   },
+   "studyId": "gtex-v10_ge_heart_atrial_appendage_ensg00000185739",
+   "studyLocusId": "9da3b9b2d082bce7091cd05a2657a6e9",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4192027_A_T",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs10852642"
+    ]
+   }
+  },
+  {
+   "beta": 0.308558,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -10,
+   "pValueMantissa": 2.361999988555908,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_muscle_enst00000572111",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_muscle_enst00000572111",
+   "studyLocusId": "a0187c167d298f84ca33842e55150f79",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4205912_G_C",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs882819"
+    ]
+   }
+  },
+  {
+   "beta": -0.336357,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -10,
+   "pValueMantissa": 3.9179999828338623,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_muscle_ensg00000185739_grp_2_contained_enst00000399609",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_muscle_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "a1fafecad3d63b7c918b5bfd88e7ca21",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4205087_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs7202310"
+    ]
+   }
+  },
+  {
+   "beta": -0.347737,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -14,
+   "pValueMantissa": 2.0299999713897705,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_s_4242007-4242080_4213835-4242007",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4242007-4242080:4213835-4242007"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_s_4242007-4242080_4213835-4242007",
+   "studyLocusId": "a22ff9150f54d77c6b946dfa82a3e30d",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4211063_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs6500589"
+    ]
+   }
+  },
+  {
+   "beta": -0.33011,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -19,
+   "pValueMantissa": 6.9029998779296875,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_t_4206727-4208104_4208105-4211514",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4206727-4208104:4208105-4211514"
+   },
+   "studyId": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_t_4206727-4208104_4208105-4211514",
+   "studyLocusId": "a73a92845f20351160777e3d2fe15c59",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": 0.462223,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -23,
+   "pValueMantissa": 4.184999942779541,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "tibial artery"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_artery_tibial_ensg00000185739_t_4204533-4204634_4204634-4206727",
+    "nSamples": 736,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4206727"
+   },
+   "studyId": "gtex-v10_majiq_artery_tibial_ensg00000185739_t_4204533-4204634_4204634-4206727",
+   "studyLocusId": "a9ef31dcb3c34df62641d27e52c30716",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205353_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs1862862"
+    ]
+   }
+  },
+  {
+   "beta": 0.376356,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -13,
+   "pValueMantissa": 1.7690000534057617,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "thyroid gland"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_thyroid_enst00000572111",
+    "nSamples": 724,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_thyroid_enst00000572111",
+   "studyLocusId": "ae61071811bd1d7f55eb18c09edbec36",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": -0.565329,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -36,
+   "pValueMantissa": 7.4029998779296875,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "left ventricle myocardium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_t_4204533-4204634_4204634-4242007",
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4242007"
+   },
+   "studyId": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_t_4204533-4204634_4204634-4242007",
+   "studyLocusId": "b21e58a87abf5b706412df4f215b867d",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": 1.0434,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -100,
+   "pValueMantissa": 3.124000072479248,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_heart_atrial_appendage_ensg00000185739_grp_2_contained_enst00000572111",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "gtex-v10_txrev_heart_atrial_appendage_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "b27f796d0646bb6ba1b517bf36d0b4e1",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 0.365463,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -11,
+   "pValueMantissa": 1.8329999446868896,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "omental fat pad"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_adipose_visceral_enst00000572111",
+    "nSamples": 606,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_adipose_visceral_enst00000572111",
+   "studyLocusId": "b3f40707ccd699e19fccb603e56b8378",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4216787_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs9930802"
+    ]
+   }
+  },
+  {
+   "beta": 0.392164,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -7,
+   "pValueMantissa": 3.8610000610351562,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "testis"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_testis_ensg00000185739_grp_2_contained_enst00000572111",
+    "nSamples": 424,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "gtex-v10_txrev_testis_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "bc4ccd0fff9c63a3e76e76aa1172b010",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4216029_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs62037572"
+    ]
+   }
+  },
+  {
+   "beta": 0.253926,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -11,
+   "pValueMantissa": 6.716000080108643,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "left ventricle myocardium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_s_4213706-4213835_4211631-4213705",
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4213706-4213835:4211631-4213705"
+   },
+   "studyId": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_s_4213706-4213835_4211631-4213705",
+   "studyLocusId": "bc8132dbf5baf8b9ba4d0c0184468131",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": 1.2041,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -254,
+   "pValueMantissa": 1.5980000495910645,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_leafcutter_muscle_16_4204634_4206727_clu_1745_-",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4206727:clu_1745_-"
+   },
+   "studyId": "gtex-v10_leafcutter_muscle_16_4204634_4206727_clu_1745_-",
+   "studyLocusId": "bde30e4e37907f30878062dc4fb340e5",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 0.394715,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -7,
+   "pValueMantissa": 2.6710000038146973,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_heart_atrial_appendage_ensg00000185739_grp_2_contained_enst00000572111",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "gtex-v10_txrev_heart_atrial_appendage_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "c1aac34aca56f1df2edc1db5f2dacb9b",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205297_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs7197038"
+    ]
+   }
+  },
+  {
+   "beta": 0.473376,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -10,
+   "pValueMantissa": 6.790999889373779,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "adipose tissue"
+    },
+    "diseases": [],
+    "id": "fusion_tx_adipose_naive_enst00000572111",
+    "nSamples": 271,
+    "projectId": "FUSION",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "fusion_tx_adipose_naive_enst00000572111",
+   "studyLocusId": "cbd052094c8ed021a5362a0539ca71c8",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4208172_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs889807"
+    ]
+   }
+  },
+  {
+   "beta": -0.360015,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -9,
+   "pValueMantissa": 6.85699987411499,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "breast epithelium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_breast_ensg00000185739_grp_2_contained_enst00000399609",
+    "nSamples": 530,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_breast_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "cdfdcdc23066ffe22ddbe78d8cc3a194",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205353_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs1862862"
+    ]
+   }
+  },
+  {
+   "beta": 0.790202,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -37,
+   "pValueMantissa": 3.818000078201294,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "left ventricle myocardium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_leafcutter_heart_left_ventricle_16_4204634_4206727_clu_1628_-",
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4206727:clu_1628_-"
+   },
+   "studyId": "gtex-v10_leafcutter_heart_left_ventricle_16_4204634_4206727_clu_1628_-",
+   "studyLocusId": "cf106d9b9a0b1ff30d073ef8cb1275f3",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": 1.07192,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -11,
+   "pValueMantissa": 2.2279999256134033,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "spleen"
+    },
+    "diseases": [],
+    "id": "gtex-v10_ge_spleen_ensg00000185739",
+    "nSamples": 280,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739"
+   },
+   "studyId": "gtex-v10_ge_spleen_ensg00000185739",
+   "studyLocusId": "d092fd0a1029f85f905392e5c9f02297",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4239603_A_T",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs55890535"
+    ]
+   }
+  },
+  {
+   "beta": -0.577674,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -29,
+   "pValueMantissa": 2.078000068664551,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_heart_atrial_appendage_enst00000399609",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000399609"
+   },
+   "studyId": "gtex-v10_tx_heart_atrial_appendage_enst00000399609",
+   "studyLocusId": "d0a17a366ddbd6587b75a02493a950b9",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4220020_G_T",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs9924385"
+    ]
+   }
+  },
+  {
+   "beta": 1.00063,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -222,
+   "pValueMantissa": 5.1539998054504395,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_muscle_enst00000572111",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_muscle_enst00000572111",
+   "studyLocusId": "d143ebd4b4347092ce707cb1b42681f9",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 0.374743,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -10,
+   "pValueMantissa": 5.00600004196167,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "tibial nerve"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_nerve_tibial_enst00000572111",
+    "nSamples": 708,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_nerve_tibial_enst00000572111",
+   "studyLocusId": "d6a9846552d73ef89119f3e58f07000f",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4216029_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs62037572"
+    ]
+   }
+  },
+  {
+   "beta": 0.633032,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -16,
+   "pValueMantissa": 1.8619999885559082,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "coronary artery"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_artery_coronary_ensg00000185739_grp_2_contained_enst00000572111",
+    "nSamples": 279,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "gtex-v10_txrev_artery_coronary_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "d77b8da7fd7f3b507d6c6f71232a95d0",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": -0.413076,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -20,
+   "pValueMantissa": 3.0940001010894775,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4213706",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4213706"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4213706",
+   "studyLocusId": "d93f28bdf9f472d246c5d234d91d495d",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4204724_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs8054937"
+    ]
+   }
+  },
+  {
+   "beta": 0.401039,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -8,
+   "pValueMantissa": 9.321000099182129,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "testis"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_testis_enst00000572111",
+    "nSamples": 424,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_testis_enst00000572111",
+   "studyLocusId": "d98461a1168ae1ea1f8da34d09afafc5",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4211063_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs6500589"
+    ]
+   }
+  },
+  {
+   "beta": -0.14937,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -8,
+   "pValueMantissa": 1.784999966621399,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "gtex-v10_ge_muscle_ensg00000185739",
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739"
+   },
+   "studyId": "gtex-v10_ge_muscle_ensg00000185739",
+   "studyLocusId": "da96b5a7960f6ed207ac3f8d98960c02",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4214222_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs11640587"
+    ]
+   }
+  },
+  {
+   "beta": 0.186407,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -6,
+   "pValueMantissa": 1.6970000267028809,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_heart_atrial_appendage_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_heart_atrial_appendage_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "de4ce9c75b39e8a41abe23801eb24851",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205297_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs7197038"
+    ]
+   }
+  },
+  {
+   "beta": 0.447236,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -56,
+   "pValueMantissa": 5.760000228881836,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "tibial artery"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_artery_tibial_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 736,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_artery_tibial_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "e12cd801106629d9f4031e5349c5c302",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": 0.237958,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -9,
+   "pValueMantissa": 2.7920000553131104,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "omental fat pad"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_adipose_visceral_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 606,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_adipose_visceral_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "e19d5c641eeee2dec52b6166d6c48af3",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4205568_TG_T",
+    "referenceAllele": "TG",
+    "rsIds": [
+     "rs5815197"
+    ]
+   }
+  },
+  {
+   "beta": 0.423354,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -22,
+   "pValueMantissa": 6.418000221252441,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "left ventricle myocardium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_t_4204533-4204634_4204634-4207061",
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4207061"
+   },
+   "studyId": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_t_4204533-4204634_4204634-4207061",
+   "studyLocusId": "ea6e30730d8bd7533bed3c22b1b23343",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4211063_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs6500589"
+    ]
+   }
+  },
+  {
+   "beta": 0.96164,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -73,
+   "pValueMantissa": 8.833000183105469,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_t_4204533-4204634_4204634-4206727",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4206727"
+   },
+   "studyId": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_t_4204533-4204634_4204634-4206727",
+   "studyLocusId": "ec3ce93178608a2eab75109478f8cdb7",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   }
+  },
+  {
+   "beta": 0.500395,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -86,
+   "pValueMantissa": 3.989000082015991,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "right atrium auricular region"
+    },
+    "diseases": [],
+    "id": "gtex-v10_exon_heart_atrial_appendage_ensg00000185739_13_16_4206727_4208104",
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_heart_atrial_appendage_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "ed1d3c988f01b92b531c5d1f454a9042",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": -0.230843,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -13,
+   "pValueMantissa": 2,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "left ventricle myocardium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_t_4206727-4208104_4208105-4211514",
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4206727-4208104:4208105-4211514"
+   },
+   "studyId": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_t_4206727-4208104_4208105-4211514",
+   "studyLocusId": "eebf8f4b60979d847fca214a51957a05",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207280_A_C",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs9922726"
+    ]
+   }
+  },
+  {
+   "beta": 1.07818,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -37,
+   "pValueMantissa": 5.9039998054504395,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "diseases": [],
+    "id": "fusion_txrev_muscle_naive_ensg00000185739_grp_2_contained_enst00000572111",
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "fusion_txrev_muscle_naive_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "f42a8ba7e78f94c16517ca3fa90f641d",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4207059_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs13334970"
+    ]
+   }
+  },
+  {
+   "beta": -0.355959,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -10,
+   "pValueMantissa": 1.9450000524520874,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "omental fat pad"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_adipose_visceral_ensg00000185739_grp_2_contained_enst00000399609",
+    "nSamples": 606,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_adipose_visceral_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "f736e1f97a99b179ffd967449a5580e6",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4216061_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs28575249"
+    ]
+   }
+  },
+  {
+   "beta": 0.770632,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -64,
+   "pValueMantissa": 6.418000221252441,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "tibial artery"
+    },
+    "diseases": [],
+    "id": "gtex-v10_tx_artery_tibial_enst00000572111",
+    "nSamples": 736,
+    "projectId": "GTEx-v10",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_artery_tibial_enst00000572111",
+   "studyLocusId": "fe879b88100f3cfe899fd8900d2c8be6",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   }
+  },
+  {
+   "beta": -0.428956,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -9,
+   "pValueMantissa": 3.260999917984009,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "transverse colon"
+    },
+    "diseases": [],
+    "id": "gtex-v10_txrev_colon_transverse_ensg00000185739_grp_2_contained_enst00000399609",
+    "nSamples": 497,
+    "projectId": "GTEx-v10",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_colon_transverse_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "ff2b932d227fae25f3355e2ba7ce0754",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4206062_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs7203746"
+    ]
+   }
+  },
+  {
+   "beta": -0.431514,
+   "finemappingMethod": "SuSie",
+   "pValueExponent": -19,
+   "pValueMantissa": 1.1410000324249268,
+   "qtlGeneId": null,
+   "study": {
+    "biosample": {
+     "biosampleName": "left ventricle myocardium"
+    },
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_s_4242007-4242080_4204634-4242007",
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4242007-4242080:4204634-4242007"
+   },
+   "studyId": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_s_4242007-4242080_4204634-4242007",
+   "studyLocusId": "ffb6b685dd0b1bc07f6b313bf6be8e56",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4208172_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs889807"
+    ]
+   }
+  }
+ ],
+ "snapshot": "opentargets_target_SRL_credible_sets",
+ "source_url": "https://api.platform.opentargets.org/api/v4/graphql"
+}

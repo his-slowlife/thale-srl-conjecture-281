@@ -1,0 +1,151 @@
+{
+ "content_type": "application/json; charset=utf-8",
+ "data": {
+  "data": {
+   "p": {
+    "alt": "C",
+    "flags": [],
+    "ref": "T",
+    "rsids": [
+     "rs9924822"
+    ],
+    "transcript_consequences": [
+     {
+      "consequence_terms": [
+       "intron_variant"
+      ],
+      "gene_symbol": "SRL",
+      "hgvs": "c.62-2651A>G",
+      "hgvsc": "c.62-2651A>G",
+      "hgvsp": null,
+      "is_canonical": true,
+      "lof": null,
+      "lof_filter": null,
+      "lof_flags": null,
+      "major_consequence": "intron_variant",
+      "transcript_id": "ENST00000399609",
+      "transcript_version": "7"
+     },
+     {
+      "consequence_terms": [
+       "intron_variant"
+      ],
+      "gene_symbol": "SRL",
+      "hgvs": "c.-65-2651A>G",
+      "hgvsc": "c.-65-2651A>G",
+      "hgvsp": null,
+      "is_canonical": null,
+      "lof": null,
+      "lof_filter": null,
+      "lof_flags": null,
+      "major_consequence": "intron_variant",
+      "transcript_id": "ENST00000537996",
+      "transcript_version": "1"
+     },
+     {
+      "consequence_terms": [
+       "missense_variant",
+       "NMD_transcript_variant"
+      ],
+      "gene_symbol": "SRL",
+      "hgvs": "p.Asn294Ser",
+      "hgvsc": "c.881A>G",
+      "hgvsp": "p.Asn294Ser",
+      "is_canonical": null,
+      "lof": null,
+      "lof_filter": null,
+      "lof_flags": null,
+      "major_consequence": "missense_variant",
+      "transcript_id": "ENST00000572111",
+      "transcript_version": "1"
+     }
+    ],
+    "variant_id": "16-4207285-T-C"
+   },
+   "v": {
+    "alt": "T",
+    "exome": {
+     "ac": 139271,
+     "af": 0.4572498883723374,
+     "an": 304584,
+     "filters": [],
+     "homozygote_count": 33044
+    },
+    "flags": [],
+    "genome": {
+     "ac": 82788,
+     "af": 0.544772583701832,
+     "an": 151968,
+     "filters": [],
+     "homozygote_count": 24102
+    },
+    "ref": "TC",
+    "rsids": [
+     "rs58255304"
+    ],
+    "transcript_consequences": [
+     {
+      "consequence_terms": [
+       "intron_variant"
+      ],
+      "gene_symbol": "SRL",
+      "hgvs": "c.62-2121del",
+      "hgvsc": "c.62-2121del",
+      "hgvsp": null,
+      "is_canonical": true,
+      "lof": null,
+      "lof_filter": null,
+      "lof_flags": null,
+      "major_consequence": "intron_variant",
+      "transcript_id": "ENST00000399609",
+      "transcript_version": "7"
+     },
+     {
+      "consequence_terms": [
+       "intron_variant"
+      ],
+      "gene_symbol": "SRL",
+      "hgvs": "c.-65-2121del",
+      "hgvsc": "c.-65-2121del",
+      "hgvsp": null,
+      "is_canonical": null,
+      "lof": null,
+      "lof_filter": null,
+      "lof_flags": null,
+      "major_consequence": "intron_variant",
+      "transcript_id": "ENST00000537996",
+      "transcript_version": "1"
+     },
+     {
+      "consequence_terms": [
+       "frameshift_variant",
+       "NMD_transcript_variant"
+      ],
+      "gene_symbol": "SRL",
+      "hgvs": "p.Glu471ArgfsTer463",
+      "hgvsc": "c.1411del",
+      "hgvsp": "p.Glu471ArgfsTer463",
+      "is_canonical": null,
+      "lof": null,
+      "lof_filter": null,
+      "lof_flags": null,
+      "major_consequence": "frameshift_variant",
+      "transcript_id": "ENST00000572111",
+      "transcript_version": "1"
+     }
+    ],
+    "variant_id": "16-4206754-TC-T"
+   }
+  }
+ },
+ "fetched_at_utc": "2026-12-23T16:41:40Z",
+ "http_status": 200,
+ "method": "POST",
+ "request_body": {
+  "query": "{ v: variant(variantId: \"16-4206754-TC-T\", dataset: gnomad_r4) { variant_id rsids ref alt flags\n   transcript_consequences { transcript_id transcript_version gene_symbol major_consequence consequence_terms lof lof_flags lof_filter hgvs hgvsc hgvsp is_canonical }\n   exome { ac an af homozygote_count filters } genome { ac an af homozygote_count filters } }\n  p: variant(variantId: \"16-4207285-T-C\", dataset: gnomad_r4) { variant_id rsids ref alt flags\n   transcript_consequences { transcript_id transcript_version gene_symbol major_consequence consequence_terms lof lof_flags lof_filter hgvs hgvsc hgvsp is_canonical } } }"
+ },
+ "response_bytes": 2215,
+ "sha256_response_body": "7a997767e9f97378c344d78b2d45b283e4da28ccc67f9deb925638921531d295",
+ "snapshot": "gnomad_v4_variant_consequences_rs58255304_rs9924822",
+ "source_url": "https://gnomad.broadinstitute.org/api"
+}

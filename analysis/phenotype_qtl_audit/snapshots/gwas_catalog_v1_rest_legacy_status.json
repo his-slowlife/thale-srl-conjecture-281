@@ -1,0 +1,13 @@
+{
+ "content_type": "text/plain",
+ "data": null,
+ "fetched_at_utc": "2026-12-23T16:38:19Z",
+ "http_status": 410,
+ "method": "GET",
+ "note": "Legacy REST API; expected 410 Gone.",
+ "response_bytes": 237,
+ "response_text_excerpt": "This legacy GWAS Catalog REST API is no longer available.\nFor general programmatic access, see: https://www.ebi.ac.uk/gwas/docs/programmatic-access/\nFor V2 migration, see: https://www.ebi.ac.uk/gwas/docs/news/rest-api-v2-migration-guide\n",
+ "sha256_response_body": "994286a7e14d3241c58791f3f82e2411bdb5799d069d7ab275500503f27984be",
+ "snapshot": "gwas_catalog_v1_rest_legacy_status",
+ "source_url": "https://www.ebi.ac.uk/gwas/rest/api/singleNucleotides/rs58255304"
+}

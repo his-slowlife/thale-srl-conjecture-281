@@ -1,0 +1,3813 @@
+{
+ "content_type": "application/json",
+ "data": [
+  {
+   "accession": "2c0701f50acf80bab2e718f3e3f0649c10ae7c23236758a0ab89498b6be705f2",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13031ID3511.pep.xml",
+   "fileSizeBytes": 36417,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13031ID3511.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13031ID3511.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 42,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "8ec07fc253979f681809debdd529e7e7a97009f4c1ded3b60290bb0e315e0412",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-708(1847).raw",
+   "fileSizeBytes": 86126899,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-708(1847).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-708(1847).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "48a6b1770c24ffdce33ae4c8b17ac2bfdaaf8a584e172fbf8e0ee4c01a58a1be",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12887ID909.mgf",
+   "fileSizeBytes": 52124950,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12887ID909.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12887ID909.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 85,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "525536b42aa33aefba971c5b8c9b89cae42b1ffeaea173f9e29927a1c13b02d5",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-680(1119).mgf",
+   "fileSizeBytes": 62105047,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-680(1119).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-680(1119).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "6d151cc73d51c56ea47741e0bbef5bbbaff4d7c98012c7a329e4dfa07189c17d",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13040ID1414.raw",
+   "fileSizeBytes": 79789198,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13040ID1414.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13040ID1414.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 56,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "4da7cf1825b4768e3355d91e6aae0e1b575d4de812e7be4c5085af4952facaa2",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-681(1127).raw",
+   "fileSizeBytes": 82413259,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-681(1127).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-681(1127).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "02b11d44a5c2a95f2712c82bc85cbfae0c02b608c246679051d728383f16a9e3",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-682(1179).mgf",
+   "fileSizeBytes": 57878203,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-682(1179).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-682(1179).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "1d8addf4848c8598e79b47375fb3a8ce3e19c65a33a9875d088c7d5001168e44",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-proteolyse-669755.raw",
+   "fileSizeBytes": 94852275,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-proteolyse-669755.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-proteolyse-669755.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 43,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "4a3ca0347383cdb0114dd8ef835f89e9df66f5b64f9a69311a78326806e0a0a0",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-715(3614).raw",
+   "fileSizeBytes": 86663026,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-715(3614).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-715(3614).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "2ff65e20dd72fbf33f152ae12644bc93903c270fb3a8df0742e9bfeffc3716c4",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12917ID3417.raw",
+   "fileSizeBytes": 81877276,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12917ID3417.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12917ID3417.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 65,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "107aed3dab4ea92aa5886d5f71cbab72a2fa352aece67e5e5a3d393e38b8c5d0",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12911ID3276.pep.xml",
+   "fileSizeBytes": 136446,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12911ID3276.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12911ID3276.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 43,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "2098b87e1e508df47c3463ced1b3561e1a54fee57fdc93a5a1e7f13e17c486e7",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13035ID2410.mgf",
+   "fileSizeBytes": 47420637,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13035ID2410.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13035ID2410.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 72,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "5e9ebcf2e6a12b610c40157131327d36f83c93bf89edb6614e1f3d3cd96c1da7",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-689(1261).mgf",
+   "fileSizeBytes": 65885506,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-689(1261).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-689(1261).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "cb70cbcef889ef0298c59002e6059e4eca6abb427380a18c00e00453432a42ab",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-685(1213).pep.xml",
+   "fileSizeBytes": 387906,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-685(1213).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-685(1213).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "5880d1220f72351505ba3a5d7f55e694c7361b4ddbf4e04d669b8ab0282e90c1",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12899ID1429.raw",
+   "fileSizeBytes": 93033251,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12899ID1429.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12899ID1429.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 59,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "6b48eb22f4cb52647377a213e854a3efdf9cd8674db5ad6aef06f50b79d4d47f",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13035ID2410.pep.xml",
+   "fileSizeBytes": 94579,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13035ID2410.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13035ID2410.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 45,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "c12dd1634fe935e63ba291b0734d038bf4b7837bda798637c03b575109b17ce4",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-678(1088).mgf",
+   "fileSizeBytes": 77774296,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-678(1088).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-678(1088).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "4cd9e22ce8131f5ee2f90201fc0806359baae75e3eaa32282674a867f0c0ee78",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12882ID678.mgf",
+   "fileSizeBytes": 50984150,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12882ID678.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12882ID678.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 89,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "d5c5edb24647e906daeb79a496cfd5d89705aecd40b64cebaaa55e4129ad2e3e",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12897ID1333.mgf",
+   "fileSizeBytes": 66065383,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12897ID1333.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12897ID1333.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 77,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "c812269f6c7e4e0dc6ea389b7c344627c51dfa931c8c13fc03219b5b98a9de2c",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-667(681).raw",
+   "fileSizeBytes": 84554142,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-667(681).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-667(681).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "c47c1b4f5b42997d4113fc6768ccf7a64abdc9395bfbc61175e1b45419c3a67b",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12875ID300.pep.xml",
+   "fileSizeBytes": 18615,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12875ID300.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12875ID300.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 45,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "b954028261e9243cd27874aacd95c50ecda96d951659e359c1b203bbc535630d",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12889ID919.mgf",
+   "fileSizeBytes": 62285785,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12889ID919.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12889ID919.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 82,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "7bbf8d7fd4395fcc2c7627df89a21fb5cf5ad28a9583c9b6ca828a2f6037a097",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12917ID3417.pep.xml",
+   "fileSizeBytes": 63541,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12917ID3417.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12917ID3417.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 52,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "2e6db26bce2fd05ad0382299a1fc6c20f760c5a63a235d824b6fb9214bedf0a2",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-684(1210).mgf",
+   "fileSizeBytes": 68227318,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-684(1210).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-684(1210).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "c35f373303fae9732d9f7c15548c891091f3481807b8b86795f7cd73ea08cbfe",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-718(3654).raw",
+   "fileSizeBytes": 91583722,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-718(3654).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-718(3654).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "5d0ecc98e40b583544a33ce2467d79a923f75819aaa5ecdda4cab36dda199144",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-678(1088).raw",
+   "fileSizeBytes": 88459179,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-678(1088).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-678(1088).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "37de6deb5a60d4ec039fb3442a83b8cfb3d1334973b3caa3249229cf305c093a",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-689(1261).pep.xml",
+   "fileSizeBytes": 314293,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-689(1261).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-689(1261).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "c3ff2a98c6b484b6dde31dc541aef414d3fc21157c2451c8bad6fbd5af36ef2f",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13041ID1429.pep.xml",
+   "fileSizeBytes": 211651,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13041ID1429.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13041ID1429.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 49,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "1938c37b1002f8333f9e372aa6fa2c6e7fa119765d3edde2683b92755a4534fb",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-718(3654).pep.xml",
+   "fileSizeBytes": 1262808,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-718(3654).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-718(3654).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "ba351c6f23b2cac61b405eb15686f6567e053a20ce99c9b5f40eba584240815a",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12897ID1333.raw",
+   "fileSizeBytes": 89917406,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12897ID1333.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12897ID1333.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 64,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "b26a7f411b9e8630c8efeafdbcef34e03db06b877f24be1b7e8b08d1119a70c3",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12879ID568.raw",
+   "fileSizeBytes": 84956338,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12879ID568.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12879ID568.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 56,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "0bf507f53af8684d921d771327bad5d67662ff9856c541823f242861f23bdf7f",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12888ID917.mgf",
+   "fileSizeBytes": 57014537,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12888ID917.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12888ID917.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 77,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "32d9f5f4d9210da58b2c497d87edf61e206c179735ce7f86ebdc196936982868",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-724(OT289).mgf",
+   "fileSizeBytes": 74019180,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-724(OT289).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-724(OT289).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "c3698e0497c205c430de71fc053fb1ffaa2afc971b6afed2eaa6d93b43f290e7",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-674(1011).mgf",
+   "fileSizeBytes": 66664128,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-674(1011).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-674(1011).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "8a6438a799e81453074003f2c575f13827ede3c8f019c6568118bd0c2f71dc5e",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-684(1210).raw",
+   "fileSizeBytes": 85101763,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-684(1210).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-684(1210).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "0d58579eb34c1894897875e5c156ff6914129c7c5ca1df56d83f572be639fc9e",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12878ID554.raw",
+   "fileSizeBytes": 78892306,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12878ID554.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12878ID554.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 49,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "8fdb4472c070447ab5b9ed660649cc4358a484a2ab1b87a0a413b5a8c3d804c3",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-704(1762).pep.xml",
+   "fileSizeBytes": 188037,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-704(1762).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-704(1762).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "9b842a78ef93fab1434c8257effe46bd1c4906fe56853e0451ad69f81ec954f8",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-722(GT1754).mgf",
+   "fileSizeBytes": 69600409,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-722(GT1754).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-722(GT1754).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "222f7208fe8c0f23d1cf74ac5f8526ebeda0784c5af4c3d1b4c5fafc7082614c",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-680(1119).raw",
+   "fileSizeBytes": 82781330,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-680(1119).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-680(1119).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "7403383b88ef8b170cc28581bc2dd9dedd24dd47421ce0e368db59911c60a4dc",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13042ID2713.mgf",
+   "fileSizeBytes": 43861498,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13042ID2713.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13042ID2713.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 63,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "a0ed80de2d6751b5b8ebdd6f6fed3d7e483aa56434392586068430443a8cdce2",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-698(1619).raw",
+   "fileSizeBytes": 82637076,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-698(1619).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-698(1619).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "bb47812e0ae20b8ecf73ef6b8a52404bd698343fc6b9ccb24dbaa391c9972f7b",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-694(1361).pep.xml",
+   "fileSizeBytes": 211384,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-694(1361).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-694(1361).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "05983da5eabec90c1f68e8b648c0325e52594ce92d30eebb15863e8a49c26538",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-708(1847).mgf",
+   "fileSizeBytes": 70019778,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-708(1847).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-708(1847).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "ceaa95e64c64ce5e418311ab89f57b2bb5a5c8f5f4e2e98a42a201c201ddd695",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12876ID332.pep.xml",
+   "fileSizeBytes": 25658,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12876ID332.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12876ID332.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 48,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "2e683b1126ad315b7beec05a20b4ad410abbfaa35824b9afa879ac36ee9f82ac",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-713(2892).mgf",
+   "fileSizeBytes": 71835570,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-713(2892).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-713(2892).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "71ceee0eb298f5f4ac9c8a86ecd3eea7df5e10401967a2de3a4d83c086fe4062",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-682(1179).raw",
+   "fileSizeBytes": 81310888,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-682(1179).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-682(1179).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "f91d4886a37e7d37ed1b70c1d1b202871e93b42594e41d392fa0d960f5dc51a5",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12880ID570.raw",
+   "fileSizeBytes": 84263815,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12880ID570.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12880ID570.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 40,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "9a2f920ce2cf9b0e163a20b3ca786c2ed900c35e356cb548a384bda9f07edf88",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13033ID1874.pep.xml",
+   "fileSizeBytes": 489523,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13033ID1874.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13033ID1874.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 37,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "3ec7d1fb630f70d7a8b45941ba5e22c87fd45adaef775817d623bf38f8ffd0cc",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-683(1209).pep.xml",
+   "fileSizeBytes": 1703761,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-683(1209).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-683(1209).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "68f2e061907d0b426700c101c81c705d3dacf0d0aa225d94d0ba721d88aae9ec",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12914ID3328.pep.xml",
+   "fileSizeBytes": 187161,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12914ID3328.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12914ID3328.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 47,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "9763c87cc98779fa6a40ec3aba97f95053b8d76839a9dcb2db960f855822717b",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-686(1215).pep.xml",
+   "fileSizeBytes": 288061,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-686(1215).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-686(1215).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "7b4eb2b06ec2ba2c1ffdc2137e6dc0ac24fff740eb7efd6b7f05e6c0bbcad5b2",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13038ID771.pep.xml",
+   "fileSizeBytes": 102856,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13038ID771.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13038ID771.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 44,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "6d59d7f5c233be24a0d18abfbb8ce7b0ed069ecd163108c819b01bb47ad477af",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12893ID1123.raw",
+   "fileSizeBytes": 84830347,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12893ID1123.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12893ID1123.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 70,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "e09f97412ce61c6370274b2ebc63e6b882d2639e9a67fa623203890cb2fb8a3e",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-662(522).pep.xml",
+   "fileSizeBytes": 256812,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-662(522).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-662(522).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "5d1a18e1989bee1b9276e1e1a0cf824693102841cef67f22e48e7c29b3945825",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-718(3654).mgf",
+   "fileSizeBytes": 84635022,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-718(3654).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-718(3654).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "954b800de78038b8f49a7ad0fa1decf5130fada7865b710ed7746819ad617cb0",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-696(1448).raw",
+   "fileSizeBytes": 84407364,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-696(1448).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-696(1448).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "f8995daa5681dd00cb64a5dda04c35b95c7f4a61feda1ab1624b1ea5bb6efbdd",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13043ID3387.mgf",
+   "fileSizeBytes": 42756525,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13043ID3387.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13043ID3387.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 96,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "2945ec5e8cdcccfce4ee7ba34893859e0c3d64f7ed252dbade7acdc23123d485",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-proteolyse-669755.pep.xml",
+   "fileSizeBytes": 1819496,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-proteolyse-669755.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-proteolyse-669755.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 43,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "2b168e0a40086276c46475fa5e5901322bb55a53cd0deecb67aed435d2ef73c0",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-681(1127).mgf",
+   "fileSizeBytes": 61187823,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-681(1127).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-681(1127).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "b32359a2de27fdd4165c493a78b66b696fd7f6287da0a88c11447fcc7dbd1bfe",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-712(2364).raw",
+   "fileSizeBytes": 84486710,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-712(2364).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-712(2364).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "83611194db71a73ced8de023e65f47b4a79e04de7d597a79cbc0993cb2cd6b87",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13031ID3511.raw",
+   "fileSizeBytes": 81252931,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13031ID3511.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13031ID3511.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 51,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "42a028d87abe334dea2b91c7f25a7a962d26cac7f18532c1d8dee612c67114db",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-690(1266).raw",
+   "fileSizeBytes": 88344818,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-690(1266).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-690(1266).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "1032188e104ba1cf52f89a1b1e9d61c1a619d0e61a8991b2714afd550e4aa565",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12883ID769.mgf",
+   "fileSizeBytes": 43658290,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12883ID769.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12883ID769.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 86,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "e601aaa3b12c01a426bc49d4ee3725bc75bdee45b757d711bd61d676f4318e4b",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12876ID332.mgf",
+   "fileSizeBytes": 42835740,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12876ID332.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12876ID332.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 72,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "478f01990e6f90f108773d3a6863dca3c39e1bc476dffb8e767ac756f8662d09",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-675(1014).mgf",
+   "fileSizeBytes": 65624593,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-675(1014).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-675(1014).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "4dab751ca9a60d0718cfaeca61b3db05ee9e6891f527ead0015b3553006774a6",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-692(1289).pep.xml",
+   "fileSizeBytes": 406272,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-692(1289).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-692(1289).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "3137f7032e0ae65f1f6175d30c03e6521bb60d37a2d81c963e1b968e89c183ca",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12898ID1415.mgf",
+   "fileSizeBytes": 55757401,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12898ID1415.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12898ID1415.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 80,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "009efed20a9f80f1c930b92831de06c8c589547f2c773c7864081629174f7051",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-700(1734).pep.xml",
+   "fileSizeBytes": 552948,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-700(1734).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-700(1734).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "59346c35e624546bc20336a25eba6cb9cd2d7c0d2a96f6e631b380e4f8da93c6",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12903ID2371.pep.xml",
+   "fileSizeBytes": 130964,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12903ID2371.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12903ID2371.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 42,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "43c97901e1f760b1920a78522f9fe329ebe75dda5317af7df4e48caa4956f303",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13034ID2375.mgf",
+   "fileSizeBytes": 52869239,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13034ID2375.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13034ID2375.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 70,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "38a72a4c5ab49fa9329d5dfe2ac029d54205e1340653c0c59f235e4f990ff552",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-710(1858).raw",
+   "fileSizeBytes": 84536715,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-710(1858).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-710(1858).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "81a6ce69d569b361e57836634782e76fd6d2b2e23c5cb6735cc87bdfe4f0d380",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-679(1107).raw",
+   "fileSizeBytes": 84663170,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-679(1107).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-679(1107).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "57c484d286a5787dd30f87b061c9015be76182c50f6db890806d18554d2fe157",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13043ID3387.raw",
+   "fileSizeBytes": 79720649,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13043ID3387.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13043ID3387.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 45,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "fc9e39d611851d65e9bd7ccddb8a374484b7743554b6c375620339bb046a16cc",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-714(3215).pep.xml",
+   "fileSizeBytes": 439888,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-714(3215).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-714(3215).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "bff5289f982dd8e882d9fc1614ab34effb5cfa8d907ec8469906b8630f9169e8",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-713(2892).pep.xml",
+   "fileSizeBytes": 456164,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-713(2892).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-713(2892).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "4a6e274634e2f1f5a0654596708c324863282f86a79247b7c879e68f8c765234",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-704(1762).mgf",
+   "fileSizeBytes": 64007721,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-704(1762).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-704(1762).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "1b294a9c4bce68b0639aff3ad53d2d4f1f81027a0ec01b82d12acb91f00817cc",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12911ID3276.mgf",
+   "fileSizeBytes": 48761134,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12911ID3276.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12911ID3276.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 73,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "73f19f51c70ae4c90cd0d773c79d8c523becc6b0fabe6b1934b7982783eec589",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13038ID771.raw",
+   "fileSizeBytes": 81309616,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13038ID771.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13038ID771.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 47,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "73c4c04706fe0cc277f9adb86144066d169e22858c67142b313c60abea1bd9ad",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12916ID3345.raw",
+   "fileSizeBytes": 83653591,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12916ID3345.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12916ID3345.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 66,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "0d0fe56fee0272016172d69a1f1b54276bfb77bd4ba77b9d11ecd1c9afadf232",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-687(1229).raw",
+   "fileSizeBytes": 87023249,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-687(1229).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-687(1229).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "75caa58787a2e770884e17df1fe2d510ff1cd045386fdb808686f9268dce68ec",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12895ID1196.pep.xml",
+   "fileSizeBytes": 150329,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12895ID1196.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12895ID1196.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 59,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "32eb939eaf67aa16a25f00b6cf4faa355f70cf9b736ae5f307fa10bd8795a050",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12916ID3345.mgf",
+   "fileSizeBytes": 53423833,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12916ID3345.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12916ID3345.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 102,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "9d4c6135355cfb261ce8c4def5de1e794db4cab3ef844fae4a1d9e8f4d070048",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12908ID3270.raw",
+   "fileSizeBytes": 87168963,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12908ID3270.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12908ID3270.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 72,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "d8d197a063a3c87cc4334ae90e32108329bc443b3eb2ac985b4fd0af4fdf30da",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12879ID568.mgf",
+   "fileSizeBytes": 43639414,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12879ID568.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12879ID568.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 93,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "b7d79ec7839321b9bc72584275738e3fde2a589f3aeb01707970dc9cd2a997e1",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12916ID3345.pep.xml",
+   "fileSizeBytes": 180672,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12916ID3345.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12916ID3345.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 47,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "13cfe0a03c25d06b645a52aaf0406879e325e716b7f943ae90c22561f81ac963",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-705(1763).mgf",
+   "fileSizeBytes": 65440137,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-705(1763).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-705(1763).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "4f3105fbb6d20aad71d8e9f2d7d0d260be9e827fceb34d93ecf9cb5c8d7d6eef",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-protéolyse-663(526).raw",
+   "fileSizeBytes": 81005462,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-663(526).raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-663(526).raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "80728246b6266b6dd6aa77c41fb72ac06c9b85e75d5b68395160b3219b8663fc",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-proteolyse-669755.mgf",
+   "fileSizeBytes": 93987483,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-proteolyse-669755.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-proteolyse-669755.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 78,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "5d3d5e7ddf021112b1da820ab77becddc2db8f849bc2cd9c9e296f224a533f1a",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12914ID3328.mgf",
+   "fileSizeBytes": 49720226,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12914ID3328.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12914ID3328.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 67,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "75b5199ac5f5c350d484919817ebcbf19ad045884f9cd7176d7660d0d2796baf",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-protéolyse-664(659).mgf",
+   "fileSizeBytes": 65925739,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-664(659).mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-664(659).mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "5dfc06e0a2b8d0906e3b226fb8814010554fc2cb0e39775d01b211b94c4d00d6",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12900ID1430.pep.xml",
+   "fileSizeBytes": 52834,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12900ID1430.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12900ID1430.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 56,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "d7fec8d0df1d7c3ba19c0179db6501462b4c144d764ab45d8b1c8c76ce19d501",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12877ID391.pep.xml",
+   "fileSizeBytes": 78067,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12877ID391.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12877ID391.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 46,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "b14005089e568c6f9331fc9e356acd6ba3169f491d8c2100ad3fa7acf4330ef0",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12915ID3332.pep.xml",
+   "fileSizeBytes": 304482,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12915ID3332.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12915ID3332.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 51,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "dfcfda05ae0106a728a7cba8c8734e08a8b8fe79170b75bedefbbcc143e96149",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROTDB-13036ID665.raw",
+   "fileSizeBytes": 84044007,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13036ID665.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROTDB-13036ID665.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 54,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "bdf945f2daaab18ced37db065ebd24f3147152666e33e5beac47e3d4e07ed441",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-ECH-PROT-12901ID1882.pep.xml",
+   "fileSizeBytes": 65987,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12901ID1882.pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12901ID1882.pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 55,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "8266b4b40bf8228995b9cf1de78b7ae67a0a7b2f8be47920c71960b333db76f2",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12883ID769.raw",
+   "fileSizeBytes": 86638353,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12883ID769.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12883ID769.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 57,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "c08ede799ad130d7e8ed4598aee74e89f8bb5c35b9a8798e4af768ed12ffa430",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000409",
+    "cvLabel": "PRIDE",
+    "name": "Peak list file URI",
+    "value": "PEAK"
+   },
+   "fileName": "E-PP-ECH-PROT-12915ID3332.mgf",
+   "fileSizeBytes": 63193040,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12915ID3332.mgf"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12915ID3332.mgf"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 72,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "2159a58f3f6e00e73de55ed0a7834e184d0692dd0194c868293ee586f89526ac",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12914ID3328.raw",
+   "fileSizeBytes": 82646383,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12914ID3328.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12914ID3328.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 67,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "453daa288b2e63373935a26a91bab019de0dbbfe65bc105e3bdc3c946da76f43",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000408",
+    "cvLabel": "PRIDE",
+    "name": "Search engine output file URI",
+    "value": "SEARCH"
+   },
+   "fileName": "E-PP-protéolyse-667(681).pep.xml",
+   "fileSizeBytes": 236299,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-667(681).pep.xml"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-protéolyse-667(681).pep.xml"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 0,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  },
+  {
+   "accession": "7cd3ef7d1bbb26b0b158533ac28d2ac1980494e477de213e9aadf0f1b954fa7e",
+   "additionalAttributes": [],
+   "checksum": "",
+   "compress": false,
+   "fileCategory": {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000404",
+    "cvLabel": "PRIDE",
+    "name": "Associated raw file URI",
+    "value": "RAW"
+   },
+   "fileName": "E-PP-ECH-PROT-12889ID919.raw",
+   "fileSizeBytes": 89181219,
+   "projectAccessions": [
+    "PXD001527"
+   ],
+   "publicFileLocations": [
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000469",
+     "cvLabel": "PRIDE",
+     "name": "FTP Protocol",
+     "value": "ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12889ID919.raw"
+    },
+    {
+     "@type": "CvParam",
+     "accession": "PRIDE:0000468",
+     "cvLabel": "PRIDE",
+     "name": "Aspera Protocol",
+     "value": "prd_ascp@fasp.ebi.ac.uk:pride/data/archive/2015/02/PXD001527/E-PP-ECH-PROT-12889ID919.raw"
+    }
+   ],
+   "publicationDate": "2015-02-19T11:36:17.000+00:00",
+   "submissionDate": "2015-01-02T10:02:01.000+00:00",
+   "totalDownloads": 61,
+   "updatedDate": "2015-01-02T10:03:44.000+00:00"
+  }
+ ],
+ "fetched_at_utc": "2026-12-23T16:40:31Z",
+ "http_status": 200,
+ "method": "GET",
+ "note": "File listing metadata only; no RAW/result files downloaded.",
+ "response_bytes": 113139,
+ "sha256_response_body": "7b8e76c679b37105988aefff9d9d6137517f5dda6e9fffb3cc0e24f8a547dc95",
+ "snapshot": "pride_files_PXD001527",
+ "source_url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD001527/files?pageSize=1000&page=0"
+}

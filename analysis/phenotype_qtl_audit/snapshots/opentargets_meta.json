@@ -1,0 +1,29 @@
+{
+ "content_type": "application/json",
+ "data": {
+  "data": {
+   "meta": {
+    "apiVersion": {
+     "x": "26",
+     "y": "9",
+     "z": "0"
+    },
+    "dataVersion": {
+     "iteration": null,
+     "month": "09",
+     "year": "26"
+    }
+   }
+  }
+ },
+ "fetched_at_utc": "2026-12-23T16:36:28Z",
+ "http_status": 200,
+ "method": "POST",
+ "request_body": {
+  "query": "{ meta { dataVersion { year month iteration } apiVersion { x y z } } }"
+ },
+ "response_bytes": 117,
+ "sha256_response_body": "d65889e16248bd2f781aacfbf1dd32174bbf84456cc83345f461411fe611cd6c",
+ "snapshot": "opentargets_meta",
+ "source_url": "https://api.platform.opentargets.org/api/v4/graphql"
+}

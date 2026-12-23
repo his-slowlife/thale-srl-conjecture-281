@@ -1,0 +1,35 @@
+release,variant,phenocode,phenotype,beta_per_alt,se,p,status,n_case,n_control
+r13,rs58255304,I9_AF,Atrial fibrillation and flutter,,,,no statistics returned (PheWeb omits results with p>=0.05),67783,241269
+r13,rs58255304,I9_HEARTFAIL,"Heart failure, strict",,,,no statistics returned (PheWeb omits results with p>=0.05),41591,458595
+r13,rs58255304,I9_CHD,Major coronary heart disease event,,,,no statistics returned (PheWeb omits results with p>=0.05),90714,409472
+r13,rs58255304,I9_MI_STRICT,"Myocardial infarction, strict",,,,no statistics returned (PheWeb omits results with p>=0.05),33297,396043
+r13,rs58255304,I9_HYPTENS,Hypertension,,,,no statistics returned (PheWeb omits results with p>=0.05),162639,337464
+r13,rs58255304,I9_CARDMYO,Cardiomyopathy,,,,no statistics returned (PheWeb omits results with p>=0.05),8015,367731
+r13,rs58255304,I9_HYPERTROCARDMYOP,Hypertrophic cardiomyopathy,-0.098038,0.0365211,0.007265575163907066,statistics returned,1520,498666
+r13,rs58255304,I9_DILATED_CARDIOMYOPATHY,Dilated cardiomyopathy,0.0538508,0.0207574,0.009478508415314812,statistics returned,4757,495429
+r13,rs58255304,I9_AVBLOCK,AV-block,-0.0414627,0.0160254,0.009672750818989924,statistics returned,8716,367731
+r13,rs58255304,I9_CONDUCTIO,Conduction disorders,-0.0277374,0.0121449,0.02237896515131551,statistics returned,15325,367731
+r13,rs58255304,CARDIAC_ARRHYTM,Cardiac arrhythmias,,,,no statistics returned (PheWeb omits results with p>=0.05),98498,273194
+r13,rs58255304,I9_LBBB,Left bundle-branch block,,,,no statistics returned (PheWeb omits results with p>=0.05),3046,367731
+r13,rs58255304,I9_RBBB,Right bundle-branch block,,,,no statistics returned (PheWeb omits results with p>=0.05),1469,367731
+r13,rs58255304,RX_STATIN,Statin medication,-0.01742,0.00481582,0.0002977624985477652,statistics returned,203299,296887
+r13,rs58255304,E4_HYPERCHOL,Pure hypercholesterolaemia,-0.01549,0.00711072,0.029375820108573095,statistics returned,48649,411530
+r13,rs58255304,I9_CAVS_OPERATED,"Calcific aortic valvular stenosis, operated",-0.0360969,0.0127644,0.004684788619113825,statistics returned,13490,486696
+r13,rs58255304,FG_CVD,Cardiovascular diseases (excluding rheumatic etc),-0.0118416,0.00496044,0.016977353829698377,statistics returned,258917,241269
+r13,rs9924822,I9_AF,Atrial fibrillation and flutter,,,,no statistics returned (PheWeb omits results with p>=0.05),67783,241269
+r13,rs9924822,I9_HEARTFAIL,"Heart failure, strict",,,,no statistics returned (PheWeb omits results with p>=0.05),41591,458595
+r13,rs9924822,I9_CHD,Major coronary heart disease event,,,,no statistics returned (PheWeb omits results with p>=0.05),90714,409472
+r13,rs9924822,I9_MI_STRICT,"Myocardial infarction, strict",,,,no statistics returned (PheWeb omits results with p>=0.05),33297,396043
+r13,rs9924822,I9_HYPTENS,Hypertension,,,,no statistics returned (PheWeb omits results with p>=0.05),162639,337464
+r13,rs9924822,I9_CARDMYO,Cardiomyopathy,,,,no statistics returned (PheWeb omits results with p>=0.05),8015,367731
+r13,rs9924822,I9_HYPERTROCARDMYOP,Hypertrophic cardiomyopathy,-0.0978292,0.0365136,0.007378532592711819,statistics returned,1520,498666
+r13,rs9924822,I9_DILATED_CARDIOMYOPATHY,Dilated cardiomyopathy,0.0537639,0.0207525,0.009577672882701487,statistics returned,4757,495429
+r13,rs9924822,I9_AVBLOCK,AV-block,-0.041311,0.0160221,0.009926588068710307,statistics returned,8716,367731
+r13,rs9924822,I9_CONDUCTIO,Conduction disorders,-0.0275253,0.0121425,0.02339860683151522,statistics returned,15325,367731
+r13,rs9924822,CARDIAC_ARRHYTM,Cardiac arrhythmias,,,,no statistics returned (PheWeb omits results with p>=0.05),98498,273194
+r13,rs9924822,I9_LBBB,Left bundle-branch block,,,,no statistics returned (PheWeb omits results with p>=0.05),3046,367731
+r13,rs9924822,I9_RBBB,Right bundle-branch block,,,,no statistics returned (PheWeb omits results with p>=0.05),1469,367731
+r13,rs9924822,RX_STATIN,Statin medication,-0.0175219,0.00481463,0.0002733820526351237,statistics returned,203299,296887
+r13,rs9924822,E4_HYPERCHOL,Pure hypercholesterolaemia,-0.0155322,0.00710905,0.028900143553494708,statistics returned,48649,411530
+r13,rs9924822,I9_CAVS_OPERATED,"Calcific aortic valvular stenosis, operated",-0.0361173,0.0127616,0.004652538761101684,statistics returned,13490,486696
+r13,rs9924822,FG_CVD,Cardiovascular diseases (excluding rheumatic etc),-0.0118647,0.0049592,0.016735550398565998,statistics returned,258917,241269

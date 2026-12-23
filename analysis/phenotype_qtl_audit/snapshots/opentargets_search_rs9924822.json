@@ -1,0 +1,32 @@
+{
+ "content_type": "application/json",
+ "data": {
+  "data": {
+   "search": {
+    "hits": [
+     {
+      "entity": "variant",
+      "id": "16_4207285_T_C",
+      "name": "16_4207285_T_C"
+     },
+     {
+      "entity": "target",
+      "id": "ENSG00000185739",
+      "name": "SRL"
+     }
+    ],
+    "total": 2
+   }
+  }
+ },
+ "fetched_at_utc": "2026-12-23T16:36:59Z",
+ "http_status": 200,
+ "method": "POST",
+ "request_body": {
+  "query": "{ search(queryString: \"rs9924822\") { total hits { id name entity } } }"
+ },
+ "response_bytes": 163,
+ "sha256_response_body": "4428224f88de9c90b41008e57f39f5e4849a93fab0cdb59db83426ce0283e318",
+ "snapshot": "opentargets_search_rs9924822",
+ "source_url": "https://api.platform.opentargets.org/api/v4/graphql"
+}

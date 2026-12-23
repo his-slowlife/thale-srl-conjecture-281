@@ -1,0 +1,39 @@
+{
+ "content_type": "application/json",
+ "data": {
+  "_links": {
+   "genomic_contexts": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs9924822/genomic-contexts{?sort,direction}",
+    "templated": true
+   },
+   "self": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs9924822"
+   }
+  },
+  "alleles": "T/A/C (forward)",
+  "functional_class": "missense_variant",
+  "last_update_date": "2026-06-19T17:07:32.360+00:00",
+  "locations": [
+   {
+    "chromosome_name": "16",
+    "chromosome_position": 4207285,
+    "region": {
+     "name": "16p13.3"
+    }
+   }
+  ],
+  "mapped_genes": [
+   "SRL"
+  ],
+  "merged": 0,
+  "most_severe_consequence": "missense_variant",
+  "rs_id": "rs9924822"
+ },
+ "fetched_at_utc": "2026-12-23T16:38:24Z",
+ "http_status": 200,
+ "method": "GET",
+ "response_bytes": 586,
+ "sha256_response_body": "7502e865fddf088f50e1352eb8d09e6d498aa4179576f4f17ae28b73141cb698",
+ "snapshot": "gwas_catalog_snp_rs9924822",
+ "source_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs9924822"
+}

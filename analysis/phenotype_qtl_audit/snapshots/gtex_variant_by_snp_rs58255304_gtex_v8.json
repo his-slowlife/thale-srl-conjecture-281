@@ -1,0 +1,34 @@
+{
+ "content_type": "application/json",
+ "data": {
+  "data": [
+   {
+    "alt": "T",
+    "b37VariantId": "16_4256755_TC_T_b37",
+    "chromosome": "chr16",
+    "datasetId": "gtex_v8",
+    "maf01": true,
+    "pos": 4206754,
+    "ref": "TC",
+    "shorthand": null,
+    "snpId": "rs58255304",
+    "snpIdUpper": "RS58255304",
+    "variantId": "chr16_4206754_TC_T_b38"
+   }
+  ],
+  "paging_info": {
+   "maxItemsPerPage": 250,
+   "numberOfPages": 1,
+   "page": 0,
+   "totalNumberOfItems": 1
+  }
+ },
+ "fetched_at_utc": "2026-12-23T16:39:44Z",
+ "http_status": 200,
+ "method": "GET",
+ "note": "GTEx stores snpId '.' for this indel in v10.",
+ "response_bytes": 329,
+ "sha256_response_body": "21028643fbb96e0e1740ad461a41e7b7f4a080d714d28a847b3eea135d33b9c4",
+ "snapshot": "gtex_variant_by_snp_rs58255304_gtex_v8",
+ "source_url": "https://gtexportal.org/api/v2/dataset/variant?snpId=rs58255304&datasetId=gtex_v8"
+}

@@ -1,0 +1,47 @@
+{
+ "note": null,
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:39:44Z",
+   "http_status": 200,
+   "response_bytes": 742,
+   "sha256_response_body": "681a96b31d4e79347d5ab5238d23ed9cebfec0ea77f97d90af7040a1afa8e8bd",
+   "source_url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?variantId=chr16_4206754_TC_T_b38&datasetId=gtex_v8&page=0&itemsPerPage=1000"
+  }
+ ],
+ "rows": [
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v8",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 0.0941764,
+   "ontologyId": "UBERON:0006566",
+   "pValue": 5.08369e-06,
+   "pos": 4206754,
+   "snpId": "rs58255304",
+   "snpIdUpper": "RS58255304",
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "variantId": "chr16_4206754_TC_T_b38"
+  },
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v8",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 0.175104,
+   "ontologyId": "UBERON:0000473",
+   "pValue": 4.72566e-06,
+   "pos": 4206754,
+   "snpId": "rs58255304",
+   "snpIdUpper": "RS58255304",
+   "tissueSiteDetailId": "Testis",
+   "variantId": "chr16_4206754_TC_T_b38"
+  }
+ ],
+ "snapshot": "gtex_singleTissueEqtl_variant_chr16_4206754_TC_T_b38_gtex_v8",
+ "source_url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?variantId=chr16_4206754_TC_T_b38&datasetId=gtex_v8",
+ "totalNumberOfItems": 2
+}

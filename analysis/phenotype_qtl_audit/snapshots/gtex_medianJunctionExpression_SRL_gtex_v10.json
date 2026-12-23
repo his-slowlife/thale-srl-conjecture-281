@@ -1,0 +1,4337 @@
+{
+ "note": null,
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:39:43Z",
+   "http_status": 200,
+   "response_bytes": 95234,
+   "sha256_response_body": "8ab35bdf40e736873f0b73738d852857f317f61143278d32630d15793f6508a0",
+   "source_url": "https://gtexportal.org/api/v2/expression/medianJunctionExpression?gencodeId=ENSG00000185739.13&datasetId=gtex_v10&page=0&itemsPerPage=1000"
+  }
+ ],
+ "rows": [
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 5.0,
+   "ontologyId": "UBERON:0002190",
+   "tissueSiteDetailId": "Adipose_Subcutaneous",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 5.0,
+   "ontologyId": "UBERON:0002190",
+   "tissueSiteDetailId": "Adipose_Subcutaneous",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0002190",
+   "tissueSiteDetailId": "Adipose_Subcutaneous",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 4.0,
+   "ontologyId": "UBERON:0002190",
+   "tissueSiteDetailId": "Adipose_Subcutaneous",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002190",
+   "tissueSiteDetailId": "Adipose_Subcutaneous",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002190",
+   "tissueSiteDetailId": "Adipose_Subcutaneous",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0002190",
+   "tissueSiteDetailId": "Adipose_Subcutaneous",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002190",
+   "tissueSiteDetailId": "Adipose_Subcutaneous",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 7.0,
+   "ontologyId": "UBERON:0010414",
+   "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 6.0,
+   "ontologyId": "UBERON:0010414",
+   "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 4.0,
+   "ontologyId": "UBERON:0010414",
+   "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 4.0,
+   "ontologyId": "UBERON:0010414",
+   "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0010414",
+   "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0010414",
+   "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0010414",
+   "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0010414",
+   "tissueSiteDetailId": "Adipose_Visceral_Omentum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0002369",
+   "tissueSiteDetailId": "Adrenal_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0002369",
+   "tissueSiteDetailId": "Adrenal_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002369",
+   "tissueSiteDetailId": "Adrenal_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002369",
+   "tissueSiteDetailId": "Adrenal_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002369",
+   "tissueSiteDetailId": "Adrenal_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002369",
+   "tissueSiteDetailId": "Adrenal_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002369",
+   "tissueSiteDetailId": "Adrenal_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002369",
+   "tissueSiteDetailId": "Adrenal_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001496",
+   "tissueSiteDetailId": "Artery_Aorta",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001496",
+   "tissueSiteDetailId": "Artery_Aorta",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001496",
+   "tissueSiteDetailId": "Artery_Aorta",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001496",
+   "tissueSiteDetailId": "Artery_Aorta",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001496",
+   "tissueSiteDetailId": "Artery_Aorta",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001496",
+   "tissueSiteDetailId": "Artery_Aorta",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001496",
+   "tissueSiteDetailId": "Artery_Aorta",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001496",
+   "tissueSiteDetailId": "Artery_Aorta",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 20.0,
+   "ontologyId": "UBERON:0001621",
+   "tissueSiteDetailId": "Artery_Coronary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 18.0,
+   "ontologyId": "UBERON:0001621",
+   "tissueSiteDetailId": "Artery_Coronary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 14.0,
+   "ontologyId": "UBERON:0001621",
+   "tissueSiteDetailId": "Artery_Coronary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 15.0,
+   "ontologyId": "UBERON:0001621",
+   "tissueSiteDetailId": "Artery_Coronary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001621",
+   "tissueSiteDetailId": "Artery_Coronary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001621",
+   "tissueSiteDetailId": "Artery_Coronary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 10.0,
+   "ontologyId": "UBERON:0001621",
+   "tissueSiteDetailId": "Artery_Coronary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001621",
+   "tissueSiteDetailId": "Artery_Coronary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 39.0,
+   "ontologyId": "UBERON:0007610",
+   "tissueSiteDetailId": "Artery_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 36.0,
+   "ontologyId": "UBERON:0007610",
+   "tissueSiteDetailId": "Artery_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 29.0,
+   "ontologyId": "UBERON:0007610",
+   "tissueSiteDetailId": "Artery_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 29.0,
+   "ontologyId": "UBERON:0007610",
+   "tissueSiteDetailId": "Artery_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0007610",
+   "tissueSiteDetailId": "Artery_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0007610",
+   "tissueSiteDetailId": "Artery_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 20.0,
+   "ontologyId": "UBERON:0007610",
+   "tissueSiteDetailId": "Artery_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0007610",
+   "tissueSiteDetailId": "Artery_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 6.0,
+   "ontologyId": "UBERON:0001255",
+   "tissueSiteDetailId": "Bladder",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 4.0,
+   "ontologyId": "UBERON:0001255",
+   "tissueSiteDetailId": "Bladder",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0001255",
+   "tissueSiteDetailId": "Bladder",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0001255",
+   "tissueSiteDetailId": "Bladder",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001255",
+   "tissueSiteDetailId": "Bladder",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001255",
+   "tissueSiteDetailId": "Bladder",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0001255",
+   "tissueSiteDetailId": "Bladder",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001255",
+   "tissueSiteDetailId": "Bladder",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001876",
+   "tissueSiteDetailId": "Brain_Amygdala",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001876",
+   "tissueSiteDetailId": "Brain_Amygdala",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001876",
+   "tissueSiteDetailId": "Brain_Amygdala",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001876",
+   "tissueSiteDetailId": "Brain_Amygdala",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001876",
+   "tissueSiteDetailId": "Brain_Amygdala",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001876",
+   "tissueSiteDetailId": "Brain_Amygdala",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001876",
+   "tissueSiteDetailId": "Brain_Amygdala",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001876",
+   "tissueSiteDetailId": "Brain_Amygdala",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0009835",
+   "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0009835",
+   "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009835",
+   "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009835",
+   "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009835",
+   "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009835",
+   "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009835",
+   "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009835",
+   "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001873",
+   "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001873",
+   "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001873",
+   "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001873",
+   "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001873",
+   "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001873",
+   "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001873",
+   "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001873",
+   "tissueSiteDetailId": "Brain_Caudate_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002037",
+   "tissueSiteDetailId": "Brain_Cerebellum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001870",
+   "tissueSiteDetailId": "Brain_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001870",
+   "tissueSiteDetailId": "Brain_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001870",
+   "tissueSiteDetailId": "Brain_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001870",
+   "tissueSiteDetailId": "Brain_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001870",
+   "tissueSiteDetailId": "Brain_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001870",
+   "tissueSiteDetailId": "Brain_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001870",
+   "tissueSiteDetailId": "Brain_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001870",
+   "tissueSiteDetailId": "Brain_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0009834",
+   "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0009834",
+   "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009834",
+   "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009834",
+   "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009834",
+   "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009834",
+   "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009834",
+   "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0009834",
+   "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001954",
+   "tissueSiteDetailId": "Brain_Hippocampus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001954",
+   "tissueSiteDetailId": "Brain_Hippocampus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001954",
+   "tissueSiteDetailId": "Brain_Hippocampus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001954",
+   "tissueSiteDetailId": "Brain_Hippocampus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001954",
+   "tissueSiteDetailId": "Brain_Hippocampus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001954",
+   "tissueSiteDetailId": "Brain_Hippocampus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001954",
+   "tissueSiteDetailId": "Brain_Hippocampus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001954",
+   "tissueSiteDetailId": "Brain_Hippocampus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001898",
+   "tissueSiteDetailId": "Brain_Hypothalamus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001898",
+   "tissueSiteDetailId": "Brain_Hypothalamus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001898",
+   "tissueSiteDetailId": "Brain_Hypothalamus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001898",
+   "tissueSiteDetailId": "Brain_Hypothalamus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001898",
+   "tissueSiteDetailId": "Brain_Hypothalamus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001898",
+   "tissueSiteDetailId": "Brain_Hypothalamus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001898",
+   "tissueSiteDetailId": "Brain_Hypothalamus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001898",
+   "tissueSiteDetailId": "Brain_Hypothalamus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001882",
+   "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001882",
+   "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001882",
+   "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.5,
+   "ontologyId": "UBERON:0001882",
+   "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001882",
+   "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001882",
+   "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001882",
+   "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001882",
+   "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001874",
+   "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001874",
+   "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001874",
+   "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001874",
+   "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001874",
+   "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001874",
+   "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001874",
+   "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001874",
+   "tissueSiteDetailId": "Brain_Putamen_basal_ganglia",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0006469",
+   "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006469",
+   "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006469",
+   "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0006469",
+   "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006469",
+   "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006469",
+   "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006469",
+   "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006469",
+   "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0002038",
+   "tissueSiteDetailId": "Brain_Substantia_nigra",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0002038",
+   "tissueSiteDetailId": "Brain_Substantia_nigra",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0002038",
+   "tissueSiteDetailId": "Brain_Substantia_nigra",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0002038",
+   "tissueSiteDetailId": "Brain_Substantia_nigra",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002038",
+   "tissueSiteDetailId": "Brain_Substantia_nigra",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002038",
+   "tissueSiteDetailId": "Brain_Substantia_nigra",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0002038",
+   "tissueSiteDetailId": "Brain_Substantia_nigra",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002038",
+   "tissueSiteDetailId": "Brain_Substantia_nigra",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 4.0,
+   "ontologyId": "UBERON:0008367",
+   "tissueSiteDetailId": "Breast_Mammary_Tissue",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0008367",
+   "tissueSiteDetailId": "Breast_Mammary_Tissue",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0008367",
+   "tissueSiteDetailId": "Breast_Mammary_Tissue",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0008367",
+   "tissueSiteDetailId": "Breast_Mammary_Tissue",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0008367",
+   "tissueSiteDetailId": "Breast_Mammary_Tissue",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0008367",
+   "tissueSiteDetailId": "Breast_Mammary_Tissue",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0008367",
+   "tissueSiteDetailId": "Breast_Mammary_Tissue",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0008367",
+   "tissueSiteDetailId": "Breast_Mammary_Tissue",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0000572",
+   "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0000572",
+   "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0000572",
+   "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0000572",
+   "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0000572",
+   "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0000572",
+   "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0000572",
+   "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0000572",
+   "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0002009",
+   "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0002009",
+   "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0002009",
+   "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0002009",
+   "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0002009",
+   "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0002009",
+   "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0002009",
+   "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "EFO:0002009",
+   "tissueSiteDetailId": "Cells_Cultured_fibroblasts",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0012249",
+   "tissueSiteDetailId": "Cervix_Ectocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0012249",
+   "tissueSiteDetailId": "Cervix_Ectocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0012249",
+   "tissueSiteDetailId": "Cervix_Ectocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0012249",
+   "tissueSiteDetailId": "Cervix_Ectocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0012249",
+   "tissueSiteDetailId": "Cervix_Ectocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0012249",
+   "tissueSiteDetailId": "Cervix_Ectocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0012249",
+   "tissueSiteDetailId": "Cervix_Ectocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0012249",
+   "tissueSiteDetailId": "Cervix_Ectocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 9.5,
+   "ontologyId": "UBERON:0000458",
+   "tissueSiteDetailId": "Cervix_Endocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 8.5,
+   "ontologyId": "UBERON:0000458",
+   "tissueSiteDetailId": "Cervix_Endocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 3.5,
+   "ontologyId": "UBERON:0000458",
+   "tissueSiteDetailId": "Cervix_Endocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 4.0,
+   "ontologyId": "UBERON:0000458",
+   "tissueSiteDetailId": "Cervix_Endocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000458",
+   "tissueSiteDetailId": "Cervix_Endocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0000458",
+   "tissueSiteDetailId": "Cervix_Endocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 2.5,
+   "ontologyId": "UBERON:0000458",
+   "tissueSiteDetailId": "Cervix_Endocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000458",
+   "tissueSiteDetailId": "Cervix_Endocervix",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0001159",
+   "tissueSiteDetailId": "Colon_Sigmoid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0001159",
+   "tissueSiteDetailId": "Colon_Sigmoid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001159",
+   "tissueSiteDetailId": "Colon_Sigmoid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0001159",
+   "tissueSiteDetailId": "Colon_Sigmoid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001159",
+   "tissueSiteDetailId": "Colon_Sigmoid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001159",
+   "tissueSiteDetailId": "Colon_Sigmoid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001159",
+   "tissueSiteDetailId": "Colon_Sigmoid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001159",
+   "tissueSiteDetailId": "Colon_Sigmoid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0001157",
+   "tissueSiteDetailId": "Colon_Transverse",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0001157",
+   "tissueSiteDetailId": "Colon_Transverse",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0001157",
+   "tissueSiteDetailId": "Colon_Transverse",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0001157",
+   "tissueSiteDetailId": "Colon_Transverse",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001157",
+   "tissueSiteDetailId": "Colon_Transverse",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001157",
+   "tissueSiteDetailId": "Colon_Transverse",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001157",
+   "tissueSiteDetailId": "Colon_Transverse",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001157",
+   "tissueSiteDetailId": "Colon_Transverse",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0004550",
+   "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0004550",
+   "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0004550",
+   "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0004550",
+   "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0004550",
+   "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0004550",
+   "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0004550",
+   "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0004550",
+   "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0006920",
+   "tissueSiteDetailId": "Esophagus_Mucosa",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0006920",
+   "tissueSiteDetailId": "Esophagus_Mucosa",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006920",
+   "tissueSiteDetailId": "Esophagus_Mucosa",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0006920",
+   "tissueSiteDetailId": "Esophagus_Mucosa",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006920",
+   "tissueSiteDetailId": "Esophagus_Mucosa",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006920",
+   "tissueSiteDetailId": "Esophagus_Mucosa",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006920",
+   "tissueSiteDetailId": "Esophagus_Mucosa",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006920",
+   "tissueSiteDetailId": "Esophagus_Mucosa",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0004648",
+   "tissueSiteDetailId": "Esophagus_Muscularis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0004648",
+   "tissueSiteDetailId": "Esophagus_Muscularis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0004648",
+   "tissueSiteDetailId": "Esophagus_Muscularis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0004648",
+   "tissueSiteDetailId": "Esophagus_Muscularis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0004648",
+   "tissueSiteDetailId": "Esophagus_Muscularis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0004648",
+   "tissueSiteDetailId": "Esophagus_Muscularis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0004648",
+   "tissueSiteDetailId": "Esophagus_Muscularis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0004648",
+   "tissueSiteDetailId": "Esophagus_Muscularis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 8.5,
+   "ontologyId": "UBERON:0003889",
+   "tissueSiteDetailId": "Fallopian_Tube",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 8.0,
+   "ontologyId": "UBERON:0003889",
+   "tissueSiteDetailId": "Fallopian_Tube",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 5.0,
+   "ontologyId": "UBERON:0003889",
+   "tissueSiteDetailId": "Fallopian_Tube",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 8.0,
+   "ontologyId": "UBERON:0003889",
+   "tissueSiteDetailId": "Fallopian_Tube",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0003889",
+   "tissueSiteDetailId": "Fallopian_Tube",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0003889",
+   "tissueSiteDetailId": "Fallopian_Tube",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0003889",
+   "tissueSiteDetailId": "Fallopian_Tube",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0003889",
+   "tissueSiteDetailId": "Fallopian_Tube",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 259.0,
+   "ontologyId": "UBERON:0006631",
+   "tissueSiteDetailId": "Heart_Atrial_Appendage",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 205.5,
+   "ontologyId": "UBERON:0006631",
+   "tissueSiteDetailId": "Heart_Atrial_Appendage",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 154.0,
+   "ontologyId": "UBERON:0006631",
+   "tissueSiteDetailId": "Heart_Atrial_Appendage",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 171.0,
+   "ontologyId": "UBERON:0006631",
+   "tissueSiteDetailId": "Heart_Atrial_Appendage",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 14.0,
+   "ontologyId": "UBERON:0006631",
+   "tissueSiteDetailId": "Heart_Atrial_Appendage",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006631",
+   "tissueSiteDetailId": "Heart_Atrial_Appendage",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 115.0,
+   "ontologyId": "UBERON:0006631",
+   "tissueSiteDetailId": "Heart_Atrial_Appendage",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 14.0,
+   "ontologyId": "UBERON:0006631",
+   "tissueSiteDetailId": "Heart_Atrial_Appendage",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 314.0,
+   "ontologyId": "UBERON:0006566",
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 247.0,
+   "ontologyId": "UBERON:0006566",
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 181.0,
+   "ontologyId": "UBERON:0006566",
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 198.0,
+   "ontologyId": "UBERON:0006566",
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 6.0,
+   "ontologyId": "UBERON:0006566",
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006566",
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 122.0,
+   "ontologyId": "UBERON:0006566",
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 14.0,
+   "ontologyId": "UBERON:0006566",
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001225",
+   "tissueSiteDetailId": "Kidney_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001225",
+   "tissueSiteDetailId": "Kidney_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001225",
+   "tissueSiteDetailId": "Kidney_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001225",
+   "tissueSiteDetailId": "Kidney_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001225",
+   "tissueSiteDetailId": "Kidney_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001225",
+   "tissueSiteDetailId": "Kidney_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001225",
+   "tissueSiteDetailId": "Kidney_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001225",
+   "tissueSiteDetailId": "Kidney_Cortex",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001293",
+   "tissueSiteDetailId": "Kidney_Medulla",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001293",
+   "tissueSiteDetailId": "Kidney_Medulla",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.5,
+   "ontologyId": "UBERON:0001293",
+   "tissueSiteDetailId": "Kidney_Medulla",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.5,
+   "ontologyId": "UBERON:0001293",
+   "tissueSiteDetailId": "Kidney_Medulla",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001293",
+   "tissueSiteDetailId": "Kidney_Medulla",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001293",
+   "tissueSiteDetailId": "Kidney_Medulla",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0001293",
+   "tissueSiteDetailId": "Kidney_Medulla",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001293",
+   "tissueSiteDetailId": "Kidney_Medulla",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001114",
+   "tissueSiteDetailId": "Liver",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001114",
+   "tissueSiteDetailId": "Liver",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001114",
+   "tissueSiteDetailId": "Liver",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001114",
+   "tissueSiteDetailId": "Liver",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001114",
+   "tissueSiteDetailId": "Liver",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001114",
+   "tissueSiteDetailId": "Liver",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001114",
+   "tissueSiteDetailId": "Liver",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001114",
+   "tissueSiteDetailId": "Liver",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0008952",
+   "tissueSiteDetailId": "Lung",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0008952",
+   "tissueSiteDetailId": "Lung",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0008952",
+   "tissueSiteDetailId": "Lung",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0008952",
+   "tissueSiteDetailId": "Lung",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0008952",
+   "tissueSiteDetailId": "Lung",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0008952",
+   "tissueSiteDetailId": "Lung",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0008952",
+   "tissueSiteDetailId": "Lung",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0008952",
+   "tissueSiteDetailId": "Lung",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0006330",
+   "tissueSiteDetailId": "Minor_Salivary_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0006330",
+   "tissueSiteDetailId": "Minor_Salivary_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0006330",
+   "tissueSiteDetailId": "Minor_Salivary_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0006330",
+   "tissueSiteDetailId": "Minor_Salivary_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006330",
+   "tissueSiteDetailId": "Minor_Salivary_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006330",
+   "tissueSiteDetailId": "Minor_Salivary_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0006330",
+   "tissueSiteDetailId": "Minor_Salivary_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0006330",
+   "tissueSiteDetailId": "Minor_Salivary_Gland",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 633.0,
+   "ontologyId": "UBERON:0011907",
+   "tissueSiteDetailId": "Muscle_Skeletal",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 568.0,
+   "ontologyId": "UBERON:0011907",
+   "tissueSiteDetailId": "Muscle_Skeletal",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 457.0,
+   "ontologyId": "UBERON:0011907",
+   "tissueSiteDetailId": "Muscle_Skeletal",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 501.0,
+   "ontologyId": "UBERON:0011907",
+   "tissueSiteDetailId": "Muscle_Skeletal",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 46.0,
+   "ontologyId": "UBERON:0011907",
+   "tissueSiteDetailId": "Muscle_Skeletal",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0011907",
+   "tissueSiteDetailId": "Muscle_Skeletal",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 315.0,
+   "ontologyId": "UBERON:0011907",
+   "tissueSiteDetailId": "Muscle_Skeletal",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 45.0,
+   "ontologyId": "UBERON:0011907",
+   "tissueSiteDetailId": "Muscle_Skeletal",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 4.0,
+   "ontologyId": "UBERON:0001323",
+   "tissueSiteDetailId": "Nerve_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 4.0,
+   "ontologyId": "UBERON:0001323",
+   "tissueSiteDetailId": "Nerve_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0001323",
+   "tissueSiteDetailId": "Nerve_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0001323",
+   "tissueSiteDetailId": "Nerve_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001323",
+   "tissueSiteDetailId": "Nerve_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001323",
+   "tissueSiteDetailId": "Nerve_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0001323",
+   "tissueSiteDetailId": "Nerve_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001323",
+   "tissueSiteDetailId": "Nerve_Tibial",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000992",
+   "tissueSiteDetailId": "Ovary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000992",
+   "tissueSiteDetailId": "Ovary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000992",
+   "tissueSiteDetailId": "Ovary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000992",
+   "tissueSiteDetailId": "Ovary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000992",
+   "tissueSiteDetailId": "Ovary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000992",
+   "tissueSiteDetailId": "Ovary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000992",
+   "tissueSiteDetailId": "Ovary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000992",
+   "tissueSiteDetailId": "Ovary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001150",
+   "tissueSiteDetailId": "Pancreas",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001150",
+   "tissueSiteDetailId": "Pancreas",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001150",
+   "tissueSiteDetailId": "Pancreas",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001150",
+   "tissueSiteDetailId": "Pancreas",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001150",
+   "tissueSiteDetailId": "Pancreas",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001150",
+   "tissueSiteDetailId": "Pancreas",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001150",
+   "tissueSiteDetailId": "Pancreas",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001150",
+   "tissueSiteDetailId": "Pancreas",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000007",
+   "tissueSiteDetailId": "Pituitary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000007",
+   "tissueSiteDetailId": "Pituitary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000007",
+   "tissueSiteDetailId": "Pituitary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000007",
+   "tissueSiteDetailId": "Pituitary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000007",
+   "tissueSiteDetailId": "Pituitary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000007",
+   "tissueSiteDetailId": "Pituitary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000007",
+   "tissueSiteDetailId": "Pituitary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000007",
+   "tissueSiteDetailId": "Pituitary",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0002367",
+   "tissueSiteDetailId": "Prostate",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0002367",
+   "tissueSiteDetailId": "Prostate",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0002367",
+   "tissueSiteDetailId": "Prostate",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0002367",
+   "tissueSiteDetailId": "Prostate",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002367",
+   "tissueSiteDetailId": "Prostate",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002367",
+   "tissueSiteDetailId": "Prostate",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0002367",
+   "tissueSiteDetailId": "Prostate",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002367",
+   "tissueSiteDetailId": "Prostate",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0036149",
+   "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0036149",
+   "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0036149",
+   "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0036149",
+   "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0036149",
+   "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0036149",
+   "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0036149",
+   "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0036149",
+   "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:8480050",
+   "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:8480050",
+   "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:8480050",
+   "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:8480050",
+   "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:8480050",
+   "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:8480050",
+   "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:8480050",
+   "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:8480050",
+   "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 4.0,
+   "ontologyId": "UBERON:0001211",
+   "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0001211",
+   "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 2.5,
+   "ontologyId": "UBERON:0001211",
+   "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0001211",
+   "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001211",
+   "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001211",
+   "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0001211",
+   "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0001211",
+   "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0002106",
+   "tissueSiteDetailId": "Spleen",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0002106",
+   "tissueSiteDetailId": "Spleen",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 1.5,
+   "ontologyId": "UBERON:0002106",
+   "tissueSiteDetailId": "Spleen",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0002106",
+   "tissueSiteDetailId": "Spleen",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002106",
+   "tissueSiteDetailId": "Spleen",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0002106",
+   "tissueSiteDetailId": "Spleen",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002106",
+   "tissueSiteDetailId": "Spleen",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002106",
+   "tissueSiteDetailId": "Spleen",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0000945",
+   "tissueSiteDetailId": "Stomach",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0000945",
+   "tissueSiteDetailId": "Stomach",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000945",
+   "tissueSiteDetailId": "Stomach",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000945",
+   "tissueSiteDetailId": "Stomach",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000945",
+   "tissueSiteDetailId": "Stomach",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000945",
+   "tissueSiteDetailId": "Stomach",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000945",
+   "tissueSiteDetailId": "Stomach",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000945",
+   "tissueSiteDetailId": "Stomach",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0000473",
+   "tissueSiteDetailId": "Testis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0000473",
+   "tissueSiteDetailId": "Testis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000473",
+   "tissueSiteDetailId": "Testis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0000473",
+   "tissueSiteDetailId": "Testis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000473",
+   "tissueSiteDetailId": "Testis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000473",
+   "tissueSiteDetailId": "Testis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000473",
+   "tissueSiteDetailId": "Testis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000473",
+   "tissueSiteDetailId": "Testis",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 5.0,
+   "ontologyId": "UBERON:0002046",
+   "tissueSiteDetailId": "Thyroid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 4.0,
+   "ontologyId": "UBERON:0002046",
+   "tissueSiteDetailId": "Thyroid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0002046",
+   "tissueSiteDetailId": "Thyroid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0002046",
+   "tissueSiteDetailId": "Thyroid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002046",
+   "tissueSiteDetailId": "Thyroid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002046",
+   "tissueSiteDetailId": "Thyroid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0002046",
+   "tissueSiteDetailId": "Thyroid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0002046",
+   "tissueSiteDetailId": "Thyroid",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 8.0,
+   "ontologyId": "UBERON:0000995",
+   "tissueSiteDetailId": "Uterus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 6.0,
+   "ontologyId": "UBERON:0000995",
+   "tissueSiteDetailId": "Uterus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 5.0,
+   "ontologyId": "UBERON:0000995",
+   "tissueSiteDetailId": "Uterus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 6.0,
+   "ontologyId": "UBERON:0000995",
+   "tissueSiteDetailId": "Uterus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000995",
+   "tissueSiteDetailId": "Uterus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000995",
+   "tissueSiteDetailId": "Uterus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 3.0,
+   "ontologyId": "UBERON:0000995",
+   "tissueSiteDetailId": "Uterus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000995",
+   "tissueSiteDetailId": "Uterus",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0000996",
+   "tissueSiteDetailId": "Vagina",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000996",
+   "tissueSiteDetailId": "Vagina",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 2.0,
+   "ontologyId": "UBERON:0000996",
+   "tissueSiteDetailId": "Vagina",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 1.0,
+   "ontologyId": "UBERON:0000996",
+   "tissueSiteDetailId": "Vagina",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000996",
+   "tissueSiteDetailId": "Vagina",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000996",
+   "tissueSiteDetailId": "Vagina",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000996",
+   "tissueSiteDetailId": "Vagina",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0000996",
+   "tissueSiteDetailId": "Vagina",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4192965-4195552:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0013756",
+   "tissueSiteDetailId": "Whole_Blood",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4195787-4197798:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0013756",
+   "tissueSiteDetailId": "Whole_Blood",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4197916-4203165:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0013756",
+   "tissueSiteDetailId": "Whole_Blood",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4203262-4204532:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0013756",
+   "tissueSiteDetailId": "Whole_Blood",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4206726:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0013756",
+   "tissueSiteDetailId": "Whole_Blood",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4239633:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0013756",
+   "tissueSiteDetailId": "Whole_Blood",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4204635-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0013756",
+   "tissueSiteDetailId": "Whole_Blood",
+   "unit": "read count"
+  },
+  {
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "junctionId": "chr16:4208105-4242006:-",
+   "median": 0.0,
+   "ontologyId": "UBERON:0013756",
+   "tissueSiteDetailId": "Whole_Blood",
+   "unit": "read count"
+  }
+ ],
+ "snapshot": "gtex_medianJunctionExpression_SRL_gtex_v10",
+ "source_url": "https://gtexportal.org/api/v2/expression/medianJunctionExpression?gencodeId=ENSG00000185739.13&datasetId=gtex_v10",
+ "totalNumberOfItems": 432
+}

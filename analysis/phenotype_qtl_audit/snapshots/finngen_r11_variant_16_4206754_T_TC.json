@@ -1,0 +1,12 @@
+{
+ "content_type": "text/html; charset=utf-8",
+ "data": null,
+ "fetched_at_utc": "2026-12-23T16:39:12Z",
+ "http_status": 404,
+ "method": "GET",
+ "response_bytes": 207,
+ "response_text_excerpt": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+ "sha256_response_body": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+ "snapshot": "finngen_r11_variant_16_4206754_T_TC",
+ "source_url": "https://r11.finngen.fi/api/variant/16:4206754:T:TC"
+}

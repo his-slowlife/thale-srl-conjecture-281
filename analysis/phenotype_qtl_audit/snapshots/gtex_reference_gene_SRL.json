@@ -1,0 +1,37 @@
+{
+ "content_type": "application/json",
+ "data": {
+  "data": [
+   {
+    "chromosome": "chr16",
+    "dataSource": "HAVANA",
+    "description": "sarcalumenin [Source:HGNC Symbol;Acc:HGNC:11295]",
+    "end": 4242080,
+    "entrezGeneId": 6345,
+    "gencodeId": "ENSG00000185739.13",
+    "gencodeVersion": "v39",
+    "geneStatus": "",
+    "geneSymbol": "SRL",
+    "geneSymbolUpper": "SRL",
+    "geneType": "protein coding",
+    "genomeBuild": "GRCh38/hg38",
+    "start": 4189374,
+    "strand": "-",
+    "tss": 4242080
+   }
+  ],
+  "paging_info": {
+   "maxItemsPerPage": 250,
+   "numberOfPages": 1,
+   "page": 0,
+   "totalNumberOfItems": 1
+  }
+ },
+ "fetched_at_utc": "2026-12-23T16:39:42Z",
+ "http_status": 200,
+ "method": "GET",
+ "response_bytes": 456,
+ "sha256_response_body": "bb52ec4896c922ce59511bf3131d57b091570316473389310a12e37f248fe89d",
+ "snapshot": "gtex_reference_gene_SRL",
+ "source_url": "https://gtexportal.org/api/v2/reference/gene?geneId=SRL&gencodeVersion=v39&genomeBuild=GRCh38%2Fhg38"
+}

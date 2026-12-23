@@ -1,0 +1,2609 @@
+{
+ "note": null,
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:39:42Z",
+   "http_status": 200,
+   "response_bytes": 45024,
+   "sha256_response_body": "3c28ddbf96caebd152943b0e9fb3a65d118fe171174430e107b46a1292803843",
+   "source_url": "https://gtexportal.org/api/v2/dataset/tissueSiteDetail?datasetId=gtex_v10&page=0&itemsPerPage=1000"
+  }
+ ],
+ "rows": [
+  {
+   "colorHex": "FF6600",
+   "colorRgb": "255,102,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 17562,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.5,
+     "ageMin": 21,
+     "count": 232
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.1,
+     "ageMin": 21,
+     "count": 479
+    },
+    "totalCount": 711
+   },
+   "expressedGeneCount": 25667,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0002190",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0002190",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.6,
+     "ageMin": 21,
+     "count": 233
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.1,
+     "ageMin": 21,
+     "count": 481
+    },
+    "totalCount": 714
+   },
+   "sGeneCount": 6288,
+   "samplingSite": "Subcutaneous tissue beneath the leg's skin sample.",
+   "tissueSite": "Adipose Tissue",
+   "tissueSiteDetail": "Adipose - Subcutaneous",
+   "tissueSiteDetailAbbr": "ADPSBQ",
+   "tissueSiteDetailId": "Adipose_Subcutaneous"
+  },
+  {
+   "colorHex": "FFAA00",
+   "colorRgb": "255,170,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 14496,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 50.6,
+     "ageMin": 21,
+     "count": 179
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.9,
+     "ageMin": 21,
+     "count": 405
+    },
+    "totalCount": 584
+   },
+   "expressedGeneCount": 25760,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0010414",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0010414",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 50.7,
+     "ageMin": 21,
+     "count": 180
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.0,
+     "ageMin": 21,
+     "count": 407
+    },
+    "totalCount": 587
+   },
+   "sGeneCount": 5335,
+   "samplingSite": "Adipose tissue on the large fold of parietal peritoneum that hangs down from the greater curvature of the stomach, passing in front of the small intestines.",
+   "tissueSite": "Adipose Tissue",
+   "tissueSiteDetail": "Adipose - Visceral (Omentum)",
+   "tissueSiteDetailAbbr": "ADPVSC",
+   "tissueSiteDetailId": "Adipose_Visceral_Omentum"
+  },
+  {
+   "colorHex": "33DD33",
+   "colorRgb": "51,221,51",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 10451,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.6,
+     "ageMin": 21,
+     "count": 111
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 51.7,
+     "ageMin": 21,
+     "count": 184
+    },
+    "totalCount": 295
+   },
+   "expressedGeneCount": 24747,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0002369",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0002369",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.6,
+     "ageMin": 21,
+     "count": 111
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 51.7,
+     "ageMin": 21,
+     "count": 184
+    },
+    "totalCount": 295
+   },
+   "sGeneCount": 3298,
+   "samplingSite": "Left, followed by the right if necessary for sufficient aliquots.",
+   "tissueSite": "Adrenal Gland",
+   "tissueSiteDetail": "Adrenal Gland",
+   "tissueSiteDetailAbbr": "ADRNLG",
+   "tissueSiteDetailId": "Adrenal_Gland"
+  },
+  {
+   "colorHex": "FF5555",
+   "colorRgb": "255,85,85",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 14650,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.6,
+     "ageMin": 21,
+     "count": 164
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.6,
+     "ageMin": 21,
+     "count": 308
+    },
+    "totalCount": 472
+   },
+   "expressedGeneCount": 24990,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0001496",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001496",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.6,
+     "ageMin": 21,
+     "count": 164
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.6,
+     "ageMin": 21,
+     "count": 308
+    },
+    "totalCount": 472
+   },
+   "sGeneCount": 4704,
+   "samplingSite": "Ascending aorta or other thoracic regions (nonatherosclerotic).",
+   "tissueSite": "Blood Vessel",
+   "tissueSiteDetail": "Artery - Aorta",
+   "tissueSiteDetailAbbr": "ARTAORT",
+   "tissueSiteDetailId": "Artery_Aorta"
+  },
+  {
+   "colorHex": "FFAA99",
+   "colorRgb": "255,170,153",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 8705,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 53.1,
+     "ageMin": 21,
+     "count": 100
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 54.2,
+     "ageMin": 21,
+     "count": 168
+    },
+    "totalCount": 268
+   },
+   "expressedGeneCount": 25675,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0001621",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001621",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 53.1,
+     "ageMin": 21,
+     "count": 100
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 54.2,
+     "ageMin": 21,
+     "count": 168
+    },
+    "totalCount": 268
+   },
+   "sGeneCount": 3164,
+   "samplingSite": "Left and right, noncalcific regions only.",
+   "tissueSite": "Blood Vessel",
+   "tissueSiteDetail": "Artery - Coronary",
+   "tissueSiteDetailAbbr": "ARTCRN",
+   "tissueSiteDetailId": "Artery_Coronary"
+  },
+  {
+   "colorHex": "FF0000",
+   "colorRgb": "255,0,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 17138,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.9,
+     "ageMin": 21,
+     "count": 219
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.1,
+     "ageMin": 20,
+     "count": 470
+    },
+    "totalCount": 689
+   },
+   "expressedGeneCount": 24253,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0007610",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0007610",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.0,
+     "ageMin": 21,
+     "count": 220
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.1,
+     "ageMin": 20,
+     "count": 471
+    },
+    "totalCount": 691
+   },
+   "sGeneCount": 5817,
+   "samplingSite": "Left Tibial. Peripheral tibial artery from gastrocnemius region",
+   "tissueSite": "Blood Vessel",
+   "tissueSiteDetail": "Artery - Tibial",
+   "tissueSiteDetailAbbr": "ARTTBL",
+   "tissueSiteDetailId": "Artery_Tibial"
+  },
+  {
+   "colorHex": "AA0000",
+   "colorRgb": "170,0,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 1685,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 69,
+     "ageMean": 44.4,
+     "ageMin": 22,
+     "count": 29
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 47.2,
+     "ageMin": 21,
+     "count": 48
+    },
+    "totalCount": 77
+   },
+   "expressedGeneCount": 26767,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0001255",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001255",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 69,
+     "ageMean": 44.4,
+     "ageMin": 22,
+     "count": 29
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 47.2,
+     "ageMin": 21,
+     "count": 48
+    },
+    "totalCount": 77
+   },
+   "sGeneCount": 949,
+   "samplingSite": "Central posterior urinary bladder, trimming from the outer wall if necessary.",
+   "tissueSite": "Bladder",
+   "tissueSiteDetail": "Bladder",
+   "tissueSiteDetailAbbr": "BLDDER",
+   "tissueSiteDetailId": "Bladder"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 6510,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.5,
+     "ageMin": 28,
+     "count": 51
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 59.0,
+     "ageMin": 20,
+     "count": 129
+    },
+    "totalCount": 180
+   },
+   "expressedGeneCount": 24991,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0001876",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001876",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.7,
+     "ageMin": 28,
+     "count": 52
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 59.0,
+     "ageMin": 20,
+     "count": 129
+    },
+    "totalCount": 181
+   },
+   "sGeneCount": 1640,
+   "samplingSite": "Amygdala (sampled at Miami Brain Bank and preserved as fresh frozen tissue).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Amygdala",
+   "tissueSiteDetailAbbr": "BRNAMY",
+   "tissueSiteDetailId": "Brain_Amygdala"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 9490,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 56.9,
+     "ageMin": 24,
+     "count": 56
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.3,
+     "ageMin": 20,
+     "count": 177
+    },
+    "totalCount": 233
+   },
+   "expressedGeneCount": 25420,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0009835",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0009835",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 56.9,
+     "ageMin": 24,
+     "count": 56
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.3,
+     "ageMin": 20,
+     "count": 177
+    },
+    "totalCount": 233
+   },
+   "sGeneCount": 2350,
+   "samplingSite": "Anterior cingulate cortex (sampled at Miami Brain Bank and preserved as fresh frozen tissue).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Anterior qcingulate cortex (BA24)",
+   "tissueSiteDetailAbbr": "BRNACC",
+   "tissueSiteDetailId": "Brain_Anterior_cingulate_cortex_BA24"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 12719,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.2,
+     "ageMin": 24,
+     "count": 75
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.9,
+     "ageMin": 20,
+     "count": 223
+    },
+    "totalCount": 298
+   },
+   "expressedGeneCount": 25768,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0001873",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001873",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.3,
+     "ageMin": 24,
+     "count": 76
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.9,
+     "ageMin": 20,
+     "count": 224
+    },
+    "totalCount": 300
+   },
+   "sGeneCount": 3102,
+   "samplingSite": "Caudate (sampled at Miami Brain Bank and preserved as fresh frozen tissue).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Caudate (basal ganglia)",
+   "tissueSiteDetailAbbr": "BRNCDT",
+   "tissueSiteDetailId": "Brain_Caudate_basal_ganglia"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 14092,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.1,
+     "ageMin": 24,
+     "count": 74
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.4,
+     "ageMin": 20,
+     "count": 202
+    },
+    "totalCount": 276
+   },
+   "expressedGeneCount": 26170,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0002037",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0002037",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.2,
+     "ageMin": 24,
+     "count": 75
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.4,
+     "ageMin": 20,
+     "count": 202
+    },
+    "totalCount": 277
+   },
+   "sGeneCount": 3893,
+   "samplingSite": "Cerebellar hemisphere (sampled at Miami Brain Bank and preserved as fresh frozen tissue).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Cerebellar Hemisphere",
+   "tissueSiteDetailAbbr": "BRNCHB",
+   "tissueSiteDetailId": "Brain_Cerebellar_Hemisphere"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 14182,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 58.0,
+     "ageMin": 24,
+     "count": 71
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 57.8,
+     "ageMin": 20,
+     "count": 193
+    },
+    "totalCount": 264
+   },
+   "expressedGeneCount": 26696,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0002037",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0002037",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 58.1,
+     "ageMin": 24,
+     "count": 72
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 57.9,
+     "ageMin": 20,
+     "count": 194
+    },
+    "totalCount": 266
+   },
+   "sGeneCount": 3748,
+   "samplingSite": "Right cerebellum (sampled at donor collection site and preserved in PAXgene fixative).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Cerebellum",
+   "tissueSiteDetailAbbr": "BRNCHA",
+   "tissueSiteDetailId": "Brain_Cerebellum"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 12746,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.9,
+     "ageMin": 24,
+     "count": 75
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.3,
+     "ageMin": 20,
+     "count": 193
+    },
+    "totalCount": 268
+   },
+   "expressedGeneCount": 26134,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0001870",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001870",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.9,
+     "ageMin": 24,
+     "count": 75
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.4,
+     "ageMin": 20,
+     "count": 195
+    },
+    "totalCount": 270
+   },
+   "sGeneCount": 3109,
+   "samplingSite": "Right cerebral frontal pole cortex (sampled at donor collection site and preserved in PAXgene fixative).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Cortex",
+   "tissueSiteDetailAbbr": "BRNCTXA",
+   "tissueSiteDetailId": "Brain_Cortex"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 12429,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 58.1,
+     "ageMin": 28,
+     "count": 67
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.8,
+     "ageMin": 20,
+     "count": 201
+    },
+    "totalCount": 268
+   },
+   "expressedGeneCount": 25884,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0009834",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0009834",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 58.2,
+     "ageMin": 28,
+     "count": 68
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.8,
+     "ageMin": 20,
+     "count": 201
+    },
+    "totalCount": 269
+   },
+   "sGeneCount": 3005,
+   "samplingSite": "Right cerebral frontal pole cortex (sampled at Miami Brain Bank and preserved as fresh frozen tissue).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Frontal Cortex (BA9)",
+   "tissueSiteDetailAbbr": "BRNCTXB",
+   "tissueSiteDetailId": "Brain_Frontal_Cortex_BA9"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 9344,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.9,
+     "ageMin": 28,
+     "count": 64
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.9,
+     "ageMin": 20,
+     "count": 190
+    },
+    "totalCount": 254
+   },
+   "expressedGeneCount": 25468,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0001954",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001954",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 58.0,
+     "ageMin": 28,
+     "count": 65
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.9,
+     "ageMin": 20,
+     "count": 190
+    },
+    "totalCount": 255
+   },
+   "sGeneCount": 2290,
+   "samplingSite": "Hippocampus (sampled at Miami Brain Bank and preserved as fresh frozen tissue).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Hippocampus",
+   "tissueSiteDetailAbbr": "BRNHPP",
+   "tissueSiteDetailId": "Brain_Hippocampus"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 9238,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 58.1,
+     "ageMin": 28,
+     "count": 63
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.8,
+     "ageMin": 20,
+     "count": 193
+    },
+    "totalCount": 256
+   },
+   "expressedGeneCount": 26212,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0001898",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001898",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 58.2,
+     "ageMin": 28,
+     "count": 64
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.8,
+     "ageMin": 20,
+     "count": 193
+    },
+    "totalCount": 257
+   },
+   "sGeneCount": 2633,
+   "samplingSite": "Hypothalamus (sampled at Miami Brain Bank and preserved as fresh frozen tissue).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Hypothalamus",
+   "tissueSiteDetailAbbr": "BRNHPT",
+   "tissueSiteDetailId": "Brain_Hypothalamus"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 12026,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.2,
+     "ageMin": 24,
+     "count": 72
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.6,
+     "ageMin": 20,
+     "count": 212
+    },
+    "totalCount": 284
+   },
+   "expressedGeneCount": 25926,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0001882",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001882",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.3,
+     "ageMin": 24,
+     "count": 73
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.6,
+     "ageMin": 20,
+     "count": 212
+    },
+    "totalCount": 285
+   },
+   "sGeneCount": 3120,
+   "samplingSite": "Nucleus accumbens basal ganglia (sampled at Miami Brain Bank and preserved as fresh frozen tissue).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Nucleus accumbens (basal ganglia)",
+   "tissueSiteDetailAbbr": "BRNNCC",
+   "tissueSiteDetailId": "Brain_Nucleus_accumbens_basal_ganglia"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 10406,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 58.7,
+     "ageMin": 28,
+     "count": 60
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.4,
+     "ageMin": 20,
+     "count": 193
+    },
+    "totalCount": 253
+   },
+   "expressedGeneCount": 24915,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0001874",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001874",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 58.8,
+     "ageMin": 28,
+     "count": 61
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.4,
+     "ageMin": 20,
+     "count": 193
+    },
+    "totalCount": 254
+   },
+   "sGeneCount": 2445,
+   "samplingSite": "Putamen basal ganglia (sampled at Miami Brain Bank and preserved as fresh frozen tissue).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Putamen (basal ganglia)",
+   "tissueSiteDetailAbbr": "BRNPTM",
+   "tissueSiteDetailId": "Brain_Putamen_basal_ganglia"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 8584,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.9,
+     "ageMin": 28,
+     "count": 68
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 59.6,
+     "ageMin": 23,
+     "count": 135
+    },
+    "totalCount": 203
+   },
+   "expressedGeneCount": 25721,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0006469",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0006469",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.9,
+     "ageMin": 28,
+     "count": 68
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 59.7,
+     "ageMin": 23,
+     "count": 136
+    },
+    "totalCount": 204
+   },
+   "sGeneCount": 2112,
+   "samplingSite": "Spinal cord (sampled at Miami Brain Bank and preserved as fresh frozen tissue).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Spinal cord (cervical c-1)",
+   "tissueSiteDetailAbbr": "BRNSPC",
+   "tissueSiteDetailId": "Brain_Spinal_cord_cervical_c-1"
+  },
+  {
+   "colorHex": "EEEE00",
+   "colorRgb": "238,238,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 6402,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 55.9,
+     "ageMin": 24,
+     "count": 50
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 59.6,
+     "ageMin": 20,
+     "count": 133
+    },
+    "totalCount": 183
+   },
+   "expressedGeneCount": 25195,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0002038",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0002038",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 55.9,
+     "ageMin": 24,
+     "count": 50
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 59.6,
+     "ageMin": 20,
+     "count": 133
+    },
+    "totalCount": 183
+   },
+   "sGeneCount": 1711,
+   "samplingSite": "Substantia nigra (sampled at Miami Brain Bank and preserved as fresh frozen tissue).",
+   "tissueSite": "Brain",
+   "tissueSiteDetail": "Brain - Substantia nigra",
+   "tissueSiteDetailAbbr": "BRNSNG",
+   "tissueSiteDetailId": "Brain_Substantia_nigra"
+  },
+  {
+   "colorHex": "33CCCC",
+   "colorRgb": "51,204,204",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 13415,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.1,
+     "ageMin": 21,
+     "count": 177
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.0,
+     "ageMin": 20,
+     "count": 334
+    },
+    "totalCount": 511
+   },
+   "expressedGeneCount": 26887,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0008367",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0008367",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.2,
+     "ageMin": 21,
+     "count": 178
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.1,
+     "ageMin": 20,
+     "count": 336
+    },
+    "totalCount": 514
+   },
+   "sGeneCount": 5332,
+   "samplingSite": "Central breast subareolar region of the right breast, 1-2 cm under the skin surface of nipple region.",
+   "tissueSite": "Breast",
+   "tissueSiteDetail": "Breast - Mammary Tissue",
+   "tissueSiteDetailAbbr": "BREAST",
+   "tissueSiteDetailId": "Breast_Mammary_Tissue"
+  },
+  {
+   "colorHex": "AAEEFF",
+   "colorRgb": "170,238,255",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 17205,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.4,
+     "ageMin": 21,
+     "count": 215
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.8,
+     "ageMin": 20,
+     "count": 434
+    },
+    "totalCount": 649
+   },
+   "expressedGeneCount": 22633,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "EFO:0002009",
+   "ontologyIri": "http://purl.obolibrary.org/obo/EFO_0002009",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.5,
+     "ageMin": 21,
+     "count": 216
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.9,
+     "ageMin": 20,
+     "count": 436
+    },
+    "totalCount": 652
+   },
+   "sGeneCount": 5915,
+   "samplingSite": "Cultured primary fibroblasts.",
+   "tissueSite": "Skin",
+   "tissueSiteDetail": "Cells - Cultured fibroblasts",
+   "tissueSiteDetailAbbr": "FIBRBLS",
+   "tissueSiteDetailId": "Cells_Cultured_fibroblasts"
+  },
+  {
+   "colorHex": "CC66FF",
+   "colorRgb": "204,102,255",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 12428,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.2,
+     "ageMin": 21,
+     "count": 112
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 50.2,
+     "ageMin": 21,
+     "count": 214
+    },
+    "totalCount": 326
+   },
+   "expressedGeneCount": 23578,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "EFO:0000572",
+   "ontologyIri": "http://purl.obolibrary.org/obo/EFO_0000572",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.2,
+     "ageMin": 21,
+     "count": 112
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 50.3,
+     "ageMin": 21,
+     "count": 215
+    },
+    "totalCount": 327
+   },
+   "sGeneCount": 4980,
+   "samplingSite": "Transformed lymphocytes.",
+   "tissueSite": "Blood Vessel",
+   "tissueSiteDetail": "Cells - EBV-transformed lymphocytes",
+   "tissueSiteDetailAbbr": "LCL",
+   "tissueSiteDetailId": "Cells_EBV-transformed_lymphocytes"
+  },
+  {
+   "colorHex": "FFCCCC",
+   "colorRgb": "255,204,204",
+   "datasetId": "gtex_v10",
+   "eGeneCount": null,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 0
+   },
+   "expressedGeneCount": 27736,
+   "hasEGenes": false,
+   "hasSGenes": false,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0012249",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0012249",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 68,
+     "ageMean": 45.2,
+     "ageMin": 23,
+     "count": 24
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 24
+   },
+   "sGeneCount": null,
+   "samplingSite": "Ectocervix (squamous) from uterus. Bivalve uterus along the endocervical canal to open uterus and cervix from external os to fundus.",
+   "tissueSite": "Cervix Uteri",
+   "tissueSiteDetail": "Cervix - Ectocervix",
+   "tissueSiteDetailAbbr": "CVXECT",
+   "tissueSiteDetailId": "Cervix_Ectocervix"
+  },
+  {
+   "colorHex": "CCAADD",
+   "colorRgb": "204,170,221",
+   "datasetId": "gtex_v10",
+   "eGeneCount": null,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 0
+   },
+   "expressedGeneCount": 27682,
+   "hasEGenes": false,
+   "hasSGenes": false,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0000458",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0000458",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 69,
+     "ageMean": 48.3,
+     "ageMin": 21,
+     "count": 23
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 23
+   },
+   "sGeneCount": null,
+   "samplingSite": "Endocervix (glandular) from uterus. Bivalve uterus along the endocervical canal to open uterus and cervix from external os to fundus.",
+   "tissueSite": "Cervix Uteri",
+   "tissueSiteDetail": "Cervix - Endocervix",
+   "tissueSiteDetailAbbr": "CVSEND",
+   "tissueSiteDetailId": "Cervix_Endocervix"
+  },
+  {
+   "colorHex": "EEBB77",
+   "colorRgb": "238,187,119",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 13218,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.2,
+     "ageMin": 21,
+     "count": 151
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.7,
+     "ageMin": 20,
+     "count": 267
+    },
+    "totalCount": 418
+   },
+   "expressedGeneCount": 25506,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0001159",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001159",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.2,
+     "ageMin": 21,
+     "count": 151
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.7,
+     "ageMin": 20,
+     "count": 268
+    },
+    "totalCount": 419
+   },
+   "sGeneCount": 4324,
+   "samplingSite": "Sigmoid colon, Obtain muscularis only; discard mucosa.",
+   "tissueSite": "Colon",
+   "tissueSiteDetail": "Colon - Sigmoid",
+   "tissueSiteDetailAbbr": "CLNSGM",
+   "tissueSiteDetailId": "Colon_Sigmoid"
+  },
+  {
+   "colorHex": "CC9955",
+   "colorRgb": "204,153,85",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 14020,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 48.3,
+     "ageMin": 21,
+     "count": 172
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 50.1,
+     "ageMin": 21,
+     "count": 306
+    },
+    "totalCount": 478
+   },
+   "expressedGeneCount": 26488,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0001157",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001157",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 48.3,
+     "ageMin": 21,
+     "count": 172
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 50.2,
+     "ageMin": 21,
+     "count": 307
+    },
+    "totalCount": 479
+   },
+   "sGeneCount": 4709,
+   "samplingSite": "Transverse, Full thickness: mucosa and muscularis",
+   "tissueSite": "Colon",
+   "tissueSiteDetail": "Colon - Transverse",
+   "tissueSiteDetailAbbr": "CLNTRN",
+   "tissueSiteDetailId": "Colon_Transverse"
+  },
+  {
+   "colorHex": "8B7355",
+   "colorRgb": "139,115,85",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 12729,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.3,
+     "ageMin": 21,
+     "count": 137
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 50.9,
+     "ageMin": 20,
+     "count": 266
+    },
+    "totalCount": 403
+   },
+   "expressedGeneCount": 25106,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0004550",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0004550",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.3,
+     "ageMin": 21,
+     "count": 137
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 50.9,
+     "ageMin": 20,
+     "count": 266
+    },
+    "totalCount": 403
+   },
+   "sGeneCount": 4318,
+   "samplingSite": "Muscularis propria in the lowest portion of the esophagus just proximal to the stomach.",
+   "tissueSite": "Esophagus",
+   "tissueSiteDetail": "Esophagus - Gastroesophageal Junction",
+   "tissueSiteDetailAbbr": "ESPGEJ",
+   "tissueSiteDetailId": "Esophagus_Gastroesophageal_Junction"
+  },
+  {
+   "colorHex": "552200",
+   "colorRgb": "85,34,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 16470,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.3,
+     "ageMin": 21,
+     "count": 215
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 51.2,
+     "ageMin": 20,
+     "count": 399
+    },
+    "totalCount": 614
+   },
+   "expressedGeneCount": 24758,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0006920",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0006920",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.3,
+     "ageMin": 21,
+     "count": 215
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 51.2,
+     "ageMin": 20,
+     "count": 399
+    },
+    "totalCount": 614
+   },
+   "sGeneCount": 4944,
+   "samplingSite": "Squamous region (distal/lower third), at least 4 cm above gastroesophageal junction.",
+   "tissueSite": "Esophagus",
+   "tissueSiteDetail": "Esophagus - Mucosa",
+   "tissueSiteDetailAbbr": "ESPMCS",
+   "tissueSiteDetailId": "Esophagus_Mucosa"
+  },
+  {
+   "colorHex": "BB9988",
+   "colorRgb": "187,153,136",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 15924,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 50.1,
+     "ageMin": 21,
+     "count": 193
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 50.4,
+     "ageMin": 20,
+     "count": 368
+    },
+    "totalCount": 561
+   },
+   "expressedGeneCount": 24783,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0004648",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0004648",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 50.1,
+     "ageMin": 21,
+     "count": 193
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 50.4,
+     "ageMin": 20,
+     "count": 368
+    },
+    "totalCount": 561
+   },
+   "sGeneCount": 5163,
+   "samplingSite": "Squamous region (distal/lower third), at least 4 cm above gastroesophageal junction.",
+   "tissueSite": "Esophagus",
+   "tissueSiteDetail": "Esophagus - Muscularis",
+   "tissueSiteDetailAbbr": "ESPMSL",
+   "tissueSiteDetailId": "Esophagus_Muscularis"
+  },
+  {
+   "colorHex": "FFCCCC",
+   "colorRgb": "255,204,204",
+   "datasetId": "gtex_v10",
+   "eGeneCount": null,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 0
+   },
+   "expressedGeneCount": 28113,
+   "hasEGenes": false,
+   "hasSGenes": false,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0003889",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0003889",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 69,
+     "ageMean": 44.8,
+     "ageMin": 21,
+     "count": 29
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 29
+   },
+   "sGeneCount": null,
+   "samplingSite": "Left (and right if needed for sufficient aliquots) starting at, and to include, fimbriated end.",
+   "tissueSite": "Fallopian Tube",
+   "tissueSiteDetail": "Fallopian Tube",
+   "tissueSiteDetailAbbr": "FLLPNT",
+   "tissueSiteDetailId": "Fallopian_Tube"
+  },
+  {
+   "colorHex": "9900FF",
+   "colorRgb": "153,0,255",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 13035,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 55.3,
+     "ageMin": 21,
+     "count": 142
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 56.7,
+     "ageMin": 20,
+     "count": 318
+    },
+    "totalCount": 460
+   },
+   "expressedGeneCount": 24082,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0006631",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0006631",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 55.3,
+     "ageMin": 21,
+     "count": 143
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 56.7,
+     "ageMin": 20,
+     "count": 318
+    },
+    "totalCount": 461
+   },
+   "sGeneCount": 4111,
+   "samplingSite": "Right atrial appendage, tip (if fatty or discolored, take more proximally)",
+   "tissueSite": "Heart",
+   "tissueSiteDetail": "Heart - Atrial Appendage",
+   "tissueSiteDetailAbbr": "HRTAA",
+   "tissueSiteDetailId": "Heart_Atrial_Appendage"
+  },
+  {
+   "colorHex": "660099",
+   "colorRgb": "102,0,153",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 11070,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 53.4,
+     "ageMin": 21,
+     "count": 143
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 55.5,
+     "ageMin": 20,
+     "count": 307
+    },
+    "totalCount": 450
+   },
+   "expressedGeneCount": 21954,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0006566",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0006566",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 53.4,
+     "ageMin": 21,
+     "count": 144
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 55.5,
+     "ageMin": 20,
+     "count": 308
+    },
+    "totalCount": 452
+   },
+   "sGeneCount": 3027,
+   "samplingSite": "Anterior left ventricle, 1 cm above apex and 1 cm from left anterior descending coronary artery.",
+   "tissueSite": "Heart",
+   "tissueSiteDetail": "Heart - Left Ventricle",
+   "tissueSiteDetailAbbr": "HRTLV",
+   "tissueSiteDetailId": "Heart_Left_Ventricle"
+  },
+  {
+   "colorHex": "22FFDD",
+   "colorRgb": "34,255,221",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 2718,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.3,
+     "ageMin": 30,
+     "count": 24
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 56.8,
+     "ageMin": 27,
+     "count": 79
+    },
+    "totalCount": 103
+   },
+   "expressedGeneCount": 25752,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0001225",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001225",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.3,
+     "ageMin": 30,
+     "count": 24
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 57.0,
+     "ageMin": 27,
+     "count": 80
+    },
+    "totalCount": 104
+   },
+   "sGeneCount": 1061,
+   "samplingSite": "Left kidney cortex.",
+   "tissueSite": "Kidney",
+   "tissueSiteDetail": "Kidney - Cortex",
+   "tissueSiteDetailAbbr": "KDNCTX",
+   "tissueSiteDetailId": "Kidney_Cortex"
+  },
+  {
+   "colorHex": "33FFC2",
+   "colorRgb": "51,255,194",
+   "datasetId": "gtex_v10",
+   "eGeneCount": null,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 0
+   },
+   "expressedGeneCount": 26625,
+   "hasEGenes": false,
+   "hasSGenes": false,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0001293",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001293",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 59,
+     "ageMean": 59.0,
+     "ageMin": 59,
+     "count": 1
+    },
+    "male": {
+     "ageMax": 68,
+     "ageMean": 44.0,
+     "ageMin": 22,
+     "count": 10
+    },
+    "totalCount": 11
+   },
+   "sGeneCount": null,
+   "samplingSite": "Left kidney medulla adjacent to Cortex.",
+   "tissueSite": "Kidney",
+   "tissueSiteDetail": "Kidney - Medulla",
+   "tissueSiteDetailAbbr": "KDNMDL",
+   "tissueSiteDetailId": "Kidney_Medulla"
+  },
+  {
+   "colorHex": "AABB66",
+   "colorRgb": "170,187,102",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 7453,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 55.1,
+     "ageMin": 21,
+     "count": 77
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 54.8,
+     "ageMin": 21,
+     "count": 184
+    },
+    "totalCount": 261
+   },
+   "expressedGeneCount": 22946,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0001114",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001114",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 55.2,
+     "ageMin": 21,
+     "count": 78
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 54.8,
+     "ageMin": 21,
+     "count": 184
+    },
+    "totalCount": 262
+   },
+   "sGeneCount": 2072,
+   "samplingSite": "Central right lobe, 1 cm below capsule.",
+   "tissueSite": "Liver",
+   "tissueSiteDetail": "Liver",
+   "tissueSiteDetailAbbr": "LIVER",
+   "tissueSiteDetailId": "Liver"
+  },
+  {
+   "colorHex": "99FF00",
+   "colorRgb": "153,255,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 16312,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 53.5,
+     "ageMin": 21,
+     "count": 189
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 54.0,
+     "ageMin": 21,
+     "count": 412
+    },
+    "totalCount": 601
+   },
+   "expressedGeneCount": 27267,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0008952",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0008952",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 53.5,
+     "ageMin": 21,
+     "count": 190
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 54.1,
+     "ageMin": 21,
+     "count": 414
+    },
+    "totalCount": 604
+   },
+   "sGeneCount": 5910,
+   "samplingSite": "Inferior segment of left upper lobe, 1 cm below the pleural surface.",
+   "tissueSite": "Lung",
+   "tissueSiteDetail": "Lung",
+   "tissueSiteDetailAbbr": "LUNG",
+   "tissueSiteDetailId": "Lung"
+  },
+  {
+   "colorHex": "99BB88",
+   "colorRgb": "153,187,136",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 7263,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 68,
+     "ageMean": 52.0,
+     "ageMin": 24,
+     "count": 51
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 51.6,
+     "ageMin": 21,
+     "count": 129
+    },
+    "totalCount": 180
+   },
+   "expressedGeneCount": 26644,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0006330",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0006330",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 68,
+     "ageMean": 52.3,
+     "ageMin": 24,
+     "count": 52
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 51.6,
+     "ageMin": 21,
+     "count": 129
+    },
+    "totalCount": 181
+   },
+   "sGeneCount": 2496,
+   "samplingSite": "Inner surface of lower lip.",
+   "tissueSite": "Salivary Gland",
+   "tissueSiteDetail": "Minor Salivary Gland",
+   "tissueSiteDetailAbbr": "SLVRYG",
+   "tissueSiteDetailId": "Minor_Salivary_Gland"
+  },
+  {
+   "colorHex": "AAAAFF",
+   "colorRgb": "170,170,255",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 14957,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.4,
+     "ageMin": 21,
+     "count": 265
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.1,
+     "ageMin": 20,
+     "count": 551
+    },
+    "totalCount": 816
+   },
+   "expressedGeneCount": 21747,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0011907",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0011907",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.4,
+     "ageMin": 21,
+     "count": 266
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.2,
+     "ageMin": 20,
+     "count": 552
+    },
+    "totalCount": 818
+   },
+   "sGeneCount": 4964,
+   "samplingSite": "The gastrocnemius muscle, 2 cm below the patella.",
+   "tissueSite": "Muscle",
+   "tissueSiteDetail": "Muscle - Skeletal",
+   "tissueSiteDetailAbbr": "MSCLSK",
+   "tissueSiteDetailId": "Muscle_Skeletal"
+  },
+  {
+   "colorHex": "FFD700",
+   "colorRgb": "255,215,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 20101,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.0,
+     "ageMin": 21,
+     "count": 210
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.9,
+     "ageMin": 20,
+     "count": 457
+    },
+    "totalCount": 667
+   },
+   "expressedGeneCount": 27107,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0001323",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001323",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.1,
+     "ageMin": 21,
+     "count": 211
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.0,
+     "ageMin": 20,
+     "count": 459
+    },
+    "totalCount": 670
+   },
+   "sGeneCount": 6590,
+   "samplingSite": "Left tibial. Peripheral tibial nerve from gastrocnemius region",
+   "tissueSite": "Nerve",
+   "tissueSiteDetail": "Nerve - Tibial",
+   "tissueSiteDetailAbbr": "NERVET",
+   "tissueSiteDetailId": "Nerve_Tibial"
+  },
+  {
+   "colorHex": "FFAAFF",
+   "colorRgb": "255,170,255",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 6691,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 49.7,
+     "ageMin": 21,
+     "count": 192
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 192
+   },
+   "expressedGeneCount": 26354,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0000992",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0000992",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 49.8,
+     "ageMin": 21,
+     "count": 193
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 193
+   },
+   "sGeneCount": 2567,
+   "samplingSite": "Most normal regions of the left ovary (and right if necessary to obtain sufficient aliquots).",
+   "tissueSite": "Ovary",
+   "tissueSiteDetail": "Ovary",
+   "tissueSiteDetailAbbr": "OVARY",
+   "tissueSiteDetailId": "Ovary"
+  },
+  {
+   "colorHex": "995522",
+   "colorRgb": "153,85,34",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 11584,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.0,
+     "ageMin": 21,
+     "count": 139
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 49.9,
+     "ageMin": 21,
+     "count": 223
+    },
+    "totalCount": 362
+   },
+   "expressedGeneCount": 23198,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0001150",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001150",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 51.0,
+     "ageMin": 21,
+     "count": 139
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 49.9,
+     "ageMin": 21,
+     "count": 223
+    },
+    "totalCount": 362
+   },
+   "sGeneCount": 3046,
+   "samplingSite": "Mid-portion (not tail).",
+   "tissueSite": "Pancreas",
+   "tissueSiteDetail": "Pancreas",
+   "tissueSiteDetailAbbr": "PNCREAS",
+   "tissueSiteDetailId": "Pancreas"
+  },
+  {
+   "colorHex": "AAFF99",
+   "colorRgb": "170,255,153",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 12247,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.6,
+     "ageMin": 28,
+     "count": 84
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.9,
+     "ageMin": 20,
+     "count": 227
+    },
+    "totalCount": 311
+   },
+   "expressedGeneCount": 28168,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0000007",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0000007",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 57.6,
+     "ageMin": 28,
+     "count": 84
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 58.9,
+     "ageMin": 20,
+     "count": 229
+    },
+    "totalCount": 313
+   },
+   "sGeneCount": 4133,
+   "samplingSite": "Entire pituitary gland.",
+   "tissueSite": "Pituitary",
+   "tissueSiteDetail": "Pituitary",
+   "tissueSiteDetailAbbr": "PTTARY",
+   "tissueSiteDetailId": "Pituitary"
+  },
+  {
+   "colorHex": "DDDDDD",
+   "colorRgb": "221,221,221",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 9932,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 50.9,
+     "ageMin": 21,
+     "count": 281
+    },
+    "totalCount": 281
+   },
+   "expressedGeneCount": 27675,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0002367",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0002367",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 50.9,
+     "ageMin": 21,
+     "count": 282
+    },
+    "totalCount": 282
+   },
+   "sGeneCount": 3466,
+   "samplingSite": "Non-nodular region of representative region.",
+   "tissueSite": "Prostate",
+   "tissueSiteDetail": "Prostate",
+   "tissueSiteDetailAbbr": "PRSTTE",
+   "tissueSiteDetailId": "Prostate"
+  },
+  {
+   "colorHex": "0000FF",
+   "colorRgb": "0,0,255",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 17594,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.4,
+     "ageMin": 21,
+     "count": 205
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.2,
+     "ageMin": 20,
+     "count": 444
+    },
+    "totalCount": 649
+   },
+   "expressedGeneCount": 26219,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0036149",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0036149",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.5,
+     "ageMin": 21,
+     "count": 206
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.2,
+     "ageMin": 20,
+     "count": 445
+    },
+    "totalCount": 651
+   },
+   "sGeneCount": 5743,
+   "samplingSite": "Extension of the abdominal incision to the suprapubic area avoiding pubic hair. ",
+   "tissueSite": "Skin",
+   "tissueSiteDetail": "Skin - Not Sun Exposed (Suprapubic)",
+   "tissueSiteDetailAbbr": "SKINNS",
+   "tissueSiteDetailId": "Skin_Not_Sun_Exposed_Suprapubic"
+  },
+  {
+   "colorHex": "7777FF",
+   "colorRgb": "119,119,255",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 19291,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.3,
+     "ageMin": 21,
+     "count": 247
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.4,
+     "ageMin": 21,
+     "count": 504
+    },
+    "totalCount": 751
+   },
+   "expressedGeneCount": 26265,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0004264",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0004264",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.3,
+     "ageMin": 21,
+     "count": 248
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.4,
+     "ageMin": 21,
+     "count": 506
+    },
+    "totalCount": 754
+   },
+   "sGeneCount": 6415,
+   "samplingSite": "Left or right leg 2 cm below patella on medial side.",
+   "tissueSite": "Skin",
+   "tissueSiteDetail": "Skin - Sun Exposed (Lower leg)",
+   "tissueSiteDetailAbbr": "SKINS",
+   "tissueSiteDetailId": "Skin_Sun_Exposed_Lower_leg"
+  },
+  {
+   "colorHex": "555522",
+   "colorRgb": "85,85,34",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 8067,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 47.7,
+     "ageMin": 21,
+     "count": 72
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 47.6,
+     "ageMin": 21,
+     "count": 134
+    },
+    "totalCount": 206
+   },
+   "expressedGeneCount": 27299,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0001211",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0001211",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 47.7,
+     "ageMin": 21,
+     "count": 72
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 47.8,
+     "ageMin": 21,
+     "count": 135
+    },
+    "totalCount": 207
+   },
+   "sGeneCount": 2849,
+   "samplingSite": "Thickened mucosa corresponding to lymphoid nodules (Peyer Patches) just proximal to the ileocecal valve in the most distal part of the small intestine.",
+   "tissueSite": "Small Intestine",
+   "tissueSiteDetail": "Small Intestine - Terminal Ileum",
+   "tissueSiteDetailAbbr": "SNTTRM",
+   "tissueSiteDetailId": "Small_Intestine_Terminal_Ileum"
+  },
+  {
+   "colorHex": "778855",
+   "colorRgb": "119,136,85",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 13180,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 50.1,
+     "ageMin": 21,
+     "count": 101
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 49.7,
+     "ageMin": 21,
+     "count": 176
+    },
+    "totalCount": 277
+   },
+   "expressedGeneCount": 26595,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0002106",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0002106",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 50.1,
+     "ageMin": 21,
+     "count": 101
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 49.7,
+     "ageMin": 21,
+     "count": 176
+    },
+    "totalCount": 277
+   },
+   "sGeneCount": 3762,
+   "samplingSite": "Central region, 5 mm below capsule.",
+   "tissueSite": "Spleen",
+   "tissueSiteDetail": "Spleen",
+   "tissueSiteDetailAbbr": "SPLEEN",
+   "tissueSiteDetailId": "Spleen"
+  },
+  {
+   "colorHex": "FFDD99",
+   "colorRgb": "255,221,153",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 11221,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 49.0,
+     "ageMin": 21,
+     "count": 148
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 49.2,
+     "ageMin": 21,
+     "count": 259
+    },
+    "totalCount": 407
+   },
+   "expressedGeneCount": 25235,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0000945",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0000945",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 49.0,
+     "ageMin": 21,
+     "count": 148
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 49.2,
+     "ageMin": 21,
+     "count": 259
+    },
+    "totalCount": 407
+   },
+   "sGeneCount": 3622,
+   "samplingSite": "Body (Gently rinse mucosa with normal saline before aliquot preparation)",
+   "tissueSite": "Stomach",
+   "tissueSiteDetail": "Stomach",
+   "tissueSiteDetailAbbr": "STMACH",
+   "tissueSiteDetailId": "Stomach"
+  },
+  {
+   "colorHex": "AAAAAA",
+   "colorRgb": "170,170,170",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 22694,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.1,
+     "ageMin": 20,
+     "count": 413
+    },
+    "totalCount": 413
+   },
+   "expressedGeneCount": 37081,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0000473",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0000473",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.1,
+     "ageMin": 20,
+     "count": 414
+    },
+    "totalCount": 414
+   },
+   "sGeneCount": 10788,
+   "samplingSite": "Left testis (and right testis if necessary to obtain sufficient tissue for aliquots).",
+   "tissueSite": "Testis",
+   "tissueSiteDetail": "Testis",
+   "tissueSiteDetailAbbr": "TESTIS",
+   "tissueSiteDetailId": "Testis"
+  },
+  {
+   "colorHex": "6600",
+   "colorRgb": "0,102,0",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 19484,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.4,
+     "ageMin": 21,
+     "count": 224
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.4,
+     "ageMin": 20,
+     "count": 457
+    },
+    "totalCount": 681
+   },
+   "expressedGeneCount": 27173,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0002046",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0002046",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.4,
+     "ageMin": 21,
+     "count": 225
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 53.5,
+     "ageMin": 20,
+     "count": 459
+    },
+    "totalCount": 684
+   },
+   "sGeneCount": 6474,
+   "samplingSite": "Most grossly non-nodular normal regions from either side (whichever side is observed to be more normal).",
+   "tissueSite": "Thyroid",
+   "tissueSiteDetail": "Thyroid",
+   "tissueSiteDetailAbbr": "THYROID",
+   "tissueSiteDetailId": "Thyroid"
+  },
+  {
+   "colorHex": "FF66FF",
+   "colorRgb": "255,102,255",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 5030,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 47.9,
+     "ageMin": 21,
+     "count": 152
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 152
+   },
+   "expressedGeneCount": 26335,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": true,
+   "ontologyId": "UBERON:0000995",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0000995",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 48.1,
+     "ageMin": 21,
+     "count": 153
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 153
+   },
+   "sGeneCount": 2088,
+   "samplingSite": "Corpus. Bivalve uterus along endocervical canal to fundus.",
+   "tissueSite": "Uterus",
+   "tissueSiteDetail": "Uterus",
+   "tissueSiteDetailAbbr": "UTERUS",
+   "tissueSiteDetailId": "Uterus"
+  },
+  {
+   "colorHex": "FF5599",
+   "colorRgb": "255,85,153",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 4914,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 50.7,
+     "ageMin": 21,
+     "count": 170
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 170
+   },
+   "expressedGeneCount": 26952,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0000996",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0000996",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 50.7,
+     "ageMin": 21,
+     "count": 170
+    },
+    "male": {
+     "ageMax": null,
+     "ageMean": null,
+     "ageMin": null,
+     "count": 0
+    },
+    "totalCount": 170
+   },
+   "sGeneCount": 2021,
+   "samplingSite": "Anterior.",
+   "tissueSite": "Vagina",
+   "tissueSiteDetail": "Vagina",
+   "tissueSiteDetailAbbr": "VAGINA",
+   "tissueSiteDetailId": "Vagina"
+  },
+  {
+   "colorHex": "FF00BB",
+   "colorRgb": "255,0,187",
+   "datasetId": "gtex_v10",
+   "eGeneCount": 13903,
+   "eqtlSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.5,
+     "ageMin": 21,
+     "count": 261
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.9,
+     "ageMin": 20,
+     "count": 539
+    },
+    "totalCount": 800
+   },
+   "expressedGeneCount": 20993,
+   "hasEGenes": true,
+   "hasSGenes": true,
+   "mappedInHubmap": false,
+   "ontologyId": "UBERON:0013756",
+   "ontologyIri": "http://purl.obolibrary.org/obo/UBERON_0013756",
+   "rnaSeqSampleSummary": {
+    "female": {
+     "ageMax": 70,
+     "ageMean": 52.6,
+     "ageMin": 21,
+     "count": 262
+    },
+    "male": {
+     "ageMax": 70,
+     "ageMean": 52.9,
+     "ageMin": 20,
+     "count": 541
+    },
+    "totalCount": 803
+   },
+   "sGeneCount": 3650,
+   "samplingSite": "Femoral vein; subclavian vein and heart are other possible sites.",
+   "tissueSite": "Blood",
+   "tissueSiteDetail": "Whole Blood",
+   "tissueSiteDetailAbbr": "WHLBLD",
+   "tissueSiteDetailId": "Whole_Blood"
+  }
+ ],
+ "snapshot": "gtex_tissue_site_detail_v10",
+ "source_url": "https://gtexportal.org/api/v2/dataset/tissueSiteDetail?datasetId=gtex_v10",
+ "totalNumberOfItems": 54
+}

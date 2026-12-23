@@ -1,0 +1,19 @@
+{
+ "content_type": "application/json",
+ "data": [
+  {
+   "d_prime": "1.000000",
+   "population_name": "1000GENOMES:phase_3:FIN",
+   "r2": "0.979816",
+   "variation1": "rs58255304",
+   "variation2": "rs9924822"
+  }
+ ],
+ "fetched_at_utc": "2026-12-23T16:41:16Z",
+ "http_status": 200,
+ "method": "GET",
+ "response_bytes": 135,
+ "sha256_response_body": "d266031a0e9e9f5df29140ae4023466643a13b3e244128e4e49cf09080b5cab4",
+ "snapshot": "ensembl_ld_pairwise_FIN",
+ "source_url": "https://rest.ensembl.org/ld/human/pairwise/rs58255304/rs9924822?population_name=1000GENOMES:phase_3:FIN&content-type=application/json"
+}

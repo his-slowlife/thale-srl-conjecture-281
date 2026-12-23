@@ -1,0 +1,72 @@
+{
+ "content_type": "application/json; charset=utf-8",
+ "data": {
+  "data": {
+   "gene": {
+    "chrom": "16",
+    "gene_id": "ENSG00000185739",
+    "gnomad_constraint": {
+     "exp_lof": 39.51083893880029,
+     "exp_mis": 607.7593151213865,
+     "exp_syn": 237.37698272570026,
+     "flags": [],
+     "lof_z": 2.228309679707743,
+     "mis_z": 0.2726334869191827,
+     "obs_lof": 23,
+     "obs_mis": 592,
+     "obs_syn": 272,
+     "oe_lof": 0.5821187455833449,
+     "oe_lof_lower": 0.4188480720537604,
+     "oe_lof_upper": 0.8247201357140896,
+     "oe_mis": 0.9740698090028633,
+     "oe_mis_lower": 0.9107580948132074,
+     "oe_mis_upper": 1.0425429829126682,
+     "oe_syn": 1.1458566743781902,
+     "oe_syn_lower": 1.0380232706178785,
+     "oe_syn_upper": 1.2669045162043766,
+     "pLI": 0.00010474193100598153,
+     "syn_z": -1.3408461707916106
+    },
+    "start": 4189374,
+    "stop": 4242080,
+    "symbol": "SRL",
+    "transcripts": [
+     {
+      "chrom": "16",
+      "start": 4189374,
+      "stop": 4242080,
+      "strand": "-",
+      "transcript_id": "ENST00000399609",
+      "transcript_version": "7"
+     },
+     {
+      "chrom": "16",
+      "start": 4191810,
+      "stop": 4239743,
+      "strand": "-",
+      "transcript_id": "ENST00000537996",
+      "transcript_version": "1"
+     },
+     {
+      "chrom": "16",
+      "start": 4189374,
+      "stop": 4242075,
+      "strand": "-",
+      "transcript_id": "ENST00000572111",
+      "transcript_version": "1"
+     }
+    ]
+   }
+  }
+ },
+ "fetched_at_utc": "2026-12-23T16:41:30Z",
+ "http_status": 200,
+ "method": "POST",
+ "request_body": {
+  "query": "{ gene(gene_symbol: \"SRL\", reference_genome: GRCh38) { gene_id symbol chrom start stop\n  gnomad_constraint { exp_lof exp_mis exp_syn obs_lof obs_mis obs_syn oe_lof oe_lof_lower oe_lof_upper oe_mis oe_mis_lower oe_mis_upper oe_syn oe_syn_lower oe_syn_upper pLI lof_z mis_z syn_z flags }\n  transcripts { transcript_id transcript_version chrom start stop strand } } }"
+ },
+ "response_bytes": 1033,
+ "sha256_response_body": "7308ef34767fdddfe250e658e74602eb3ad7658cce23f55e0fcc2f655ee65370",
+ "snapshot": "gnomad_gene_SRL_constraint",
+ "source_url": "https://gnomad.broadinstitute.org/api"
+}

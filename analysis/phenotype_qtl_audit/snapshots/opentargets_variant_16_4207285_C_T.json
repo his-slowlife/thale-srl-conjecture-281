@@ -1,0 +1,20 @@
+{
+ "content_type": "application/json",
+ "data": {
+  "data": {
+   "variant": null
+  }
+ },
+ "fetched_at_utc": "2026-12-23T16:36:29Z",
+ "http_status": 200,
+ "method": "POST",
+ "note": "rs9924822_swapped",
+ "request_body": {
+  "query": "{ variant(variantId: \"16_4207285_C_T\") { id rsIds chromosome position referenceAllele alternateAllele variantDescription\n  mostSevereConsequence { id label }\n  alleleFrequencies { populationName alleleFrequency }\n  transcriptConsequences { transcriptId transcriptIndex isEnsemblCanonical impact codons aminoAcidChange\n     variantConsequences { id label } target { id approvedSymbol }\n     lofteePrediction uniprotAccessions } } }",
+  "variables": {}
+ },
+ "response_bytes": 25,
+ "sha256_response_body": "9445bde2e638533045a43727a871c8b1d1673d44ba80032e001106cdd834f94c",
+ "snapshot": "opentargets_variant_16_4207285_C_T",
+ "source_url": "https://api.platform.opentargets.org/api/v4/graphql"
+}

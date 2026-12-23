@@ -1,0 +1,3724 @@
+{
+ "content_type": "application/json",
+ "data": {
+  "data": {
+   "target": {
+    "associatedDiseases": {
+     "count": 193,
+     "rows": [
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.4950618809762488
+        },
+        {
+         "id": "europepmc",
+         "score": 0.07472482720642842
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.07472482720642842
+        },
+        {
+         "id": "genetic_association",
+         "score": 0.4950618809762488
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0004981",
+        "name": "atrial fibrillation"
+       },
+       "score": 0.3032347403592501
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.4626157743060561
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0.4626157743060561
+        }
+       ],
+       "disease": {
+        "id": "HP_0001537",
+        "name": "Umbilical hernia"
+       },
+       "score": 0.28123837666159834
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "crispr_screen",
+         "score": 0.44860791926591337
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "affected_pathway",
+         "score": 0.44860791926591337
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005559",
+        "name": "neurodegenerative disease"
+       },
+       "score": 0.2727225701742164
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.42744061636289615
+        },
+        {
+         "id": "europepmc",
+         "score": 0.06079307976116211
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.06079307976116211
+        },
+        {
+         "id": "genetic_association",
+         "score": 0.42744061636289615
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005045",
+        "name": "hypertrophic cardiomyopathy"
+       },
+       "score": 0.2617022141105219
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.3956915067550964
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0.3956915067550964
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0024647",
+        "name": "urolithiasis"
+       },
+       "score": 0.2405530533097699
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.3956915067550964
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0.3956915067550964
+        }
+       ],
+       "disease": {
+        "id": "EFO_0004329",
+        "name": "alcohol drinking"
+       },
+       "score": 0.2405530533097699
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.3524992264874119
+        },
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        },
+        {
+         "id": "genetic_association",
+         "score": 0.3524992264874119
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005044",
+        "name": "hypertensive disorder"
+       },
+       "score": 0.21521908555268351
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.3524992264874119
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0.3524992264874119
+        }
+       ],
+       "disease": {
+        "id": "GO_0009410",
+        "name": "response to xenobiotic stimulus"
+       },
+       "score": 0.21429513591597177
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.30295271461405476
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0.30295271461405476
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010811",
+        "name": "benign prostatic hyperplasia"
+       },
+       "score": 0.18417428543392814
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.30033853333366406
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0.30033853333366406
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005854",
+        "name": "mixed connective tissue disease"
+       },
+       "score": 0.18258504412303883
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.5972312155736565
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.5972312155736565
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0016830",
+        "name": "Emery-Dreifuss muscular dystrophy"
+       },
+       "score": 0.07261504984845021
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.5828908035366626
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.5828908035366626
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009710",
+        "name": "Thomsen and Becker disease"
+       },
+       "score": 0.0708714542229044
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.5736409675813355
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.5736409675813355
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0018940",
+        "name": "congenital myasthenic syndrome"
+       },
+       "score": 0.06974680219288468
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.560218362179069
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.560218362179069
+        }
+       ],
+       "disease": {
+        "id": "EFO_0700079",
+        "name": "congenital myasthenic syndromes with glycosylation defect"
+       },
+       "score": 0.0681147991512395
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.536421248845894
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.536421248845894
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011603",
+        "name": "GNE myopathy"
+       },
+       "score": 0.06522139953334125
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.5248874506578737
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.5248874506578737
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0021018",
+        "name": "autosomal dominant limb-girdle muscular dystrophy type 1D (DNAJB6)"
+       },
+       "score": 0.06381904930695431
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4907217398321005
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4907217398321005
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0859322",
+        "name": "myopathy with myalgia, increased serum creatine kinase, and with or without episodic rhabdomyolysis 1"
+       },
+       "score": 0.05966497174029826
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4881532322121914
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4881532322121914
+        }
+       ],
+       "disease": {
+        "id": "Orphanet_265",
+        "name": "Autosomal dominant limb-girdle muscular dystrophy type 1C"
+       },
+       "score": 0.05935267676308969
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4881532322121914
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4881532322121914
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0019947",
+        "name": "rippling muscle disease 2"
+       },
+       "score": 0.05935267676308969
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.48525036265359595
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.48525036265359595
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010870",
+        "name": "tibial muscular dystrophy"
+       },
+       "score": 0.058999728001865794
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.09379319823891155
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0.09379319823891155
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005310",
+        "name": "atrial flutter"
+       },
+       "score": 0.05701977381592639
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.45461065045397026
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.45461065045397026
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0013677",
+        "name": "Emery-Dreifuss muscular dystrophy 7, autosomal dominant"
+       },
+       "score": 0.055274363066643996
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4506591002694947
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4506591002694947
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0013291",
+        "name": "glycogen storage disease XV"
+       },
+       "score": 0.054793909255553885
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.44178331062436504
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.44178331062436504
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0014782",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2X"
+       },
+       "score": 0.05371473607987456
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4387892514461278
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4387892514461278
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011362",
+        "name": "myopathy, myofibrillar, 9, with early respiratory failure"
+       },
+       "score": 0.053350699923010114
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4380141396791729
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4380141396791729
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012693",
+        "name": "glycogen storage disease due to muscle and heart glycogen synthase deficiency"
+       },
+       "score": 0.05325645706006552
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.43187403862329565
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.43187403862329565
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008051",
+        "name": "tubular aggregate myopathy"
+       },
+       "score": 0.052509905753602426
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.42567314448765703
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.42567314448765703
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012237",
+        "name": "nemaline myopathy 6"
+       },
+       "score": 0.051755962850045634
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.42567314448765703
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.42567314448765703
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0015738",
+        "name": "childhood-onset nemaline myopathy"
+       },
+       "score": 0.051755962850045634
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.08488083261129717
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0.08488083261129717
+        }
+       ],
+       "disease": {
+        "id": "HP_0002619",
+        "name": "Varicose veins"
+       },
+       "score": 0.05160167227132439
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.42281586973888247
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.42281586973888247
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010311",
+        "name": "Becker muscular dystrophy"
+       },
+       "score": 0.051408557786642016
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4192290780329739
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4192290780329739
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0014179",
+        "name": "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia 3"
+       },
+       "score": 0.05097245355811408
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4192290780329739
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4192290780329739
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0000507",
+        "name": "inclusion body myopathy with Paget disease of bone and frontotemporal dementia"
+       },
+       "score": 0.05097245355811408
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4134537354556635
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4134537354556635
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009676",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2B"
+       },
+       "score": 0.05027025183421313
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4126026323390073
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4126026323390073
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0029133",
+        "name": "muscular dystrophy, limb-girdle, autosomal dominant 4"
+       },
+       "score": 0.05016676947490143
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4116299430628286
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4116299430628286
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0032853",
+        "name": "myopathy, distal, 6, adult-onset, autosomal dominant"
+       },
+       "score": 0.05004850392140232
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4115691499830675
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4115691499830675
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0007827",
+        "name": "inclusion body myositis"
+       },
+       "score": 0.05004111232430863
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4085294959950094
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4085294959950094
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0016103",
+        "name": "isolated asymptomatic elevation of creatine phosphokinase"
+       },
+       "score": 0.04967153246962393
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4085294959950094
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4085294959950094
+        }
+       ],
+       "disease": {
+        "id": "HP_0003236",
+        "name": "Elevated circulating creatine kinase activity"
+       },
+       "score": 0.04967153246962393
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4070096690009803
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4070096690009803
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0019949",
+        "name": "zebra body myopathy"
+       },
+       "score": 0.04948674254228157
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4056114281664736
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4056114281664736
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0014578",
+        "name": "congenital myasthenic syndrome 17"
+       },
+       "score": 0.04931673580912661
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.4028149464974602
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.4028149464974602
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0030014",
+        "name": "muscular dystrophy, limb-girdle, autosomal recessive 26"
+       },
+       "score": 0.04897672234281669
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.39934974095107384
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.39934974095107384
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012127",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2J"
+       },
+       "score": 0.04855540130847612
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3992281547915516
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3992281547915516
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0014900",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2Y"
+       },
+       "score": 0.04854061811428874
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.39728277623919434
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.39728277623919434
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012714",
+        "name": "early-onset myopathy with fatal cardiomyopathy"
+       },
+       "score": 0.04830408700729053
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3942431222511362
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3942431222511362
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010415",
+        "name": "myopathy, reducing body, X-linked, childhood-onset"
+       },
+       "score": 0.047934507152605825
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.39369598453328586
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.39369598453328586
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011466",
+        "name": "distal myopathy, Welander type"
+       },
+       "score": 0.047867982778762586
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.3934301822927893
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.3934301822927893
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005070",
+        "name": "neoplasm"
+       },
+       "score": 0.04783566490514817
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.39241932985830136
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.39241932985830136
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0700335",
+        "name": "familial isolated dilated cardiomyopathy"
+       },
+       "score": 0.047712759239795
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.39241932985830136
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.39241932985830136
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012704",
+        "name": "dilated cardiomyopathy 1X"
+       },
+       "score": 0.047712759239795
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3891972966309598
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3891972966309598
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0030134",
+        "name": "oculopharyngodistal myopathy 2"
+       },
+       "score": 0.04732100459382922
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.38877174507263174
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.38877174507263174
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0014546",
+        "name": "myopathy due to calsequestrin and SERCA1 protein overload"
+       },
+       "score": 0.04726926341417336
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.38877174507263174
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.38877174507263174
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012289",
+        "name": "myofibrillar myopathy 5"
+       },
+       "score": 0.04726926341417336
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.38865015891310933
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.38865015891310933
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012277",
+        "name": "myofibrillar myopathy 4"
+       },
+       "score": 0.047254480219985975
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.38749509039764723
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.38749509039764723
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0054695",
+        "name": "myopathy, centronuclear, 6, with fiber-type disproportion"
+       },
+       "score": 0.047114039875205786
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.38719112499884145
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.38719112499884145
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0013297",
+        "name": "autosomal dominant limb-girdle muscular dystrophy type 1H"
+       },
+       "score": 0.047077081889737325
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3836043332929329
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3836043332929329
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012238",
+        "name": "progressive external ophthalmoplegia with mitochondrial DNA deletions, autosomal dominant 2"
+       },
+       "score": 0.04664097766120937
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3828140232560378
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3828140232560378
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010056",
+        "name": "spinal muscular atrophy, type IV"
+       },
+       "score": 0.046544886898991354
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3812941962620087
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3812941962620087
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0958233",
+        "name": "Bethlem myopathy 1B"
+       },
+       "score": 0.046360096971648994
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3811118170227253
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3811118170227253
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009715",
+        "name": "myotonia congenita, autosomal recessive"
+       },
+       "score": 0.04633792218036792
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.38032150698583017
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.38032150698583017
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011170",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2G"
+       },
+       "score": 0.046241831418149894
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.37898405923108464
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.37898405923108464
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0018949",
+        "name": "distal myopathy"
+       },
+       "score": 0.04607921628208862
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.378376128433473
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.378376128433473
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010684",
+        "name": "X-linked myopathy with excessive autophagy"
+       },
+       "score": 0.04600530031115169
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3778897837953836
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3778897837953836
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011787",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2I"
+       },
+       "score": 0.045946167534402116
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.37679550835968273
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.37679550835968273
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008409",
+        "name": "congenital myopathy 7A, myosin storage, autosomal dominant"
+       },
+       "score": 0.04581311878671564
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3753364744454149
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3753364744454149
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010680",
+        "name": "X-linked Emery-Dreifuss muscular dystrophy"
+       },
+       "score": 0.04563572045646698
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3738166474513858
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3738166474513858
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0013049",
+        "name": "DPM3-congenital disorder of glycosylation"
+       },
+       "score": 0.045450930529124633
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3736950612918635
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3736950612918635
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0013161",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2O"
+       },
+       "score": 0.04543614733493724
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.37351268205258
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.37351268205258
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0014877",
+        "name": "myopathy, distal, 5"
+       },
+       "score": 0.04541397254365615
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.37308713049425185
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.37308713049425185
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0024545",
+        "name": "Miyoshi muscular dystrophy 1"
+       },
+       "score": 0.045362231364000305
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.37308713049425185
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.37308713049425185
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009685",
+        "name": "Miyoshi myopathy"
+       },
+       "score": 0.045362231364000305
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3720536481383121
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3720536481383121
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0859530",
+        "name": "myopathy, sarcoplasmic body"
+       },
+       "score": 0.0452365742134075
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.37174968273950626
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.37174968273950626
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008195",
+        "name": "paramyotonia congenita of Von Eulenburg"
+       },
+       "score": 0.04519961622793903
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3698650972669103
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3698650972669103
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012034",
+        "name": "autosomal dominant limb-girdle muscular dystrophy type 1F"
+       },
+       "score": 0.044970476718034516
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.36980430418714905
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.36980430418714905
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009677",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2C"
+       },
+       "score": 0.04496308512094081
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3687100287514482
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3687100287514482
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012130",
+        "name": "myofibrillar myopathy 2"
+       },
+       "score": 0.044830036373254334
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3680413048740754
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3680413048740754
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012215",
+        "name": "myofibrillar myopathy 3"
+       },
+       "score": 0.04474872880522369
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3646976854872115
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3646976854872115
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011968",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2D"
+       },
+       "score": 0.04434219096507053
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.36244834153604844
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.36244834153604844
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0000192",
+        "name": "polyglucosan body myopathy"
+       },
+       "score": 0.04406870187260384
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.36244834153604844
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.36244834153604844
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0014526",
+        "name": "polyglucosan body myopathy type 2"
+       },
+       "score": 0.04406870187260384
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3591047221491846
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3591047221491846
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009704",
+        "name": "carnitine palmitoyl transferase II deficiency, myopathic form"
+       },
+       "score": 0.04366216403245067
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.35873996367061756
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.35873996367061756
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011155",
+        "name": "vacuolar Neuromyopathy"
+       },
+       "score": 0.043617814449888506
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.35709855051706624
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.35709855051706624
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012652",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2L"
+       },
+       "score": 0.04341824132835877
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3566729989587381
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3566729989587381
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011577",
+        "name": "myopathy, proximal, and ophthalmoplegia"
+       },
+       "score": 0.043366500148702906
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.35630824048017107
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.35630824048017107
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010401",
+        "name": "X-linked myopathy with postural muscle atrophy"
+       },
+       "score": 0.04332215056614074
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3556395166027983
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3556395166027983
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0014800",
+        "name": "progressive scapulohumeroperoneal distal myopathy"
+       },
+       "score": 0.0432408429981101
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3537549311302023
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3537549311302023
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0850514",
+        "name": "inclusion body myopathy and brain white matter abnormalities"
+       },
+       "score": 0.043011703488205585
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3479187954731307
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3479187954731307
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0024531",
+        "name": "myopathy, tubular aggregate, 1"
+       },
+       "score": 0.042302110167210964
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.34767562315408607
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.34767562315408607
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011539",
+        "name": "nemaline myopathy 5"
+       },
+       "score": 0.04227254377883619
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.34743245083504143
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.34743245083504143
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0859517",
+        "name": "congenital myopathy 2b, severe infantile, autosomal recessive"
+       },
+       "score": 0.042242977390461414
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3430553490922378
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3430553490922378
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0019918",
+        "name": "maternal uniparental disomy of chromosome 21"
+       },
+       "score": 0.04171078239971545
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3413531428589252
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3413531428589252
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012286",
+        "name": "myopathy, autophagic vacuolar, infantile-onset"
+       },
+       "score": 0.041503817681092015
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.34129234977916406
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.34129234977916406
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0016810",
+        "name": "autosomal recessive progressive external ophthalmoplegia"
+       },
+       "score": 0.04149642608399832
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.34129234977916406
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.34129234977916406
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0014898",
+        "name": "progressive external ophthalmoplegia with mitochondrial DNA deletions, autosomal recessive 3"
+       },
+       "score": 0.04149642608399832
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3400764881839408
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3400764881839408
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0024771",
+        "name": "myopathy, distal, 7, adult-onset, X-linked"
+       },
+       "score": 0.04134859414212443
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3394685573863292
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3394685573863292
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0020483",
+        "name": "acetazolamide-responsive myotonia"
+       },
+       "score": 0.0412746781711875
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3377055580732555
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3377055580732555
+        }
+       ],
+       "disease": {
+        "id": "EFO_0010828",
+        "name": "myofibrillar myopathy 9 with early respiratory failure"
+       },
+       "score": 0.04106032185547037
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3370368341958827
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3370368341958827
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010362",
+        "name": "glycogen storage disease IXd"
+       },
+       "score": 0.04097901428743973
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.33697604111612156
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.33697604111612156
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008223",
+        "name": "hypokalemic periodic paralysis"
+       },
+       "score": 0.04097162269034605
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3368544549565992
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3368544549565992
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0979229",
+        "name": "congenital myopathy 26"
+       },
+       "score": 0.040956839496158644
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3366112826375546
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3366112826375546
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008048",
+        "name": "autosomal dominant centronuclear myopathy"
+       },
+       "score": 0.04092727310778388
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3329029047721237
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3329029047721237
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0859514",
+        "name": "congenital myopathy 18"
+       },
+       "score": 0.04047638568506855
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3317478362566616
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3317478362566616
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0016097",
+        "name": "symptomatic form of muscular dystrophy of Duchenne and Becker in female carriers"
+       },
+       "score": 0.04033594534028836
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3315654570173781
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3315654570173781
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0030355",
+        "name": "facioscapulohumeral muscular dystrophy 4, digenic"
+       },
+       "score": 0.040313770549007276
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3290121476674093
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3290121476674093
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008050",
+        "name": "MYH7-related skeletal myopathy"
+       },
+       "score": 0.04000332347107212
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3252429767222173
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3252429767222173
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0018948",
+        "name": "multiminicore myopathy"
+       },
+       "score": 0.03954504445126309
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.06479127847652931
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0.06479127847652931
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0007198",
+        "name": "Ascher syndrome"
+       },
+       "score": 0.03938861360251312
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.31478656700329744
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.31478656700329744
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0013028",
+        "name": "adenosine monophosphate deaminase deficiency"
+       },
+       "score": 0.03827368975114773
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.31454339468425274
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.31454339468425274
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0032852",
+        "name": "myopathy, congenital, with structured cores and z-line abnormalities"
+       },
+       "score": 0.03824412336277294
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "impc",
+         "score": 0.3060323635176901
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "animal_model",
+         "score": 0.3060323635176901
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0030887",
+        "name": "cardiomyopathy, dilated, 2G"
+       },
+       "score": 0.037209299769655785
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.22012160963520777
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.22012160963520777
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0007256",
+        "name": "hepatocellular carcinoma"
+       },
+       "score": 0.026763741143417154
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.038919444550592604
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0.038919444550592604
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005159",
+        "name": "prostate carcinoma"
+       },
+       "score": 0.023660328968243022
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.115506851546208
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.115506851546208
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010383",
+        "name": "fragile X syndrome"
+       },
+       "score": 0.01404403447801867
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.10263053951346186
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.10263053951346186
+        }
+       ],
+       "disease": {
+        "id": "EFO_0002503",
+        "name": "cardiac hypertrophy"
+       },
+       "score": 0.012478453149145974
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.09902179475097288
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.09902179475097288
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0007254",
+        "name": "breast cancer"
+       },
+       "score": 0.012039679732778634
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.09853545011288357
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.09853545011288357
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0004989",
+        "name": "breast carcinoma"
+       },
+       "score": 0.011980546956029084
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "expression_atlas",
+         "score": 0.09503117017343421
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "rna_expression",
+         "score": 0.09503117017343421
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0006156",
+        "name": "colon sessile serrated adenoma/polyp"
+       },
+       "score": 0.01155447501630031
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.08421725822224772
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.08421725822224772
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0004992",
+        "name": "cancer"
+       },
+       "score": 0.010239652992742985
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.07295169571339452
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.07295169571339452
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005344",
+        "name": "hepatitis B virus infection"
+       },
+       "score": 0.008869916512432843
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.06383273374922022
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.06383273374922022
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0020121",
+        "name": "muscular dystrophy"
+       },
+       "score": 0.007761176948378739
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.06383273374922022
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.06383273374922022
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0004994",
+        "name": "cardiomyopathy"
+       },
+       "score": 0.007761176948378739
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.0547137717850459
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.0547137717850459
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0019324",
+        "name": "pemphigus foliaceus"
+       },
+       "score": 0.006652437384324632
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.0547137717850459
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.0547137717850459
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0018072",
+        "name": "persistent truncus arteriosus"
+       },
+       "score": 0.006652437384324632
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.044074982826842524
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.044074982826842524
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008889",
+        "name": "thromboangiitis obliterans"
+       },
+       "score": 0.005358907892928176
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.04255515583281348
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.04255515583281348
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008558",
+        "name": "autoimmune thrombocytopenic purpura"
+       },
+       "score": 0.0051741179655858255
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.04255515583281348
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.04255515583281348
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011786",
+        "name": "allergic rhinitis"
+       },
+       "score": 0.0051741179655858255
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "expression_atlas",
+         "score": 0.040641784268436114
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "rna_expression",
+         "score": 0.040641784268436114
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005075",
+        "name": "thyroid gland papillary carcinoma"
+       },
+       "score": 0.004941478465333961
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.037995674850726316
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.037995674850726316
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008383",
+        "name": "rheumatoid arthritis"
+       },
+       "score": 0.004619748183558772
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.03698245685470695
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.03698245685470695
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0021042",
+        "name": "glioma"
+       },
+       "score": 0.004496554898663872
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.03647584785669726
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.03647584785669726
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005108",
+        "name": "viral infectious disease"
+       },
+       "score": 0.0044349582562164215
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.03647584785669726
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.03647584785669726
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005623",
+        "name": "autoimmune thyroid disease"
+       },
+       "score": 0.0044349582562164215
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.03630697819069404
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.03630697819069404
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0002714",
+        "name": "central nervous system cancer"
+       },
+       "score": 0.0044144260420672715
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.03343619386863916
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.03343619386863916
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0019171",
+        "name": "familial long QT syndrome"
+       },
+       "score": 0.00406537840153172
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.03343619386863916
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.03343619386863916
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010679",
+        "name": "Duchenne muscular dystrophy"
+       },
+       "score": 0.00406537840153172
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0017990",
+        "name": "catecholaminergic polymorphic ventricular tachycardia"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0002492",
+        "name": "acute kidney injury"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009807",
+        "name": "osteosarcoma"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "HP_0001263",
+        "name": "Global developmental delay"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "EFO_0004269",
+        "name": "cardiac arrhythmia"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0000453",
+        "name": "short QT syndrome"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "HP_0001657",
+        "name": "Prolonged QT interval"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005021",
+        "name": "dilated cardiomyopathy"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "OTAR_0000003",
+        "name": "cyst"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0019088",
+        "name": "post-transplant lymphoproliferative disease"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0004975",
+        "name": "Alzheimer disease"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0015193",
+        "name": "hydrops fetalis"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005631",
+        "name": "actinomycosis"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.030396539880581056
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0007739",
+        "name": "Huntington disease"
+       },
+       "score": 0.0036957985468470188
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "expression_atlas",
+         "score": 0.026979314764670685
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "rna_expression",
+         "score": 0.026979314764670685
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0016262",
+        "name": "leiomyosarcoma of the corpus uteri"
+       },
+       "score": 0.003280311268780247
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.024823840902474525
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.024823840902474525
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005140",
+        "name": "ovarian carcinoma"
+       },
+       "score": 0.0030182354799250647
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.024823840902474525
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.024823840902474525
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008170",
+        "name": "ovarian cancer"
+       },
+       "score": 0.0030182354799250647
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.024317231904464845
+        },
+        {
+         "id": "eva",
+         "score": 0
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.024317231904464845
+        },
+        {
+         "id": "genetic_association",
+         "score": 0
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0018905",
+        "name": "diffuse large B-cell lymphoma"
+       },
+       "score": 0.0029566388374776143
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.024317231904464845
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.024317231904464845
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005086",
+        "name": "renal cell carcinoma"
+       },
+       "score": 0.0029566388374776143
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.024317231904464845
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.024317231904464845
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005180",
+        "name": "Parkinson disease"
+       },
+       "score": 0.0029566388374776143
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.024317231904464845
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.024317231904464845
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0003778",
+        "name": "inborn error of immunity"
+       },
+       "score": 0.0029566388374776143
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.024148362238461615
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.024148362238461615
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0019933",
+        "name": "acromegaly"
+       },
+       "score": 0.0029361066233284643
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "expression_atlas",
+         "score": 0.02406241660316384
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "rna_expression",
+         "score": 0.02406241660316384
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0004958",
+        "name": "oral cavity squamous cell carcinoma"
+       },
+       "score": 0.0029256568236049017
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.02279740491043579
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.02279740491043579
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005059",
+        "name": "leukemia"
+       },
+       "score": 0.002771848910135263
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.02279740491043579
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.02279740491043579
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005401",
+        "name": "colonic neoplasm"
+       },
+       "score": 0.002771848910135263
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.02279740491043579
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.02279740491043579
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005336",
+        "name": "myopathy"
+       },
+       "score": 0.002771848910135263
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.02279740491043579
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.02279740491043579
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0021063",
+        "name": "malignant colon neoplasm"
+       },
+       "score": 0.002771848910135263
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.021277577916406734
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.021277577916406734
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0019927",
+        "name": "growth hormone-producing pituitary gland neoplasm"
+       },
+       "score": 0.0025870589827929123
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.01823792392834863
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.01823792392834863
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0019115",
+        "name": "obesity due to melanocortin 4 receptor deficiency"
+       },
+       "score": 0.0022174791281082107
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.01823792392834863
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.01823792392834863
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012833",
+        "name": "Crouzon syndrome-acanthosis nigricans syndrome"
+       },
+       "score": 0.0022174791281082107
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.01823792392834863
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.01823792392834863
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011122",
+        "name": "obesity disorder"
+       },
+       "score": 0.0022174791281082107
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.01823792392834863
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.01823792392834863
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0002898",
+        "name": "skin cancer"
+       },
+       "score": 0.0022174791281082107
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.01823792392834863
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.01823792392834863
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0002531",
+        "name": "skin neoplasm"
+       },
+       "score": 0.0022174791281082107
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.01823792392834863
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.01823792392834863
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005767",
+        "name": "gas gangrene"
+       },
+       "score": 0.0022174791281082107
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.01823792392834863
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.01823792392834863
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0007179",
+        "name": "autoimmune disease"
+       },
+       "score": 0.0022174791281082107
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "expression_atlas",
+         "score": 0.01645325018169434
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "rna_expression",
+         "score": 0.01645325018169434
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005101",
+        "name": "ulcerative colitis"
+       },
+       "score": 0.0020004875012521977
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.015198269940290528
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.015198269940290528
+        }
+       ],
+       "disease": {
+        "id": "EFO_0000544",
+        "name": "infection"
+       },
+       "score": 0.0018478992734235094
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0017611",
+        "name": "pituitary tumor"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0018492",
+        "name": "hereditary clear cell renal cell carcinoma"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0021360",
+        "name": "tumor of parathyroid gland"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0006474",
+        "name": "transitional cell carcinoma"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008521",
+        "name": "tarsal-carpal coalition syndrome"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0004979",
+        "name": "asthma"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005055",
+        "name": "Kaposi's sarcoma"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010481",
+        "name": "angioedema"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005453",
+        "name": "congenital heart disease"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0001734",
+        "name": "tuberous sclerosis"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0019188",
+        "name": "Rubinstein-Taybi syndrome"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "GO_0006954",
+        "name": "inflammatory response"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MP_0001845",
+        "name": "inflammation"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0015796",
+        "name": "acute lung injury"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "EFO_0009260",
+        "name": "non-melanoma skin carcinoma"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005096",
+        "name": "squamous cell carcinoma"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "europepmc",
+         "score": 0.012158615952232422
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "literature",
+         "score": 0.012158615952232422
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010979",
+        "name": "Timothy syndrome"
+       },
+       "score": 0.0014783194187388072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0017884",
+        "name": "papillary renal cell carcinoma"
+       },
+       "score": 0
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005089",
+        "name": "sarcoma"
+       },
+       "score": 0
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0006046",
+        "name": "ovarian serous cystadenocarcinoma"
+       },
+       "score": 0
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0019087",
+        "name": "cholangiocarcinoma"
+       },
+       "score": 0
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0
+        }
+       ],
+       "datatypeScores": [
+        {
+         "id": "genetic_association",
+         "score": 0
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008567",
+        "name": "thyroid cancer, nonmedullary, 1"
+       },
+       "score": 0
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fetched_at_utc": "2026-12-23T16:37:08Z",
+ "http_status": 200,
+ "method": "POST",
+ "note": "Direct (enableIndirect=false) target-disease associations, top 300 by overall score.",
+ "request_body": {
+  "query": "{ target(ensemblId: \"ENSG00000185739\") { associatedDiseases(page:{index:0,size:300}, enableIndirect:false) { count rows { score disease { id name } datatypeScores { id score } datasourceScores { id score } } } } }"
+ },
+ "response_bytes": 46597,
+ "sha256_response_body": "8061348ca457a05232875ff15afd50a1f80f2220d6b498a747c40f96e5c44f8e",
+ "snapshot": "opentargets_target_SRL_associated_diseases_direct",
+ "source_url": "https://api.platform.opentargets.org/api/v4/graphql"
+}

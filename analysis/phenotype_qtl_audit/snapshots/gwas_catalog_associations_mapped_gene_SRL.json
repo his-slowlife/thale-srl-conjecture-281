@@ -1,0 +1,2222 @@
+{
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:38:25Z",
+   "http_status": 200,
+   "response_bytes": 38284,
+   "sha256_response_body": "7e805592b898d40298291330caba86c2fa5b850751193c505e1ceffe9bc280b2",
+   "source_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?mapped_gene=SRL&size=100&page=0"
+  }
+ ],
+ "rows": [
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/229768249/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/229768249"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs77545585"
+    }
+   },
+   "accession_id": "GCST90133352",
+   "association_id": 229768249,
+   "beta": "0.035 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.022,
+   "ci_upper": 0.048,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0008204",
+     "efo_trait": "left ventricular diastolic function measurement"
+    }
+   ],
+   "first_author": "Pirruccello JP",
+   "locations": [
+    "16:4242001"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 1e-08,
+   "pubmed_id": "35697867",
+   "pvalue_description": "",
+   "pvalue_exponent": -8,
+   "pvalue_mantissa": 1,
+   "range": "[0.022-0.048]",
+   "reported_trait": [
+    "Left ventricular end diastolic volume"
+   ],
+   "risk_frequency": "0.77",
+   "snp_allele": [
+    {
+     "effect_allele": "C",
+     "rs_id": "rs77545585"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs77545585-C"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/228375691/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/228375691"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs75928020"
+    }
+   },
+   "accession_id": "GCST90480666",
+   "association_id": 228375691,
+   "beta": "0.02374 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.017,
+   "ci_upper": 0.031,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_1001087",
+     "efo_trait": "heart rate"
+    }
+   ],
+   "first_author": "Verma A",
+   "locations": [
+    "16:4233041"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 1e-11,
+   "pubmed_id": "39024449",
+   "pvalue_description": "",
+   "pvalue_exponent": -11,
+   "pvalue_mantissa": 1,
+   "range": "[0.017-0.031]",
+   "reported_trait": [
+    "heart rate (HR, mean, inv-normal transformed)"
+   ],
+   "risk_frequency": "0.8026",
+   "snp_allele": [
+    {
+     "effect_allele": "G",
+     "rs_id": "rs75928020"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs75928020-G"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/228225020/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/228225020"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs438900"
+    }
+   },
+   "accession_id": "GCST90479519",
+   "association_id": 228225020,
+   "beta": "0.01966 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.014,
+   "ci_upper": 0.025,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_2050094",
+     "efo_trait": "blood sodium bicarbonate amount"
+    }
+   ],
+   "first_author": "Verma A",
+   "locations": [
+    "16:4130962"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 2e-13,
+   "pubmed_id": "39024449",
+   "pvalue_description": "",
+   "pvalue_exponent": -13,
+   "pvalue_mantissa": 2,
+   "range": "[0.014-0.025]",
+   "reported_trait": [
+    "Bicarbonate (mean, inv-norm transformed)"
+   ],
+   "risk_frequency": "0.4325",
+   "snp_allele": [
+    {
+     "effect_allele": "T",
+     "rs_id": "rs438900"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs438900-T"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/228223077/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/228223077"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs438900"
+    }
+   },
+   "accession_id": "GCST90479518",
+   "association_id": 228223077,
+   "beta": "0.0189 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.014,
+   "ci_upper": 0.024,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_2050094",
+     "efo_trait": "blood sodium bicarbonate amount"
+    }
+   ],
+   "first_author": "Verma A",
+   "locations": [
+    "16:4130962"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 2e-13,
+   "pubmed_id": "39024449",
+   "pvalue_description": "",
+   "pvalue_exponent": -13,
+   "pvalue_mantissa": 2,
+   "range": "[0.014-0.024]",
+   "reported_trait": [
+    "Bicarbonate (maximum, inv-norm transformed)"
+   ],
+   "risk_frequency": "0.4325",
+   "snp_allele": [
+    {
+     "effect_allele": "T",
+     "rs_id": "rs438900"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs438900-T"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/228105537/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/228105537"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs75928020"
+    }
+   },
+   "accession_id": "GCST90476338",
+   "association_id": 228105537,
+   "beta": "0.03413 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.028,
+   "ci_upper": 0.04,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_1001087",
+     "efo_trait": "heart rate"
+    }
+   ],
+   "first_author": "Verma A",
+   "locations": [
+    "16:4233041"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 3e-26,
+   "pubmed_id": "39024449",
+   "pvalue_description": "",
+   "pvalue_exponent": -26,
+   "pvalue_mantissa": 3,
+   "range": "[0.028-0.04]",
+   "reported_trait": [
+    "heart rate (HR, mean, inv-normal transformed)"
+   ],
+   "risk_frequency": "0.7846",
+   "snp_allele": [
+    {
+     "effect_allele": "G",
+     "rs_id": "rs75928020"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs75928020-G"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/228085759/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/228085759"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs438900"
+    }
+   },
+   "accession_id": "GCST90475148",
+   "association_id": 228085759,
+   "beta": "0.02283 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.018,
+   "ci_upper": 0.028,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_2050094",
+     "efo_trait": "blood sodium bicarbonate amount"
+    }
+   ],
+   "first_author": "Verma A",
+   "locations": [
+    "16:4130962"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 1e-17,
+   "pubmed_id": "39024449",
+   "pvalue_description": "",
+   "pvalue_exponent": -17,
+   "pvalue_mantissa": 1,
+   "range": "[0.018-0.028]",
+   "reported_trait": [
+    "Bicarbonate (mean, inv-norm transformed)"
+   ],
+   "risk_frequency": "0.4509",
+   "snp_allele": [
+    {
+     "effect_allele": "T",
+     "rs_id": "rs438900"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs438900-T"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/221151136/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/221151136"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs9924822"
+    }
+   },
+   "accession_id": "GCST90860250",
+   "association_id": 221151136,
+   "beta": "0.0636344 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.052,
+   "ci_upper": 0.075,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_2050710",
+     "efo_trait": "amount of integrin beta-6 in blood"
+    }
+   ],
+   "first_author": "Koprulu M",
+   "locations": [
+    "16:4207285"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 5e-28,
+   "pubmed_id": "42097137",
+   "pvalue_description": "",
+   "pvalue_exponent": -28,
+   "pvalue_mantissa": 5,
+   "range": "[0.052-0.075]",
+   "reported_trait": [
+    "Circulating ITGB6 levels"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "?",
+     "rs_id": "rs9924822"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs9924822-?"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/214538856/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/214538856"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs9924822"
+    }
+   },
+   "accession_id": "GCST90570758",
+   "association_id": 214538856,
+   "beta": "0.4351016 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.37,
+   "ci_upper": 0.5,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_VT0005416",
+     "efo_trait": "blood protein amount"
+    }
+   ],
+   "first_author": "Suhre K",
+   "locations": [
+    "16:4207285"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 6e-38,
+   "pubmed_id": "41310232",
+   "pvalue_description": "",
+   "pvalue_exponent": -38,
+   "pvalue_mantissa": 6,
+   "range": "[0.37-0.5]",
+   "reported_trait": [
+    "I3L4D6 protein level (protein group normalized intensity)"
+   ],
+   "risk_frequency": "0.49603200000000003",
+   "snp_allele": [
+    {
+     "effect_allele": "T",
+     "rs_id": "rs9924822"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs9924822-T"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/191857981/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/191857981"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs72764661"
+    }
+   },
+   "accession_id": "GCST90662896",
+   "association_id": 191857981,
+   "beta": "0.0193 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.014,
+   "ci_upper": 0.025,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_VT0000188",
+     "efo_trait": "blood glucose amount"
+    }
+   ],
+   "first_author": "Jee YH",
+   "locations": [
+    "16:4179341"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 9e-12,
+   "pubmed_id": "40436827",
+   "pvalue_description": "",
+   "pvalue_exponent": -12,
+   "pvalue_mantissa": 9,
+   "range": "[0.014-0.025]",
+   "reported_trait": [
+    "Fasting blood glucose"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "T",
+     "rs_id": "rs72764661"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs72764661-T"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/191359796/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/191359796"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs75687346"
+    }
+   },
+   "accession_id": "GCST90565843",
+   "association_id": 191359796,
+   "beta": "0.0292921 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.019,
+   "ci_upper": 0.039,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_VT0001253",
+     "efo_trait": "body height"
+    }
+   ],
+   "first_author": "Schoeler T",
+   "locations": [
+    "16:4227579"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 8e-09,
+   "pubmed_id": "40374629",
+   "pvalue_description": "",
+   "pvalue_exponent": -9,
+   "pvalue_mantissa": 8,
+   "range": "[0.019-0.039]",
+   "reported_trait": [
+    "Height (baseline)"
+   ],
+   "risk_frequency": "0.983081",
+   "snp_allele": [
+    {
+     "effect_allele": "G",
+     "rs_id": "rs75687346"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs75687346-G"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/188412460/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/188412460"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs557289345"
+    }
+   },
+   "accession_id": "GCST90471027",
+   "association_id": 188412460,
+   "beta": "0.7081119 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.54,
+   "ci_upper": 0.87,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_2050982",
+     "efo_trait": "amount of vasorin in blood"
+    }
+   ],
+   "first_author": "Loya H",
+   "locations": [
+    "16:4154599"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 1e-19,
+   "pubmed_id": "39789286",
+   "pvalue_description": "",
+   "pvalue_exponent": -19,
+   "pvalue_mantissa": 1,
+   "range": "[0.54-0.87]",
+   "reported_trait": [
+    "VASN protein levels"
+   ],
+   "risk_frequency": "0.00137705",
+   "snp_allele": [
+    {
+     "effect_allele": "A",
+     "rs_id": "rs557289345"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs557289345-A"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/188138358/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/188138358"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs60533028"
+    }
+   },
+   "accession_id": "GCST90468177",
+   "association_id": 188138358,
+   "beta": "0.013799861 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.0097,
+   "ci_upper": 0.0179,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_1001087",
+     "efo_trait": "heart rate"
+    }
+   ],
+   "first_author": "Loya H",
+   "locations": [
+    "16:4211781"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 5e-12,
+   "pubmed_id": "39789286",
+   "pvalue_description": "",
+   "pvalue_exponent": -12,
+   "pvalue_mantissa": 5,
+   "range": "[0.0097-0.0179]",
+   "reported_trait": [
+    "Pulse rate (UKB data field 102)"
+   ],
+   "risk_frequency": "0.51410314",
+   "snp_allele": [
+    {
+     "effect_allele": "G",
+     "rs_id": "rs60533028"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs60533028-G"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/165163324/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/165163324"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs28575249"
+    }
+   },
+   "accession_id": "GCST90435257",
+   "association_id": 165163324,
+   "beta": "0.122 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.083,
+   "ci_upper": 0.161,
+   "efo_traits": [
+    {
+     "efo_id": "MONDO_0005045",
+     "efo_trait": "hypertrophic cardiomyopathy"
+    }
+   ],
+   "first_author": "Tadros R",
+   "locations": [
+    "16:4216061"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 8e-10,
+   "pubmed_id": "39966646",
+   "pvalue_description": "",
+   "pvalue_exponent": -10,
+   "pvalue_mantissa": 8,
+   "range": "[0.083-0.161]",
+   "reported_trait": [
+    "Hypertrophic cardiomyopathy (MTAG)"
+   ],
+   "risk_frequency": "0.495",
+   "snp_allele": [
+    {
+     "effect_allele": "G",
+     "rs_id": "rs28575249"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs28575249-G"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/165076313/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/165076313"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs233175"
+    }
+   },
+   "accession_id": "GCST90503422",
+   "association_id": 165076313,
+   "beta": "4.545 z score decrease",
+   "bg_efo_traits": [],
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0008103",
+     "efo_trait": "cystatin-D measurement"
+    }
+   ],
+   "first_author": "Boahen CK",
+   "locations": [
+    "16:4155838"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 6e-06,
+   "pubmed_id": "38326779",
+   "pvalue_description": "",
+   "pvalue_exponent": -6,
+   "pvalue_mantissa": 6,
+   "range": "-",
+   "reported_trait": [
+    "CST5 levels"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "?",
+     "rs_id": "rs233175"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs233175-?"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/164614831/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/164614831"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs7196914"
+    }
+   },
+   "accession_id": "GCST90492714",
+   "association_id": 164614831,
+   "beta": "0.5045 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.31,
+   "ci_upper": 0.7,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0010114",
+     "efo_trait": "citrate measurement"
+    }
+   ],
+   "first_author": "Daubney ER",
+   "locations": [
+    "16:4144687"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 1e-06,
+   "pubmed_id": "38239409",
+   "pvalue_description": "",
+   "pvalue_exponent": -6,
+   "pvalue_mantissa": 1,
+   "range": "[0.31-0.7]",
+   "reported_trait": [
+    "Citrate levels"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "G",
+     "rs_id": "rs7196914"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs7196914-G"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/119141300/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/119141300"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs151220291"
+    }
+   },
+   "accession_id": "GCST90293091",
+   "association_id": 119141300,
+   "beta": "-",
+   "bg_efo_traits": [],
+   "efo_traits": [
+    {
+     "efo_id": "OBA_2050351",
+     "efo_trait": "Breast density"
+    }
+   ],
+   "first_author": "Verma SS",
+   "locations": [
+    "16:4241662"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 8e-07,
+   "pubmed_id": "37345113",
+   "pvalue_description": "",
+   "pvalue_exponent": -7,
+   "pvalue_mantissa": 8,
+   "range": "-",
+   "reported_trait": [
+    "Breast dense area"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "?",
+     "rs_id": "rs151220291"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs151220291-?"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/119034380/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/119034380"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs2018506"
+    }
+   },
+   "accession_id": "GCST90271558",
+   "association_id": 119034380,
+   "beta": "0.002155304 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.0014,
+   "ci_upper": 0.003,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0004468",
+     "efo_trait": "glucose measurement"
+    }
+   ],
+   "first_author": "Lagou V",
+   "locations": [
+    "16:4177921"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 1e-07,
+   "pubmed_id": "37679419",
+   "pvalue_description": "",
+   "pvalue_exponent": -7,
+   "pvalue_mantissa": 1,
+   "range": "[0.0014-0.003]",
+   "reported_trait": [
+    "Random glucose levels"
+   ],
+   "risk_frequency": "0.8498",
+   "snp_allele": [
+    {
+     "effect_allele": "C",
+     "rs_id": "rs2018506"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs2018506-C"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/119033100/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/119033100"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs2018506"
+    }
+   },
+   "accession_id": "GCST90271557",
+   "association_id": 119033100,
+   "beta": "0.0022 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.0014,
+   "ci_upper": 0.003,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0004468",
+     "efo_trait": "glucose measurement"
+    }
+   ],
+   "first_author": "Lagou V",
+   "locations": [
+    "16:4177921"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 2e-07,
+   "pubmed_id": "37679419",
+   "pvalue_description": "",
+   "pvalue_exponent": -7,
+   "pvalue_mantissa": 2,
+   "range": "[0.0014-0.003]",
+   "reported_trait": [
+    "Random glucose levels"
+   ],
+   "risk_frequency": "0.85",
+   "snp_allele": [
+    {
+     "effect_allele": "C",
+     "rs_id": "rs2018506"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs2018506-C"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/104893440/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/104893440"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs11864324"
+    }
+   },
+   "accession_id": "GCST90267389",
+   "association_id": 104893440,
+   "beta": "0.0374477 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.023,
+   "ci_upper": 0.051,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0020865",
+     "efo_trait": "aortic measurement"
+    }
+   ],
+   "first_author": "Pirruccello JP",
+   "locations": [
+    "16:4231390"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 3.0000000000000004e-08,
+   "pubmed_id": "37019578",
+   "pvalue_description": "",
+   "pvalue_exponent": -8,
+   "pvalue_mantissa": 3,
+   "range": "[0.023-0.051]",
+   "reported_trait": [
+    "Descending aorta strain"
+   ],
+   "risk_frequency": "0.778742",
+   "snp_allele": [
+    {
+     "effect_allele": "T",
+     "rs_id": "rs11864324"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs11864324-T"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/104572101/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/104572101"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs9922726"
+    }
+   },
+   "accession_id": "GCST90249653",
+   "association_id": 104572101,
+   "beta": "0.186 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.16,
+   "ci_upper": 0.21,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0004747",
+     "efo_trait": "protein measurement"
+    }
+   ],
+   "first_author": "Pietzner M",
+   "locations": [
+    "16:4207280"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 5e-43,
+   "pubmed_id": "34648354",
+   "pvalue_description": "",
+   "pvalue_exponent": -43,
+   "pvalue_mantissa": 5,
+   "range": "[0.16-0.21]",
+   "reported_trait": [
+    "Sarcalumenin levels"
+   ],
+   "risk_frequency": "0.43",
+   "snp_allele": [
+    {
+     "effect_allele": "A",
+     "rs_id": "rs9922726"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs9922726-A"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/103272919/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/103272919"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs17256385"
+    }
+   },
+   "accession_id": "GCST90245848",
+   "association_id": 103272919,
+   "beta": "0.0073 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.0048,
+   "ci_upper": 0.0098,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_VT0001253",
+     "efo_trait": "body height"
+    }
+   ],
+   "first_author": "Yengo L",
+   "locations": [
+    "16:4158420"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 5e-08,
+   "pubmed_id": "36224396",
+   "pvalue_description": "",
+   "pvalue_exponent": -8,
+   "pvalue_mantissa": 5,
+   "range": "[0.0048-0.0098]",
+   "reported_trait": [
+    "Height"
+   ],
+   "risk_frequency": "0.0657",
+   "snp_allele": [
+    {
+     "effect_allele": "C",
+     "rs_id": "rs17256385"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs17256385-C"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/100879834/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/100879834"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs58255304"
+    }
+   },
+   "accession_id": "GCST90179162",
+   "association_id": 100879834,
+   "beta": "0.0267 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.019,
+   "ci_upper": 0.034,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_1001086",
+     "efo_trait": "QRS duration"
+    }
+   ],
+   "first_author": "Young WJ",
+   "locations": [
+    "16:4206755"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 2e-12,
+   "pubmed_id": "36050321",
+   "pvalue_description": "",
+   "pvalue_exponent": -12,
+   "pvalue_mantissa": 2,
+   "range": "[0.019-0.034]",
+   "reported_trait": [
+    "QRS duration"
+   ],
+   "risk_frequency": "0.4881",
+   "snp_allele": [
+    {
+     "effect_allele": "T",
+     "rs_id": "rs58255304"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs58255304-T"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/100201960/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/100201960"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs868302"
+    }
+   },
+   "accession_id": "GCST90133838",
+   "association_id": 100201960,
+   "beta": "0.2955853 unit increase",
+   "bg_efo_traits": [
+    {
+     "efo_id": "EFO_0007818",
+     "efo_trait": "athletic endurance measurement"
+    }
+   ],
+   "ci_lower": 0.17,
+   "ci_upper": 0.42,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0021119",
+     "efo_trait": "dehydroisoandrosterone sulfate DHEA-S measurement"
+    }
+   ],
+   "first_author": "Al-Khelaifi F",
+   "locations": [
+    "16:4207685"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 3e-06,
+   "pubmed_id": "31882771",
+   "pvalue_description": "",
+   "pvalue_exponent": -6,
+   "pvalue_mantissa": 3,
+   "range": "[0.17-0.42]",
+   "reported_trait": [
+    "Dehydroisoandrosterone sulfate (DHEA-S) levels in elite athletes"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "?",
+     "rs_id": "rs868302"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs868302-?"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/98039554/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/98039554"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs7186566"
+    }
+   },
+   "accession_id": "GCST90128553",
+   "association_id": 98039554,
+   "beta": "3.4686 mm3/year decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 1.97,
+   "ci_upper": 4.96,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0021494",
+     "efo_trait": "pallidum volume change measurement"
+    }
+   ],
+   "first_author": "Brouwer RM",
+   "locations": [
+    "16:4131086"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 4.9999999999999996e-06,
+   "pubmed_id": "35383335",
+   "pvalue_description": "",
+   "pvalue_exponent": -6,
+   "pvalue_mantissa": 5,
+   "range": "[1.97-4.96]",
+   "reported_trait": [
+    "Pallidum volume change rate"
+   ],
+   "risk_frequency": "0.1607",
+   "snp_allele": [
+    {
+     "effect_allele": "T",
+     "rs_id": "rs7186566"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs7186566-T"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/98033818/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/98033818"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs2018513"
+    }
+   },
+   "accession_id": "GCST90100527",
+   "association_id": 98033818,
+   "beta": "0.214 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.12,
+   "ci_upper": 0.31,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_2050061",
+     "efo_trait": "blood manganese amount"
+    }
+   ],
+   "first_author": "Yang W",
+   "locations": [
+    "16:4177904"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 8e-06,
+   "pubmed_id": "35501403",
+   "pvalue_description": "",
+   "pvalue_exponent": -6,
+   "pvalue_mantissa": 8,
+   "range": "[0.12-0.31]",
+   "reported_trait": [
+    "Serum manganese levels"
+   ],
+   "risk_frequency": "0.199",
+   "snp_allele": [
+    {
+     "effect_allele": "C",
+     "rs_id": "rs2018513"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs2018513-C"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/94186069/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/94186069"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs28575249"
+    }
+   },
+   "accession_id": "GCST90086507",
+   "association_id": 94186069,
+   "beta": "0.146264 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.11,
+   "ci_upper": 0.18,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_VT0005416",
+     "efo_trait": "blood protein amount"
+    }
+   ],
+   "first_author": "Gudjonsson A",
+   "locations": [
+    "16:4216061"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 1e-15,
+   "pubmed_id": "35078996",
+   "pvalue_description": "",
+   "pvalue_exponent": -15,
+   "pvalue_mantissa": 1,
+   "range": "[0.11-0.18]",
+   "reported_trait": [
+    "Serum levels of protein SRL"
+   ],
+   "risk_frequency": "0.498",
+   "snp_allele": [
+    {
+     "effect_allele": "A",
+     "rs_id": "rs28575249"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs28575249-A"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/93488042/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/93488042"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs4786476"
+    }
+   },
+   "accession_id": "GCST90018939",
+   "association_id": 93488042,
+   "beta": "0.0619 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.04,
+   "ci_upper": 0.084,
+   "efo_traits": [
+    {
+     "efo_id": "HP_0002619",
+     "efo_trait": "Varicose veins"
+    }
+   ],
+   "first_author": "Sakaue S",
+   "locations": [
+    "16:4229044"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 3.0000000000000004e-08,
+   "pubmed_id": "34594039",
+   "pvalue_description": "",
+   "pvalue_exponent": -8,
+   "pvalue_mantissa": 3,
+   "range": "[0.04-0.084]",
+   "reported_trait": [
+    "Varicose veins"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "A",
+     "rs_id": "rs4786476"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs4786476-A"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/90813908/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/90813908"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs11863444"
+    }
+   },
+   "accession_id": "GCST012227",
+   "association_id": 90813908,
+   "beta": "0.0200788 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.013,
+   "ci_upper": 0.027,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0008039",
+     "efo_trait": "BMI-adjusted hip circumference"
+    }
+   ],
+   "first_author": "Christakoudi S",
+   "locations": [
+    "16:4231388"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 9.000000000000001e-09,
+   "pubmed_id": "34021172",
+   "pvalue_description": "",
+   "pvalue_exponent": -9,
+   "pvalue_mantissa": 9,
+   "range": "[0.013-0.027]",
+   "reported_trait": [
+    "Hip circumference adjusted for BMI"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "T",
+     "rs_id": "rs11863444"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs11863444-T"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/90813904/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/90813904"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs79525044"
+    }
+   },
+   "accession_id": "GCST012227",
+   "association_id": 90813904,
+   "beta": "0.0245224 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.018,
+   "ci_upper": 0.031,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0008039",
+     "efo_trait": "BMI-adjusted hip circumference"
+    }
+   ],
+   "first_author": "Christakoudi S",
+   "locations": [
+    "16:4227476"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 6.000000000000001e-13,
+   "pubmed_id": "34021172",
+   "pvalue_description": "",
+   "pvalue_exponent": -13,
+   "pvalue_mantissa": 6,
+   "range": "[0.018-0.031]",
+   "reported_trait": [
+    "Hip circumference adjusted for BMI"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "G",
+     "rs_id": "rs79525044"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs79525044-G"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/90639066/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/90639066"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs79525044"
+    }
+   },
+   "accession_id": "GCST012229",
+   "association_id": 90639066,
+   "beta": "0.0226873 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.016,
+   "ci_upper": 0.03,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0008039",
+     "efo_trait": "BMI-adjusted hip circumference"
+    }
+   ],
+   "first_author": "Christakoudi S",
+   "locations": [
+    "16:4227476"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 2e-10,
+   "pubmed_id": "34021172",
+   "pvalue_description": "",
+   "pvalue_exponent": -10,
+   "pvalue_mantissa": 2,
+   "range": "[0.016-0.03]",
+   "reported_trait": [
+    "Hip index"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "G",
+     "rs_id": "rs79525044"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs79525044-G"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/87289591/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/87289591"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs369290886"
+    }
+   },
+   "accession_id": "GCST90019509",
+   "association_id": 87289591,
+   "beta": "0.0168 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.011,
+   "ci_upper": 0.022,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0004541",
+     "efo_trait": "HbA1c measurement"
+    }
+   ],
+   "first_author": "Sinnott-Armstrong N",
+   "locations": [
+    "16:4179381"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 3.0000000000000004e-09,
+   "pubmed_id": "33462484",
+   "pvalue_description": "",
+   "pvalue_exponent": -9,
+   "pvalue_mantissa": 3,
+   "range": "[0.011-0.022]",
+   "reported_trait": [
+    "Glycated hemoglobin levels"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "TTTTTTTG",
+     "rs_id": "rs369290886"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs369290886-TTTTTTTG"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/64413527/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/64413527"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs4786466"
+    }
+   },
+   "accession_id": "GCST90002396",
+   "association_id": 64413527,
+   "beta": "0.013207739 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.0087,
+   "ci_upper": 0.0177,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0010701",
+     "efo_trait": "mean reticulocyte volume"
+    }
+   ],
+   "first_author": "Vuckovic D",
+   "locations": [
+    "16:4184916"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 6.000000000000001e-09,
+   "pubmed_id": "32888494",
+   "pvalue_description": "",
+   "pvalue_exponent": -9,
+   "pvalue_mantissa": 6,
+   "range": "[0.0087-0.0177]",
+   "reported_trait": [
+    "Mean reticulocyte volume"
+   ],
+   "risk_frequency": "0.562158",
+   "snp_allele": [
+    {
+     "effect_allele": "A",
+     "rs_id": "rs4786466"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs4786466-A"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/63156535/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/63156535"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs8046884"
+    }
+   },
+   "accession_id": "GCST006585",
+   "association_id": 63156535,
+   "beta": "0.15032765 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.1,
+   "ci_upper": 0.2,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_VT0005416",
+     "efo_trait": "blood protein amount"
+    }
+   ],
+   "first_author": "Emilsson V",
+   "locations": [
+    "16:4219557"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 6e-10,
+   "pubmed_id": "30072576",
+   "pvalue_description": "",
+   "pvalue_exponent": -10,
+   "pvalue_mantissa": 6,
+   "range": "[0.1-0.2]",
+   "reported_trait": [
+    "Blood protein levels"
+   ],
+   "risk_frequency": "0.495",
+   "snp_allele": [
+    {
+     "effect_allele": "C",
+     "rs_id": "rs8046884"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs8046884-C"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/62085500/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/62085500"
+    },
+    "snp": [
+     {
+      "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs2531999"
+     },
+     {
+      "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs4121687"
+     }
+    ]
+   },
+   "accession_id": "GCST010340",
+   "association_id": 62085500,
+   "beta": "-",
+   "bg_efo_traits": [],
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0010750",
+     "efo_trait": "PHF-tau measurement"
+    }
+   ],
+   "first_author": "Wang H",
+   "locations": [
+    "16:4120522",
+    "18:46732500"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL",
+    "ST8SIA5"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 4e-08,
+   "pubmed_id": "32450446",
+   "pvalue_description": "",
+   "pvalue_exponent": -8,
+   "pvalue_mantissa": 4,
+   "range": "-",
+   "reported_trait": [
+    "Total PHF-tau (SNP x SNP interaction)"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "?",
+     "rs_id": "rs2531999"
+    },
+    {
+     "effect_allele": "?",
+     "rs_id": "rs4121687"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs2531999-?",
+    "rs4121687-?"
+   ],
+   "snp_interaction": true
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/62018460/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/62018460"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs79321945"
+    }
+   },
+   "accession_id": "GCST010321",
+   "association_id": 62018460,
+   "beta": "0.5 ms increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.34,
+   "ci_upper": 0.66,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0004462",
+     "efo_trait": "PR interval"
+    }
+   ],
+   "first_author": "Ntalla I",
+   "locations": [
+    "16:4232283"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 2e-10,
+   "pubmed_id": "32439900",
+   "pvalue_description": "",
+   "pvalue_exponent": -10,
+   "pvalue_mantissa": 2,
+   "range": "[0.34-0.66]",
+   "reported_trait": [
+    "PR interval"
+   ],
+   "risk_frequency": "0.78",
+   "snp_allele": [
+    {
+     "effect_allele": "C",
+     "rs_id": "rs79321945"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs79321945-C"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/61729775/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/61729775"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs76356591"
+    }
+   },
+   "accession_id": "GCST010007",
+   "association_id": 61729775,
+   "beta": "0.5878 unit increase",
+   "bg_efo_traits": [
+    {
+     "efo_id": "MONDO_0005485",
+     "efo_trait": "psychotic disorder"
+    }
+   ],
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0005937",
+     "efo_trait": "longitudinal BMI measurement"
+    },
+    {
+     "efo_id": "OBA_2040105",
+     "efo_trait": "trait in response to amisulpride"
+    }
+   ],
+   "first_author": "Ter Hark SE",
+   "locations": [
+    "16:4137064"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 6e-06,
+   "pubmed_id": "32126890",
+   "pvalue_description": "",
+   "pvalue_exponent": -6,
+   "pvalue_mantissa": 6,
+   "range": "NR",
+   "reported_trait": [
+    "Weight gain in amisulpride-treated first-episode psychosis"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "T",
+     "rs_id": "rs76356591"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs76356591-T"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/55420900/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/55420900"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs2531999"
+    }
+   },
+   "accession_id": "GCST009391",
+   "association_id": 55420900,
+   "beta": "0.26490536 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.15,
+   "ci_upper": 0.38,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0010366",
+     "efo_trait": "lysophosphatidylethanolamine 16:0 measurement"
+    }
+   ],
+   "first_author": "Rhee EP",
+   "locations": [
+    "16:4120522"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 9e-06,
+   "pubmed_id": "23823483",
+   "pvalue_description": "",
+   "pvalue_exponent": -6,
+   "pvalue_mantissa": 9,
+   "range": "[0.15-0.38]",
+   "reported_trait": [
+    "Metabolite levels"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "?",
+     "rs_id": "rs2531999"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs2531999-?"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/35046998/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/35046998"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs153035"
+    }
+   },
+   "accession_id": "GCST006479",
+   "association_id": 35046998,
+   "beta": "0.0025997 unit decrease",
+   "bg_efo_traits": [],
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0009959",
+     "efo_trait": "diverticular disease"
+    }
+   ],
+   "first_author": "Maguire LH",
+   "locations": [
+    "16:4163368"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 9e-06,
+   "pubmed_id": "30177863",
+   "pvalue_description": "",
+   "pvalue_exponent": -6,
+   "pvalue_mantissa": 9,
+   "range": "[NR]",
+   "reported_trait": [
+    "Diverticular disease"
+   ],
+   "risk_frequency": "0.296841186919365",
+   "snp_allele": [
+    {
+     "effect_allele": "A",
+     "rs_id": "rs153035"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs153035-A"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/21535604/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/21535604"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs28859154"
+    }
+   },
+   "accession_id": "GCST004459",
+   "association_id": 21535604,
+   "beta": "0.0835 SD units decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.047,
+   "ci_upper": 0.12,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_2050154",
+     "efo_trait": "amount of fibroblast growth factor 2"
+    }
+   ],
+   "first_author": "Ahola-Olli AV",
+   "locations": [
+    "16:4127763"
+   ],
+   "mapped_genes": [
+    "ADCY9",
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 6e-06,
+   "pubmed_id": "27989323",
+   "pvalue_description": "",
+   "pvalue_exponent": -6,
+   "pvalue_mantissa": 6,
+   "range": "[0.047-0.12]",
+   "reported_trait": [
+    "Fibroblast growth factor basic levels"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "C",
+     "rs_id": "rs28859154"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs28859154-C"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/10064836/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/10064836"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs7195486"
+    }
+   },
+   "accession_id": "GCST002500",
+   "association_id": 10064836,
+   "beta": "0.55 unit increase",
+   "bg_efo_traits": [],
+   "ci_lower": 0.33,
+   "ci_upper": 0.77,
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0004682",
+     "efo_trait": "QT interval"
+    }
+   ],
+   "first_author": "Arking DE",
+   "locations": [
+    "16:4205179"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 9e-07,
+   "pubmed_id": "24952745",
+   "pvalue_description": "",
+   "pvalue_exponent": -7,
+   "pvalue_mantissa": 9,
+   "range": "[0.33-0.77]",
+   "reported_trait": [
+    "QT interval"
+   ],
+   "risk_frequency": "0.213",
+   "snp_allele": [
+    {
+     "effect_allele": "C",
+     "rs_id": "rs7195486"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs7195486-C"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/28532/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/28532"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs75825892"
+    }
+   },
+   "accession_id": "GCST001762",
+   "association_id": 28532,
+   "beta": "0.03 pg/mL increase",
+   "bg_efo_traits": [],
+   "efo_traits": [
+    {
+     "efo_id": "EFO_0005188",
+     "efo_trait": "CCL11 measurement"
+    }
+   ],
+   "first_author": "Comuzzie AG",
+   "locations": [
+    "16:4207312"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 4.9999999999999996e-06,
+   "pubmed_id": "23251661",
+   "pvalue_description": "",
+   "pvalue_exponent": -6,
+   "pvalue_mantissa": 5,
+   "range": "[NR]",
+   "reported_trait": [
+    "Obesity-related traits"
+   ],
+   "risk_frequency": "0.099",
+   "snp_allele": [
+    {
+     "effect_allele": "A",
+     "rs_id": "rs75825892"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs75825892-A"
+   ],
+   "snp_interaction": false
+  }
+ ],
+ "snapshot": "gwas_catalog_associations_mapped_gene_SRL",
+ "source_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?mapped_gene=SRL",
+ "totalElements": 41
+}

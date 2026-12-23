@@ -1,0 +1,126 @@
+uid,accession,gene_sort,n_genes_listed,SRL_in_gene_list,SRL_only,obj_type,title,germline_classification,review_status,traits,grch38,dbsnp
+57281,VCV000057281,ADCY9,56,True,False,copy number gain,GRCh38/hg38 16p13.3(chr16:3710449-4644951)x3,Uncertain significance,"criteria provided, single submitter",See cases,3710449-4644951,
+58594,VCV000058594,LOC130058255,826,True,False,copy number gain,GRCh38/hg38 16p13.3-13.13(chr16:23141-11296695)x3,Pathogenic,"criteria provided, single submitter",See cases,23141-11296695,
+59428,VCV000059428,ADCY9,265,True,False,copy number loss,GRCh38/hg38 16p13.3(chr16:2850734-7110697)x1,Pathogenic,"criteria provided, single submitter",See cases,2850734-7110697,
+144298,VCV000144298,ABAT,847,True,False,copy number gain,GRCh38/hg38 16p13.3-13.13(chr16:46766-11525516)x3,Pathogenic,no assertion criteria provided,See cases,46766-11525516,
+147509,VCV000147509,ABCA3,560,True,False,copy number gain,GRCh38/hg38 16p13.3(chr16:46766-4247185)x3,Pathogenic,no assertion criteria provided,See cases,46766-4247185,
+148700,VCV000148700,ADCY9,51,True,False,copy number loss,GRCh38/hg38 16p13.3(chr16:3820522-4668347)x1,Pathogenic,no assertion criteria provided,See cases,3820522-4668347,
+148879,VCV000148879,ADCY9,37,True,False,copy number loss,GRCh38/hg38 16p13.3(chr16:3560564-4266796)x1,Pathogenic,no assertion criteria provided,See cases,3560564-4266796,
+150284,VCV000150284,PTX4,922,True,False,copy number gain,GRCh38/hg38 16p13.3-13.12(chr16:43732-13326806)x3,Pathogenic,no assertion criteria provided,See cases,43732-13326806,
+154437,VCV000154437,ADCY9,53,True,False,copy number gain,GRCh38/hg38 16p13.3(chr16:3726702-4644961)x3,Pathogenic,no assertion criteria provided,See cases,3726702-4644961,
+155643,VCV000155643,LOC130058425,931,True,False,copy number gain,GRCh38/hg38 16p13.3-13.11(chr16:666662-15743104)x3,Pathogenic,no assertion criteria provided,See cases,666662-15743104,
+219021,VCV000219021,ARHGDIG,332,True,False,copy number gain,GRCh37/hg19 16p13.3-11.2(chr16:102839-28327676)x3,Pathogenic,"criteria provided, single submitter",See cases,,
+221391,VCV000221391,ABAT,386,True,False,copy number gain,GRCh37/hg19 16p13.3-11.2(chr16:1279324-31926800)x3,Uncertain significance,no assertion criteria provided,Breast ductal adenocarcinoma,,
+221511,VCV000221511,CDIP1,204,True,False,copy number gain,GRCh37/hg19 16p13.3-12.3(chr16:1274615-19073133)x3,Uncertain significance,no assertion criteria provided,Breast ductal adenocarcinoma,,
+375693,VCV000375693,ACSM2A,390,True,False,Complex,maternal UPD(16p),Pathogenic,no assertion criteria provided,Hemimegalencephaly,,
+394840,VCV000394840,ABCA3,189,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:97133-5122974)x3,Pathogenic,no assertion criteria provided,See cases,,
+395502,VCV000395502,AARS1,813,True,False,copy number gain,GRCh37/hg19 16p13.3-q24.3(chr16:69193-90274381)x3,Pathogenic,no assertion criteria provided,See cases,,
+395719,VCV000395719,ABAT,198,True,False,copy number gain,GRCh37/hg19 16p13.3-13.2(chr16:78801-9169448),Pathogenic,no assertion criteria provided,See cases,,
+442378,VCV000442378,ADCY9,2,True,False,copy number loss,GRCh37/hg19 16p13.3(chr16:4010729-4300636)x1,Uncertain significance,no assertion criteria provided,See cases,,
+442459,VCV000442459,ADCY9,44,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:2891391-4440397)x3,Uncertain significance,no assertion criteria provided,See cases,,
+442872,VCV000442872,ABAT,265,True,False,copy number gain,GRCh37/hg19 16p13.3-12.3(chr16:85880-19806921)x3,Pathogenic,no assertion criteria provided,See cases,,
+443120,VCV000443120,AARS1,813,True,False,copy number gain,GRCh37/hg19 16p13.3-q24.3(chr16:85881-90155062),Pathogenic,no assertion criteria provided,See cases,,
+443121,VCV000443121,NLRC3,813,True,False,copy number gain,GRCh37/hg19 16p13.3-q24.3(chr16:85881-90155062)x3,Pathogenic,no assertion criteria provided,See cases,,
+443183,VCV000443183,ABAT,297,True,False,copy number gain,GRCh37/hg19 16p13.3-12.2(chr16:85880-22442007)x3,Pathogenic,no assertion criteria provided,See cases,,
+443444,VCV000443444,ADCY9,52,True,False,copy number loss,GRCh37/hg19 16p13.3(chr16:3146027-6362229)x1,Pathogenic,no assertion criteria provided,See cases,,
+443477,VCV000443477,ABAT,200,True,False,copy number gain,GRCh37/hg19 16p13.3-13.2(chr16:85880-9883129)x3,Pathogenic,no assertion criteria provided,See cases,,
+559402,VCV000559402,GLIS2,12,True,False,Deletion,Single allele,Uncertain significance,no assertion criteria provided,Altered behavior; Mild intellectual disability; Prominent nasal bridge; Underdeveloped nasal alae; Secondary microcephaly; Low set ears,4214334-4337621,
+564254,VCV000564254,PDPK1,208,True,False,copy number gain,GRCh37/hg19 16p13.3-13.13(chr16:85880-11209288)x3,Pathogenic,no assertion criteria provided,not provided,,
+564256,VCV000564256,ABCA3,105,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:1505184-4415346)x3,Pathogenic,no assertion criteria provided,not provided,,
+564258,VCV000564258,IL32,53,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:2651354-4460114)x3,Pathogenic,"criteria provided, single submitter",not provided,,
+625723,VCV000625723,ABCA3,161,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:109978-4316797),Pathogenic,"criteria provided, single submitter",Chromosome 16p13.3 duplication syndrome,,
+657383,VCV000657383,LOC130058364,68,True,False,Deletion,NC_000016.10:g.(?_3727698)_(4802591_?)del,Pathogenic,"criteria provided, single submitter",Rubinstein-Taybi syndrome,3727698-4802591,
+685643,VCV000685643,C16orf96,32,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:3731117-5325699)x3,Pathogenic,no assertion criteria provided,not provided,,
+688768,VCV000688768,SRL,12,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:3469027-4328143)x3,Pathogenic,no assertion criteria provided,not provided,,
+707941,VCV000707941,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1320G>A (p.Pro440=),Benign,"criteria provided, multiple submitters, no conflicts",not provided,4192255-4192255,115413384
+786637,VCV000786637,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.508C>T (p.Leu170=),Benign,"criteria provided, multiple submitters, no conflicts",not provided,4195655-4195655,76988584
+815770,VCV000815770,ADCY9,58,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:2651354-4614965)x3,Pathogenic,no assertion criteria provided,not provided,,
+815773,VCV000815773,SRL,1,True,True,copy number loss,GRCh37/hg19 16p13.3(chr16:4202558-4299830)x1,Uncertain significance,no assertion criteria provided,not provided,,
+831349,VCV000831349,ADCY9,5,True,False,Deletion,NC_000016.10:g.(?_3744874)_(4337544_?)del,Pathogenic,"criteria provided, single submitter",Rubinstein-Taybi syndrome,,
+831384,VCV000831384,ADCY9,23,True,False,Duplication,NC_000016.10:g.(?_3727698)_(4802591_?)dup,Uncertain significance,"criteria provided, single submitter",Amelocerebrohypohidrotic syndrome,,
+980573,VCV000980573,ABCA3,190,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:85880-5249457)x3,Pathogenic,no assertion criteria provided,not provided,,
+983281,VCV000983281,DNAJA3,254,True,False,copy number gain,GRCh37/hg19 16p13.3-11.2(chr16:2959279-30190593)x3,Pathogenic,no assertion criteria provided,See cases,,
+1011075,VCV001011075,ADCY9,5,True,False,Duplication,NC_000016.9:g.(?_3929813)_(4387545_?)dup,Uncertain significance,"criteria provided, single submitter",Rubinstein-Taybi syndrome due to CREBBP mutations; Rubinstein-Taybi syndrome,,
+1180508,VCV001180508,ABCA3,190,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:84485-5251013)x3,Pathogenic,"criteria provided, single submitter",not provided,,
+1340406,VCV001340406,SRL,1,True,True,copy number loss,GRCh37/hg19 16p13.3(chr16:4180337-4246982)x1,Likely benign,no assertion criteria provided,not provided,,
+1684659,VCV001684659,LOC125146386,42,True,False,Deletion,NC_000016.10:g.3619617_4448281del,Pathogenic,"criteria provided, single submitter",See cases,3619617-4448281,
+1710928,VCV001710928,ABCA3,189,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:111043-6627459)x3,Pathogenic,no assertion criteria provided,See cases,,
+2205342,VCV002205342,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.682A>G (p.Thr228Ala),Uncertain significance,"criteria provided, single submitter",not specified,4192893-4192893,549209017
+2212480,VCV002212480,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1216G>A (p.Gly406Ser),Uncertain significance,"criteria provided, single submitter",not specified,4192359-4192359,373808257
+2315232,VCV002315232,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.35C>T (p.Ala12Val),Uncertain significance,"criteria provided, single submitter",not specified,4242033-4242033,2505776840
+2324824,VCV002324824,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.553A>T (p.Arg185Trp),Uncertain significance,"criteria provided, single submitter",not specified,4195610-4195610,747108901
+2345742,VCV002345742,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.586G>A (p.Glu196Lys),Uncertain significance,"criteria provided, single submitter",not specified,4195577-4195577,759301381
+2425037,VCV002425037,CLCN7,172,True,False,Duplication,NC_000016.9:g.(?_256302)_(4852572_?)dup,Uncertain significance,"criteria provided, single submitter",Idiopathic generalized epilepsy; Familial hyperaldosteronism type 4; Epilepsy; Saldino-Mainzer dysplasia,,
+2425098,VCV002425098,ADCY9,47,True,False,Duplication,NC_000016.9:g.(?_3293141)_(5971108_?)dup,Uncertain significance,"criteria provided, single submitter",Rubinstein-Taybi syndrome,,
+2472003,VCV002472003,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1385G>A (p.Cys462Tyr),Uncertain significance,"criteria provided, single submitter",not specified,4192190-4192190,199529905
+2475367,VCV002475367,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1040T>C (p.Val347Ala),Uncertain significance,"criteria provided, single submitter",not specified,4192535-4192535,2505664412
+2476299,VCV002476299,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1197G>C (p.Glu399Asp),Uncertain significance,"criteria provided, single submitter",not specified,4192378-4192378,2505663816
+2515990,VCV002515990,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.145C>T (p.Pro49Ser),Uncertain significance,"criteria provided, single submitter",not specified,4204551-4204551,2052291513
+2519073,VCV002519073,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.142A>C (p.Lys48Gln),Uncertain significance,"criteria provided, single submitter",not specified,4204554-4204554,2505699012
+2551954,VCV002551954,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.73G>T (p.Asp25Tyr),Uncertain significance,"criteria provided, single submitter",not specified,4204623-4204623,1162242229
+2558230,VCV002558230,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.722G>A (p.Arg241His),Uncertain significance,"criteria provided, single submitter",not specified,4192853-4192853,777836481
+2594306,VCV002594306,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.138G>C (p.Glu46Asp),Uncertain significance,"criteria provided, single submitter",not specified,4204558-4204558,566476602
+2603826,VCV002603826,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1074G>A (p.Met358Ile),Uncertain significance,"criteria provided, single submitter",not specified,4192501-4192501,2505664275
+2618590,VCV002618590,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.996C>A (p.Phe332Leu),Uncertain significance,"criteria provided, single submitter",not specified,4192579-4192579,750909481
+2684778,VCV002684778,ADCY9,3,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:3792951-4274168)x3,Likely pathogenic,"criteria provided, single submitter",not provided,,
+3024595,VCV003024595,C16orf96,54,True,False,copy number loss,GRCh37/hg19 16p13.3(chr16:2990033-4837646)x1,Pathogenic,"criteria provided, single submitter",not provided,,
+3169991,VCV003169991,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1105A>G (p.Lys369Glu),Uncertain significance,"criteria provided, single submitter",not specified,4192470-4192470,2505664153
+3169993,VCV003169993,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.11T>A (p.Leu4Gln),Uncertain significance,"criteria provided, single submitter",not specified,4242057-4242057,372344845
+3169994,VCV003169994,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1279T>C (p.Phe427Leu),Uncertain significance,"criteria provided, single submitter",not specified,4192296-4192296,369270534
+3169995,VCV003169995,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.176G>A (p.Arg59Gln),Uncertain significance,"criteria provided, single submitter",not specified,4203249-4203249,199504265
+3169996,VCV003169996,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.379G>A (p.Ala127Thr),Uncertain significance,"criteria provided, single submitter",not specified,4195784-4195784,757589008
+3169998,VCV003169998,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.601C>G (p.Gln201Glu),Uncertain significance,"criteria provided, single submitter",not specified,4195562-4195562,2052125444
+3169999,VCV003169999,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.713T>C (p.Met238Thr),Uncertain significance,"criteria provided, single submitter",not specified,4192862-4192862,368455252
+3170000,VCV003170000,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.859A>G (p.Arg287Gly),Uncertain significance,"criteria provided, single submitter",not specified,4192716-4192716,61737879
+3322646,VCV003322646,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.241C>T (p.Arg81Trp),Uncertain significance,"criteria provided, single submitter",not specified,4203184-4203184,
+3322647,VCV003322647,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1250C>G (p.Ser417Cys),Uncertain significance,"criteria provided, single submitter",not specified,4192325-4192325,
+3322648,VCV003322648,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.38C>T (p.Ser13Leu),Uncertain significance,"criteria provided, single submitter",not specified,4242030-4242030,
+3322649,VCV003322649,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.973A>G (p.Arg325Gly),Uncertain significance,"criteria provided, single submitter",not specified,4192602-4192602,
+3322650,VCV003322650,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1246C>T (p.Leu416Phe),Uncertain significance,"criteria provided, single submitter",not specified,4192329-4192329,
+3391855,VCV003391855,TMEM114,223,True,False,copy number gain,GRCh37/hg19 16p13.3-13.13(chr16:85881-12268399)x3,Pathogenic,"criteria provided, single submitter",not provided,,
+3391856,VCV003391856,ABCA3,170,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:513767-5555136)x3,Pathogenic,"criteria provided, single submitter",not provided,,
+3449348,VCV003449348,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1016G>A (p.Arg339Gln),Uncertain significance,"criteria provided, single submitter",not specified,4192559-4192559,
+3449349,VCV003449349,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.103C>T (p.Arg35Cys),Uncertain significance,"criteria provided, single submitter",not specified,4204593-4204593,
+3449350,VCV003449350,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.164C>T (p.Ala55Val),Likely benign,"criteria provided, single submitter",not specified,4203261-4203261,
+3449351,VCV003449351,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1199C>T (p.Ala400Val),Uncertain significance,"criteria provided, single submitter",not specified,4192376-4192376,
+3449352,VCV003449352,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.663C>G (p.Ile221Met),Uncertain significance,"criteria provided, single submitter",not specified,4192912-4192912,
+3449353,VCV003449353,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.130C>G (p.Leu44Val),Uncertain significance,"criteria provided, single submitter",not specified,4204566-4204566,
+3801373,VCV003801373,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.862G>A (p.Val288Ile),Uncertain significance,"criteria provided, single submitter",not specified,4192713-4192713,
+3801374,VCV003801374,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1099G>C (p.Val367Leu),Uncertain significance,"criteria provided, single submitter",not specified,4192476-4192476,
+3801375,VCV003801375,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.521T>C (p.Ile174Thr),Uncertain significance,"criteria provided, single submitter",not specified,4195642-4195642,
+3801376,VCV003801376,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1108G>A (p.Asp370Asn),Uncertain significance,"criteria provided, single submitter",not specified,4192467-4192467,
+3801377,VCV003801377,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1030G>A (p.Ala344Thr),Uncertain significance,"criteria provided, single submitter",not specified,4192545-4192545,
+3801378,VCV003801378,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1022G>A (p.Arg341His),Uncertain significance,"criteria provided, single submitter",not specified,4192553-4192553,
+3801379,VCV003801379,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.556G>A (p.Val186Ile),Uncertain significance,"criteria provided, single submitter",not specified,4195607-4195607,
+3961979,VCV003961979,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.181C>T (p.Arg61Trp),Uncertain significance,"criteria provided, single submitter",not specified,4203244-4203244,
+3961980,VCV003961980,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.109C>T (p.His37Tyr),Uncertain significance,"criteria provided, single submitter",not specified,4204587-4204587,
+3961981,VCV003961981,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1292T>C (p.Ile431Thr),Uncertain significance,"criteria provided, single submitter",not specified,4192283-4192283,
+3961982,VCV003961982,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1072A>G (p.Met358Val),Uncertain significance,"criteria provided, single submitter",not specified,4192503-4192503,
+3961983,VCV003961983,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1298G>A (p.Arg433Gln),Uncertain significance,"criteria provided, single submitter",not specified,4192277-4192277,
+3961984,VCV003961984,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.326T>C (p.Met109Thr),Uncertain significance,"criteria provided, single submitter",not specified,4197849-4197849,
+3961985,VCV003961985,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1009G>A (p.Ala337Thr),Uncertain significance,"criteria provided, single submitter",not specified,4192566-4192566,
+4174844,VCV004174844,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.182G>A (p.Arg61Gln),Uncertain significance,"criteria provided, single submitter",not specified,4203243-4203243,
+4174845,VCV004174845,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1297C>T (p.Arg433Trp),Uncertain significance,"criteria provided, single submitter",not specified,4192278-4192278,
+4174846,VCV004174846,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1242A>T (p.Lys414Asn),Uncertain significance,"criteria provided, single submitter",not specified,4192333-4192333,
+4174847,VCV004174847,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.99G>T (p.Arg33Ser),Uncertain significance,"criteria provided, single submitter",not specified,4204597-4204597,
+4174849,VCV004174849,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.232A>G (p.Asn78Asp),Uncertain significance,"criteria provided, single submitter",not specified,4203193-4203193,
+4174850,VCV004174850,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.22G>A (p.Gly8Ser),Uncertain significance,"criteria provided, single submitter",not specified,4242046-4242046,
+4174851,VCV004174851,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1267A>G (p.Met423Val),Uncertain significance,"criteria provided, single submitter",not specified,4192308-4192308,
+4411892,VCV004411892,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.*2511A>T,,,,4189642-4189642,
+4411894,VCV004411894,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.*728G>T,,,,4191425-4191425,
+4411898,VCV004411898,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.610+161A>G,,,,4195392-4195392,
+4411899,VCV004411899,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.610+2T>C,,,,4195551-4195551,
+4411902,VCV004411902,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.259+37G>A,,,,4203129-4203129,
+4411906,VCV004411906,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.62-1G>T,,,,4204635-4204635,
+4589530,VCV004589530,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.85G>A (p.Glu29Lys),Uncertain significance,"criteria provided, single submitter",not specified,4204611-4204611,267604546
+4589531,VCV004589531,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1255C>G (p.Gln419Glu),Uncertain significance,"criteria provided, single submitter",not specified,4192320-4192320,
+4589532,VCV004589532,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1161G>C (p.Lys387Asn),Uncertain significance,"criteria provided, single submitter",not specified,4192414-4192414,
+4589533,VCV004589533,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.175C>T (p.Arg59Trp),Uncertain significance,"criteria provided, single submitter",not specified,4203250-4203250,
+4589534,VCV004589534,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.535C>T (p.Pro179Ser),Uncertain significance,"criteria provided, single submitter",not specified,4195628-4195628,
+4589536,VCV004589536,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.404C>T (p.Thr135Met),Uncertain significance,"criteria provided, single submitter",not specified,4195759-4195759,
+4589537,VCV004589537,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1112T>A (p.Ile371Asn),Uncertain significance,"criteria provided, single submitter",not specified,4192463-4192463,
+4589538,VCV004589538,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.438C>T (p.Ile146=),Likely benign,"criteria provided, single submitter",not specified,4195725-4195725,
+4589539,VCV004589539,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1013T>C (p.Ile338Thr),Uncertain significance,"criteria provided, single submitter",not specified,4192562-4192562,
+4589540,VCV004589540,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.1411A>G (p.Arg471Gly),Uncertain significance,"criteria provided, single submitter",not specified,4192164-4192164,
+4827854,VCV004827854,SRL,1,True,True,single nucleotide variant,NM_001098814.2(SRL):c.242G>A (p.Arg81Gln),Uncertain significance,"criteria provided, single submitter",not specified,4203183-4203183,
+4851089,VCV004851089,ADCY9,30,True,False,copy number gain,GRCh37/hg19 16p13.3(chr16:4064535-5509379)x3,Uncertain significance,"criteria provided, single submitter",not specified,,

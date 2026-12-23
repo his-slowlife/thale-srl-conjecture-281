@@ -1,0 +1,37 @@
+{
+ "content_type": "application/json; charset=UTF-8",
+ "data": {
+  "esearchresult": {
+   "count": "0",
+   "errorlist": {
+    "fieldsnotfound": [],
+    "phrasesnotfound": [
+     "rs58255304"
+    ]
+   },
+   "idlist": [],
+   "querytranslation": "(rs58255304[All Fields])",
+   "retmax": "0",
+   "retstart": "0",
+   "translationset": [],
+   "warninglist": {
+    "outputmessages": [
+     "No items found."
+    ],
+    "phrasesignored": [],
+    "quotedphrasesnotfound": []
+   }
+  },
+  "header": {
+   "type": "esearch",
+   "version": "0.3"
+  }
+ },
+ "fetched_at_utc": "2026-12-23T16:41:30Z",
+ "http_status": 200,
+ "method": "GET",
+ "response_bytes": 349,
+ "sha256_response_body": "8f8477dbb8c49f28b108863451b0477ea7502e7844d5da17ed38ec1e02ea8781",
+ "snapshot": "clinvar_esearch_rs58255304",
+ "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=clinvar&retmode=json&retmax=500&term=rs58255304"
+}

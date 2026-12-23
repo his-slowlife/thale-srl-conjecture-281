@@ -1,0 +1,3091 @@
+{
+ "count": 60,
+ "method": "POST",
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:36:30Z",
+   "http_status": 200,
+   "request_body": {
+    "query": "{ credibleSets(variantIds: [\"16_4206754_TC_T\"], page: {index: 0, size: 20}) { count rows { studyLocusId studyId studyType chromosome position region locusStart locusEnd\n  beta standardError zScore pValueMantissa pValueExponent sampleSize finemappingMethod credibleSetIndex\n  effectAlleleFrequencyFromSource qtlGeneId isTransQtl\n  variant { id rsIds referenceAllele alternateAllele }\n  study { id projectId studyType traitFromSource nSamples nCases nControls condition pubmedId publicationFirstAuthor publicationDate\n          target { id approvedSymbol } biosample { biosampleId biosampleName } diseases { id name } } } } }"
+   },
+   "response_bytes": 21679,
+   "sha256_response_body": "a382cc9bc4d98cc9417212f85356378e07b63040ad1782a70eb9e885b96e7e60"
+  },
+  {
+   "fetched_at_utc": "2026-12-23T16:36:30Z",
+   "http_status": 200,
+   "request_body": {
+    "query": "{ credibleSets(variantIds: [\"16_4206754_TC_T\"], page: {index: 1, size: 20}) { count rows { studyLocusId studyId studyType chromosome position region locusStart locusEnd\n  beta standardError zScore pValueMantissa pValueExponent sampleSize finemappingMethod credibleSetIndex\n  effectAlleleFrequencyFromSource qtlGeneId isTransQtl\n  variant { id rsIds referenceAllele alternateAllele }\n  study { id projectId studyType traitFromSource nSamples nCases nControls condition pubmedId publicationFirstAuthor publicationDate\n          target { id approvedSymbol } biosample { biosampleId biosampleName } diseases { id name } } } } }"
+   },
+   "response_bytes": 21435,
+   "sha256_response_body": "3b5b4cd2133837947b1af0741fe453547b5fd1ba1f09ed64cbce524c65e77ba2"
+  },
+  {
+   "fetched_at_utc": "2026-12-23T16:36:30Z",
+   "http_status": 200,
+   "request_body": {
+    "query": "{ credibleSets(variantIds: [\"16_4206754_TC_T\"], page: {index: 2, size: 20}) { count rows { studyLocusId studyId studyType chromosome position region locusStart locusEnd\n  beta standardError zScore pValueMantissa pValueExponent sampleSize finemappingMethod credibleSetIndex\n  effectAlleleFrequencyFromSource qtlGeneId isTransQtl\n  variant { id rsIds referenceAllele alternateAllele }\n  study { id projectId studyType traitFromSource nSamples nCases nControls condition pubmedId publicationFirstAuthor publicationDate\n          target { id approvedSymbol } biosample { biosampleId biosampleName } diseases { id name } } } } }"
+   },
+   "response_bytes": 21330,
+   "sha256_response_body": "88a33ca1473c35c85cbfd60fa08a6e0c9adbe0ffeaf68c962b17153ef2c5a38f"
+  }
+ ],
+ "rows": [
+  {
+   "beta": -0.788453,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -61,
+   "pValueMantissa": 5.144999980926514,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0429232,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0007610",
+     "biosampleName": "tibial artery"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_txrev_artery_tibial_ensg00000185739_grp_2_contained_enst00000399609",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 736,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_artery_tibial_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "04bf0ca7ea0e65d49732058106e88a2f",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.240252,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -9,
+   "pValueMantissa": 3.430000066757202,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3207415-5207415",
+   "sampleSize": null,
+   "standardError": 0.0400959,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001013",
+     "biosampleName": "adipose tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_exon_adipose_subcutaneous_ensg00000185739_13_16_4206727_4208104",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 749,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_adipose_subcutaneous_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "09e0aec7b914fe936551a91bbb9a89b3",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.819332,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -37,
+   "pValueMantissa": 3.059999942779541,
+   "position": 4205945,
+   "qtlGeneId": null,
+   "region": "chr16:3223321-5223321",
+   "sampleSize": null,
+   "standardError": 0.0548948,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "fusion_leafcutter_muscle_naive_16_4204634_4213706_clu_26899__",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "31076557",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4213706:clu_26899_+"
+   },
+   "studyId": "fusion_leafcutter_muscle_naive_16_4204634_4213706_clu_26899__",
+   "studyLocusId": "0a344d17f30f76475da6818d18f69050",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "CA",
+    "id": "16_4205945_C_CA",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs5815198"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.495007,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -5,
+   "pValueMantissa": 1.9730000495910645,
+   "position": 4212337,
+   "qtlGeneId": null,
+   "region": "chr16:3616493-5616493",
+   "sampleSize": null,
+   "standardError": 0.105788,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0002418",
+     "biosampleName": "cartilage tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "steinberg_2020_tx_low_grade_cartilage_naive_enst00000588111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 69,
+    "projectId": "Steinberg_2020",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "33637762",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "MGRN1",
+     "id": "ENSG00000102858"
+    },
+    "traitFromSource": "ENST00000588111"
+   },
+   "studyId": "steinberg_2020_tx_low_grade_cartilage_naive_enst00000588111",
+   "studyLocusId": "0a94fed05d8c10179a354d620f243bb5",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4212337_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs58192144"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.598029,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -126,
+   "pValueMantissa": 1.3389999866485596,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3207415-5207415",
+   "sampleSize": null,
+   "standardError": 0.0204261,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_exon_muscle_ensg00000185739_13_16_4206727_4208104",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_muscle_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "0c503a481bc5cd01d59755b5e228de4d",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.710061,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -30,
+   "pValueMantissa": 6.579999923706055,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0576371,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006631",
+     "biosampleName": "right atrium auricular region"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4242007-4242080_4208104-4242007",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4242007-4242080:4208104-4242007"
+   },
+   "studyId": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4242007-4242080_4208104-4242007",
+   "studyLocusId": "0d1d45e91ef7267fa71989ea6f576e98",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.344505,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -10,
+   "pValueMantissa": 6.119999885559082,
+   "position": 4210790,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0547087,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0008952",
+     "biosampleName": "upper lobe of left lung"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_txrev_lung_ensg00000185739_grp_2_contained_enst00000399609",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 652,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_lung_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "0dec4d7f708216c04ea3d2122d81141a",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4210790_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs7197155"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.432024,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -52,
+   "pValueMantissa": 1.9889999628067017,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3207415-5207415",
+   "sampleSize": null,
+   "standardError": 0.0242327,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006566",
+     "biosampleName": "left ventricle myocardium"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_exon_heart_left_ventricle_ensg00000185739_13_16_4206727_4208104",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_heart_left_ventricle_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "16c52d8911df92f9d93dd85747ee8810",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.362757,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -12,
+   "pValueMantissa": 2.5840001106262207,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0508262,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0002046",
+     "biosampleName": "thyroid gland"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_txrev_thyroid_ensg00000185739_grp_2_contained_enst00000399609",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 724,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_thyroid_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "16eaf9f3913e7ea7b2b0cc0013b507f2",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.429013,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -9,
+   "pValueMantissa": 1.9270000457763672,
+   "position": 4206062,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0699502,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001157",
+     "biosampleName": "transverse colon"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_tx_colon_transverse_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 497,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_colon_transverse_enst00000572111",
+   "studyLocusId": "1803518fafa01f503675978eacea463a",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4206062_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs7203746"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.756263,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -89,
+   "pValueMantissa": 5.216000080108643,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0292168,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006631",
+     "biosampleName": "right atrium auricular region"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_tx_heart_atrial_appendage_enst00000399609",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000399609"
+   },
+   "studyId": "gtex-v10_tx_heart_atrial_appendage_enst00000399609",
+   "studyLocusId": "181ef7ee5628c6611f8aa1a53aefc81b",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.265241,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -9,
+   "pValueMantissa": 1.430999994277954,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.04283,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006631",
+     "biosampleName": "right atrium auricular region"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4213706-4213835_4211631-4213705",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4213706-4213835:4211631-4213705"
+   },
+   "studyId": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_s_4213706-4213835_4211631-4213705",
+   "studyLocusId": "1a77ab45563d1607b924f9df149f81ab",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.178835,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -11,
+   "pValueMantissa": 3.4690001010894775,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0265935,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_s_4203166-4203261_4197916-4203165",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4203166-4203261:4197916-4203165"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_s_4203166-4203261_4197916-4203165",
+   "studyLocusId": "1d7cb50044a6ed672bb75689bd41f7ca",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.601514,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -56,
+   "pValueMantissa": 3.930999994277954,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0349996,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_t_4206727-4208104_4208105-4208415",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4206727-4208104:4208105-4208415"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_t_4206727-4208104_4208105-4208415",
+   "studyLocusId": "217ede6e11eafa49bb3bd6765d16cd62",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.681019,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -41,
+   "pValueMantissa": 1.6169999837875366,
+   "position": 4205353,
+   "qtlGeneId": null,
+   "region": "chr16:3223321-5223321",
+   "sampleSize": null,
+   "standardError": 0.0469435,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0007610",
+     "biosampleName": "tibial artery"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_leafcutter_artery_tibial_16_4204634_4206727_clu_1915_-",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 736,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4206727:clu_1915_-"
+   },
+   "studyId": "gtex-v10_leafcutter_artery_tibial_16_4204634_4206727_clu_1915_-",
+   "studyLocusId": "247be7645ebefc99f2d9df0e74e50efb",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205353_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs1862862"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.977426,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -118,
+   "pValueMantissa": 6.9730000495910645,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0351256,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_s_4242007-4242080_4208104-4242007",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4242007-4242080:4208104-4242007"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_s_4242007-4242080_4208104-4242007",
+   "studyLocusId": "377d08c658b839da42bf782a830bc24c",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.04146320765015304,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSiE-inf",
+   "isTransQtl": true,
+   "locusEnd": 4323603,
+   "locusStart": 4104724,
+   "pValueExponent": -15,
+   "pValueMantissa": 7.684377193450928,
+   "position": 4205568,
+   "qtlGeneId": null,
+   "region": "16:4104724-4323603",
+   "sampleSize": null,
+   "standardError": null,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001969",
+     "biosampleName": "blood plasma"
+    },
+    "condition": null,
+    "diseases": [],
+    "id": "UKB_PPP_EUR_ITGB6_P18564_OID20493_v1",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 33084,
+    "projectId": "UKB_PPP_EUR",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": null,
+    "studyType": "pqtl",
+    "target": {
+     "approvedSymbol": "ITGB6",
+     "id": "ENSG00000115221"
+    },
+    "traitFromSource": "ITGB6:P18564:OID20493:v1"
+   },
+   "studyId": "UKB_PPP_EUR_ITGB6_P18564_OID20493_v1",
+   "studyLocusId": "37df589ef26f613734bf57ea9a03e6d2",
+   "studyType": "pqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4205568_TG_T",
+    "referenceAllele": "TG",
+    "rsIds": [
+     "rs5815197"
+    ]
+   },
+   "zScore": 7.772678223777445
+  },
+  {
+   "beta": -1.09795,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -218,
+   "pValueMantissa": 7.783999919891357,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0244767,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_txrev_muscle_ensg00000185739_grp_2_contained_enst00000399609",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_muscle_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "410e1fb8aa8349400151a71ca7ed3667",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.0636344,
+   "chromosome": "16",
+   "credibleSetIndex": null,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "PICS",
+   "isTransQtl": null,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -28,
+   "pValueMantissa": 5,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": null,
+   "sampleSize": null,
+   "standardError": 0.005797737041990299,
+   "study": {
+    "biosample": null,
+    "condition": null,
+    "diseases": [
+     {
+      "id": "OBA_2050710",
+      "name": "level of integrin beta-6 in blood"
+     }
+    ],
+    "id": "GCST90860250",
+    "nCases": 0,
+    "nControls": 0,
+    "nSamples": 49730,
+    "projectId": "GCST",
+    "publicationDate": "2026-05-06",
+    "publicationFirstAuthor": "Koprulu M",
+    "pubmedId": "42097137",
+    "studyType": "gwas",
+    "target": null,
+    "traitFromSource": "Circulating ITGB6 levels"
+   },
+   "studyId": "GCST90860250",
+   "studyLocusId": "4647caae38051d2c64536d3ef20d718b",
+   "studyType": "gwas",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.277456,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -11,
+   "pValueMantissa": 3.2239999771118164,
+   "position": 4208172,
+   "qtlGeneId": null,
+   "region": "chr16:3207415-5207415",
+   "sampleSize": null,
+   "standardError": 0.0410562,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0002046",
+     "biosampleName": "thyroid gland"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_exon_thyroid_ensg00000185739_13_16_4206727_4208104",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 724,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_thyroid_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "4c607f9d030206efe1d211a24cae5899",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4208172_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs889807"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.495958,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -11,
+   "pValueMantissa": 1.6740000247955322,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0702018,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001621",
+     "biosampleName": "coronary artery"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_tx_artery_coronary_enst00000399609",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 279,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000399609"
+   },
+   "studyId": "gtex-v10_tx_artery_coronary_enst00000399609",
+   "studyLocusId": "548d3ed4dfe728faa465fa8595dfa93d",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 1.20024,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -243,
+   "pValueMantissa": 8.925999641418457,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0239235,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4206727",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4206727"
+   },
+   "studyId": "gtex-v10_majiq_muscle_ensg00000185739_t_4204533-4204634_4204634-4206727",
+   "studyLocusId": "5589579db35e8af8a24b4b9caf1f2d8a",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -1.02691,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -71,
+   "pValueMantissa": 6.644000053405762,
+   "position": 4205353,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0419084,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "fusion_tx_muscle_naive_enst00000399609",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "31076557",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000399609"
+   },
+   "studyId": "fusion_tx_muscle_naive_enst00000399609",
+   "studyLocusId": "56ca095ff9aa0ebca1fc6b498cc752c7",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205353_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs1862862"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.798262,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -28,
+   "pValueMantissa": 7.544000148773193,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3223321-5223321",
+   "sampleSize": null,
+   "standardError": 0.0650719,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "fusion_leafcutter_muscle_naive_16_4204634_4206953_clu_2522_-",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "31076557",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4206953:clu_2522_-"
+   },
+   "studyId": "fusion_leafcutter_muscle_naive_16_4204634_4206953_clu_2522_-",
+   "studyLocusId": "5f8a8d344f228b4a47747786a979d0e0",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.400092,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -9,
+   "pValueMantissa": 7.796000003814697,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3207415-5207415",
+   "sampleSize": null,
+   "standardError": 0.0669944,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001013",
+     "biosampleName": "adipose tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "fusion_exon_adipose_naive_ensg00000185739_13_16_4206727_4208104",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 271,
+    "projectId": "FUSION",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "31076557",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "fusion_exon_adipose_naive_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "608a9e74a2754f07dad1e645ae18dc89",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.00958572237143584,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSiE-inf",
+   "isTransQtl": null,
+   "locusEnd": 5328034,
+   "locusStart": 3899839,
+   "pValueExponent": -13,
+   "pValueMantissa": 1.0215880870819092,
+   "position": 4219557,
+   "qtlGeneId": null,
+   "region": "16:3899839-5328034",
+   "sampleSize": null,
+   "standardError": null,
+   "study": {
+    "biosample": null,
+    "condition": null,
+    "diseases": [
+     {
+      "id": "OBA_1001087",
+      "name": "heart rate"
+     }
+    ],
+    "id": "GCST90476334",
+    "nCases": 0,
+    "nControls": 0,
+    "nSamples": 425748,
+    "projectId": "GCST",
+    "publicationDate": "2024-07-19",
+    "publicationFirstAuthor": "Verma A",
+    "pubmedId": "39024449",
+    "studyType": "gwas",
+    "target": null,
+    "traitFromSource": "heart rate (HR, maximum, inv-normal transformed)"
+   },
+   "studyId": "GCST90476334",
+   "studyLocusId": "6a588fe3d0e3b2bc883d8f115e5d8672",
+   "studyType": "gwas",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4219557_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs8046884"
+    ]
+   },
+   "zScore": -7.438080495356037
+  },
+  {
+   "beta": 0.857833,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -74,
+   "pValueMantissa": 8.097999572753906,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.03804,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006566",
+     "biosampleName": "left ventricle myocardium"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_txrev_heart_left_ventricle_ensg00000185739_grp_2_contained_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "gtex-v10_txrev_heart_left_ventricle_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "6ae42eeb102c0e1e2616535fe9c1673d",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 1.03015,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -95,
+   "pValueMantissa": 9.355999946594238,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3207415-5207415",
+   "sampleSize": null,
+   "standardError": 0.0320608,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "fusion_exon_muscle_naive_ensg00000185739_13_16_4206727_4208104",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "31076557",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "fusion_exon_muscle_naive_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "72950571eabf409616f54b1fd380a5dd",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.270201,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -6,
+   "pValueMantissa": 2.4049999713897705,
+   "position": 4209668,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0567032,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0008952",
+     "biosampleName": "upper lobe of left lung"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_tx_lung_enst00000399609",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 652,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000399609"
+   },
+   "studyId": "gtex-v10_tx_lung_enst00000399609",
+   "studyLocusId": "736b6376648e00b3533aca9edd37a3c3",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4209668_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs2386883"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.292566,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -8,
+   "pValueMantissa": 1.8070000410079956,
+   "position": 4221526,
+   "qtlGeneId": null,
+   "region": "chr16:3207415-5207415",
+   "sampleSize": null,
+   "standardError": 0.050774,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0000473",
+     "biosampleName": "testis"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_exon_testis_ensg00000185739_13_16_4206727_4208104",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 424,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_testis_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "836c0657117f1f1fe2d6f9282b6cd5e3",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4221526_G_C",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs12929726"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.732608,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -40,
+   "pValueMantissa": 3.6029999256134033,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3223321-5223321",
+   "sampleSize": null,
+   "standardError": 0.049512,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006631",
+     "biosampleName": "right atrium auricular region"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_leafcutter_heart_atrial_appendage_16_4204634_4242007_clu_1818_-",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4242007:clu_1818_-"
+   },
+   "studyId": "gtex-v10_leafcutter_heart_atrial_appendage_16_4204634_4242007_clu_1818_-",
+   "studyLocusId": "922e1faa4c4627cad15b7ec7294de9d1",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 1.22681,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -106,
+   "pValueMantissa": 8.987000465393066,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0340417,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "fusion_txrev_muscle_naive_ensg00000185739_grp_2_contained_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 288,
+    "projectId": "FUSION",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "31076557",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "fusion_txrev_muscle_naive_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "94814abbb2e6882dcdbffb68dac29386",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.545068,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -69,
+   "pValueMantissa": 5.820000171661377,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0254174,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006566",
+     "biosampleName": "left ventricle myocardium"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_tx_heart_left_ventricle_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_heart_left_ventricle_enst00000572111",
+   "studyLocusId": "98fb284559abf8142df5dd61b71d27e7",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.467613,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -8,
+   "pValueMantissa": 4.0279998779296875,
+   "position": 4208172,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.082602,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001013",
+     "biosampleName": "adipose tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "fusion_txrev_adipose_naive_ensg00000185739_grp_2_contained_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 271,
+    "projectId": "FUSION",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "31076557",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "fusion_txrev_adipose_naive_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "9c9ff58f08edce2ba6f9fd646dfc7ba8",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4208172_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs889807"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.01218663481685671,
+   "chromosome": "16",
+   "credibleSetIndex": 2,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSiE-inf",
+   "isTransQtl": null,
+   "locusEnd": 4983041,
+   "locusStart": 3483041,
+   "pValueExponent": -22,
+   "pValueMantissa": 8.621103286743164,
+   "position": 4216787,
+   "qtlGeneId": null,
+   "region": "16:3483041-4983041",
+   "sampleSize": null,
+   "standardError": null,
+   "study": {
+    "biosample": null,
+    "condition": null,
+    "diseases": [
+     {
+      "id": "OBA_1001087",
+      "name": "heart rate"
+     }
+    ],
+    "id": "GCST90476338",
+    "nCases": 0,
+    "nControls": 0,
+    "nSamples": 425748,
+    "projectId": "GCST",
+    "publicationDate": "2024-07-19",
+    "publicationFirstAuthor": "Verma A",
+    "pubmedId": "39024449",
+    "studyType": "gwas",
+    "target": null,
+    "traitFromSource": "heart rate (HR, mean, inv-normal transformed)"
+   },
+   "studyId": "GCST90476338",
+   "studyLocusId": "9fe3a37ca22d7cffb5a34a4f1be4c444",
+   "studyType": "gwas",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4216787_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs9930802"
+    ]
+   },
+   "zScore": -9.59221848110737
+  },
+  {
+   "beta": -0.33011,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -19,
+   "pValueMantissa": 6.9029998779296875,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.035403,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006631",
+     "biosampleName": "right atrium auricular region"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_t_4206727-4208104_4208105-4211514",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4206727-4208104:4208105-4211514"
+   },
+   "studyId": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_t_4206727-4208104_4208105-4211514",
+   "studyLocusId": "a73a92845f20351160777e3d2fe15c59",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.462223,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -23,
+   "pValueMantissa": 4.184999942779541,
+   "position": 4205353,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0448835,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0007610",
+     "biosampleName": "tibial artery"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_artery_tibial_ensg00000185739_t_4204533-4204634_4204634-4206727",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 736,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4206727"
+   },
+   "studyId": "gtex-v10_majiq_artery_tibial_ensg00000185739_t_4204533-4204634_4204634-4206727",
+   "studyLocusId": "a9ef31dcb3c34df62641d27e52c30716",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205353_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs1862862"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.376356,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -13,
+   "pValueMantissa": 1.7690000534057617,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0500034,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0002046",
+     "biosampleName": "thyroid gland"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_tx_thyroid_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 724,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_thyroid_enst00000572111",
+   "studyLocusId": "ae61071811bd1d7f55eb18c09edbec36",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.565329,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -36,
+   "pValueMantissa": 7.4029998779296875,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0408453,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006566",
+     "biosampleName": "left ventricle myocardium"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_t_4204533-4204634_4204634-4242007",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4242007"
+   },
+   "studyId": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_t_4204533-4204634_4204634-4242007",
+   "studyLocusId": "b21e58a87abf5b706412df4f215b867d",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 1.0434,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -100,
+   "pValueMantissa": 3.124000072479248,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0366043,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006631",
+     "biosampleName": "right atrium auricular region"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_txrev_heart_atrial_appendage_ensg00000185739_grp_2_contained_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "gtex-v10_txrev_heart_atrial_appendage_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "b27f796d0646bb6ba1b517bf36d0b4e1",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.365463,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -11,
+   "pValueMantissa": 1.8329999446868896,
+   "position": 4216787,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0532471,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0010414",
+     "biosampleName": "omental fat pad"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_tx_adipose_visceral_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 606,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_adipose_visceral_enst00000572111",
+   "studyLocusId": "b3f40707ccd699e19fccb603e56b8378",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4216787_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs9930802"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.253926,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -11,
+   "pValueMantissa": 6.716000080108643,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0378463,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006566",
+     "biosampleName": "left ventricle myocardium"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_s_4213706-4213835_4211631-4213705",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4213706-4213835:4211631-4213705"
+   },
+   "studyId": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_s_4213706-4213835_4211631-4213705",
+   "studyLocusId": "bc8132dbf5baf8b9ba4d0c0184468131",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 1.2041,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -254,
+   "pValueMantissa": 1.5980000495910645,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3223321-5223321",
+   "sampleSize": null,
+   "standardError": 0.023219,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_leafcutter_muscle_16_4204634_4206727_clu_1745_-",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4206727:clu_1745_-"
+   },
+   "studyId": "gtex-v10_leafcutter_muscle_16_4204634_4206727_clu_1745_-",
+   "studyLocusId": "bde30e4e37907f30878062dc4fb340e5",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.473376,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -10,
+   "pValueMantissa": 6.790999889373779,
+   "position": 4208172,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0738003,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001013",
+     "biosampleName": "adipose tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "fusion_tx_adipose_naive_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 271,
+    "projectId": "FUSION",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "31076557",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "fusion_tx_adipose_naive_enst00000572111",
+   "studyLocusId": "cbd052094c8ed021a5362a0539ca71c8",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4208172_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs889807"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.009658319062276988,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSiE-inf",
+   "isTransQtl": null,
+   "locusEnd": 4403431,
+   "locusStart": 3899839,
+   "pValueExponent": -11,
+   "pValueMantissa": 1.8964498043060303,
+   "position": 4211781,
+   "qtlGeneId": null,
+   "region": "16:3899839-4403431",
+   "sampleSize": null,
+   "standardError": null,
+   "study": {
+    "biosample": null,
+    "condition": null,
+    "diseases": [
+     {
+      "id": "OBA_1001087",
+      "name": "heart rate"
+     }
+    ],
+    "id": "GCST90691730",
+    "nCases": 0,
+    "nControls": 0,
+    "nSamples": 396667,
+    "projectId": "GCST",
+    "publicationDate": "2025-09-18",
+    "publicationFirstAuthor": "Karczewski KJ",
+    "pubmedId": "40968291",
+    "studyType": "gwas",
+    "target": null,
+    "traitFromSource": "Pulse rate, automated reading (UKB data field 102)"
+   },
+   "studyId": "GCST90691730",
+   "studyLocusId": "ccedb0cda8c112f0239438150fdcd429",
+   "studyType": "gwas",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4211781_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs60533028"
+    ]
+   },
+   "zScore": -6.713780918727916
+  },
+  {
+   "beta": -0.360015,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -9,
+   "pValueMantissa": 6.85699987411499,
+   "position": 4205353,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0609969,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0008367",
+     "biosampleName": "breast epithelium"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_txrev_breast_ensg00000185739_grp_2_contained_enst00000399609",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 530,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_breast_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "cdfdcdc23066ffe22ddbe78d8cc3a194",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4205353_C_G",
+    "referenceAllele": "C",
+    "rsIds": [
+     "rs1862862"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.790202,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -37,
+   "pValueMantissa": 3.818000078201294,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3223321-5223321",
+   "sampleSize": null,
+   "standardError": 0.0559888,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006566",
+     "biosampleName": "left ventricle myocardium"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_leafcutter_heart_left_ventricle_16_4204634_4206727_clu_1628_-",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "16:4204634:4206727:clu_1628_-"
+   },
+   "studyId": "gtex-v10_leafcutter_heart_left_ventricle_16_4204634_4206727_clu_1628_-",
+   "studyLocusId": "cf106d9b9a0b1ff30d073ef8cb1275f3",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 1.00063,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -222,
+   "pValueMantissa": 5.1539998054504395,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0219296,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001134",
+     "biosampleName": "skeletal muscle tissue"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_tx_muscle_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 871,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_muscle_enst00000572111",
+   "studyLocusId": "d143ebd4b4347092ce707cb1b42681f9",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.633032,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -16,
+   "pValueMantissa": 1.8619999885559082,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0715569,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001621",
+     "biosampleName": "coronary artery"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_txrev_artery_coronary_ensg00000185739_grp_2_contained_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 279,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000572111"
+   },
+   "studyId": "gtex-v10_txrev_artery_coronary_ensg00000185739_grp_2_contained_enst00000572111",
+   "studyLocusId": "d77b8da7fd7f3b507d6c6f71232a95d0",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.447236,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -56,
+   "pValueMantissa": 5.760000228881836,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3207415-5207415",
+   "sampleSize": null,
+   "standardError": 0.0256172,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0007610",
+     "biosampleName": "tibial artery"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_exon_artery_tibial_ensg00000185739_13_16_4206727_4208104",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 736,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_artery_tibial_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "e12cd801106629d9f4031e5349c5c302",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.237958,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -9,
+   "pValueMantissa": 2.7920000553131104,
+   "position": 4205568,
+   "qtlGeneId": null,
+   "region": "chr16:3207415-5207415",
+   "sampleSize": null,
+   "standardError": 0.0393468,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0010414",
+     "biosampleName": "omental fat pad"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_exon_adipose_visceral_ensg00000185739_13_16_4206727_4208104",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 606,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_adipose_visceral_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "e19d5c641eeee2dec52b6166d6c48af3",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4205568_TG_T",
+    "referenceAllele": "TG",
+    "rsIds": [
+     "rs5815197"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.96164,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -73,
+   "pValueMantissa": 8.833000183105469,
+   "position": 4207285,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0431429,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006631",
+     "biosampleName": "right atrium auricular region"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_t_4204533-4204634_4204634-4206727",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4204533-4204634:4204634-4206727"
+   },
+   "studyId": "gtex-v10_majiq_heart_atrial_appendage_ensg00000185739_t_4204533-4204634_4204634-4206727",
+   "studyLocusId": "ec3ce93178608a2eab75109478f8cdb7",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207285_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.500395,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -86,
+   "pValueMantissa": 3.989000082015991,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3207415-5207415",
+   "sampleSize": null,
+   "standardError": 0.0195767,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006631",
+     "biosampleName": "right atrium auricular region"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_exon_heart_atrial_appendage_ensg00000185739_13_16_4206727_4208104",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 473,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.13_16_4206727_4208104"
+   },
+   "studyId": "gtex-v10_exon_heart_atrial_appendage_ensg00000185739_13_16_4206727_4208104",
+   "studyLocusId": "ed1d3c988f01b92b531c5d1f454a9042",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.230843,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -13,
+   "pValueMantissa": 2,
+   "position": 4207280,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0303354,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006566",
+     "biosampleName": "left ventricle myocardium"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_t_4206727-4208104_4208105-4211514",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:t:4206727-4208104:4208105-4211514"
+   },
+   "studyId": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_t_4206727-4208104_4208105-4211514",
+   "studyLocusId": "eebf8f4b60979d847fca214a51957a05",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4207280_A_C",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs9922726"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.12166483,
+   "chromosome": "16",
+   "credibleSetIndex": null,
+   "effectAlleleFrequencyFromSource": 0.5052689909934998,
+   "finemappingMethod": "PICS",
+   "isTransQtl": null,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -10,
+   "pValueMantissa": 7.980000019073486,
+   "position": 4216061,
+   "qtlGeneId": null,
+   "region": null,
+   "sampleSize": null,
+   "standardError": 0.01979797,
+   "study": {
+    "biosample": null,
+    "condition": null,
+    "diseases": [
+     {
+      "id": "MONDO_0005045",
+      "name": "hypertrophic cardiomyopathy"
+     }
+    ],
+    "id": "GCST90435257",
+    "nCases": 0,
+    "nControls": 0,
+    "nSamples": 28106,
+    "projectId": "GCST",
+    "publicationDate": "2025-02-18",
+    "publicationFirstAuthor": "Tadros R",
+    "pubmedId": "39966646",
+    "studyType": "gwas",
+    "target": null,
+    "traitFromSource": "Hypertrophic cardiomyopathy (MTAG)"
+   },
+   "studyId": "GCST90435257",
+   "studyLocusId": "f6803e60eaa0310b9adab093050cf1ba",
+   "studyType": "gwas",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4216061_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs28575249"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.0267,
+   "chromosome": "16",
+   "credibleSetIndex": null,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "PICS",
+   "isTransQtl": null,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -12,
+   "pValueMantissa": 2,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": null,
+   "sampleSize": null,
+   "standardError": 0.0037955876597465955,
+   "study": {
+    "biosample": null,
+    "condition": null,
+    "diseases": [
+     {
+      "id": "OBA_1001086",
+      "name": "QRS duration"
+     }
+    ],
+    "id": "GCST90179162",
+    "nCases": 0,
+    "nControls": 0,
+    "nSamples": 212199,
+    "projectId": "GCST",
+    "publicationDate": "2022-09-01",
+    "publicationFirstAuthor": "Young WJ",
+    "pubmedId": "36050321",
+    "studyType": "gwas",
+    "target": null,
+    "traitFromSource": "QRS duration"
+   },
+   "studyId": "GCST90179162",
+   "studyLocusId": "f686a54c436cd4bbfdf8ebb27908f440",
+   "studyType": "gwas",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.355959,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -10,
+   "pValueMantissa": 1.9450000524520874,
+   "position": 4216061,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0548567,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0010414",
+     "biosampleName": "omental fat pad"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_txrev_adipose_visceral_ensg00000185739_grp_2_contained_enst00000399609",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 606,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_adipose_visceral_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "f736e1f97a99b179ffd967449a5580e6",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "A",
+    "id": "16_4216061_G_A",
+    "referenceAllele": "G",
+    "rsIds": [
+     "rs28575249"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": 0.770632,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -64,
+   "pValueMantissa": 6.418000221252441,
+   "position": 4206754,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0407358,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0007610",
+     "biosampleName": "tibial artery"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_tx_artery_tibial_enst00000572111",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 736,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "eqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENST00000572111"
+   },
+   "studyId": "gtex-v10_tx_artery_tibial_enst00000572111",
+   "studyLocusId": "fe879b88100f3cfe899fd8900d2c8be6",
+   "studyType": "eqtl",
+   "variant": {
+    "alternateAllele": "T",
+    "id": "16_4206754_TC_T",
+    "referenceAllele": "TC",
+    "rsIds": [
+     "rs58255304"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.428956,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -9,
+   "pValueMantissa": 3.260999917984009,
+   "position": 4206062,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0709986,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0001157",
+     "biosampleName": "transverse colon"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_txrev_colon_transverse_ensg00000185739_grp_2_contained_enst00000399609",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 497,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "tuqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739.grp_2.contained.ENST00000399609"
+   },
+   "studyId": "gtex-v10_txrev_colon_transverse_ensg00000185739_grp_2_contained_enst00000399609",
+   "studyLocusId": "ff2b932d227fae25f3355e2ba7ce0754",
+   "studyType": "tuqtl",
+   "variant": {
+    "alternateAllele": "G",
+    "id": "16_4206062_A_G",
+    "referenceAllele": "A",
+    "rsIds": [
+     "rs7203746"
+    ]
+   },
+   "zScore": null
+  },
+  {
+   "beta": -0.431514,
+   "chromosome": "16",
+   "credibleSetIndex": 1,
+   "effectAlleleFrequencyFromSource": null,
+   "finemappingMethod": "SuSie",
+   "isTransQtl": false,
+   "locusEnd": null,
+   "locusStart": null,
+   "pValueExponent": -19,
+   "pValueMantissa": 1.1410000324249268,
+   "position": 4208172,
+   "qtlGeneId": null,
+   "region": "chr16:3242080-5242080",
+   "sampleSize": null,
+   "standardError": 0.0450896,
+   "study": {
+    "biosample": {
+     "biosampleId": "UBERON_0006566",
+     "biosampleName": "left ventricle myocardium"
+    },
+    "condition": "naive",
+    "diseases": [],
+    "id": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_s_4242007-4242080_4204634-4242007",
+    "nCases": null,
+    "nControls": null,
+    "nSamples": 481,
+    "projectId": "GTEx-v10",
+    "publicationDate": null,
+    "publicationFirstAuthor": null,
+    "pubmedId": "32913098",
+    "studyType": "sqtl",
+    "target": {
+     "approvedSymbol": "SRL",
+     "id": "ENSG00000185739"
+    },
+    "traitFromSource": "ENSG00000185739:s:4242007-4242080:4204634-4242007"
+   },
+   "studyId": "gtex-v10_majiq_heart_left_ventricle_ensg00000185739_s_4242007-4242080_4204634-4242007",
+   "studyLocusId": "ffb6b685dd0b1bc07f6b313bf6be8e56",
+   "studyType": "sqtl",
+   "variant": {
+    "alternateAllele": "C",
+    "id": "16_4208172_T_C",
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs889807"
+    ]
+   },
+   "zScore": null
+  }
+ ],
+ "snapshot": "opentargets_credible_sets_variant_16_4206754_TC_T",
+ "source_url": "https://api.platform.opentargets.org/api/v4/graphql"
+}

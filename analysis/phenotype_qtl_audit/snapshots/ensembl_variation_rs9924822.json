@@ -1,0 +1,43 @@
+{
+ "content_type": "application/json",
+ "data": {
+  "MAF": null,
+  "ambiguity": "H",
+  "evidence": [
+   "Frequency",
+   "1000Genomes",
+   "ExAC",
+   "TOPMed",
+   "gnomAD"
+  ],
+  "mappings": [
+   {
+    "allele_string": "T/A/C",
+    "ancestral_allele": "C",
+    "assembly_name": "GRCh38",
+    "coord_system": "chromosome",
+    "end": 4207285,
+    "location": "16:4207285-4207285",
+    "seq_region_name": "16",
+    "start": 4207285,
+    "strand": 1
+   }
+  ],
+  "minor_allele": null,
+  "most_severe_consequence": "intron_variant",
+  "name": "rs9924822",
+  "source": "Variants (including SNPs and indels) imported from dbSNP",
+  "synonyms": [
+   "rs60094044",
+   "rs117915163"
+  ],
+  "var_class": "SNP"
+ },
+ "fetched_at_utc": "2026-12-23T16:41:16Z",
+ "http_status": 200,
+ "method": "GET",
+ "response_bytes": 511,
+ "sha256_response_body": "345d16acfeac76c22fcefea74b0af8fd5afede44032832093888d54d7c27fc48",
+ "snapshot": "ensembl_variation_rs9924822",
+ "source_url": "https://rest.ensembl.org/variation/human/rs9924822?content-type=application/json"
+}

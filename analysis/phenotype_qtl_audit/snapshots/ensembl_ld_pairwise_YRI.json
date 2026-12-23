@@ -1,0 +1,19 @@
+{
+ "content_type": "application/json",
+ "data": [
+  {
+   "d_prime": "1.000000",
+   "population_name": "1000GENOMES:phase_3:YRI",
+   "r2": "1.000000",
+   "variation1": "rs58255304",
+   "variation2": "rs9924822"
+  }
+ ],
+ "fetched_at_utc": "2026-12-23T16:41:15Z",
+ "http_status": 200,
+ "method": "GET",
+ "response_bytes": 135,
+ "sha256_response_body": "7ce6c2f03bc0f071d519aa0e5a4d8fb52c0a7afee6f09e52e3570ba85d5eb5a0",
+ "snapshot": "ensembl_ld_pairwise_YRI",
+ "source_url": "https://rest.ensembl.org/ld/human/pairwise/rs58255304/rs9924822?population_name=1000GENOMES:phase_3:YRI&content-type=application/json"
+}

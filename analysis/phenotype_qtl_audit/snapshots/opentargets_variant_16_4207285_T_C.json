@@ -1,0 +1,897 @@
+{
+ "content_type": "application/json",
+ "data": {
+  "data": {
+   "variant": {
+    "alleleFrequencies": [
+     {
+      "alleleFrequency": 0.391275396432111,
+      "populationName": "sas_adj"
+     },
+     {
+      "alleleFrequency": 0.4934652497862465,
+      "populationName": "remaining_adj"
+     },
+     {
+      "alleleFrequency": 0.48500568567474417,
+      "populationName": "nfe_adj"
+     },
+     {
+      "alleleFrequency": 0.6043563068920677,
+      "populationName": "mid_adj"
+     },
+     {
+      "alleleFrequency": 0.4552130475621211,
+      "populationName": "fin_adj"
+     },
+     {
+      "alleleFrequency": 0.27777004454342985,
+      "populationName": "eas_adj"
+     },
+     {
+      "alleleFrequency": 0.4673165941927339,
+      "populationName": "asj_adj"
+     },
+     {
+      "alleleFrequency": 0.40109502772816996,
+      "populationName": "amr_adj"
+     },
+     {
+      "alleleFrequency": 0.6271929824561403,
+      "populationName": "ami_adj"
+     },
+     {
+      "alleleFrequency": 0.7507400592047364,
+      "populationName": "afr_adj"
+     }
+    ],
+    "alternateAllele": "C",
+    "chromosome": "16",
+    "id": "16_4207285_T_C",
+    "mostSevereConsequence": {
+     "id": "SO:0001627",
+     "label": "intron_variant"
+    },
+    "position": 4207285,
+    "referenceAllele": "T",
+    "rsIds": [
+     "rs9924822"
+    ],
+    "transcriptConsequences": [
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "PAM16",
+       "id": "ENSG00000217930"
+      },
+      "transcriptId": "ENST00000318059",
+      "transcriptIndex": 25,
+      "uniprotAccessions": [
+       "Q9Y3D7"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "NMRAL1",
+       "id": "ENSG00000153406"
+      },
+      "transcriptId": "ENST00000283429",
+      "transcriptIndex": 30,
+      "uniprotAccessions": [
+       "Q9HBL8",
+       "A0A384P622"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "CDIP1",
+       "id": "ENSG00000089486"
+      },
+      "transcriptId": "ENST00000567695",
+      "transcriptIndex": 31,
+      "uniprotAccessions": [
+       "Q9H305"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "UBALD1",
+       "id": "ENSG00000153443"
+      },
+      "transcriptId": "ENST00000283474",
+      "transcriptIndex": 36,
+      "uniprotAccessions": [
+       "Q8TB05"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ANKS3",
+       "id": "ENSG00000168096"
+      },
+      "transcriptId": "ENST00000304283",
+      "transcriptIndex": 39,
+      "uniprotAccessions": [
+       "Q6ZW76"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "TFAP4",
+       "id": "ENSG00000090447"
+      },
+      "transcriptId": "ENST00000204517",
+      "transcriptIndex": 20,
+      "uniprotAccessions": [
+       "Q01664"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "CORO7",
+       "id": "ENSG00000262246"
+      },
+      "transcriptId": "ENST00000251166",
+      "transcriptIndex": 27,
+      "uniprotAccessions": [
+       "P57737"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "MGRN1-AS1",
+       "id": "ENSG00000261442"
+      },
+      "transcriptId": "ENST00000569678",
+      "transcriptIndex": 38,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "RN7SL850P",
+       "id": "ENSG00000263955"
+      },
+      "transcriptId": "ENST00000579959",
+      "transcriptIndex": 37,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "DPPA3P6",
+       "id": "ENSG00000262516"
+      },
+      "transcriptId": "ENST00000572774",
+      "transcriptIndex": 35,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "SUB1P3",
+       "id": "ENSG00000261612"
+      },
+      "transcriptId": "ENST00000564581",
+      "transcriptIndex": 34,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000261789",
+       "id": "ENSG00000261789"
+      },
+      "transcriptId": "ENST00000563704",
+      "transcriptIndex": 33,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000278434",
+       "id": "ENSG00000278434"
+      },
+      "transcriptId": "ENST00000612995",
+      "transcriptIndex": 32,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000275515",
+       "id": "ENSG00000275515"
+      },
+      "transcriptId": "ENST00000619258",
+      "transcriptIndex": 29,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000263159",
+       "id": "ENSG00000263159"
+      },
+      "transcriptId": "ENST00000571169",
+      "transcriptIndex": 28,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000280063",
+       "id": "ENSG00000280063"
+      },
+      "transcriptId": "ENST00000624337",
+      "transcriptIndex": 26,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000262712",
+       "id": "ENSG00000262712"
+      },
+      "transcriptId": "ENST00000574705",
+      "transcriptIndex": 24,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "GLIS2-AS1",
+       "id": "ENSG00000262686"
+      },
+      "transcriptId": "ENST00000777335",
+      "transcriptIndex": 23,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000288935",
+       "id": "ENSG00000288935"
+      },
+      "transcriptId": "ENST00000810299",
+      "transcriptIndex": 22,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000262471",
+       "id": "ENSG00000262471"
+      },
+      "transcriptId": "ENST00000572673",
+      "transcriptIndex": 21,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "LINC01569",
+       "id": "ENSG00000262468"
+      },
+      "transcriptId": "ENST00000649264",
+      "transcriptIndex": 19,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000298290",
+       "id": "ENSG00000298290"
+      },
+      "transcriptId": "ENST00000754459",
+      "transcriptIndex": 18,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001632",
+        "label": "downstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "GLIS2",
+       "id": "ENSG00000126603"
+      },
+      "transcriptId": "ENST00000433375",
+      "transcriptIndex": 4,
+      "uniprotAccessions": [
+       "Q9BZE0"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "NUDT16L1",
+       "id": "ENSG00000168101"
+      },
+      "transcriptId": "ENST00000304301",
+      "transcriptIndex": 16,
+      "uniprotAccessions": [
+       "Q9BRJ7"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "DNAJA3",
+       "id": "ENSG00000103423"
+      },
+      "transcriptId": "ENST00000262375",
+      "transcriptIndex": 6,
+      "uniprotAccessions": [
+       "Q96EY1",
+       "Q53G26"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "CREBBP",
+       "id": "ENSG00000005339"
+      },
+      "transcriptId": "ENST00000262367",
+      "transcriptIndex": 11,
+      "uniprotAccessions": [
+       "Q92793"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "VASN",
+       "id": "ENSG00000168140"
+      },
+      "transcriptId": "ENST00000304735",
+      "transcriptIndex": 5,
+      "uniprotAccessions": [
+       "Q6EMK4"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "TRAP1",
+       "id": "ENSG00000126602"
+      },
+      "transcriptId": "ENST00000246957",
+      "transcriptIndex": 17,
+      "uniprotAccessions": [
+       "Q12931",
+       "A0A140VJY2"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "HMOX2",
+       "id": "ENSG00000103415"
+      },
+      "transcriptId": "ENST00000570646",
+      "transcriptIndex": 10,
+      "uniprotAccessions": [
+       "P30519"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ADCY9",
+       "id": "ENSG00000162104"
+      },
+      "transcriptId": "ENST00000294016",
+      "transcriptIndex": 3,
+      "uniprotAccessions": [
+       "O60503"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "MGRN1",
+       "id": "ENSG00000102858"
+      },
+      "transcriptId": "ENST00000262370",
+      "transcriptIndex": 13,
+      "uniprotAccessions": [
+       "O60291"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "C16orf96",
+       "id": "ENSG00000205832"
+      },
+      "transcriptId": "ENST00000444310",
+      "transcriptIndex": 12,
+      "uniprotAccessions": [
+       "A6NNT2"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "MIR6769A",
+       "id": "ENSG00000276641"
+      },
+      "transcriptId": "ENST00000617340",
+      "transcriptIndex": 15,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "Metazoa_SRP",
+       "id": "ENSG00000278700"
+      },
+      "transcriptId": "ENST00000613380",
+      "transcriptIndex": 14,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "TRIDDENT",
+       "id": "ENSG00000262185"
+      },
+      "transcriptId": "ENST00000649221",
+      "transcriptIndex": 9,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000277440",
+       "id": "ENSG00000277440"
+      },
+      "transcriptId": "ENST00000616838",
+      "transcriptIndex": 8,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000277170",
+       "id": "ENSG00000277170"
+      },
+      "transcriptId": "ENST00000614983",
+      "transcriptIndex": 7,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "ENSG00000263105",
+       "id": "ENSG00000263105"
+      },
+      "transcriptId": "ENST00000754352",
+      "transcriptIndex": 2,
+      "uniprotAccessions": [],
+      "variantConsequences": [
+       {
+        "id": "SO:0001631",
+        "label": "upstream_gene_variant"
+       }
+      ]
+     },
+     {
+      "aminoAcidChange": null,
+      "codons": null,
+      "impact": "MODIFIER",
+      "isEnsemblCanonical": true,
+      "lofteePrediction": null,
+      "target": {
+       "approvedSymbol": "SRL",
+       "id": "ENSG00000185739"
+      },
+      "transcriptId": "ENST00000399609",
+      "transcriptIndex": 1,
+      "uniprotAccessions": [
+       "Q86TD4"
+      ],
+      "variantConsequences": [
+       {
+        "id": "SO:0001627",
+        "label": "intron_variant"
+       }
+      ]
+     }
+    ],
+    "variantDescription": "Intron variant overlapping with SRL."
+   }
+  }
+ },
+ "fetched_at_utc": "2026-12-23T16:36:29Z",
+ "http_status": 200,
+ "method": "POST",
+ "note": "rs9924822",
+ "request_body": {
+  "query": "{ variant(variantId: \"16_4207285_T_C\") { id rsIds chromosome position referenceAllele alternateAllele variantDescription\n  mostSevereConsequence { id label }\n  alleleFrequencies { populationName alleleFrequency }\n  transcriptConsequences { transcriptId transcriptIndex isEnsemblCanonical impact codons aminoAcidChange\n     variantConsequences { id label } target { id approvedSymbol }\n     lofteePrediction uniprotAccessions } } }",
+  "variables": {}
+ },
+ "response_bytes": 13877,
+ "sha256_response_body": "7a383284bb3ce8f7df3a7cba6ac1a815f5676d3e9a1881c586d86adb61439960",
+ "snapshot": "opentargets_variant_16_4207285_T_C",
+ "source_url": "https://api.platform.opentargets.org/api/v4/graphql"
+}

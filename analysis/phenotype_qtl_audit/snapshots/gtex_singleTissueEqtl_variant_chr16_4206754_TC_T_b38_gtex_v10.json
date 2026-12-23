@@ -1,0 +1,77 @@
+{
+ "note": null,
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:39:43Z",
+   "http_status": 200,
+   "response_bytes": 1416,
+   "sha256_response_body": "dcd678acf6a1dcce1104adf567a2c29dabed10637b8c3d2e06219fd671a5a4fd",
+   "source_url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?variantId=chr16_4206754_TC_T_b38&datasetId=gtex_v10&page=0&itemsPerPage=1000"
+  }
+ ],
+ "rows": [
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 0.11977916210889816,
+   "ontologyId": "UBERON:0002046",
+   "pValue": 0.00014348313000192038,
+   "pos": 4206754,
+   "snpId": null,
+   "snpIdUpper": null,
+   "tissueSiteDetailId": "Thyroid",
+   "variantId": "chr16_4206754_TC_T_b38"
+  },
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 0.08311214298009872,
+   "ontologyId": "UBERON:0006566",
+   "pValue": 1.280220476073616e-05,
+   "pos": 4206754,
+   "snpId": null,
+   "snpIdUpper": null,
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "variantId": "chr16_4206754_TC_T_b38"
+  },
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 0.15209873020648956,
+   "ontologyId": "UBERON:0000473",
+   "pValue": 5.73176918797202e-06,
+   "pos": 4206754,
+   "snpId": null,
+   "snpIdUpper": null,
+   "tissueSiteDetailId": "Testis",
+   "variantId": "chr16_4206754_TC_T_b38"
+  },
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 0.08245700597763062,
+   "ontologyId": "UBERON:0006631",
+   "pValue": 1.2122879009295715e-05,
+   "pos": 4206754,
+   "snpId": null,
+   "snpIdUpper": null,
+   "tissueSiteDetailId": "Heart_Atrial_Appendage",
+   "variantId": "chr16_4206754_TC_T_b38"
+  }
+ ],
+ "snapshot": "gtex_singleTissueEqtl_variant_chr16_4206754_TC_T_b38_gtex_v10",
+ "source_url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?variantId=chr16_4206754_TC_T_b38&datasetId=gtex_v10",
+ "totalNumberOfItems": 4
+}

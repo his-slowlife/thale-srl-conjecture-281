@@ -1,0 +1,16 @@
+{
+ "note": null,
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:39:43Z",
+   "http_status": 200,
+   "response_bytes": 100,
+   "sha256_response_body": "82aa2c571c4f7a681dd6f4c65fa38e89579299132a629c68e9c0ec1fc4cbc022",
+   "source_url": "https://gtexportal.org/api/v2/association/fineMapping?gencodeId=ENSG00000185739.13&variantId=chr16_4206754_TC_T_b38&datasetId=gtex_v10&page=0&itemsPerPage=1000"
+  }
+ ],
+ "rows": [],
+ "snapshot": "gtex_fineMapping_SRL_chr16_4206754_TC_T_b38_gtex_v10",
+ "source_url": "https://gtexportal.org/api/v2/association/fineMapping?gencodeId=ENSG00000185739.13&variantId=chr16_4206754_TC_T_b38&datasetId=gtex_v10",
+ "totalNumberOfItems": 0
+}

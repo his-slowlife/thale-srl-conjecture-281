@@ -1,0 +1,19 @@
+{
+ "content_type": "application/json",
+ "data": [
+  {
+   "d_prime": "1.000000",
+   "population_name": "1000GENOMES:phase_3:CHB",
+   "r2": "1.000000",
+   "variation1": "rs58255304",
+   "variation2": "rs9924822"
+  }
+ ],
+ "fetched_at_utc": "2026-12-23T16:41:16Z",
+ "http_status": 200,
+ "method": "GET",
+ "response_bytes": 135,
+ "sha256_response_body": "e3d031f4f7bcdd27f034d9d48587d5a7adca4f0bf4e909c8574710567cddb465",
+ "snapshot": "ensembl_ld_pairwise_CHB",
+ "source_url": "https://rest.ensembl.org/ld/human/pairwise/rs58255304/rs9924822?population_name=1000GENOMES:phase_3:CHB&content-type=application/json"
+}

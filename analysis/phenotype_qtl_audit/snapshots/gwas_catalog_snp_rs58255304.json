@@ -1,0 +1,41 @@
+{
+ "content_type": "application/json",
+ "data": {
+  "_links": {
+   "genomic_contexts": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs58255304/genomic-contexts{?sort,direction}",
+    "templated": true
+   },
+   "self": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs58255304"
+   }
+  },
+  "alleles": "CCCCC/CCC/CCCC (forward)",
+  "functional_class": "intron_variant",
+  "last_update_date": "2025-10-05T06:33:42.396+00:00",
+  "locations": [
+   {
+    "chromosome_name": "16",
+    "chromosome_position": 4206755,
+    "region": {
+     "name": "16p13.3"
+    }
+   }
+  ],
+  "maf": 0.498823,
+  "mapped_genes": [
+   "SRL"
+  ],
+  "merged": 0,
+  "minor_allele": "CCCC",
+  "most_severe_consequence": "intron_variant",
+  "rs_id": "rs58255304"
+ },
+ "fetched_at_utc": "2026-12-23T16:38:20Z",
+ "http_status": 200,
+ "method": "GET",
+ "response_bytes": 631,
+ "sha256_response_body": "c2ac3dadd3b98a2dcc9be828b46c9b204b35c580ae6d34607c86bc1d77279074",
+ "snapshot": "gwas_catalog_snp_rs58255304",
+ "source_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs58255304"
+}

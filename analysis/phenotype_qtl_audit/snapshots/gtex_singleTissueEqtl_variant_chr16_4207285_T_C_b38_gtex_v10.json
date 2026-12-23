@@ -1,0 +1,62 @@
+{
+ "note": null,
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:39:43Z",
+   "http_status": 200,
+   "response_bytes": 1132,
+   "sha256_response_body": "68326bc8c3628d95fb76a1856b1e4cd92cffc57d0e9e541dadf7a916396ce97c",
+   "source_url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?variantId=chr16_4207285_T_C_b38&datasetId=gtex_v10&page=0&itemsPerPage=1000"
+  }
+ ],
+ "rows": [
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 0.08369456976652145,
+   "ontologyId": "UBERON:0006566",
+   "pValue": 1.148504363071409e-05,
+   "pos": 4207285,
+   "snpId": "rs9924822",
+   "snpIdUpper": "RS9924822",
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "variantId": "chr16_4207285_T_C_b38"
+  },
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 0.15209873020648956,
+   "ontologyId": "UBERON:0000473",
+   "pValue": 5.73176918797202e-06,
+   "pos": 4207285,
+   "snpId": "rs9924822",
+   "snpIdUpper": "RS9924822",
+   "tissueSiteDetailId": "Testis",
+   "variantId": "chr16_4207285_T_C_b38"
+  },
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v10",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 0.08330116420984268,
+   "ontologyId": "UBERON:0006631",
+   "pValue": 1.0250205358135563e-05,
+   "pos": 4207285,
+   "snpId": "rs9924822",
+   "snpIdUpper": "RS9924822",
+   "tissueSiteDetailId": "Heart_Atrial_Appendage",
+   "variantId": "chr16_4207285_T_C_b38"
+  }
+ ],
+ "snapshot": "gtex_singleTissueEqtl_variant_chr16_4207285_T_C_b38_gtex_v10",
+ "source_url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?variantId=chr16_4207285_T_C_b38&datasetId=gtex_v10",
+ "totalNumberOfItems": 3
+}

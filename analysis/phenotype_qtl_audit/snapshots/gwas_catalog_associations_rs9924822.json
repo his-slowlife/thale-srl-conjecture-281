@@ -1,0 +1,122 @@
+{
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:38:24Z",
+   "http_status": 200,
+   "response_bytes": 2097,
+   "sha256_response_body": "e51b52d8ae9c8c33f80a47b1e6516cb1695e32449fa29ac0dff590faceb43f04",
+   "source_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs9924822&size=100&page=0"
+  }
+ ],
+ "rows": [
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/221151136/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/221151136"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs9924822"
+    }
+   },
+   "accession_id": "GCST90860250",
+   "association_id": 221151136,
+   "beta": "0.0636344 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.052,
+   "ci_upper": 0.075,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_2050710",
+     "efo_trait": "amount of integrin beta-6 in blood"
+    }
+   ],
+   "first_author": "Koprulu M",
+   "locations": [
+    "16:4207285"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 5e-28,
+   "pubmed_id": "42097137",
+   "pvalue_description": "",
+   "pvalue_exponent": -28,
+   "pvalue_mantissa": 5,
+   "range": "[0.052-0.075]",
+   "reported_trait": [
+    "Circulating ITGB6 levels"
+   ],
+   "risk_frequency": "NR",
+   "snp_allele": [
+    {
+     "effect_allele": "?",
+     "rs_id": "rs9924822"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs9924822-?"
+   ],
+   "snp_interaction": false
+  },
+  {
+   "_links": {
+    "loci": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/214538856/loci"
+    },
+    "self": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/214538856"
+    },
+    "snp": {
+     "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs9924822"
+    }
+   },
+   "accession_id": "GCST90570758",
+   "association_id": 214538856,
+   "beta": "0.4351016 unit decrease",
+   "bg_efo_traits": [],
+   "ci_lower": 0.37,
+   "ci_upper": 0.5,
+   "efo_traits": [
+    {
+     "efo_id": "OBA_VT0005416",
+     "efo_trait": "blood protein amount"
+    }
+   ],
+   "first_author": "Suhre K",
+   "locations": [
+    "16:4207285"
+   ],
+   "mapped_genes": [
+    "SRL"
+   ],
+   "multi_snp_haplotype": false,
+   "p_value": 6e-38,
+   "pubmed_id": "41310232",
+   "pvalue_description": "",
+   "pvalue_exponent": -38,
+   "pvalue_mantissa": 6,
+   "range": "[0.37-0.5]",
+   "reported_trait": [
+    "I3L4D6 protein level (protein group normalized intensity)"
+   ],
+   "risk_frequency": "0.49603200000000003",
+   "snp_allele": [
+    {
+     "effect_allele": "T",
+     "rs_id": "rs9924822"
+    }
+   ],
+   "snp_effect_allele": [
+    "rs9924822-T"
+   ],
+   "snp_interaction": false
+  }
+ ],
+ "snapshot": "gwas_catalog_associations_rs9924822",
+ "source_url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs9924822",
+ "totalElements": 2
+}

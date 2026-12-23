@@ -1,0 +1,45 @@
+query_scope,accession,reported_trait,p_value,beta,odds_ratio,effect_allele,effect_allele_coding_state,risk_frequency,locations_grch38,mapped_genes,first_author,pubmed_id,genome_wide_significant,suggestive_lt_1e-5
+rs58255304,GCST90179162,QRS duration,2e-12,0.0267 unit increase,,rs58255304-T,DEL,0.4881,16:4206755,SRL,Young WJ,36050321,True,True
+rs9924822,GCST90860250,Circulating ITGB6 levels,5e-28,0.0636344 unit decrease,,rs9924822-?,rs9924822 effect allele not reported ('?'),NR,16:4207285,SRL,Koprulu M,42097137,True,True
+rs9924822,GCST90570758,I3L4D6 protein level (protein group normalized intensity),6e-38,0.4351016 unit decrease,,rs9924822-T,INS-haplotype (rs9924822-T),0.49603200000000003,16:4207285,SRL,Suhre K,41310232,True,True
+mapped_gene_SRL,GCST90133352,Left ventricular end diastolic volume,1e-08,0.035 unit decrease,,rs77545585-C,other variant; phase not evaluated,0.77,16:4242001,SRL,Pirruccello JP,35697867,True,True
+mapped_gene_SRL,GCST90480666,"heart rate (HR, mean, inv-normal transformed)",1e-11,0.02374 unit increase,,rs75928020-G,other variant; phase not evaluated,0.8026,16:4233041,SRL,Verma A,39024449,True,True
+mapped_gene_SRL,GCST90479519,"Bicarbonate (mean, inv-norm transformed)",2e-13,0.01966 unit increase,,rs438900-T,other variant; phase not evaluated,0.4325,16:4130962,ADCY9; SRL,Verma A,39024449,True,True
+mapped_gene_SRL,GCST90479518,"Bicarbonate (maximum, inv-norm transformed)",2e-13,0.0189 unit increase,,rs438900-T,other variant; phase not evaluated,0.4325,16:4130962,ADCY9; SRL,Verma A,39024449,True,True
+mapped_gene_SRL,GCST90476338,"heart rate (HR, mean, inv-normal transformed)",3e-26,0.03413 unit increase,,rs75928020-G,other variant; phase not evaluated,0.7846,16:4233041,SRL,Verma A,39024449,True,True
+mapped_gene_SRL,GCST90475148,"Bicarbonate (mean, inv-norm transformed)",1e-17,0.02283 unit increase,,rs438900-T,other variant; phase not evaluated,0.4509,16:4130962,ADCY9; SRL,Verma A,39024449,True,True
+mapped_gene_SRL,GCST90860250,Circulating ITGB6 levels,5e-28,0.0636344 unit decrease,,rs9924822-?,rs9924822 effect allele not reported ('?'),NR,16:4207285,SRL,Koprulu M,42097137,True,True
+mapped_gene_SRL,GCST90570758,I3L4D6 protein level (protein group normalized intensity),6e-38,0.4351016 unit decrease,,rs9924822-T,INS-haplotype (rs9924822-T),0.49603200000000003,16:4207285,SRL,Suhre K,41310232,True,True
+mapped_gene_SRL,GCST90662896,Fasting blood glucose,9e-12,0.0193 unit decrease,,rs72764661-T,other variant; phase not evaluated,NR,16:4179341,ADCY9; SRL,Jee YH,40436827,True,True
+mapped_gene_SRL,GCST90565843,Height (baseline),8e-09,0.0292921 unit decrease,,rs75687346-G,other variant; phase not evaluated,0.983081,16:4227579,SRL,Schoeler T,40374629,True,True
+mapped_gene_SRL,GCST90471027,VASN protein levels,1e-19,0.7081119 unit decrease,,rs557289345-A,other variant; phase not evaluated,0.00137705,16:4154599,ADCY9; SRL,Loya H,39789286,True,True
+mapped_gene_SRL,GCST90468177,Pulse rate (UKB data field 102),5e-12,0.013799861 unit decrease,,rs60533028-G,other variant; phase not evaluated,0.51410314,16:4211781,SRL,Loya H,39789286,True,True
+mapped_gene_SRL,GCST90435257,Hypertrophic cardiomyopathy (MTAG),8e-10,0.122 unit increase,,rs28575249-G,other variant; phase not evaluated,0.495,16:4216061,SRL,Tadros R,39966646,True,True
+mapped_gene_SRL,GCST90503422,CST5 levels,6e-06,4.545 z score decrease,,rs233175-?,other variant; phase not evaluated,NR,16:4155838,ADCY9; SRL,Boahen CK,38326779,False,True
+mapped_gene_SRL,GCST90492714,Citrate levels,1e-06,0.5045 unit increase,,rs7196914-G,other variant; phase not evaluated,NR,16:4144687,ADCY9; SRL,Daubney ER,38239409,False,True
+mapped_gene_SRL,GCST90293091,Breast dense area,8e-07,-,,rs151220291-?,other variant; phase not evaluated,NR,16:4241662,SRL,Verma SS,37345113,False,True
+mapped_gene_SRL,GCST90271558,Random glucose levels,1e-07,0.002155304 unit decrease,,rs2018506-C,other variant; phase not evaluated,0.8498,16:4177921,ADCY9; SRL,Lagou V,37679419,False,True
+mapped_gene_SRL,GCST90271557,Random glucose levels,2e-07,0.0022 unit decrease,,rs2018506-C,other variant; phase not evaluated,0.85,16:4177921,ADCY9; SRL,Lagou V,37679419,False,True
+mapped_gene_SRL,GCST90267389,Descending aorta strain,3.0000000000000004e-08,0.0374477 unit decrease,,rs11864324-T,other variant; phase not evaluated,0.778742,16:4231390,SRL,Pirruccello JP,37019578,True,True
+mapped_gene_SRL,GCST90249653,Sarcalumenin levels,5e-43,0.186 unit increase,,rs9922726-A,other variant; phase not evaluated,0.43,16:4207280,SRL,Pietzner M,34648354,True,True
+mapped_gene_SRL,GCST90245848,Height,5e-08,0.0073 unit increase,,rs17256385-C,other variant; phase not evaluated,0.0657,16:4158420,ADCY9; SRL,Yengo L,36224396,False,True
+mapped_gene_SRL,GCST90179162,QRS duration,2e-12,0.0267 unit increase,,rs58255304-T,DEL,0.4881,16:4206755,SRL,Young WJ,36050321,True,True
+mapped_gene_SRL,GCST90133838,Dehydroisoandrosterone sulfate (DHEA-S) levels in elite athletes,3e-06,0.2955853 unit increase,,rs868302-?,other variant; phase not evaluated,NR,16:4207685,SRL,Al-Khelaifi F,31882771,False,True
+mapped_gene_SRL,GCST90128553,Pallidum volume change rate,4.9999999999999996e-06,3.4686 mm3/year decrease,,rs7186566-T,other variant; phase not evaluated,0.1607,16:4131086,ADCY9; SRL,Brouwer RM,35383335,False,True
+mapped_gene_SRL,GCST90100527,Serum manganese levels,8e-06,0.214 unit increase,,rs2018513-C,other variant; phase not evaluated,0.199,16:4177904,ADCY9; SRL,Yang W,35501403,False,True
+mapped_gene_SRL,GCST90086507,Serum levels of protein SRL,1e-15,0.146264 unit decrease,,rs28575249-A,other variant; phase not evaluated,0.498,16:4216061,SRL,Gudjonsson A,35078996,True,True
+mapped_gene_SRL,GCST90018939,Varicose veins,3.0000000000000004e-08,0.0619 unit increase,,rs4786476-A,other variant; phase not evaluated,NR,16:4229044,SRL,Sakaue S,34594039,True,True
+mapped_gene_SRL,GCST012227,Hip circumference adjusted for BMI,9.000000000000001e-09,0.0200788 unit increase,,rs11863444-T,other variant; phase not evaluated,NR,16:4231388,SRL,Christakoudi S,34021172,True,True
+mapped_gene_SRL,GCST012227,Hip circumference adjusted for BMI,6.000000000000001e-13,0.0245224 unit increase,,rs79525044-G,other variant; phase not evaluated,NR,16:4227476,SRL,Christakoudi S,34021172,True,True
+mapped_gene_SRL,GCST012229,Hip index,2e-10,0.0226873 unit increase,,rs79525044-G,other variant; phase not evaluated,NR,16:4227476,SRL,Christakoudi S,34021172,True,True
+mapped_gene_SRL,GCST90019509,Glycated hemoglobin levels,3.0000000000000004e-09,0.0168 unit increase,,rs369290886-TTTTTTTG,other variant; phase not evaluated,NR,16:4179381,ADCY9; SRL,Sinnott-Armstrong N,33462484,True,True
+mapped_gene_SRL,GCST90002396,Mean reticulocyte volume,6.000000000000001e-09,0.013207739 unit decrease,,rs4786466-A,other variant; phase not evaluated,0.562158,16:4184916,ADCY9; SRL,Vuckovic D,32888494,True,True
+mapped_gene_SRL,GCST006585,Blood protein levels,6e-10,0.15032765 unit increase,,rs8046884-C,other variant; phase not evaluated,0.495,16:4219557,SRL,Emilsson V,30072576,True,True
+mapped_gene_SRL,GCST010340,Total PHF-tau (SNP x SNP interaction),4e-08,-,,rs2531999-?; rs4121687-?,other variant; phase not evaluated,NR,16:4120522; 18:46732500,ADCY9; SRL; ST8SIA5,Wang H,32450446,True,True
+mapped_gene_SRL,GCST010321,PR interval,2e-10,0.5 ms increase,,rs79321945-C,other variant; phase not evaluated,0.78,16:4232283,SRL,Ntalla I,32439900,True,True
+mapped_gene_SRL,GCST010007,Weight gain in amisulpride-treated first-episode psychosis,6e-06,0.5878 unit increase,,rs76356591-T,other variant; phase not evaluated,NR,16:4137064,ADCY9; SRL,Ter Hark SE,32126890,False,True
+mapped_gene_SRL,GCST009391,Metabolite levels,9e-06,0.26490536 unit decrease,,rs2531999-?,other variant; phase not evaluated,NR,16:4120522,ADCY9; SRL,Rhee EP,23823483,False,True
+mapped_gene_SRL,GCST006479,Diverticular disease,9e-06,0.0025997 unit decrease,,rs153035-A,other variant; phase not evaluated,0.296841186919365,16:4163368,ADCY9; SRL,Maguire LH,30177863,False,True
+mapped_gene_SRL,GCST004459,Fibroblast growth factor basic levels,6e-06,0.0835 SD units decrease,,rs28859154-C,other variant; phase not evaluated,NR,16:4127763,ADCY9; SRL,Ahola-Olli AV,27989323,False,True
+mapped_gene_SRL,GCST002500,QT interval,9e-07,0.55 unit increase,,rs7195486-C,other variant; phase not evaluated,0.213,16:4205179,SRL,Arking DE,24952745,False,True
+mapped_gene_SRL,GCST001762,Obesity-related traits,4.9999999999999996e-06,0.03 pg/mL increase,,rs75825892-A,other variant; phase not evaluated,0.099,16:4207312,SRL,Comuzzie AG,23251661,False,True

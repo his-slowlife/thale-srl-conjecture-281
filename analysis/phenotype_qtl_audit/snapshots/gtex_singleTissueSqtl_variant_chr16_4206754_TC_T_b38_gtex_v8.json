@@ -1,0 +1,65 @@
+{
+ "note": null,
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:39:44Z",
+   "http_status": 200,
+   "response_bytes": 1294,
+   "sha256_response_body": "83b087f435b8bd3d4e308d985af5c8db44d5fc5b077ee373407a1779adf2910f",
+   "source_url": "https://gtexportal.org/api/v2/association/singleTissueSqtl?variantId=chr16_4206754_TC_T_b38&datasetId=gtex_v8&page=0&itemsPerPage=1000"
+  }
+ ],
+ "rows": [
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v8",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 1.26858,
+   "ontologyId": "UBERON:0011907",
+   "pValue": 9.264249999999999e-186,
+   "phenotypeId": "chr16:4204634:4206727:clu_15033:ENSG00000185739.13",
+   "pos": 4206754,
+   "snpId": "rs58255304",
+   "snpIdUpper": "RS58255304",
+   "tissueSiteDetailId": "Muscle_Skeletal",
+   "variantId": "chr16_4206754_TC_T_b38"
+  },
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v8",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 0.636245,
+   "ontologyId": "UBERON:0006566",
+   "pValue": 4.79939e-34,
+   "phenotypeId": "chr16:4204634:4206727:clu_13456:ENSG00000185739.13",
+   "pos": 4206754,
+   "snpId": "rs58255304",
+   "snpIdUpper": "RS58255304",
+   "tissueSiteDetailId": "Heart_Left_Ventricle",
+   "variantId": "chr16_4206754_TC_T_b38"
+  },
+  {
+   "chromosome": "chr16",
+   "datasetId": "gtex_v8",
+   "gencodeId": "ENSG00000185739.13",
+   "geneSymbol": "SRL",
+   "geneSymbolUpper": "SRL",
+   "nes": 0.989424,
+   "ontologyId": "UBERON:0006631",
+   "pValue": 9.71593e-59,
+   "phenotypeId": "chr16:4204634:4206727:clu_14972:ENSG00000185739.13",
+   "pos": 4206754,
+   "snpId": "rs58255304",
+   "snpIdUpper": "RS58255304",
+   "tissueSiteDetailId": "Heart_Atrial_Appendage",
+   "variantId": "chr16_4206754_TC_T_b38"
+  }
+ ],
+ "snapshot": "gtex_singleTissueSqtl_variant_chr16_4206754_TC_T_b38_gtex_v8",
+ "source_url": "https://gtexportal.org/api/v2/association/singleTissueSqtl?variantId=chr16_4206754_TC_T_b38&datasetId=gtex_v8",
+ "totalNumberOfItems": 3
+}

@@ -1,0 +1,176 @@
+{
+ "content_type": "text/plain;charset=UTF-8",
+ "data": {
+  "accession": "PXD041837",
+  "additionalAttributes": [],
+  "countries": [
+   "United States"
+  ],
+  "dataProcessingProtocol": "Raw data were analyzed using SequestHT within Proteome Discoverer (v.2.5, Thermo Fisher), as two separate datasets based on species (mouse or human) along with their respective pooled replicates. Data were searched against either the reviewed human database from Uniprot (downloaded Jan 2022, containing 20,360 sequences) or the reviewed Mus musculus database from Uniprot (downloaded Jan 2021, containing 17,051 sequences). The following settings were used: enzyme specificity set to trypsin, up to two missed cleavages allowed, cysteine carbamidomethylation set as a fixed modification, methionine oxidation and N-terminal acetylation set as variable modifications. False discovery rates (FDR) of 1% and 5% were used to filter peptides and proteins, respectively. Proteins with less than two peptides and/or > 50% missing values across the samples were excluded from the results.",
+  "diseases": [],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000429",
+    "cvLabel": "PRIDE",
+    "name": "Shotgun proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002864",
+    "cvLabel": "MS",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002523",
+    "cvLabel": "MS",
+    "name": "Q Exactive HF"
+   }
+  ],
+  "keywords": [
+   "Acute radiation syndrome",
+   "Mesenchymal stem cells",
+   "Extracellular vesicles",
+   "Proteome",
+   "Ionizing radiation",
+   "Lc/ms-ms",
+   "Immune dysfunction"
+  ],
+  "labPIs": [
+   {
+    "affiliation": "Surgery, University of Florida",
+    "country": "",
+    "email": "robert.maile@surgery.ufl.edu",
+    "firstName": "Robert",
+    "id": "2563167",
+    "identifier": "2563167",
+    "lastName": "Maile",
+    "name": "Robert Maile",
+    "orcid": "",
+    "title": "Dr"
+   }
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000131",
+    "cvLabel": "BTO",
+    "name": "Blood plasma"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:10090",
+    "cvLabel": "NEWT",
+    "name": "Mus musculus (mouse)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "geo:GSE234375",
+   "geo:GSE233692",
+   "geo:GSE233688"
+  ],
+  "projectDescription": "Acute radiation syndrome (ARS) is a severe condition that develops after exposure to high doses of ionizing radiation that features immune suppression and organ failure. Currently, there are no diagnostics to identify the occurrence or severity of radiation exposure. There are also no current treatments or preventative strategies to mitigate ARS. Extracellular vesicles (EVs) are mediators of intercellular communication that contribute to immune dysfunction across diseases. We investigated if EV cargo would be able to identify whole body irradiation (WBIR) exposure and if EVs promote ARS immune dysfunction. We hypothesized that beneficial EVs derived from mesenchymal stem cells (MSC-EVs) would blunt ARS immune dysfunction and might serve as prophylactic radioprotectants. Mice received WBIR (2 or 9 Gy) with assessment of EVs at 3 and 7 days after exposure. LC-MS/MS proteomic analysis of WBIR-EVs found dose-related changes as well as candidate proteins that were increased with both doses and timepoints (34 total) such as Thromboxane-A Synthase and lymphocyte cytosolic protein 2. Suprabasin and Sarcalumenin were increased only after 9 Gy suggesting these proteins may indicate high dose/lethal exposure. Analysis of EV miRNAs identified miR-376 and miR-136, which were increased up to 200- and 60-fold respectively by both levels of WBIR and select miRNAs such as miR-1839 and miR-664 that were increased only with 9 Gy. WBIR-EVs (9 Gy) were biologically active and blunted immune responses to LPS in RAW264.7 macrophages, inhibiting canonical signaling pathways associated with wound healing and phagosome formation. Accordingly, WBIR-EVs also blunted RAW macrophage phagocytosis. When given 3 days after exposure, MSC-EVs slightly modified immune gene expression changes in the spleens of mice in response to WBIR and a combined radiation plus burn injury exposure (RCI). MSC-EVs normalized the expression of certain key immune genes such as NFκBia and Cxcr4 (WBIR), Map4k1, Ccr9 and Cxcl12 (RCI) lowered plasma TNFα cytokine levels after RCI, though most gene changes were not influenced. When given prophylactically (24 and 3 hours before exposure), MSC-EVs prolonged survival to the 9 Gy lethal exposure. Thus, EVs are important participants in ARS. EV cargo might be used to diagnose WBIR exposure, and MSC-EVs might serve as radioprotectants to blunt the impact of toxic radiation exposure.",
+  "projectTags": [],
+  "publicationDate": "2023-06-30",
+  "quantificationMethods": [],
+  "references": [
+   {
+    "doi": "10.3389/fimmu.2023.1188830",
+    "pubmedID": 37404812,
+    "referenceLine": "Seim RF, Herring LE, Mordant AL, Willis ML, Wallet SM, Coleman LG, Maile R. Involvement of extracellular vesicles in the progression, diagnosis, treatment, and prevention of whole-body ionizing radiation-induced immune dysfunction. Front Immunol. 2023 14:1188830"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000131",
+      "cvLabel": "BTO",
+      "name": "blood plasma"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     },
+     {
+      "accession": "NEWT:10090",
+      "cvLabel": "NEWT",
+      "name": "Mus musculus (Mouse)"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Extracellular vesicles were isolated from plasma of mice and humans following burn injury. The plasma was centrifuged at 10,000g for 30min. The supernatant was collected and spun down at 21,000g for 60 min. The supernatant was removed, and the pellet was washed with 350ul of PBS. Samples were pelleted by centrifuging at 21,000g for 60 min. The PBS was removed and 60ul of Tris-Cl at a pH of 7.5 was added to the samples, which were then prepared for proteomics analysis.  Protein lysates were dried down via vacuum centrifugation, resuspended in 8M urea and reduced with 5mM DTT at 56C for 30min, and alkylated with 15mM iodoacetamide for 45 min at room temperature. Samples were then diluted to 1M urea and subjected to digestion with and trypsin (Promega) overnight at 37C at a 1:50 enzyme:protein ratio. The resulting peptides were acidified to 0.5% trifluoroacetic acid and desalted using Thermo desalting spin columns. Eluates were dried via vacuum centrifugation and peptide concentration was determined via Pierce Quantitative Fluorometric Assay. All samples were normalized to 0.1 ug/ul and a pooled sample was created for each set (based on species – mouse or human) by combining equal volumes of each sample within that batch to assess technical reproducibility. All samples were subjected to LC-MS/MS analysis. LC/MS/MS analysis: Samples were analyzed by LC-MS/MS using an Easy nLC 1200 coupled to a QExactive HF mass spectrometer (Thermo Scientific). Samples were injected onto an Easy Spray PepMap C18 column (75 μm id × 25 cm, 2 μm particle size; Thermo Scientific) and separated over a 60 min gradient. The gradient for separation consisted of 5 - 40% mobile phase B at a 250 nl/min flow rate, where mobile phase A was 0.1% formic acid in water and mobile phase B consisted of 0.1% formic acid in 80% acetonitrile. The QExactive HF was operated in data-dependent mode, where the 15 most intense precursors were selected for subsequent fragmentation.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001208",
+    "cvLabel": "MS",
+    "name": "Sequest"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MS:1000650",
+    "cvLabel": "MS",
+    "name": "Proteome Discoverer"
+   }
+  ],
+  "submissionDate": "2023-04-26",
+  "submissionType": "PARTIAL",
+  "submitters": [
+   {
+    "affiliation": "UNC Proteomics Core, Department of Pharmacology, University of North Carolina at Chapel Hill",
+    "country": "United States",
+    "email": "angie_mordant@med.unc.edu",
+    "firstName": "Angie",
+    "id": "2673910",
+    "identifier": "2673910",
+    "lastName": "Mordant",
+    "name": "Angie Mordant",
+    "orcid": "0000-0002-0151-4498",
+    "title": "Mrs"
+   }
+  ],
+  "title": "Involvement of extracellular vesicles in the progression, diagnosis, treatment, and prevention of whole-body ionizing radiation-induced immune dysfunction.",
+  "totalFileDownloads": 2353
+ },
+ "fetched_at_utc": "2026-12-23T16:40:28Z",
+ "http_status": 200,
+ "method": "GET",
+ "response_bytes": 9035,
+ "sha256_response_body": "2155eea576dcf3b4c30cbc0338a72e3c2ee4af0130b7f325ab9dadd2c5217aec",
+ "snapshot": "pride_project_PXD041837",
+ "source_url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD041837"
+}

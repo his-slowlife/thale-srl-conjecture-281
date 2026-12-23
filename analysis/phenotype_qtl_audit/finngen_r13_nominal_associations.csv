@@ -1,0 +1,323 @@
+variant,alt_allele,alt_coding_state,rank_by_p,phenocode,phenotype,category,beta_per_alt,se,p,n_case,n_control,maf
+rs58255304,T,DEL,1,RX_STATIN,Statin medication,IX Diseases of the circulatory system (I9_),-0.01742,0.00481582,0.0002977624985477652,203299,296887,0.464249
+rs58255304,T,DEL,2,F5_MILDRET,Mild mental retardation,V Mental and behavioural disorders (F5_),-0.148875,0.0468135,0.0014719057436526687,931,498631,0.464252
+rs58255304,T,DEL,3,K11_CHOLANGI_STRICT,"Cholangitis (primary sclerosing, PSC), with reimbursement 202",Gastrointestinal endpoints,0.164255,0.05329,0.002054187111422862,685,469984,0.464312
+rs58255304,T,DEL,4,DM_NEPHROPATHY_EXMORE,Diabetic nephropathy (more control exclusions),Diabetes endpoints,-0.0596121,0.019524,0.002263549519695876,6043,62519,0.466516
+rs58255304,T,DEL,5,O15_PREG_MATERN_CARE,Maternal care for other conditions predominantly related to pregnancy,"XV Pregnancy, childbirth and the puerperium (O15_)",0.0439388,0.0146808,0.0027631216136520228,9973,236423,0.463372
+rs58255304,T,DEL,6,M13_HTROMBMICROANG,Thrombotic microangiopathy,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.271304,0.0913136,0.002967085081918511,216,483310,0.464318
+rs58255304,T,DEL,7,CHRONHEP_NAS,Chronic hepatitis NAS,Gastrointestinal endpoints,0.184333,0.0637187,0.0038168931281011803,470,499716,0.464249
+rs58255304,T,DEL,8,L12_INFECT_SKIN_OTHER,Other local infections of skin and subcutaneous tissue,XII Diseases of the skin and subcutaneous tissue (L12_),-0.062611,0.0218111,0.004096849403764757,4300,468418,0.464466
+rs58255304,T,DEL,9,KRA_PSY_MENTALRET_EXMORE,Mental retardation (more control exclusions),Psychiatric endpoints from Katri Räikkönen,-0.11677,0.0412009,0.004594518451666554,1465,355234,0.464818
+rs58255304,T,DEL,10,I9_CAVS_OPERATED,"Calcific aortic valvular stenosis, operated",IX Diseases of the circulatory system (I9_),-0.0360969,0.0127644,0.004684788619113825,13490,486696,0.464249
+rs58255304,T,DEL,11,CD2_INSITU_CERVIX_UTERI_ENDOCERVIX,"Carcinoma in situ of cervix uteri, endocervix",II Neoplasms from hospital discharges (CD2_),0.186312,0.0659913,0.0047535711644295766,441,281468,0.463706
+rs58255304,T,DEL,12,C3_PAROTIDGLAND_WIDE,"Malignant neoplasm of parotid gland, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.206912,0.0742389,0.005317897962219115,348,372159,0.464345
+rs58255304,T,DEL,13,C3_OTHER_SKIN_WIDE,"Other malignant neoplasms of skin (=non-melanoma skin cancer), including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.0252896,0.00914074,0.0056629144400588164,30601,372159,0.463959
+rs58255304,T,DEL,14,I9_CARDMYOOTH,"Cardiomyopathy, other and unspecified",IX Diseases of the circulatory system (I9_),0.0694813,0.0251166,0.005668654658026623,3245,367731,0.464761
+rs58255304,T,DEL,15,N14_RENALTUBULOINOTH,Renal tubulo-interstitial disorders in diseases classified elsewhere,XIV Diseases of the genitourinary system (N14_),-0.206641,0.0752108,0.006005373178914728,338,442323,0.464254
+rs58255304,T,DEL,16,DM_NEPHROPATHY,Diabetic nephropathy,Diabetes endpoints,-0.0519941,0.0190387,0.006314805811849565,6043,97506,0.466081
+rs58255304,T,DEL,17,KRA_PSY_ALCOH_EXMORE,"Alcohol abuse, main dg (more control exclusions)",Psychiatric endpoints from Katri Räikkönen,-0.0485655,0.017984,0.006924046885571312,7018,355296,0.46463
+rs58255304,T,DEL,18,H7_RETINALDISOTH,Other retinal disorders,VII Diseases of the eye and adnexa (H7_),-0.0218866,0.00811857,0.007020531624508887,35130,451733,0.464289
+rs58255304,T,DEL,19,CD2_INSITU_MELANOMA_UPPERLIMB,"Melanoma in situ of upper limb, including shoulder",II Neoplasms from hospital discharges (CD2_),-0.229932,0.0854093,0.007099863513495658,258,499928,0.464249
+rs58255304,T,DEL,20,I9_HYPERTROCARDMYOP,Hypertrophic cardiomyopathy,IX Diseases of the circulatory system (I9_),-0.098038,0.0365211,0.007265575163907066,1520,498666,0.464249
+rs58255304,T,DEL,21,L12_PILONIDALCYST,Pilonidal cyst,XII Diseases of the skin and subcutaneous tissue (L12_),-0.0615831,0.0230403,0.007521249575706201,3872,468418,0.464511
+rs58255304,T,DEL,22,KRA_PSY_AUTISM_EXMORE,Autism spe (more control exclusions),Psychiatric endpoints from Katri Räikkönen,0.124465,0.0467475,0.007756039282306817,1025,355296,0.464979
+rs58255304,T,DEL,23,K11_FIBROCHIRLIV,Fibrosis and cirrhosis of liver,XI Diseases of the digestive system (K11_),0.0692281,0.02615,0.00811259881990751,2963,483811,0.464132
+rs58255304,T,DEL,24,E4_THYTOXNOD,Thyrotoxicosis with toxic single thyroid nodule,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.204043,0.0771056,0.008138418149282126,322,488487,0.464373
+rs58255304,T,DEL,25,H7_CHOROIDRETINA,Disorders of choroid and retina,VII Diseases of the eye and adnexa (H7_),-0.0184896,0.00701628,0.008407560477942054,48453,451733,0.464249
+rs58255304,T,DEL,26,FG_DOAAC,"Diseases of arteries, arterioles and capillaries (FINNGEN)",IX Diseases of the circulatory system (I9_),-0.0279962,0.010663,0.008650874267649636,31672,241269,0.465017
+rs58255304,T,DEL,27,N14_HABITABORT,Habitual aborter,XIV Diseases of the genitourinary system (N14_),0.126881,0.0487717,0.009280898007167335,843,122622,0.463012
+rs58255304,T,DEL,28,I9_DILATED_CARDIOMYOPATHY,Dilated cardiomyopathy,IX Diseases of the circulatory system (I9_),0.0538508,0.0207574,0.009478508415314812,4757,495429,0.464249
+rs58255304,T,DEL,29,AB1_OTHER_CONDITIONS,Human immunodeficiency virus [HIV] disease resulting in other conditions,I Certain infectious and parasitic diseases (AB1_),-0.156499,0.0604503,0.009628530268464176,539,499589,0.464248
+rs58255304,T,DEL,30,I9_AVBLOCK,AV-block,IX Diseases of the circulatory system (I9_),-0.0414627,0.0160254,0.009672750818989924,8716,367731,0.464382
+rs58255304,T,DEL,31,L12_ERYTHRASMA,Erythrasma,XII Diseases of the skin and subcutaneous tissue (L12_),-0.414101,0.161911,0.01054022786941871,77,468418,0.464614
+rs58255304,T,DEL,32,Q17_NEUROFIBROMATOSIS_1,"Neurofibromatosis, type 1","XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.237109,0.0931407,0.010905610938022612,237,496590,0.464259
+rs58255304,T,DEL,33,AB1_TOXOPLASMOSIS,Toxoplasmosis,I Certain infectious and parasitic diseases (AB1_),0.253656,0.100314,0.011450909966117702,201,499140,0.464263
+rs58255304,T,DEL,34,O15_MATERN_INFECT_ELSEWHERE,"Maternal infectious and parasitic diseases classifiable elsewhere but complicating pregnancy, childbirth and  the puerperium","XV Pregnancy, childbirth and the puerperium (O15_)",0.131839,0.0522781,0.011673201976418815,751,261777,0.463549
+rs58255304,T,DEL,35,KRA_PSY_SUBSTANCE_EXMORE,Substance abuse (more control exclusions),Psychiatric endpoints from Katri Räikkönen,-0.0219806,0.00880954,0.012592443182969796,32033,355296,0.464259
+rs58255304,T,DEL,36,I9_PERICARD,Pericarditis,IX Diseases of the circulatory system (I9_),-0.094706,0.0379947,0.012680897729207777,1422,367731,0.464549
+rs58255304,T,DEL,37,H7_MACULADEGEN,Degeneration of macula and posterior pole,VII Diseases of the eye and adnexa (H7_),-0.024792,0.00994686,0.012686738843286178,23850,451733,0.464358
+rs58255304,T,DEL,38,Q17_CONGEN_MALFO_RESPI_SYSTEM,Congenital malformations of the respiratory system,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.142116,0.0570492,0.012734151135786775,621,499565,0.464249
+rs58255304,T,DEL,39,AB1_OTHER_INFESTATIONS_WIDE,Other infestations,I Certain infectious and parasitic diseases (AB1_),0.146816,0.0589931,0.012820943903880881,587,497280,0.464269
+rs58255304,T,DEL,40,D3_HERESPHERO,Hereditary spherocytosis,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),-0.332797,0.134695,0.013483107588861079,99,498987,0.464241
+rs58255304,T,DEL,41,Q17_CONGEN_MALFO_NOSE,Congenital malformations of nose,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.469208,0.189942,0.013501126299645248,56,499565,0.464272
+rs58255304,T,DEL,42,E4_METABOLIA,Metabolic disorders,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.013607,0.00551706,0.013649916666722672,88656,411530,0.464249
+rs58255304,T,DEL,43,K11_LIVER,Diseases of liver,XI Diseases of the digestive system (K11_),0.027897,0.0113253,0.013768289844230786,16375,483811,0.464249
+rs58255304,T,DEL,44,E4_AROMAMINO,Disorders of aromatic amino-acid metabolism,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.300241,0.123017,0.014660878682043639,113,411530,0.464683
+rs58255304,T,DEL,45,C3_HEAD_AND_NECK,Malignant neoplasm of head and neck,"II Neoplasms, from cancer register (ICD-O-3)",-0.0613613,0.0252748,0.015192176593953097,3248,372159,0.464272
+rs58255304,T,DEL,46,D3_ACQCOAFACDEF,Acquired coagulation factor deficiency,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),0.447355,0.184786,0.015481035267089336,58,491499,0.464231
+rs58255304,T,DEL,47,HEIGHT_IRN,"Height, inverse-rank normalized",Quantitative endpoints,0.00373901,0.00155191,0.015983062583903678,364515,0,0.464853
+rs58255304,T,DEL,48,O15_ABORT_MEDICAL,Medical abortion,"XV Pregnancy, childbirth and the puerperium (O15_)",0.0174457,0.00724169,0.01599373883291526,48833,198256,0.46355
+rs58255304,T,DEL,49,CD2_BENIGN_PERIPH_AUTO_NEURO,Benign neoplasm: Peripheral nerves and autonomic nervous system,II Neoplasms from hospital discharges (CD2_),0.143738,0.0596926,0.016041685586078883,570,499616,0.464249
+rs58255304,T,DEL,50,L12_ALOPECAREATA,Alopecia areata,XII Diseases of the skin and subcutaneous tissue (L12_),0.10803,0.045223,0.016901684867140356,994,474896,0.464274
+rs58255304,T,DEL,51,FG_CVD,Cardiovascular diseases (excluding rheumatic etc),Cardiometabolic endpoints,-0.0118416,0.00496044,0.016977353829698377,258917,241269,0.464249
+rs58255304,T,DEL,52,K11_ACUTGASTR,Acute gastritis,XI Diseases of the digestive system (K11_),0.060308,0.0253761,0.01747471091812946,3178,420114,0.464476
+rs58255304,T,DEL,53,I9_HYPTENSESS,"Hypertension, essential",IX Diseases of the circulatory system (I9_),-0.0123584,0.00521961,0.017899462919630692,141737,337464,0.46415
+rs58255304,T,DEL,54,D3_CYSTSPLEEN,Cyst of spleen,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),0.409436,0.172968,0.017927511097041732,67,490469,0.464211
+rs58255304,T,DEL,55,Q17_CONGENITAL_VESICOURETERAL_REFLUX,Congenital vesicoureteral reflux,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",0.21908,0.0929648,0.01844378283465165,237,499949,0.464249
+rs58255304,T,DEL,56,C3_SQUAMOUS_CELL_CARCINOMA_SKIN_WIDE,"Squamous cell neoplasms and carcinomas of the skin, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.0483228,0.0205165,0.018507169392745285,5196,372159,0.464234
+rs58255304,T,DEL,57,HYPOTHY_REIMB,"Hypothyroidism, drug reimbursement","IV Endocrine, nutritional and metabolic diseases (E4_)",-0.0339317,0.014452,0.018879913490962935,16368,102909,0.465766
+rs58255304,T,DEL,58,N14_CHRONTUBULOINTNEPHRITIS,Chronic tubulo-interstitial nephritis,XIV Diseases of the genitourinary system (N14_),-0.0857419,0.0366065,0.01916769984658088,1517,442323,0.464223
+rs58255304,T,DEL,59,I9_ATHSCLE,"Atherosclerosis, excluding cerebral and coronary sclerosis",IX Diseases of the circulatory system (I9_),-0.0244217,0.0104589,0.019542944559645014,21001,460490,0.464212
+rs58255304,T,DEL,60,COLONPSEUDOP,Pseudopolyposis of colon,Gastrointestinal endpoints,0.316075,0.13647,0.020553699369900095,108,475418,0.464178
+rs58255304,T,DEL,61,G6_ULLNLE,Lesion of ulnar nerve,VI Diseases of the nervous system (G6_),0.0423801,0.0183269,0.02075247980954177,6136,431627,0.464348
+rs58255304,T,DEL,62,O15_CONCEPT_ABNORM,Other abnormal products of conception,"XV Pregnancy, childbirth and the puerperium (O15_)",0.0265589,0.0115284,0.021235378193269778,17028,198256,0.463576
+rs58255304,T,DEL,63,C3_MYELODYSP_SYNDR_WIDE,"Myelodysplastic syndrome, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.0994828,0.0432934,0.021568999481222657,1096,371683,0.464379
+rs58255304,T,DEL,64,F5_PERSOCHANGE,Enduring personality changes,V Mental and behavioural disorders (F5_),0.269174,0.117638,0.022127889803918867,147,485845,0.464296
+rs58255304,T,DEL,65,CD2_BENIGN_PINEAL,Benign neoplasm: Pineal gland,II Neoplasms from hospital discharges (CD2_),0.351784,0.153945,0.022305399188659755,85,500101,0.464249
+rs58255304,T,DEL,66,I9_CONDUCTIO,Conduction disorders,IX Diseases of the circulatory system (I9_),-0.0277374,0.0121449,0.02237896515131551,15325,367731,0.464324
+rs58255304,T,DEL,67,L12_INFECT_SKIN,Infections of the skin and subcutaneous tissue,XII Diseases of the skin and subcutaneous tissue (L12_),-0.0188775,0.00828433,0.022685063537594,31768,468418,0.464249
+rs58255304,T,DEL,68,P16_NEONTAL_JAUND_OTH_UNSP_CAUSES,Neonatal jaundice from other and unspecified causes,XVI Certain conditions originating in the perinatal period (P16_),-0.155211,0.068211,0.02287862921920756,499,499525,0.464262
+rs58255304,T,DEL,69,K11_CHOLANGI,"Cholangitis (primary sclerosing, PSC)",XI Diseases of the digestive system (K11_),0.0647941,0.0285006,0.023000114603619067,2521,433953,0.464333
+rs58255304,T,DEL,70,H8_OTALGIA,Otalgia,VIII Diseases of the ear and mastoid process (H8_),-0.0572946,0.025296,0.02351473019113025,3199,432132,0.463787
+rs58255304,T,DEL,71,C3_MALE_GENITAL,malignant neoplasm of male genital organs,"II Neoplasms, from cancer register (ICD-O-3)",-0.0261826,0.0115822,0.023784279509806622,20758,153446,0.465181
+rs58255304,T,DEL,72,H7_IRIDOCHRONIC,Chronic iridocyclitis,VII Diseases of the eye and adnexa (H7_),-0.0723988,0.0324147,0.0255152601090967,1937,471319,0.464442
+rs58255304,T,DEL,73,VD_SC,Vascular dementia (subcortical),Neurological endpoints,0.0911125,0.0407956,0.02552348658303635,1253,470147,0.464412
+rs58255304,T,DEL,74,G6_CNSABSC,Intracranial and intraspinal abscess and granuloma,VI Diseases of the nervous system (G6_),0.157515,0.0705317,0.025532303605553638,408,496771,0.464237
+rs58255304,T,DEL,75,I9_HEARTFAIL_AND_HYPERTCARDIOM,Heart failure and hypertrophic cardiomyopathy,Cardiometabolic endpoints,-0.127609,0.0571636,0.02559175090909893,622,498666,0.464286
+rs58255304,T,DEL,76,O15_PREG_ABORT,Pregnancy with abortive outcome,"XV Pregnancy, childbirth and the puerperium (O15_)",0.0131211,0.00589321,0.025982444004560797,83653,198256,0.463706
+rs58255304,T,DEL,77,K11_CHRONHEP,"Chronic hepatitis, not elsewhere classified",XI Diseases of the digestive system (K11_),0.0887928,0.039881,0.025984238870199877,1279,483811,0.464086
+rs58255304,T,DEL,78,SPONDYLOPATHY_FG,Spondylopathies (FG),Rheuma endpoints,0.040225,0.018125,0.026465493703643952,6425,368412,0.464542
+rs58255304,T,DEL,79,M13_LOOSEJOINT,Loose body in joint,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.103178,0.0465503,0.026658149550783113,946,308847,0.464566
+rs58255304,T,DEL,80,C3_PROSTATE_WIDE,"Malignant neoplasm of prostate, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.0253831,0.0115039,0.02735016810348268,21482,153446,0.465206
+rs58255304,T,DEL,81,N14_ENDOMETRIOSIS_UTERUS,Adenomyosis (Endometriosis of uterus),XIV Diseases of the genitourinary system (N14_),0.0425268,0.0192772,0.027379782887375883,5864,122622,0.463296
+rs58255304,T,DEL,82,Q17_CONGEN_MALFO_ANTER_SEGMENT_EYE,Congenital malformations of anterior segment of eye,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",0.184759,0.0839026,0.02766113523944836,287,497508,0.464216
+rs58255304,T,DEL,83,F5_ALCOHOLAC,Acute alcohol intoxication,V Mental and behavioural disorders (F5_),-0.0285498,0.0129867,0.027921580636972983,12622,467033,0.464466
+rs58255304,T,DEL,84,AB1_MYCOSES,Mycoses,I Certain infectious and parasitic diseases (AB1_),0.0285591,0.0130328,0.028428241752041887,12271,487915,0.464249
+rs58255304,T,DEL,85,F5_ANXIETY,Other anxiety disorders,V Mental and behavioural disorders (F5_),0.0204305,0.00932476,0.028451816562077268,26248,441712,0.464376
+rs58255304,T,DEL,86,M13_CHURGSTRAUSS,Polyarteritis with lung involvement [Churg-Strauss]/EGPA,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.262299,0.11996,0.02877530926880778,140,483310,0.464304
+rs58255304,T,DEL,87,ULCER_ARTHR,Arthropathy in ulcerative colitis,Rheuma endpoints,0.142861,0.0653844,0.02889282452606094,474,494980,0.464228
+rs58255304,T,DEL,88,M13_BONEHYPERTRPH,Hypertrophy of bone,XIII Diseases of the musculoskeletal system and connective tissue (M13_),-0.289345,0.132459,0.028932102830661797,115,471012,0.4643
+rs58255304,T,DEL,89,DM_RETINOPATHY_EXMORE,Diabetic retinopathy (more control exclusions),Diabetes endpoints,-0.0286597,0.0131545,0.029354183176739823,15353,62519,0.466693
+rs58255304,T,DEL,90,E4_HYPERCHOL,Pure hypercholesterolaemia,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.01549,0.00711072,0.029375820108573095,48649,411530,0.464347
+rs58255304,T,DEL,91,P16_OTH_DISORD_ORIGINA_PERINA_PERIOD,Other disorders originating in the perinatal period,XVI Certain conditions originating in the perinatal period (P16_),-0.166232,0.0765352,0.02985795093260934,353,499833,0.464249
+rs58255304,T,DEL,92,THYROTOXICOSIS,Thyrotoxicosis,Comorbidities of Gastrointestinal endpoints,-0.0291136,0.013408,0.02990404929890471,11699,485759,0.464291
+rs58255304,T,DEL,93,Q17_ACCESSORY_BREAST,Accessory breast,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",0.198804,0.0918235,0.030382254686973864,239,499947,0.464249
+rs58255304,T,DEL,94,E4_LIPOPROT,Disorders of lipoprotein metabolism and other lipidaemias,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.0135501,0.00628045,0.030967061741707724,66025,411530,0.464401
+rs58255304,T,DEL,95,O15_PREG_OTHER_MAT_DISORD,Other maternal disorders predominantly related to pregnancy,"XV Pregnancy, childbirth and the puerperium (O15_)",0.0161234,0.00750307,0.03164171394458838,45486,236423,0.463706
+rs58255304,T,DEL,96,G6_SCIALE,Lesion of sciatic nerve,VI Diseases of the nervous system (G6_),0.0737721,0.0344453,0.03221588008075003,1730,431627,0.464288
+rs58255304,T,DEL,97,D3_ACQPUREREDCLLAPLASIA,Acquired pure red cell aplasia [erythroblastopenia],III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),0.243947,0.114114,0.03253643756289843,155,477321,0.464139
+rs58255304,T,DEL,98,N14_FEMALEGENNONINF,Noninflammatory disorders of female genital tract,XIV Diseases of the genitourinary system (N14_),0.0118295,0.00553519,0.032585920978133995,159287,122622,0.463706
+rs58255304,T,DEL,99,ASTHMA_PNEUMONIA,Asthma-related pneumonia,Asthma and related endpoints,0.0229229,0.0107663,0.033242983956491313,18376,438990,0.464689
+rs58255304,T,DEL,100,GEST_DIABETES,Gestational diabetes (for exclusion),Diabetes endpoints,0.0231555,0.0108828,0.03336107219300826,19420,262489,0.463706
+rs58255304,T,DEL,101,AB1_ERYSIPLEOID_WIDE,Erysipeloid,I Certain infectious and parasitic diseases (AB1_),0.263735,0.123961,0.03337336513051487,132,499417,0.464243
+rs58255304,T,DEL,102,H7_GLAUCOMA,Glaucoma,VII Diseases of the eye and adnexa (H7_),-0.018975,0.00894521,0.03390080414343749,28441,471745,0.464249
+rs58255304,T,DEL,103,L12_ACANTHNIGRICANS,Acanthosis nigricans,XII Diseases of the skin and subcutaneous tissue (L12_),-0.278899,0.13148,0.03390236536911098,117,462830,0.464244
+rs58255304,T,DEL,104,MEMLOSS,Memory loss,Neurological endpoints,-0.0510347,0.024197,0.034933331086885976,3544,467928,0.464293
+rs58255304,T,DEL,105,J10_ABSCMEDIASTINUM,Abscess of mediastinum,X Diseases of the respiratory system (J10_),-0.37638,0.178722,0.035208700807091035,63,498063,0.464275
+rs58255304,T,DEL,106,E4_THYTOXGOITMULT,Thyrotoxicosis with toxic multinodular goitre,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.0627549,0.029867,0.03562788156872051,2305,488487,0.464335
+rs58255304,T,DEL,107,L12_HYPETROPHICSCAR,Hypertrophic scar,XII Diseases of the skin and subcutaneous tissue (L12_),-0.0650035,0.0309431,0.03566399580072953,2129,462830,0.464183
+rs58255304,T,DEL,108,L12_PYODERMA,Pyoderma,XII Diseases of the skin and subcutaneous tissue (L12_),-0.111562,0.0531318,0.035753618351563515,717,468418,0.464582
+rs58255304,T,DEL,109,N14_MESNRUIRREG,"Excessive, frequent and irregular menstruation",XIV Diseases of the genitourinary system (N14_),0.0160662,0.00765194,0.03576267533086076,51327,122622,0.463536
+rs58255304,T,DEL,110,RX_ANTIHYP,Antihypertensive medication - note that there are other indications,Drug purchase endpoints,-0.0101231,0.0048245,0.03588145124449624,286708,213478,0.464249
+rs58255304,T,DEL,111,D3_OTHPRIMTHROMBOCYTOPENIA,Other primary thrombocytopenia,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),-0.255164,0.121829,0.036220129605091606,137,491499,0.464201
+rs58255304,T,DEL,112,M13_ARTHROSIS,Arthrosis,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.0115066,0.00549773,0.036351304455497536,106674,308847,0.464526
+rs58255304,T,DEL,113,Q17_CLEFT_LIP,Cleft lip,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.283587,0.135758,0.03671470136203711,109,499586,0.46423
+rs58255304,T,DEL,114,M13_POLNODOSA,Polyarteritis nodosa,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.187394,0.0897256,0.03675022480047484,251,483310,0.464307
+rs58255304,T,DEL,115,H7_EYELIDNAS,Other specified and unspecified  disorders of eyelid,VII Diseases of the eye and adnexa (H7_),0.132425,0.0635426,0.03715608947280231,502,450224,0.464567
+rs58255304,T,DEL,116,Q17_ATRIAL_SEPTAL_DEFECT_SECUNDUM_TYPE,"Atrial septal defect, secundum type","XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",0.0913671,0.0438494,0.03719203997785906,1058,499128,0.464249
+rs58255304,T,DEL,117,D3_CRYOGLOBU,Cryoglobulinemia,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),-0.395654,0.189911,0.03721774020443023,55,491887,0.464273
+rs58255304,T,DEL,118,FG_CARDMYO,Cardiomyopathy (excluding other),Cardiometabolic endpoints,0.0404364,0.0194326,0.037447256028757744,5557,387450,0.464764
+rs58255304,T,DEL,119,Q17_CONGEN_MALFO_TRACHEA_BRONCHUS,Congenital malformations of trachea and bronchus,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.160291,0.0771792,0.0378137718891064,339,499565,0.464265
+rs58255304,T,DEL,120,H7_STENOLACRI,Stenosis and insufficiency of lacrimal passages,VII Diseases of the eye and adnexa (H7_),0.0478525,0.0230481,0.037875641742337963,3871,450224,0.46463
+rs58255304,T,DEL,121,SPONDYLOARTHRITIS,Spondyloarthritis,Comorbidities of Interstitial lung disease endpoints,0.0322149,0.0155228,0.037955961723371734,8689,450126,0.464138
+rs58255304,T,DEL,122,I9_VEINSOTH,Other disorders of veins,IX Diseases of the circulatory system (I9_),-0.0217171,0.0104673,0.03800931124866576,19868,429443,0.464444
+rs58255304,T,DEL,123,F5_SLEEP_NOS,"Sleep disorders, other/unspecified",V Mental and behavioural disorders (F5_),0.0788219,0.0380773,0.03844766770841966,1407,446273,0.464265
+rs58255304,T,DEL,124,M13_INTERVERTEB,Other intervertebral disc disorders,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.013946,0.00674388,0.0386455951581426,53270,347768,0.464724
+rs58255304,T,DEL,125,K11_DULC,Duodenal ulcer,XI Diseases of the digestive system (K11_),0.0428874,0.0207989,0.03920757663495558,4812,420114,0.464507
+rs58255304,T,DEL,126,M13_SPONDYLINFLAMNAS,Other specified/unspecified inflammatory spondylopathies,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.0653026,0.0317656,0.0398052173814445,2030,347768,0.46475
+rs58255304,T,DEL,127,M13_CALCIFICTEND,Calcific tendinitis of shoulder,XIII Diseases of the musculoskeletal system and connective tissue (M13_),-0.0601758,0.0293566,0.040382202289609814,2379,350578,0.464446
+rs58255304,T,DEL,128,K11_ALCGASTR,Alcoholic gastritis,XI Diseases of the digestive system (K11_),0.12478,0.0610162,0.04085168740034732,545,420114,0.464406
+rs58255304,T,DEL,129,C3_SQUAMOUS_CELL_CARCINOMA_SKIN,Squamous cell neoplasms and carcinomas of the skin,"II Neoplasms, from cancer register (ICD-O-3)",-0.0512513,0.0250755,0.04096566413208057,3408,372159,0.464288
+rs58255304,T,DEL,130,M13_WEGENER,Wegener granulomatosis,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.124295,0.0608369,0.04104403034271916,549,483310,0.464318
+rs58255304,T,DEL,131,E4_ACIDOSIS,Acidosis,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.105763,0.0518043,0.041193623943226586,761,411530,0.464651
+rs58255304,T,DEL,132,CD2_INSITU_VAGINA,Carcinoma in situ of vagina,II Neoplasms from hospital discharges (CD2_),0.221857,0.109037,0.04188224953517243,171,281738,0.463706
+rs58255304,T,DEL,133,C3_HEPATOCELLU_CARC_WIDE,"Hepatocellular carcinoma, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",0.0890049,0.043812,0.042202676999915506,1070,372159,0.464465
+rs58255304,T,DEL,134,O15_PRE_OR_ECLAMPSIA,Pre-eclampsia or eclampsia,"XV Pregnancy, childbirth and the puerperium (O15_)",-0.029732,0.014663,0.04259219282955289,9847,258643,0.463883
+rs58255304,T,DEL,135,N14_OLIGOMEN,Oligomenorrhoea,XIV Diseases of the genitourinary system (N14_),-0.0758616,0.0374292,0.04268251484029344,1469,122622,0.462584
+rs58255304,T,DEL,136,D3_ITP,Idiopathic thrombocytopenic purpura,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),-0.0862514,0.0426461,0.04312508856670697,1117,491499,0.464173
+rs58255304,T,DEL,137,O15_LABOUR_FETAL_STRESS,Labour and delivery complicated by fetal stress [distress],"XV Pregnancy, childbirth and the puerperium (O15_)",0.027115,0.0134082,0.04314892695754737,12701,213081,0.463763
+rs58255304,T,DEL,138,C3_OROPHARYNX_WIDE,"Malignant neoplasm of oropharynx, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.10604,0.0524517,0.04321057047542056,740,372159,0.464348
+rs58255304,T,DEL,139,CHIRHEP_NAS,"Cirrhosis of liver, NAS",Gastrointestinal endpoints,0.0646242,0.0322033,0.044775454199461044,1973,494096,0.464263
+rs58255304,T,DEL,140,KRA_PSY_DEVWIDE_EXMORE,Wide developmental disorders (more control exclusions),Psychiatric endpoints from Katri Räikkönen,0.0839256,0.0418548,0.0449458915969646,1350,355296,0.46499
+rs58255304,T,DEL,141,CD2_BENIGN_APPENDIX,Benign neoplasm: Appendix,II Neoplasms from hospital discharges (CD2_),0.145167,0.0726028,0.045557512184725445,384,499802,0.464249
+rs58255304,T,DEL,142,O15_LABOUR_INTRAPART_HAEMORRH,"Labour and delivery complicated by intrapartum haemorrhage, not elsewhere classified","XV Pregnancy, childbirth and the puerperium (O15_)",0.0655984,0.0328686,0.045957881394358774,1899,213081,0.463535
+rs58255304,T,DEL,143,Q17_CONGEN_OBSTRUCTIVE_DEFECTS_RENAL_PELVIS_CONGEN_MALFO_URETER,Congenital obstructive defects of renal pelvis and congenital malformations of ureter,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",0.104762,0.052496,0.04597481602285775,737,497941,0.464239
+rs58255304,T,DEL,144,N14_EROSECTROPUT,Erosion and ectropion of cervix uteri,XIV Diseases of the genitourinary system (N14_),-0.0875101,0.043871,0.046073372170672845,1080,122622,0.462616
+rs58255304,T,DEL,145,D3_NOCT_HAEMOGLOBINURIA,Other nonautoimmune haemolytic anaemias,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),0.345486,0.173385,0.04630629135667547,67,498987,0.464273
+rs58255304,T,DEL,146,C_STROKE,STROKE,Comorbidities of Diabetes,-0.0143449,0.00721453,0.04677459114108313,56959,341633,0.464775
+rs58255304,T,DEL,147,K11_MAXIL_HYPOPL,Maxillary  hypoplasia,XI Diseases of the digestive system (K11_),0.255596,0.128662,0.04696885790449228,121,500065,0.464249
+rs58255304,T,DEL,148,M13_OSTEOMYELITIS,Osteomyelitis,XIII Diseases of the musculoskeletal system and connective tissue (M13_),-0.0566039,0.02851,0.047098817117551664,2519,471012,0.464246
+rs58255304,T,DEL,149,O15_PREECLAMPS_CHRONIC_HYPERT,Pre-eclampsia superimposed on chronic hypertension,"XV Pregnancy, childbirth and the puerperium (O15_)",-0.195839,0.0988905,0.04766284918519348,208,258775,0.464092
+rs58255304,T,DEL,150,M13_ARTHTROSIS_COX,Coxarthrosis,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.0173206,0.00875524,0.047893877604420015,32962,308847,0.464648
+rs58255304,T,DEL,151,L12_SEBORRHOEIC,Seborrhoeic dermatitis,XII Diseases of the skin and subcutaneous tissue (L12_),0.0448448,0.0226841,0.048050731108981344,3981,427815,0.46453
+rs58255304,T,DEL,152,F5_MENTALUNSPE,"Mental disorders, not otherwise specified",V Mental and behavioural disorders (F5_),-0.0495538,0.0251009,0.048360412877726335,3548,479088,0.464181
+rs58255304,T,DEL,153,E4_MARASMUS,Nutritional marasmus,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.34725,0.175983,0.048471895142955,65,499431,0.464206
+rs58255304,T,DEL,154,H7_KERATITIS,Keratitis,VII Diseases of the eye and adnexa (H7_),-0.0215022,0.0108987,0.048506506799997136,17756,471319,0.46429
+rs58255304,T,DEL,155,O15_ABORT_OTHER,Other abortion,"XV Pregnancy, childbirth and the puerperium (O15_)",0.159864,0.0810588,0.04858699055583273,312,198256,0.463075
+rs58255304,T,DEL,156,L12_FOODDERMAT,Dermatitis due to ingested food,XII Diseases of the skin and subcutaneous tissue (L12_),-0.0741608,0.0376645,0.04895533198139543,1526,427815,0.464366
+rs58255304,T,DEL,157,N14_RENFAILNAS,Unspecified kidney failure,XIV Diseases of the genitourinary system (N14_),-0.0434065,0.022067,0.04918016709859692,4252,477611,0.464277
+rs58255304,T,DEL,158,H7_CONJUHAEMOR,conjunctival haemorrhage,VII Diseases of the eye and adnexa (H7_),0.0520274,0.0264618,0.04928332491971516,2926,452214,0.464535
+rs58255304,T,DEL,159,Q17_CONGEN_MALFO_RESPI_SYSTEM_WIDE,Congenital malformations of the respiratory system,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.106807,0.0543274,0.04930034971701824,685,499501,0.464249
+rs58255304,T,DEL,160,J10_TONSILLECTOMY,Tonsillectomy and adenotomy,X Diseases of the respiratory system (J10_),0.015502,0.00789275,0.04951992747940501,39409,460777,0.464249
+rs9924822,C,DEL-haplotype (C),1,RX_STATIN,Statin medication,IX Diseases of the circulatory system (I9_),-0.0175219,0.00481463,0.0002733820526351237,203299,296887,0.46434
+rs9924822,C,DEL-haplotype (C),2,F5_MILDRET,Mild mental retardation,V Mental and behavioural disorders (F5_),-0.148014,0.0467957,0.0015615647612121288,931,498631,0.464343
+rs9924822,C,DEL-haplotype (C),3,K11_CHOLANGI_STRICT,"Cholangitis (primary sclerosing, PSC), with reimbursement 202",Gastrointestinal endpoints,0.164629,0.053278,0.002001612479206327,685,469984,0.464403
+rs9924822,C,DEL-haplotype (C),4,DM_NEPHROPATHY_EXMORE,Diabetic nephropathy (more control exclusions),Diabetes endpoints,-0.0596933,0.0195181,0.002225563550585242,6043,62519,0.466598
+rs9924822,C,DEL-haplotype (C),5,O15_PREG_MATERN_CARE,Maternal care for other conditions predominantly related to pregnancy,"XV Pregnancy, childbirth and the puerperium (O15_)",0.0441886,0.0146766,0.0026053735510047763,9973,236423,0.463462
+rs9924822,C,DEL-haplotype (C),6,M13_HTROMBMICROANG,Thrombotic microangiopathy,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.271861,0.0912919,0.002902017319380225,216,483310,0.464409
+rs9924822,C,DEL-haplotype (C),7,CHRONHEP_NAS,Chronic hepatitis NAS,Gastrointestinal endpoints,0.185111,0.0636986,0.0036602436848356427,470,499716,0.46434
+rs9924822,C,DEL-haplotype (C),8,L12_INFECT_SKIN_OTHER,Other local infections of skin and subcutaneous tissue,XII Diseases of the skin and subcutaneous tissue (L12_),-0.0626578,0.0218056,0.0040598501129429435,4300,468418,0.464558
+rs9924822,C,DEL-haplotype (C),9,I9_CAVS_OPERATED,"Calcific aortic valvular stenosis, operated",IX Diseases of the circulatory system (I9_),-0.0361173,0.0127616,0.004652538761101684,13490,486696,0.46434
+rs9924822,C,DEL-haplotype (C),10,KRA_PSY_MENTALRET_EXMORE,Mental retardation (more control exclusions),Psychiatric endpoints from Katri Räikkönen,-0.116422,0.041191,0.004707496437206676,1465,355234,0.464914
+rs9924822,C,DEL-haplotype (C),11,CD2_INSITU_CERVIX_UTERI_ENDOCERVIX,"Carcinoma in situ of cervix uteri, endocervix",II Neoplasms from hospital discharges (CD2_),0.185391,0.0659762,0.004954501908047901,441,281468,0.463802
+rs9924822,C,DEL-haplotype (C),12,C3_PAROTIDGLAND_WIDE,"Malignant neoplasm of parotid gland, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.207356,0.0742163,0.005207029042685024,348,372159,0.464439
+rs9924822,C,DEL-haplotype (C),13,I9_CARDMYOOTH,"Cardiomyopathy, other and unspecified",IX Diseases of the circulatory system (I9_),0.069146,0.0251111,0.005894269650066178,3245,367731,0.464855
+rs9924822,C,DEL-haplotype (C),14,C3_OTHER_SKIN_WIDE,"Other malignant neoplasms of skin (=non-melanoma skin cancer), including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.0251445,0.00913868,0.00593335044380004,30601,372159,0.464055
+rs9924822,C,DEL-haplotype (C),15,N14_RENALTUBULOINOTH,Renal tubulo-interstitial disorders in diseases classified elsewhere,XIV Diseases of the genitourinary system (N14_),-0.206876,0.0751938,0.005937040342639029,338,442323,0.464344
+rs9924822,C,DEL-haplotype (C),16,DM_NEPHROPATHY,Diabetic nephropathy,Diabetes endpoints,-0.0521294,0.0190336,0.006166091996495367,6043,97506,0.466164
+rs9924822,C,DEL-haplotype (C),17,KRA_PSY_ALCOH_EXMORE,"Alcohol abuse, main dg (more control exclusions)",Psychiatric endpoints from Katri Räikkönen,-0.0486553,0.0179793,0.006805969522971044,7018,355296,0.464724
+rs9924822,C,DEL-haplotype (C),18,H7_RETINALDISOTH,Other retinal disorders,VII Diseases of the eye and adnexa (H7_),-0.0219521,0.00811669,0.006839431433019257,35130,451733,0.46438
+rs9924822,C,DEL-haplotype (C),19,CD2_INSITU_MELANOMA_UPPERLIMB,"Melanoma in situ of upper limb, including shoulder",II Neoplasms from hospital discharges (CD2_),-0.230501,0.0853844,0.006943045318761353,258,499928,0.46434
+rs9924822,C,DEL-haplotype (C),20,I9_HYPERTROCARDMYOP,Hypertrophic cardiomyopathy,IX Diseases of the circulatory system (I9_),-0.0978292,0.0365136,0.007378532592711819,1520,498666,0.46434
+rs9924822,C,DEL-haplotype (C),21,L12_PILONIDALCYST,Pilonidal cyst,XII Diseases of the skin and subcutaneous tissue (L12_),-0.0611944,0.0230335,0.007889509437241895,3872,468418,0.464604
+rs9924822,C,DEL-haplotype (C),22,KRA_PSY_AUTISM_EXMORE,Autism spe (more control exclusions),Psychiatric endpoints from Katri Räikkönen,0.123834,0.0467363,0.00805767970371018,1025,355296,0.465073
+rs9924822,C,DEL-haplotype (C),23,E4_THYTOXNOD,Thyrotoxicosis with toxic single thyroid nodule,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.204222,0.0770835,0.008064547421265885,322,488487,0.464465
+rs9924822,C,DEL-haplotype (C),24,K11_FIBROCHIRLIV,Fibrosis and cirrhosis of liver,XI Diseases of the digestive system (K11_),0.0692342,0.0261436,0.008091517914734992,2963,483811,0.464225
+rs9924822,C,DEL-haplotype (C),25,FG_DOAAC,"Diseases of arteries, arterioles and capillaries (FINNGEN)",IX Diseases of the circulatory system (I9_),-0.028139,0.0106602,0.00829946313114698,31672,241269,0.465118
+rs9924822,C,DEL-haplotype (C),26,H7_CHOROIDRETINA,Disorders of choroid and retina,VII Diseases of the eye and adnexa (H7_),-0.0185154,0.00701463,0.008301756674407374,48453,451733,0.46434
+rs9924822,C,DEL-haplotype (C),27,AB1_OTHER_CONDITIONS,Human immunodeficiency virus [HIV] disease resulting in other conditions,I Certain infectious and parasitic diseases (AB1_),-0.15677,0.060433,0.009483747880222554,539,499589,0.464339
+rs9924822,C,DEL-haplotype (C),28,I9_DILATED_CARDIOMYOPATHY,Dilated cardiomyopathy,IX Diseases of the circulatory system (I9_),0.0537639,0.0207525,0.009577672882701487,4757,495429,0.46434
+rs9924822,C,DEL-haplotype (C),29,N14_HABITABORT,Habitual aborter,XIV Diseases of the genitourinary system (N14_),0.126165,0.0487594,0.009667406936052775,843,122622,0.463113
+rs9924822,C,DEL-haplotype (C),30,I9_AVBLOCK,AV-block,IX Diseases of the circulatory system (I9_),-0.041311,0.0160221,0.009926588068710307,8716,367731,0.464477
+rs9924822,C,DEL-haplotype (C),31,L12_ERYTHRASMA,Erythrasma,XII Diseases of the skin and subcutaneous tissue (L12_),-0.414475,0.161862,0.010446961639257167,77,468418,0.464706
+rs9924822,C,DEL-haplotype (C),32,AB1_TOXOPLASMOSIS,Toxoplasmosis,I Certain infectious and parasitic diseases (AB1_),0.253489,0.100288,0.01148391581079729,201,499140,0.464354
+rs9924822,C,DEL-haplotype (C),33,Q17_NEUROFIBROMATOSIS_1,"Neurofibromatosis, type 1","XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.234767,0.0931084,0.011687725415804071,237,496590,0.464351
+rs9924822,C,DEL-haplotype (C),34,O15_MATERN_INFECT_ELSEWHERE,"Maternal infectious and parasitic diseases classifiable elsewhere but complicating pregnancy, childbirth and  the puerperium","XV Pregnancy, childbirth and the puerperium (O15_)",0.131133,0.0522651,0.012107653954172118,751,261777,0.463645
+rs9924822,C,DEL-haplotype (C),35,Q17_CONGEN_MALFO_RESPI_SYSTEM,Congenital malformations of the respiratory system,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.142789,0.0570296,0.01228796597100959,621,499565,0.46434
+rs9924822,C,DEL-haplotype (C),36,I9_PERICARD,Pericarditis,IX Diseases of the circulatory system (I9_),-0.0950617,0.0379855,0.012329060962291527,1422,367731,0.464643
+rs9924822,C,DEL-haplotype (C),37,H7_MACULADEGEN,Degeneration of macula and posterior pole,VII Diseases of the eye and adnexa (H7_),-0.0248488,0.00994462,0.01246464746631762,23850,451733,0.464449
+rs9924822,C,DEL-haplotype (C),38,KRA_PSY_SUBSTANCE_EXMORE,Substance abuse (more control exclusions),Psychiatric endpoints from Katri Räikkönen,-0.0219903,0.00880738,0.01253170029915508,32033,355296,0.464354
+rs9924822,C,DEL-haplotype (C),39,D3_HERESPHERO,Hereditary spherocytosis,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),-0.333004,0.134655,0.013397692322093787,99,498987,0.464333
+rs9924822,C,DEL-haplotype (C),40,Q17_CONGEN_MALFO_NOSE,Congenital malformations of nose,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.469248,0.189892,0.013468833988247896,56,499565,0.464363
+rs9924822,C,DEL-haplotype (C),41,E4_METABOLIA,Metabolic disorders,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.0136223,0.00551574,0.013522593718259824,88656,411530,0.46434
+rs9924822,C,DEL-haplotype (C),42,AB1_OTHER_INFESTATIONS_WIDE,Other infestations,I Certain infectious and parasitic diseases (AB1_),0.145372,0.0589752,0.013702505971242451,587,497280,0.46436
+rs9924822,C,DEL-haplotype (C),43,E4_AROMAMINO,Disorders of aromatic amino-acid metabolism,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.300514,0.122988,0.014547889712157105,113,411530,0.464777
+rs9924822,C,DEL-haplotype (C),44,K11_LIVER,Diseases of liver,XI Diseases of the digestive system (K11_),0.0276611,0.0113225,0.01456498360155983,16375,483811,0.46434
+rs9924822,C,DEL-haplotype (C),45,C3_HEAD_AND_NECK,Malignant neoplasm of head and neck,"II Neoplasms, from cancer register (ICD-O-3)",-0.0615197,0.0252687,0.014907677876680658,3248,372159,0.464366
+rs9924822,C,DEL-haplotype (C),46,D3_ACQCOAFACDEF,Acquired coagulation factor deficiency,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),0.446938,0.184733,0.01554747975594579,58,491499,0.464323
+rs9924822,C,DEL-haplotype (C),47,O15_ABORT_MEDICAL,Medical abortion,"XV Pregnancy, childbirth and the puerperium (O15_)",0.0174696,0.00723992,0.015824135752293026,48833,198256,0.463645
+rs9924822,C,DEL-haplotype (C),48,HEIGHT_IRN,"Height, inverse-rank normalized",Quantitative endpoints,0.0037365,0.0015515,0.016026179399832457,364515,0,0.464951
+rs9924822,C,DEL-haplotype (C),49,CD2_BENIGN_PERIPH_AUTO_NEURO,Benign neoplasm: Peripheral nerves and autonomic nervous system,II Neoplasms from hospital discharges (CD2_),0.143453,0.0596806,0.01623080275448196,570,499616,0.46434
+rs9924822,C,DEL-haplotype (C),50,L12_ALOPECAREATA,Alopecia areata,XII Diseases of the skin and subcutaneous tissue (L12_),0.10836,0.0452108,0.016540552039524894,994,474896,0.464365
+rs9924822,C,DEL-haplotype (C),51,FG_CVD,Cardiovascular diseases (excluding rheumatic etc),Cardiometabolic endpoints,-0.0118647,0.0049592,0.016735550398565998,258917,241269,0.46434
+rs9924822,C,DEL-haplotype (C),52,Q17_CONGENITAL_VESICOURETERAL_REFLUX,Congenital vesicoureteral reflux,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",0.221216,0.0929201,0.01727905551666963,237,499949,0.46434
+rs9924822,C,DEL-haplotype (C),53,D3_CYSTSPLEEN,Cyst of spleen,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),0.411169,0.172926,0.017420475295276613,67,490469,0.464302
+rs9924822,C,DEL-haplotype (C),54,I9_HYPTENSESS,"Hypertension, essential",IX Diseases of the circulatory system (I9_),-0.0123631,0.0052184,0.01782994485589724,141737,337464,0.46424
+rs9924822,C,DEL-haplotype (C),55,I9_ATHSCLE,"Atherosclerosis, excluding cerebral and coronary sclerosis",IX Diseases of the circulatory system (I9_),-0.0247214,0.0104567,0.018070492951563915,21001,460490,0.464302
+rs9924822,C,DEL-haplotype (C),56,K11_ACUTGASTR,Acute gastritis,XI Diseases of the digestive system (K11_),0.0599326,0.0253703,0.01816142827969673,3178,420114,0.46457
+rs9924822,C,DEL-haplotype (C),57,C3_SQUAMOUS_CELL_CARCINOMA_SKIN_WIDE,"Squamous cell neoplasms and carcinomas of the skin, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.0484454,0.0205117,0.018184442878428946,5196,372159,0.464327
+rs9924822,C,DEL-haplotype (C),58,HYPOTHY_REIMB,"Hypothyroidism, drug reimbursement","IV Endocrine, nutritional and metabolic diseases (E4_)",-0.03403,0.0144479,0.018504612709417344,16368,102909,0.46588
+rs9924822,C,DEL-haplotype (C),59,N14_CHRONTUBULOINTNEPHRITIS,Chronic tubulo-interstitial nephritis,XIV Diseases of the genitourinary system (N14_),-0.0858529,0.0365978,0.018983662316527636,1517,442323,0.464314
+rs9924822,C,DEL-haplotype (C),60,G6_ULLNLE,Lesion of ulnar nerve,VI Diseases of the nervous system (G6_),0.0424332,0.0183223,0.020561746473876135,6136,431627,0.464439
+rs9924822,C,DEL-haplotype (C),61,C3_MYELODYSP_SYNDR_WIDE,"Myelodysplastic syndrome, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.10013,0.0432825,0.020699983534316808,1096,371683,0.464473
+rs9924822,C,DEL-haplotype (C),62,COLONPSEUDOP,Pseudopolyposis of colon,Gastrointestinal endpoints,0.31522,0.136429,0.020860273587291648,108,475418,0.46427
+rs9924822,C,DEL-haplotype (C),63,O15_CONCEPT_ABNORM,Other abnormal products of conception,"XV Pregnancy, childbirth and the puerperium (O15_)",0.0265379,0.011525,0.021299529003954605,17028,198256,0.463671
+rs9924822,C,DEL-haplotype (C),64,P16_NEONTAL_JAUND_OTH_UNSP_CAUSES,Neonatal jaundice from other and unspecified causes,XVI Certain conditions originating in the perinatal period (P16_),-0.156325,0.0681895,0.02187660876123328,499,499525,0.464353
+rs9924822,C,DEL-haplotype (C),65,F5_PERSOCHANGE,Enduring personality changes,V Mental and behavioural disorders (F5_),0.269125,0.117596,0.022105482562994043,147,485845,0.464386
+rs9924822,C,DEL-haplotype (C),66,L12_INFECT_SKIN,Infections of the skin and subcutaneous tissue,XII Diseases of the skin and subcutaneous tissue (L12_),-0.0188996,0.00828214,0.022491063928280854,31768,468418,0.46434
+rs9924822,C,DEL-haplotype (C),67,CD2_BENIGN_PINEAL,Benign neoplasm: Pineal gland,II Neoplasms from hospital discharges (CD2_),0.35061,0.15388,0.022698648518838224,85,500101,0.46434
+rs9924822,C,DEL-haplotype (C),68,K11_CHOLANGI,"Cholangitis (primary sclerosing, PSC)",XI Diseases of the digestive system (K11_),0.0647869,0.0284934,0.022981057003855988,2521,433953,0.464426
+rs9924822,C,DEL-haplotype (C),69,I9_CONDUCTIO,Conduction disorders,IX Diseases of the circulatory system (I9_),-0.0275253,0.0121425,0.02339860683151522,15325,367731,0.46442
+rs9924822,C,DEL-haplotype (C),70,H8_OTALGIA,Otalgia,VIII Diseases of the ear and mastoid process (H8_),-0.0572401,0.025289,0.023608587279834555,3199,432132,0.46388
+rs9924822,C,DEL-haplotype (C),71,G6_CNSABSC,Intracranial and intraspinal abscess and granuloma,VI Diseases of the nervous system (G6_),0.159072,0.0705155,0.024080195028214218,408,496771,0.464329
+rs9924822,C,DEL-haplotype (C),72,C3_MALE_GENITAL,malignant neoplasm of male genital organs,"II Neoplasms, from cancer register (ICD-O-3)",-0.0261034,0.0115792,0.02417463914016889,20758,153446,0.465271
+rs9924822,C,DEL-haplotype (C),73,H7_IRIDOCHRONIC,Chronic iridocyclitis,VII Diseases of the eye and adnexa (H7_),-0.0727448,0.0324056,0.024779925708234188,1937,471319,0.464533
+rs9924822,C,DEL-haplotype (C),74,K11_CHRONHEP,"Chronic hepatitis, not elsewhere classified",XI Diseases of the digestive system (K11_),0.0892166,0.0398711,0.025245268845118272,1279,483811,0.464179
+rs9924822,C,DEL-haplotype (C),75,I9_HEARTFAIL_AND_HYPERTCARDIOM,Heart failure and hypertrophic cardiomyopathy,Cardiometabolic endpoints,-0.12781,0.0571524,0.025332030368748558,622,498666,0.464377
+rs9924822,C,DEL-haplotype (C),76,SPONDYLOPATHY_FG,Spondylopathies (FG),Rheuma endpoints,0.0404551,0.0181189,0.02556465875478206,6425,368412,0.464639
+rs9924822,C,DEL-haplotype (C),77,VD_SC,Vascular dementia (subcortical),Neurological endpoints,0.0909436,0.0407874,0.025767364443782463,1253,470147,0.464504
+rs9924822,C,DEL-haplotype (C),78,O15_PREG_ABORT,Pregnancy with abortive outcome,"XV Pregnancy, childbirth and the puerperium (O15_)",0.0131367,0.00589172,0.025767957766105843,83653,198256,0.463802
+rs9924822,C,DEL-haplotype (C),79,M13_LOOSEJOINT,Loose body in joint,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.103318,0.0465389,0.026416787336613824,946,308847,0.464659
+rs9924822,C,DEL-haplotype (C),80,C3_PROSTATE_WIDE,"Malignant neoplasm of prostate, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.0253644,0.0115009,0.027424580934862965,21482,153446,0.465293
+rs9924822,C,DEL-haplotype (C),81,P16_OTH_DISORD_ORIGINA_PERINA_PERIOD,Other disorders originating in the perinatal period,XVI Certain conditions originating in the perinatal period (P16_),-0.168709,0.0765103,0.02745048360658515,353,499833,0.46434
+rs9924822,C,DEL-haplotype (C),82,AB1_MYCOSES,Mycoses,I Certain infectious and parasitic diseases (AB1_),0.0286761,0.0130297,0.027748531215285015,12271,487915,0.46434
+rs9924822,C,DEL-haplotype (C),83,ULCER_ARTHR,Arthropathy in ulcerative colitis,Rheuma endpoints,0.14383,0.0653663,0.02778049628949451,474,494980,0.464319
+rs9924822,C,DEL-haplotype (C),84,Q17_CONGEN_MALFO_ANTER_SEGMENT_EYE,Congenital malformations of anterior segment of eye,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",0.184216,0.0838764,0.02807178312637894,287,497508,0.464307
+rs9924822,C,DEL-haplotype (C),85,F5_ALCOHOLAC,Acute alcohol intoxication,V Mental and behavioural disorders (F5_),-0.028514,0.0129835,0.02807954071840381,12622,467033,0.464557
+rs9924822,C,DEL-haplotype (C),86,M13_BONEHYPERTRPH,Hypertrophy of bone,XIII Diseases of the musculoskeletal system and connective tissue (M13_),-0.289959,0.132429,0.028556830251559168,115,471012,0.46439
+rs9924822,C,DEL-haplotype (C),87,N14_ENDOMETRIOSIS_UTERUS,Adenomyosis (Endometriosis of uterus),XIV Diseases of the genitourinary system (N14_),0.0421112,0.0192731,0.028890163521124695,5864,122622,0.463392
+rs9924822,C,DEL-haplotype (C),88,E4_HYPERCHOL,Pure hypercholesterolaemia,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.0155322,0.00710905,0.028900143553494708,48649,411530,0.464438
+rs9924822,C,DEL-haplotype (C),89,M13_CHURGSTRAUSS,Polyarteritis with lung involvement [Churg-Strauss]/EGPA,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.262027,0.119931,0.02890213997363977,140,483310,0.464395
+rs9924822,C,DEL-haplotype (C),90,F5_ANXIETY,Other anxiety disorders,V Mental and behavioural disorders (F5_),0.0203661,0.00932212,0.028910127033441108,26248,441712,0.464467
+rs9924822,C,DEL-haplotype (C),91,THYROTOXICOSIS,Thyrotoxicosis,Comorbidities of Gastrointestinal endpoints,-0.0291822,0.0134048,0.02948084992764836,11699,485759,0.464382
+rs9924822,C,DEL-haplotype (C),92,DM_RETINOPATHY_EXMORE,Diabetic retinopathy (more control exclusions),Diabetes endpoints,-0.0285781,0.0131513,0.029778992475038565,15353,62519,0.466778
+rs9924822,C,DEL-haplotype (C),93,O15_PREG_OTHER_MAT_DISORD,Other maternal disorders predominantly related to pregnancy,"XV Pregnancy, childbirth and the puerperium (O15_)",0.0162891,0.00750101,0.029886840098052134,45486,236423,0.463802
+rs9924822,C,DEL-haplotype (C),94,E4_LIPOPROT,Disorders of lipoprotein metabolism and other lipidaemias,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.0135657,0.00627897,0.030734064615434258,66025,411530,0.464492
+rs9924822,C,DEL-haplotype (C),95,Q17_ACCESSORY_BREAST,Accessory breast,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",0.197689,0.0918015,0.03128383596329198,239,499947,0.46434
+rs9924822,C,DEL-haplotype (C),96,GEST_DIABETES,Gestational diabetes (for exclusion),Diabetes endpoints,0.0232949,0.0108797,0.03226339015421611,19420,262489,0.463802
+rs9924822,C,DEL-haplotype (C),97,N14_FEMALEGENNONINF,Noninflammatory disorders of female genital tract,XIV Diseases of the genitourinary system (N14_),0.0118156,0.00553379,0.032747639436304495,159287,122622,0.463802
+rs9924822,C,DEL-haplotype (C),98,D3_ACQPUREREDCLLAPLASIA,Acquired pure red cell aplasia [erythroblastopenia],III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),0.243274,0.114087,0.03297843179227503,155,477321,0.464231
+rs9924822,C,DEL-haplotype (C),99,G6_SCIALE,Lesion of sciatic nerve,VI Diseases of the nervous system (G6_),0.0734176,0.0344381,0.033017941976827204,1730,431627,0.464377
+rs9924822,C,DEL-haplotype (C),100,ASTHMA_PNEUMONIA,Asthma-related pneumonia,Asthma and related endpoints,0.0228623,0.0107637,0.033668207879433164,18376,438990,0.464779
+rs9924822,C,DEL-haplotype (C),101,AB1_ERYSIPLEOID_WIDE,Erysipeloid,I Certain infectious and parasitic diseases (AB1_),0.262945,0.123934,0.03386647536230569,132,499417,0.464333
+rs9924822,C,DEL-haplotype (C),102,H7_GLAUCOMA,Glaucoma,VII Diseases of the eye and adnexa (H7_),-0.0189691,0.00894315,0.033914857763132286,28441,471745,0.46434
+rs9924822,C,DEL-haplotype (C),103,L12_ACANTHNIGRICANS,Acanthosis nigricans,XII Diseases of the skin and subcutaneous tissue (L12_),-0.278656,0.131449,0.034015746006115316,117,462830,0.464337
+rs9924822,C,DEL-haplotype (C),104,L12_HYPETROPHICSCAR,Hypertrophic scar,XII Diseases of the skin and subcutaneous tissue (L12_),-0.0654383,0.0309346,0.03439774716819372,2129,462830,0.464275
+rs9924822,C,DEL-haplotype (C),105,J10_ABSCMEDIASTINUM,Abscess of mediastinum,X Diseases of the respiratory system (J10_),-0.376451,0.178686,0.035136621472069966,63,498063,0.464367
+rs9924822,C,DEL-haplotype (C),106,MEMLOSS,Memory loss,Neurological endpoints,-0.0509169,0.0241917,0.035315064191786955,3544,467928,0.464385
+rs9924822,C,DEL-haplotype (C),107,N14_MESNRUIRREG,"Excessive, frequent and irregular menstruation",XIV Diseases of the genitourinary system (N14_),0.0160978,0.00765004,0.035354117420799136,51327,122622,0.463639
+rs9924822,C,DEL-haplotype (C),108,E4_THYTOXGOITMULT,Thyrotoxicosis with toxic multinodular goitre,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.0628123,0.0298592,0.03541196285505972,2305,488487,0.464427
+rs9924822,C,DEL-haplotype (C),109,RX_ANTIHYP,Antihypertensive medication - note that there are other indications,Drug purchase endpoints,-0.0101388,0.00482328,0.03554921376778437,286708,213478,0.46434
+rs9924822,C,DEL-haplotype (C),110,D3_OTHPRIMTHROMBOCYTOPENIA,Other primary thrombocytopenia,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),-0.255311,0.121798,0.03606616788819596,137,491499,0.464293
+rs9924822,C,DEL-haplotype (C),111,Q17_CLEFT_LIP,Cleft lip,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.283978,0.135701,0.03637809895670437,109,499586,0.464321
+rs9924822,C,DEL-haplotype (C),112,M13_ARTHROSIS,Arthrosis,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.0114871,0.00549641,0.036624356267592514,106674,308847,0.464615
+rs9924822,C,DEL-haplotype (C),113,SPONDYLOARTHRITIS,Spondyloarthritis,Comorbidities of Interstitial lung disease endpoints,0.0323806,0.0155184,0.036924957149817236,8689,450126,0.464229
+rs9924822,C,DEL-haplotype (C),114,F5_SLEEP_NOS,"Sleep disorders, other/unspecified",V Mental and behavioural disorders (F5_),0.0793842,0.0380657,0.03702883086431822,1407,446273,0.464358
+rs9924822,C,DEL-haplotype (C),115,Q17_CONGEN_MALFO_TRACHEA_BRONCHUS,Congenital malformations of trachea and bronchus,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.160771,0.0771591,0.03719460920170083,339,499565,0.464356
+rs9924822,C,DEL-haplotype (C),116,Q17_ATRIAL_SEPTAL_DEFECT_SECUNDUM_TYPE,"Atrial septal defect, secundum type","XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",0.0912419,0.0438375,0.037400723197626856,1058,499128,0.46434
+rs9924822,C,DEL-haplotype (C),117,H7_EYELIDNAS,Other specified and unspecified  disorders of eyelid,VII Diseases of the eye and adnexa (H7_),0.132207,0.0635289,0.03742915305225694,502,450224,0.464657
+rs9924822,C,DEL-haplotype (C),118,L12_PYODERMA,Pyoderma,XII Diseases of the skin and subcutaneous tissue (L12_),-0.110457,0.0531215,0.03758720217867946,717,468418,0.464675
+rs9924822,C,DEL-haplotype (C),119,M13_POLNODOSA,Polyarteritis nodosa,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.186367,0.089707,0.03775461100632768,251,483310,0.464398
+rs9924822,C,DEL-haplotype (C),120,I9_VEINSOTH,Other disorders of veins,IX Diseases of the circulatory system (I9_),-0.0217267,0.0104646,0.03787389754473864,19868,429443,0.464534
+rs9924822,C,DEL-haplotype (C),121,D3_CRYOGLOBU,Cryoglobulinemia,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),-0.394015,0.18985,0.03794897062076348,55,491887,0.464364
+rs9924822,C,DEL-haplotype (C),122,FG_CARDMYO,Cardiomyopathy (excluding other),Cardiometabolic endpoints,0.0403207,0.0194285,0.03795508776511704,5557,387450,0.464858
+rs9924822,C,DEL-haplotype (C),123,M13_SPONDYLINFLAMNAS,Other specified/unspecified inflammatory spondylopathies,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.0657539,0.0317547,0.03838839899027686,2030,347768,0.464849
+rs9924822,C,DEL-haplotype (C),124,H7_STENOLACRI,Stenosis and insufficiency of lacrimal passages,VII Diseases of the eye and adnexa (H7_),0.0476151,0.0230426,0.038791806073082004,3871,450224,0.464721
+rs9924822,C,DEL-haplotype (C),125,K11_DULC,Duodenal ulcer,XI Diseases of the digestive system (K11_),0.0428169,0.0207939,0.03948389606253073,4812,420114,0.464602
+rs9924822,C,DEL-haplotype (C),126,D3_ITP,Idiopathic thrombocytopenic purpura,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),-0.0873411,0.0426339,0.04049859903891046,1117,491499,0.464264
+rs9924822,C,DEL-haplotype (C),127,E4_ACIDOSIS,Acidosis,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.106005,0.0517912,0.04067991155292411,761,411530,0.464745
+rs9924822,C,DEL-haplotype (C),128,C3_SQUAMOUS_CELL_CARCINOMA_SKIN,Squamous cell neoplasms and carcinomas of the skin,"II Neoplasms, from cancer register (ICD-O-3)",-0.0512353,0.0250697,0.040981702848653476,3408,372159,0.464382
+rs9924822,C,DEL-haplotype (C),129,M13_WEGENER,Wegener granulomatosis,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.124235,0.0608205,0.04108752676543684,549,483310,0.46441
+rs9924822,C,DEL-haplotype (C),130,K11_ALCGASTR,Alcoholic gastritis,XI Diseases of the digestive system (K11_),0.124575,0.0610007,0.041132016372274385,545,420114,0.464501
+rs9924822,C,DEL-haplotype (C),131,M13_INTERVERTEB,Other intervertebral disc disorders,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.0137485,0.00674216,0.04143143732952074,53270,347768,0.464815
+rs9924822,C,DEL-haplotype (C),132,O15_PRE_OR_ECLAMPSIA,Pre-eclampsia or eclampsia,"XV Pregnancy, childbirth and the puerperium (O15_)",-0.0298742,0.0146594,0.04156138388573846,9847,258643,0.46398
+rs9924822,C,DEL-haplotype (C),133,M13_CALCIFICTEND,Calcific tendinitis of shoulder,XIII Diseases of the musculoskeletal system and connective tissue (M13_),-0.0596288,0.0293499,0.04218810322861985,2379,350578,0.464542
+rs9924822,C,DEL-haplotype (C),134,N14_OLIGOMEN,Oligomenorrhoea,XIV Diseases of the genitourinary system (N14_),-0.0759622,0.0374192,0.042353567749974896,1469,122622,0.462685
+rs9924822,C,DEL-haplotype (C),135,O15_LABOUR_FETAL_STRESS,Labour and delivery complicated by fetal stress [distress],"XV Pregnancy, childbirth and the puerperium (O15_)",0.0271829,0.0134042,0.042565721578929405,12701,213081,0.463853
+rs9924822,C,DEL-haplotype (C),136,C3_HEPATOCELLU_CARC_WIDE,"Hepatocellular carcinoma, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",0.0888193,0.0438016,0.04258434778026785,1070,372159,0.464559
+rs9924822,C,DEL-haplotype (C),137,C3_OROPHARYNX_WIDE,"Malignant neoplasm of oropharynx, including Hilmo","II Neoplasms, from cancer register (ICD-O-3)",-0.106136,0.0524377,0.04296650217529974,740,372159,0.464442
+rs9924822,C,DEL-haplotype (C),138,CD2_INSITU_VAGINA,Carcinoma in situ of vagina,II Neoplasms from hospital discharges (CD2_),0.220361,0.109011,0.04323246514392547,171,281738,0.463802
+rs9924822,C,DEL-haplotype (C),139,Q17_CONGEN_OBSTRUCTIVE_DEFECTS_RENAL_PELVIS_CONGEN_MALFO_URETER,Congenital obstructive defects of renal pelvis and congenital malformations of ureter,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",0.105497,0.0524776,0.04439765171752987,737,497941,0.46433
+rs9924822,C,DEL-haplotype (C),140,C_STROKE,STROKE,Comorbidities of Diabetes,-0.0144934,0.00721282,0.04449590046221833,56959,341633,0.464874
+rs9924822,C,DEL-haplotype (C),141,CHIRHEP_NAS,"Cirrhosis of liver, NAS",Gastrointestinal endpoints,0.0646321,0.0321953,0.04469613807770833,1973,494096,0.464355
+rs9924822,C,DEL-haplotype (C),142,O15_LABOUR_INTRAPART_HAEMORRH,"Labour and delivery complicated by intrapartum haemorrhage, not elsewhere classified","XV Pregnancy, childbirth and the puerperium (O15_)",0.06596,0.0328611,0.044723934215752485,1899,213081,0.463623
+rs9924822,C,DEL-haplotype (C),143,CD2_BENIGN_APPENDIX,Benign neoplasm: Appendix,II Neoplasms from hospital discharges (CD2_),0.145115,0.0725864,0.0455858440038064,384,499802,0.46434
+rs9924822,C,DEL-haplotype (C),144,D3_NOCT_HAEMOGLOBINURIA,Other nonautoimmune haemolytic anaemias,III Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D3_),0.344899,0.173342,0.04662405044756829,67,498987,0.464364
+rs9924822,C,DEL-haplotype (C),145,N14_RENFAILNAS,Unspecified kidney failure,XIV Diseases of the genitourinary system (N14_),-0.0438749,0.0220618,0.04673152998400595,4252,477611,0.464368
+rs9924822,C,DEL-haplotype (C),146,KRA_PSY_DEVWIDE_EXMORE,Wide developmental disorders (more control exclusions),Psychiatric endpoints from Katri Räikkönen,0.0831798,0.0418425,0.046819848061259745,1350,355296,0.465084
+rs9924822,C,DEL-haplotype (C),147,M13_OSTEOMYELITIS,Osteomyelitis,XIII Diseases of the musculoskeletal system and connective tissue (M13_),-0.0566293,0.028503,0.0469461519382591,2519,471012,0.464336
+rs9924822,C,DEL-haplotype (C),148,K11_MAXIL_HYPOPL,Maxillary  hypoplasia,XI Diseases of the digestive system (K11_),0.255456,0.128614,0.047008890378090584,121,500065,0.46434
+rs9924822,C,DEL-haplotype (C),149,H7_KERATITIS,Keratitis,VII Diseases of the eye and adnexa (H7_),-0.0216368,0.010896,0.047061958875579284,17756,471319,0.464381
+rs9924822,C,DEL-haplotype (C),150,O15_PREECLAMPS_CHRONIC_HYPERT,Pre-eclampsia superimposed on chronic hypertension,"XV Pregnancy, childbirth and the puerperium (O15_)",-0.19627,0.0988651,0.047118341989617944,208,258775,0.46419
+rs9924822,C,DEL-haplotype (C),151,N14_EROSECTROPUT,Erosion and ectropion of cervix uteri,XIV Diseases of the genitourinary system (N14_),-0.0868905,0.0438638,0.04760033399230121,1080,122622,0.462719
+rs9924822,C,DEL-haplotype (C),152,E4_MARASMUS,Nutritional marasmus,"IV Endocrine, nutritional and metabolic diseases (E4_)",-0.348282,0.175946,0.0477606248486052,65,499431,0.464297
+rs9924822,C,DEL-haplotype (C),153,F5_MENTALUNSPE,"Mental disorders, not otherwise specified",V Mental and behavioural disorders (F5_),-0.0496705,0.0250926,0.047761724590294465,3548,479088,0.464273
+rs9924822,C,DEL-haplotype (C),154,Q17_CONGEN_MALFO_RESPI_SYSTEM_WIDE,Congenital malformations of the respiratory system,"XVII Congenital malformations, deformations and chromosomal abnormalities (Q17)",-0.107427,0.0543084,0.04791814529082238,685,499501,0.46434
+rs9924822,C,DEL-haplotype (C),155,H7_CONJUHAEMOR,conjunctival haemorrhage,VII Diseases of the eye and adnexa (H7_),0.0523175,0.0264555,0.04797776357550476,2926,452214,0.464627
+rs9924822,C,DEL-haplotype (C),156,CD2_BENIGN_RETINA,Benign neoplasm: Retina,II Neoplasms from hospital discharges (CD2_),0.20205,0.102279,0.048214758967229855,193,499993,0.46434
+rs9924822,C,DEL-haplotype (C),157,J10_TONSILLECTOMY,Tonsillectomy and adenotomy,X Diseases of the respiratory system (J10_),0.0155823,0.00789036,0.04828475143020451,39409,460777,0.46434
+rs9924822,C,DEL-haplotype (C),158,L12_FOODDERMAT,Dermatitis due to ingested food,XII Diseases of the skin and subcutaneous tissue (L12_),-0.0743436,0.0376489,0.048306992500779626,1526,427815,0.464458
+rs9924822,C,DEL-haplotype (C),159,M13_ARTHTROSIS_COX,Coxarthrosis,XIII Diseases of the musculoskeletal system and connective tissue (M13_),0.0172797,0.00875325,0.04837154955641297,32962,308847,0.464738
+rs9924822,C,DEL-haplotype (C),160,P16_FEEDI_PROBL_NEWBO,Feeding problems of newborn,XVI Certain conditions originating in the perinatal period (P16_),-0.228114,0.115802,0.04885398559319366,156,499833,0.464352
+rs9924822,C,DEL-haplotype (C),161,O15_ABORT_OTHER,Other abortion,"XV Pregnancy, childbirth and the puerperium (O15_)",0.159608,0.0810362,0.048885493077424014,312,198256,0.463167
+rs9924822,C,DEL-haplotype (C),162,L12_SEBORRHOEIC,Seborrhoeic dermatitis,XII Diseases of the skin and subcutaneous tissue (L12_),0.0446606,0.0226784,0.04891927364576286,3981,427815,0.464622

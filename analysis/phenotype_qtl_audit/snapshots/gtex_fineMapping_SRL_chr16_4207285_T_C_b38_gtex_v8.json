@@ -1,0 +1,28 @@
+{
+ "note": null,
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:39:44Z",
+   "http_status": 200,
+   "response_bytes": 306,
+   "sha256_response_body": "d54fa3d98cce43d2fe5a473c07252020f15a5ebbe9a7a98de7007560813d46a4",
+   "source_url": "https://gtexportal.org/api/v2/association/fineMapping?gencodeId=ENSG00000185739.13&variantId=chr16_4207285_T_C_b38&datasetId=gtex_v8&page=0&itemsPerPage=1000"
+  }
+ ],
+ "rows": [
+  {
+   "datasetId": "gtex_v8",
+   "gencodeId": "ENSG00000185739.13",
+   "method": "DAP-G",
+   "ontologyId": "UBERON:0000473",
+   "pip": 0.04927,
+   "setId": 1,
+   "setSize": 24,
+   "tissueSiteDetailId": "Testis",
+   "variantId": "chr16_4207285_T_C_b38"
+  }
+ ],
+ "snapshot": "gtex_fineMapping_SRL_chr16_4207285_T_C_b38_gtex_v8",
+ "source_url": "https://gtexportal.org/api/v2/association/fineMapping?gencodeId=ENSG00000185739.13&variantId=chr16_4207285_T_C_b38&datasetId=gtex_v8",
+ "totalNumberOfItems": 1
+}

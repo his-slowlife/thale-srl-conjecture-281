@@ -1,0 +1,3904 @@
+{
+ "content_type": "application/json",
+ "data": {
+  "data": {
+   "target": {
+    "approvedName": "sarcalumenin",
+    "approvedSymbol": "SRL",
+    "associatedDiseases": {
+     "count": 11584,
+     "rows": [
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9976633816078078
+        },
+        {
+         "id": "clinical_precedence",
+         "score": 0.9908936103737022
+        },
+        {
+         "id": "gene_burden",
+         "score": 0.9820839697320133
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9786773616146389
+        },
+        {
+         "id": "eva",
+         "score": 0.9692100253490671
+        },
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.9686569605436184
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.9580964074361958
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.9550975386817883
+        },
+        {
+         "id": "clingen",
+         "score": 0.9513143092408421
+        },
+        {
+         "id": "eva_somatic",
+         "score": 0.57753425773104
+        },
+        {
+         "id": "europepmc",
+         "score": 0.9910175339092901
+        },
+        {
+         "id": "impc",
+         "score": 0.9046088077966097
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.9720214641087184
+        },
+        {
+         "componentId": "clinical",
+         "id": "clinical",
+         "score": 0.9908936103737022
+        },
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.9910175339092901
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.99143328249929
+        },
+        {
+         "componentId": "somatic_mutation",
+         "id": "somatic_mutation",
+         "score": 0.57753425773104
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.9046088077966097
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005045",
+        "name": "hypertrophic cardiomyopathy",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         }
+        ]
+       },
+       "score": 0.9339281535028481
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gene_burden",
+         "score": 0.9693049495932319
+        },
+        {
+         "id": "eva",
+         "score": 0.96325127359874
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9399822012472259
+        },
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.931987239279034
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.9195300740510091
+        },
+        {
+         "id": "eva_somatic",
+         "score": 0.8784743092061374
+        },
+        {
+         "id": "clingen",
+         "score": 0.7949937806553758
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.7720015112781661
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.6839221473130737
+        },
+        {
+         "id": "clinical_precedence",
+         "score": 0.46649893867990866
+        },
+        {
+         "id": "europepmc",
+         "score": 0.9874454971452636
+        },
+        {
+         "id": "impc",
+         "score": 0.7746602221666296
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.9138327778621488
+        },
+        {
+         "componentId": "clinical",
+         "id": "clinical",
+         "score": 0.46649893867990866
+        },
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.9874454971452636
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9566671610777955
+        },
+        {
+         "componentId": "somatic_mutation",
+         "id": "somatic_mutation",
+         "score": 0.8784743092061374
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.7746602221666296
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005021",
+        "name": "dilated cardiomyopathy",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         }
+        ]
+       },
+       "score": 0.898580154286978
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "clinical_precedence",
+         "score": 0.9640573793085685
+        },
+        {
+         "id": "eva",
+         "score": 0.9496560484977167
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9285669064556789
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.9066612367713315
+        },
+        {
+         "id": "eva_somatic",
+         "score": 0.6228419891197061
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "europepmc",
+         "score": 0.9827919256571065
+        },
+        {
+         "id": "impc",
+         "score": 0.6715218496072242
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "clinical",
+         "id": "clinical",
+         "score": 0.9640573793085685
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8435001837011329
+        },
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.9827919256571065
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9138631034144136
+        },
+        {
+         "componentId": "somatic_mutation",
+         "id": "somatic_mutation",
+         "score": 0.6228419891197061
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6715218496072242
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010679",
+        "name": "Duchenne muscular dystrophy",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8686041225121067
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.989052667521338
+        },
+        {
+         "id": "eva",
+         "score": 0.9483091298403912
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9238174470993381
+        },
+        {
+         "id": "clingen",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.5064212750995765
+        },
+        {
+         "id": "europepmc",
+         "score": 0.32326872333779566
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.32326872333779566
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.5064212750995765
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9504571712199626
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.829821907495676
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009281",
+        "name": "glutaryl-CoA dehydrogenase deficiency",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000020",
+          "name": "nutritional or metabolic disease"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8649418820078373
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9879682389752903
+        },
+        {
+         "id": "eva",
+         "score": 0.9455375627791849
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9446636436547599
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6377895845883778
+        },
+        {
+         "id": "europepmc",
+         "score": 0.081204072246504
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.081204072246504
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6377895845883778
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9491513848687672
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8553263579698455
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008070",
+        "name": "congenital myopathy 2a, typical, autosomal dominant",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8580165759746708
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9688369669963677
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9619856869313327
+        },
+        {
+         "id": "eva",
+         "score": 0.9425462936703751
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "clingen",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6910269691901703
+        },
+        {
+         "id": "europepmc",
+         "score": 0.3934269192526518
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.3934269192526518
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6910269691901703
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9345463397010019
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8566327686459552
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0015912",
+        "name": "macrothrombocytopenia and granulocyte inclusions with or without nephritis or sensorineural hearing loss",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "MONDO_0005570",
+          "name": "hematologic disorder"
+         },
+         {
+          "id": "MONDO_0002118",
+          "name": "urinary system disorder"
+         }
+        ]
+       },
+       "score": 0.8564518515720685
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9671529481664186
+        },
+        {
+         "id": "eva",
+         "score": 0.9403191078085434
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9353592196882531
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "clingen",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.5396460531257068
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.5396460531257068
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9329000264227437
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8379292989727675
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009862",
+        "name": "dihydropteridine reductase deficiency",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000020",
+          "name": "nutritional or metabolic disease"
+         }
+        ]
+       },
+       "score": 0.8507715180970165
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9703567939903968
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9549947196932794
+        },
+        {
+         "id": "eva",
+         "score": 0.948077591888555
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "clingen",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6251560429869637
+        },
+        {
+         "id": "europepmc",
+         "score": 0.33254621588042
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.33254621588042
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6251560429869637
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9366789000224032
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8629165362838598
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009293",
+        "name": "glycogen storage disease V",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000020",
+          "name": "nutritional or metabolic disease"
+         }
+        ]
+       },
+       "score": 0.8494241128109719
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gene_burden",
+         "score": 0.994256529370201
+        },
+        {
+         "id": "clinical_precedence",
+         "score": 0.9894831645870248
+        },
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.9726283412748866
+        },
+        {
+         "id": "eva",
+         "score": 0.6315800330580317
+        },
+        {
+         "id": "europepmc",
+         "score": 0.8966357582144712
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.8966357582144712
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9606777604292519
+        },
+        {
+         "componentId": "clinical",
+         "id": "clinical",
+         "score": 0.9894831645870248
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005252",
+        "name": "heart failure",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         }
+        ]
+       },
+       "score": 0.8488805060643505
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "clinical_precedence",
+         "score": 0.9948012734225271
+        },
+        {
+         "id": "gene_burden",
+         "score": 0.9932066821094734
+        },
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.9741643722272746
+        },
+        {
+         "id": "eva",
+         "score": 0.5221524894879399
+        },
+        {
+         "id": "europepmc",
+         "score": 0.9864865114246022
+        },
+        {
+         "id": "impc",
+         "score": 0.6997926029588901
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.9864865114246022
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6997926029588901
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9512557115089443
+        },
+        {
+         "componentId": "clinical",
+         "id": "clinical",
+         "score": 0.9948012734225271
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0004981",
+        "name": "atrial fibrillation",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8485240244264527
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9869328024670657
+        },
+        {
+         "id": "eva",
+         "score": 0.9461561681331513
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.932319565700195
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6702234875521794
+        },
+        {
+         "id": "europepmc",
+         "score": 0.6165323958644465
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.6165323958644465
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6702234875521794
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9485042773971267
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8674418120824802
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0007294",
+        "name": "central core myopathy",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8484377879649698
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9828824001316122
+        },
+        {
+         "id": "eva",
+         "score": 0.9456637305344942
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9066612367713315
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.7599134970145264
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.64945093843038
+        },
+        {
+         "id": "europepmc",
+         "score": 0.01654922726831635
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.01654922726831635
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.64945093843038
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9754386662121887
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8553214119866357
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011076",
+        "name": "myofibrillar myopathy 1",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8483831760812421
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "genomics_england",
+         "score": 0.9908915416158496
+        },
+        {
+         "id": "orphanet",
+         "score": 0.976168709488724
+        },
+        {
+         "id": "clingen",
+         "score": 0.9355456875799674
+        },
+        {
+         "id": "eva",
+         "score": 0.7573601876645576
+        },
+        {
+         "id": "impc",
+         "score": 0.8921034115736189
+        },
+        {
+         "id": "europepmc",
+         "score": 0.10389273687724455
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.10389273687724455
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.8921034115736189
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9324070051238907
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.9798223708086731
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0700335",
+        "name": "familial isolated dilated cardiomyopathy",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8474143510781547
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9919541334408821
+        },
+        {
+         "id": "eva",
+         "score": 0.9483592087860497
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8586178167934132
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6654116729512372
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6654116729512372
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9832351485099157
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.7921090157859989
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0007268",
+        "name": "hypertrophic cardiomyopathy 4",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         }
+        ]
+       },
+       "score": 0.8453007537147976
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9580964074361958
+        },
+        {
+         "id": "eva",
+         "score": 0.9382292722170634
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9190679877429972
+        },
+        {
+         "id": "clingen",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.5082226820481425
+        },
+        {
+         "id": "europepmc",
+         "score": 0.07768004636148493
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.07768004636148493
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.5082226820481425
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9258623940429205
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8264857018990267
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0013968",
+        "name": "PGM1-congenital disorder of glycosylation",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000020",
+          "name": "nutritional or metabolic disease"
+         },
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8439046163419661
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9828824001316122
+        },
+        {
+         "id": "eva",
+         "score": 0.9456637305344942
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8897742701710087
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "europepmc",
+         "score": 0.7379969149129285
+        },
+        {
+         "id": "impc",
+         "score": 0.6912183810608112
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.7379969149129285
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6912183810608112
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9454380238774484
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8334055756591312
+        }
+       ],
+       "disease": {
+        "id": "Orphanet_98909",
+        "name": "Desminopathy",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         }
+        ]
+       },
+       "score": 0.8434409573133165
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9703567939903968
+        },
+        {
+         "id": "eva",
+         "score": 0.9341573449154857
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8274613634158176
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "clinical_precedence",
+         "score": 0.44074982826842524
+        },
+        {
+         "id": "impc",
+         "score": 0.7563852268647332
+        },
+        {
+         "id": "europepmc",
+         "score": 0.2197828655791902
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.7692185602432756
+        },
+        {
+         "componentId": "clinical",
+         "id": "clinical",
+         "score": 0.44074982826842524
+        },
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.2197828655791902
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9341221199661252
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.7563852268647332
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008195",
+        "name": "paramyotonia congenita of Von Eulenburg",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         }
+        ]
+       },
+       "score": 0.8431619762918865
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9688369669963677
+        },
+        {
+         "id": "eva",
+         "score": 0.9449480638306162
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8897742701710087
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6535285051626404
+        },
+        {
+         "id": "europepmc",
+         "score": 0.037995674850726316
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.037995674850726316
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6535285051626404
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9349874811590054
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8149994713287221
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009712",
+        "name": "congenital multicore myopathy with external ophthalmoplegia",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8425457999954821
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9770680154023508
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9549947196932794
+        },
+        {
+         "id": "eva",
+         "score": 0.9370456744863029
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.5808904796034275
+        },
+        {
+         "id": "europepmc",
+         "score": 0.07122977844593796
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.07122977844593796
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.5808904796034275
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9690635472191411
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8629165362838598
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0013900",
+        "name": "alternating hemiplegia of childhood 2",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         }
+        ]
+       },
+       "score": 0.8424484261262416
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "gene_burden",
+         "score": 0.9943259612139009
+        },
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.957120372857121
+        },
+        {
+         "id": "eva",
+         "score": 0.9490217281090901
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "europepmc",
+         "score": 0.8657394802889584
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.8657394802889584
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9837939769765487
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.607930797611621
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0004994",
+        "name": "cardiomyopathy",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         }
+        ]
+       },
+       "score": 0.8413607239692859
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9800757068632079
+        },
+        {
+         "id": "eva",
+         "score": 0.9484001369525737
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8464592008411808
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.8407684124480928
+        },
+        {
+         "id": "europepmc",
+         "score": 0.18215878657304974
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.18215878657304974
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.8407684124480928
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9438785687774516
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.7987535201952689
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009676",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2B",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8383086725993922
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9607983220922475
+        },
+        {
+         "id": "eva",
+         "score": 0.9385385599624888
+        },
+        {
+         "id": "orphanet",
+         "score": 0.9066612367713315
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.865457038266544
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.621575863273507
+        },
+        {
+         "id": "europepmc",
+         "score": 0.1021519537442195
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.1021519537442195
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.621575863273507
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9522904404503802
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8139517901355594
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009711",
+        "name": "congenital fiber-type disproportion myopathy",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8380031455723654
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "genomics_england",
+         "score": 0.9879635176365316
+        },
+        {
+         "id": "eva",
+         "score": 0.9475329200757602
+        },
+        {
+         "id": "orphanet",
+         "score": 0.8274613634158176
+        },
+        {
+         "id": "clingen",
+         "score": 0.8129284399595798
+        },
+        {
+         "id": "impc",
+         "score": 0.8337542379957738
+        },
+        {
+         "id": "europepmc",
+         "score": 0.5076140975336468
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.5076140975336468
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.8337542379957738
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9235186087437717
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.9529565021011411
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0018901",
+        "name": "left ventricular noncompaction",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8371724060575606
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.979400228199195
+        },
+        {
+         "id": "eva",
+         "score": 0.9467247233831543
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8274613634158176
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.7443416453874271
+        },
+        {
+         "id": "europepmc",
+         "score": 0.2829517568273003
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.2829517568273003
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.7443416453874271
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9430745697156304
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.7835552502549783
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011968",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2D",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8362845625925726
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "genomics_england",
+         "score": 0.9671529481664186
+        },
+        {
+         "id": "eva",
+         "score": 0.944749442624912
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.9285669064556789
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "europepmc",
+         "score": 0.6945969470296836
+        },
+        {
+         "id": "impc",
+         "score": 0.665396908048735
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.6945969470296836
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.665396908048735
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9142817404702943
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8953085180554592
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0007496",
+        "name": "dystonia 12",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8361492920240072
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "genomics_england",
+         "score": 0.9639756351293329
+        },
+        {
+         "id": "eva",
+         "score": 0.9464006852107996
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.9285669064556789
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.7599134970145264
+        },
+        {
+         "id": "eva_somatic",
+         "score": 0.4741860221370644
+        },
+        {
+         "id": "impc",
+         "score": 0.6750232025797902
+        },
+        {
+         "id": "europepmc",
+         "score": 0.030396539880581056
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.9231632075063716
+        },
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.030396539880581056
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9428339294597754
+        },
+        {
+         "componentId": "somatic_mutation",
+         "id": "somatic_mutation",
+         "score": 0.4741860221370644
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6750232025797902
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0014883",
+        "name": "hypertrophic cardiomyopathy 26",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         }
+        ]
+       },
+       "score": 0.8353492818681958
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0.9458193179462085
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.9360722249447112
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8897742701710087
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.7599134970145264
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6408728459377995
+        },
+        {
+         "id": "europepmc",
+         "score": 0.26301513977472296
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.26301513977472296
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6408728459377995
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9164462992043345
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.84291466101497
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008224",
+        "name": "hyperkalemic periodic paralysis",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000020",
+          "name": "nutritional or metabolic disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         }
+        ]
+       },
+       "score": 0.8333744587241175
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.986345287838274
+        },
+        {
+         "id": "eva",
+         "score": 0.9480139985916066
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9128646122571643
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.8570804933900654
+        },
+        {
+         "id": "europepmc",
+         "score": 0.21145930804835533
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.21145930804835533
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.8570804933900654
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9786790299889405
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8518778493280557
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011484",
+        "name": "catecholaminergic polymorphic ventricular tachycardia 1",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8333547482008674
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9607983220922475
+        },
+        {
+         "id": "eva",
+         "score": 0.9382020289581237
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8274613634158176
+        },
+        {
+         "id": "clingen",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6589685354819559
+        },
+        {
+         "id": "europepmc",
+         "score": 0.10414490600536574
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.10414490600536574
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6589685354819559
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9562790634654228
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.7621376340789592
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0014138",
+        "name": "nemaline myopathy 8",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8325636435506593
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "genomics_england",
+         "score": 0.9631730517704179
+        },
+        {
+         "id": "eva",
+         "score": 0.929003134867873
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.9190679877429972
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.5809962034169486
+        },
+        {
+         "id": "europepmc",
+         "score": 0.04303300093300906
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.04303300093300906
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.5809962034169486
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9270161054428978
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8689251067895126
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011232",
+        "name": "migraine, familial hemiplegic, 2",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         }
+        ]
+       },
+       "score": 0.8287670151883706
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0.948951372770965
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.9190679877429972
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8274613634158176
+        },
+        {
+         "id": "clingen",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "eva_somatic",
+         "score": 0.42555155832813474
+        },
+        {
+         "id": "impc",
+         "score": 0.7709371422545522
+        },
+        {
+         "id": "europepmc",
+         "score": 0.02735688589252295
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.7621376340789592
+        },
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.02735688589252295
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9429746957653714
+        },
+        {
+         "componentId": "somatic_mutation",
+         "id": "somatic_mutation",
+         "score": 0.42555155832813474
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.7709371422545522
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0011400",
+        "name": "dilated cardiomyopathy 1G",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.827405880950724
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9818602383993099
+        },
+        {
+         "id": "eva",
+         "score": 0.9473149317608007
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8776156542187763
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.7274510469042788
+        },
+        {
+         "id": "europepmc",
+         "score": 0.037742370351721476
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.037742370351721476
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.7274510469042788
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9749511770716082
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8236786828973452
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0024545",
+        "name": "Miyoshi muscular dystrophy 1",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8269237542584128
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9874718676568239
+        },
+        {
+         "id": "eva",
+         "score": 0.9489251565593416
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6807066150664891
+        },
+        {
+         "id": "europepmc",
+         "score": 0.3092091569404508
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.3092091569404508
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6807066150664891
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9494089150025758
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.607930797611621
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009675",
+        "name": "autosomal recessive limb-girdle muscular dystrophy type 2A",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8265474005286586
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "genomics_england",
+         "score": 0.9549947196932794
+        },
+        {
+         "id": "eva",
+         "score": 0.9013345116604262
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.865457038266544
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6152131559075358
+        },
+        {
+         "id": "europepmc",
+         "score": 0.015198269940290528
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.015198269940290528
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6152131559075358
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.8707934480534841
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8629165362838598
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0012747",
+        "name": "glycogen storage disease due to aldolase A deficiency",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "MONDO_0005570",
+          "name": "hematologic disorder"
+         },
+         {
+          "id": "OTAR_0000020",
+          "name": "nutritional or metabolic disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8257212050919303
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0.9460127850688638
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9360722249447112
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.8274613634158176
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "clinical_precedence",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.9432284541439897
+        },
+        {
+         "id": "europepmc",
+         "score": 0.8347543137780918
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8704439394780932
+        },
+        {
+         "componentId": "clinical",
+         "id": "clinical",
+         "score": 0.607930797611621
+        },
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.8347543137780918
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.8966395045646518
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.9432284541439897
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010311",
+        "name": "Becker muscular dystrophy",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8253447151512036
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "genomics_england",
+         "score": 0.9190679877429972
+        },
+        {
+         "id": "eva",
+         "score": 0.9173267522488614
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.8897742701710087
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.7599134970145264
+        },
+        {
+         "id": "clingen",
+         "score": 0.7599134970145264
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.520894422493642
+        },
+        {
+         "id": "europepmc",
+         "score": 0.25854748672997274
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.25854748672997274
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.520894422493642
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.88700927965193
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8650374110158613
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008795",
+        "name": "aniridia-cerebellar ataxia-intellectual disability syndrome",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0024458",
+          "name": "disorder of visual system"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8247885393899543
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9513974960387728
+        },
+        {
+         "id": "eva",
+         "score": 0.8962792576399297
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.793687430215172
+        },
+        {
+         "id": "eva_somatic",
+         "score": 0.747754881062294
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.47101829739430956
+        },
+        {
+         "id": "europepmc",
+         "score": 0.3879384431027684
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.7565361036944618
+        },
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.3879384431027684
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9132356401347279
+        },
+        {
+         "componentId": "somatic_mutation",
+         "id": "somatic_mutation",
+         "score": 0.747754881062294
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.47101829739430956
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0007417",
+        "name": "Darier disease",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0002051",
+          "name": "integumentary system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         }
+        ]
+       },
+       "score": 0.8235811851899925
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0.9315574481545108
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9190679877429972
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.8897742701710087
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "clingen",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.489731731967835
+        },
+        {
+         "id": "europepmc",
+         "score": 0.18161529789169784
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.18161529789169784
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.489731731967835
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.8974644848071011
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8264857018990267
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0008221",
+        "name": "prolidase deficiency",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000020",
+          "name": "nutritional or metabolic disease"
+         }
+        ]
+       },
+       "score": 0.8230007384253716
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0.9450467496037364
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.9066612367713315
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8897742701710087
+        },
+        {
+         "id": "clingen",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.7593765449715856
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.7593765449715856
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9373696470372554
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8059086515069958
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0013479",
+        "name": "dilated cardiomyopathy 1HH",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8224545213213651
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "genomics_england",
+         "score": 0.9360722249447112
+        },
+        {
+         "id": "eva",
+         "score": 0.9215374495897558
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.9190679877429972
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "clingen",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "europepmc",
+         "score": 0.5481192542702663
+        },
+        {
+         "id": "impc",
+         "score": 0.48756891814952413
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.5481192542702663
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.48756891814952413
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9210435572204041
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.838430141689499
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0010979",
+        "name": "Timothy syndrome",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         }
+        ]
+       },
+       "score": 0.8216403586739353
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0.9404997337594003
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9285669064556789
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.7599134970145264
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "clingen",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.667270729203867
+        },
+        {
+         "id": "europepmc",
+         "score": 0.14939681566538393
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.14939681566538393
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.667270729203867
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.8801823485492986
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8331581130923251
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009294",
+        "name": "glycogen storage disease VI",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000020",
+          "name": "nutritional or metabolic disease"
+         }
+        ]
+       },
+       "score": 0.8213978061035894
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0.9405467453378551
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9176140716135052
+        },
+        {
+         "id": "clingen",
+         "score": 0.8860591375189377
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.8860591375189377
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.3039653988058105
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.3039653988058105
+        },
+        {
+         "id": "europepmc",
+         "score": 0.9536690397526827
+        },
+        {
+         "id": "impc",
+         "score": 0.8738103393697882
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.9536690397526827
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.8738103393697882
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.8132304760314462
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8826692197686916
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0017990",
+        "name": "catecholaminergic polymorphic ventricular tachycardia",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8213177039955211
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0.9443487644566483
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9421515329208274
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.9190679877429972
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6642221467364214
+        },
+        {
+         "id": "europepmc",
+         "score": 0.226307529854788
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.226307529854788
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6642221467364214
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9122426653178122
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8753073858589862
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0009295",
+        "name": "glycogen storage disease VII",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "MONDO_0005570",
+          "name": "hematologic disorder"
+         },
+         {
+          "id": "OTAR_0000020",
+          "name": "nutritional or metabolic disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8200573352491318
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "genomics_england",
+         "score": 0.9471757543886921
+        },
+        {
+         "id": "eva",
+         "score": 0.9249343508293445
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.8274613634158176
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_variants",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "eva_somatic",
+         "score": 0.4377101742803672
+        },
+        {
+         "id": "europepmc",
+         "score": 0.8474999197168183
+        },
+        {
+         "id": "clingen",
+         "score": 0.008274613634158176
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.8474999197168183
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.8615336401857998
+        },
+        {
+         "componentId": "somatic_mutation",
+         "id": "somatic_mutation",
+         "score": 0.4377101742803672
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8584550341435826
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0018958",
+        "name": "nemaline myopathy",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8197396570533184
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "clinical_precedence",
+         "score": 0.9768065628710283
+        },
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.8656202029047823
+        },
+        {
+         "id": "gene_burden",
+         "score": 0.8558798097027542
+        },
+        {
+         "id": "eva",
+         "score": 0.8427400926993078
+        },
+        {
+         "id": "europepmc",
+         "score": 0.8943890887405279
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.8943890887405279
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.8619633869937587
+        },
+        {
+         "componentId": "clinical",
+         "id": "clinical",
+         "score": 0.9768065628710283
+        }
+       ],
+       "disease": {
+        "id": "EFO_0004269",
+        "name": "cardiac arrhythmia",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8195732349375932
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "clinical_precedence",
+         "score": 0.9937082265577379
+        },
+        {
+         "id": "gene_burden",
+         "score": 0.9639889007834072
+        },
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.8050928576770067
+        },
+        {
+         "id": "eva",
+         "score": 0.2470739434982235
+        },
+        {
+         "id": "europepmc",
+         "score": 0.9411745453786127
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.9411745453786127
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.8762802432916043
+        },
+        {
+         "componentId": "clinical",
+         "id": "clinical",
+         "score": 0.9937082265577379
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005009",
+        "name": "congestive heart failure",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0004995",
+          "name": "cardiovascular disorder"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8189628680487324
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "eva",
+         "score": 0.9560847110594114
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.9360722249447112
+        },
+        {
+         "id": "clinical_precedence",
+         "score": 0.7599134970145264
+        },
+        {
+         "id": "clingen",
+         "score": 0.6839221473130737
+        },
+        {
+         "id": "orphanet",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6358812243429361
+        },
+        {
+         "id": "europepmc",
+         "score": 0.2817391485160843
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8856422094183838
+        },
+        {
+         "componentId": "clinical",
+         "id": "clinical",
+         "score": 0.7599134970145264
+        },
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.2817391485160843
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.8864539283698534
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6358812243429361
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0018493",
+        "name": "malignant hyperthermia of anesthesia",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8184466521449584
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9688369669963677
+        },
+        {
+         "id": "gwas_credible_sets",
+         "score": 0.8780271244060214
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.7599134970145264
+        },
+        {
+         "id": "eva",
+         "score": 0.686033018138114
+        },
+        {
+         "id": "eva_somatic",
+         "score": 0.547137717850459
+        },
+        {
+         "id": "impc",
+         "score": 0.7936491057550167
+        },
+        {
+         "id": "europepmc",
+         "score": 0.579264285710351
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.7599134970145264
+        },
+        {
+         "componentId": "literature",
+         "id": "literature",
+         "score": 0.579264285710351
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9290715715117528
+        },
+        {
+         "componentId": "somatic_mutation",
+         "id": "somatic_mutation",
+         "score": 0.547137717850459
+        },
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.7936491057550167
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0005338",
+        "name": "open-angle glaucoma",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0024458",
+          "name": "disorder of visual system"
+         }
+        ]
+       },
+       "score": 0.8172502829896561
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9607983220922475
+        },
+        {
+         "id": "eva",
+         "score": 0.8691910959264001
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.865457038266544
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.46639699908624216
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.46639699908624216
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9424768768590781
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.7971337499295236
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0030046",
+        "name": "neurodevelopmental disorder and structural brain anomalies with or without seizures and spasticity",
+        "therapeuticAreas": [
+         {
+          "id": "MONDO_0005071",
+          "name": "nervous system disorder"
+         },
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         }
+        ]
+       },
+       "score": 0.8141178169605909
+      },
+      {
+       "datasourceScores": [
+        {
+         "id": "uniprot_variants",
+         "score": 0.9471757543886921
+        },
+        {
+         "id": "genomics_england",
+         "score": 0.8776156542187763
+        },
+        {
+         "id": "eva",
+         "score": 0.8667752967390411
+        },
+        {
+         "id": "uniprot_literature",
+         "score": 0.7599134970145264
+        },
+        {
+         "id": "gene2phenotype",
+         "score": 0.607930797611621
+        },
+        {
+         "id": "impc",
+         "score": 0.6713378268238978
+        }
+       ],
+       "datatypeScores": [
+        {
+         "componentId": "animal_model",
+         "id": "animal_model",
+         "score": 0.6713378268238978
+        },
+        {
+         "componentId": "genetic_association",
+         "id": "genetic_association",
+         "score": 0.9310956628587619
+        },
+        {
+         "componentId": "genetic_literature",
+         "id": "genetic_literature",
+         "score": 0.8339818003153707
+        }
+       ],
+       "disease": {
+        "id": "MONDO_0024531",
+        "name": "myopathy, tubular aggregate, 1",
+        "therapeuticAreas": [
+         {
+          "id": "OTAR_0000018",
+          "name": "genetic, familial or congenital disease"
+         },
+         {
+          "id": "OTAR_0000006",
+          "name": "musculoskeletal or connective tissue disease"
+         },
+         {
+          "id": "EFO_0000651",
+          "name": "phenotype"
+         }
+        ]
+       },
+       "score": 0.8136725221808433
+      }
+     ]
+    },
+    "biotype": "protein_coding",
+    "drugAndClinicalCandidates": {
+     "count": 0
+    },
+    "geneticConstraint": [
+     {
+      "constraintType": "syn",
+      "exp": 237.3800048828125,
+      "obs": 272,
+      "oe": 1.145900011062622,
+      "oeLower": 1.0379999876022339,
+      "oeUpper": 1.2668999433517456,
+      "score": -1.3408000469207764,
+      "upperBin": null,
+      "upperBin6": null,
+      "upperRank": null
+     },
+     {
+      "constraintType": "mis",
+      "exp": 607.760009765625,
+      "obs": 592,
+      "oe": 0.9740700125694275,
+      "oeLower": 0.9107599854469299,
+      "oeUpper": 1.0425000190734863,
+      "score": 0.2726300060749054,
+      "upperBin": null,
+      "upperBin6": null,
+      "upperRank": null
+     },
+     {
+      "constraintType": "lof",
+      "exp": 39.51100158691406,
+      "obs": 23,
+      "oe": 0.5821200013160706,
+      "oeLower": 0.41885000467300415,
+      "oeUpper": 0.824720025062561,
+      "score": 0.00010474000009708107,
+      "upperBin": 4,
+      "upperBin6": 2,
+      "upperRank": 7715
+     }
+    ],
+    "genomicLocation": {
+     "chromosome": "16",
+     "end": 4242283,
+     "start": 4189369,
+     "strand": "NEGATIVE"
+    },
+    "id": "ENSG00000185739",
+    "transcriptIds": [
+     "ENST00000537996",
+     "ENST00000855673",
+     "ENST00000967596",
+     "ENST00000967597",
+     "ENST00000967598",
+     "ENST00000967599",
+     "ENST00000967600",
+     "ENST00000967601",
+     "ENST00000967602",
+     "ENST00000967603",
+     "ENST00000990818",
+     "ENST00001030349",
+     "ENST00001030351",
+     "ENST00001128953",
+     "ENST00001132819",
+     "ENST00000572111",
+     "ENST00001030358",
+     "ENST00000399609",
+     "ENST00001030365",
+     "ENST00001030361",
+     "ENST00001128954"
+    ]
+   }
+  }
+ },
+ "fetched_at_utc": "2026-12-23T16:36:56Z",
+ "http_status": 200,
+ "method": "POST",
+ "request_body": {
+  "query": "{ target(ensemblId: \"ENSG00000185739\") { id approvedSymbol approvedName biotype transcriptIds\n  genomicLocation { chromosome start end strand }\n  geneticConstraint { constraintType score oe oeLower oeUpper obs exp upperRank upperBin upperBin6 }\n  drugAndClinicalCandidates { count }\n  associatedDiseases(page:{index:0,size:50}, enableIndirect:true) { count rows { score disease { id name therapeuticAreas { id name } }\n     datatypeScores { id score componentId: id } datasourceScores { id score } } }\n} }"
+ },
+ "response_bytes": 54272,
+ "sha256_response_body": "a17060175ddddbfcad63736a65966d04dd90e25bbf85fd853393d30d54ee1234",
+ "snapshot": "opentargets_target_SRL",
+ "source_url": "https://api.platform.opentargets.org/api/v4/graphql"
+}

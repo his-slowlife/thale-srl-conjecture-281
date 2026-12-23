@@ -1,0 +1,56 @@
+{
+ "note": null,
+ "pages": [
+  {
+   "fetched_at_utc": "2026-12-23T16:39:42Z",
+   "http_status": 200,
+   "response_bytes": 846,
+   "sha256_response_body": "fbb9544307e1a7a0175e88ae88cd382e3968c92d6733ef7b22f784753b7dd13a",
+   "source_url": "https://gtexportal.org/api/v2/reference/transcript?gencodeId=ENSG00000185739.13&gencodeVersion=v39&genomeBuild=GRCh38%2Fhg38&page=0&itemsPerPage=1000"
+  }
+ ],
+ "rows": [
+  {
+   "chromosome": "chr16",
+   "end": 4242075,
+   "featureType": "transcript",
+   "gencodeId": "ENSG00000185739.13",
+   "gencodeVersion": "v39",
+   "geneSymbol": "SRL",
+   "genomeBuild": "GRCh38/hg38",
+   "source": "HAVANA",
+   "start": 4189374,
+   "strand": "-",
+   "transcriptId": "ENST00000572111.1"
+  },
+  {
+   "chromosome": "chr16",
+   "end": 4242080,
+   "featureType": "transcript",
+   "gencodeId": "ENSG00000185739.13",
+   "gencodeVersion": "v39",
+   "geneSymbol": "SRL",
+   "genomeBuild": "GRCh38/hg38",
+   "source": "HAVANA",
+   "start": 4189374,
+   "strand": "-",
+   "transcriptId": "ENST00000399609.7"
+  },
+  {
+   "chromosome": "chr16",
+   "end": 4239743,
+   "featureType": "transcript",
+   "gencodeId": "ENSG00000185739.13",
+   "gencodeVersion": "v39",
+   "geneSymbol": "SRL",
+   "genomeBuild": "GRCh38/hg38",
+   "source": "HAVANA",
+   "start": 4191810,
+   "strand": "-",
+   "transcriptId": "ENST00000537996.1"
+  }
+ ],
+ "snapshot": "gtex_reference_transcripts_SRL",
+ "source_url": "https://gtexportal.org/api/v2/reference/transcript?gencodeId=ENSG00000185739.13&gencodeVersion=v39&genomeBuild=GRCh38%2Fhg38",
+ "totalNumberOfItems": 3
+}
