@@ -1,0 +1,95 @@
+{
+  "fetched_at_utc": "2026-12-23T15:34:48Z",
+  "source_url": "http://ftp.eva.mpg.de/neandertal/Vindija/VCF/",
+  "sha256_payload": "cbfc8c23ff6ad24b0eeef3fde6684ddd368695571bdc2ffe3ecd1377e9ed2f85",
+  "data": {
+    "Vindija33.19": {
+      "label": "Vindija 33.19 Neanderthal (Croatia)",
+      "approximate_age": "~52 kya",
+      "assembly": "GRCh37/hg19",
+      "snpAD_vcf_url": "http://ftp.eva.mpg.de/neandertal/Vindija/VCF/Vindija33.19/chr16_mq25_mapab100.vcf.gz",
+      "gatk_indel_vcf_url": "http://ftp.eva.mpg.de/neandertal/Vindija/VCF/indels/Vindija33.19_chrALL_indels.vcf.gz",
+      "rs58255304_gatk_indel_lines": [
+        "16\t4256755\t.\tTC\tT\t382.49\t.\tAC=2;AF=1.00;AN=2;DP=16;FS=0.000;HRun=5;HaplotypeScore=90.1062;MQ=38.28;MQ0=0;QD=23.91\tGT:AD:DP:GQ:PL\t1/1:3,13:16:39.01:425,39,0"
+      ],
+      "rs58255304_snpAD_window_lines": [
+        "16\t4256754\t.\tC\t.\t87\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:18:0,0:9,9:0,0:0,0:744,0,672,588,95,733,672,94,90,657:90",
+        "16\t4256755\t.\tT\t.\t83\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:17:0,0:0,0:0,0:10,7:659,365,576,0,452,640,92,445,84,92:84",
+        "16\t4256756\t.\tC\t.\t39\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:2:0,0:0,2:0,0:0,0:79,0,76,55,46,112,102,44,41,101:41",
+        "16\t4256757\t.\tC\t.\t75\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:16:0,0:8,7:0,0:1,0:652,0,578,481,88,637,561,87,76,546:76",
+        "16\t4256758\t.\tC\t.\t78\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:15:0,0:9,6:0,0:0,0:600,0,533,489,86,591,563,84,80,547:80",
+        "16\t4256759\t.\tC\t.\t81\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:16:0,0:10,6:0,0:0,0:641,0,568,522,88,627,598,87,83,581:83",
+        "16\t4256760\t.\tC\t.\t84\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:17:0,0:10,7:0,0:0,0:679,0,604,553,91,665,631,90,86,614:86",
+        "16\t4256761\t.\tT\t.\t85\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:18:0,0:0,0:0,0:11,7:677,348,592,0,439,656,95,433,86,95:86"
+      ],
+      "rs9924822_snpAD_line": "16\t4257286\t.\tT\tC\t104\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t1/1:25:0,0:12,12:0,0:1,0:1004,0,890,785,115,964,884,114,105,859:105"
+    },
+    "Altai": {
+      "label": "Altai Neanderthal (Denisova Cave)",
+      "approximate_age": "~122 kya",
+      "assembly": "GRCh37/hg19",
+      "snpAD_vcf_url": "http://ftp.eva.mpg.de/neandertal/Vindija/VCF/Altai/chr16_mq25_mapab100.vcf.gz",
+      "gatk_indel_vcf_url": "http://ftp.eva.mpg.de/neandertal/Vindija/VCF/indels/Altai_chrALL_indels.vcf.gz",
+      "rs58255304_gatk_indel_lines": [
+        "16\t4256755\t.\tTC\tT\t1305.77\t.\tAC=2;AF=1.00;AN=2;BaseQRankSum=1.650;DP=43;FS=3.680;HRun=5;HaplotypeScore=143.8830;MQ=39.14;MQ0=0;MQRankSum=0.413;QD=30.37;ReadPosRankSum=-0.248\tGT:AD:DP:GQ:PL\t1/1:2,41:43:84.86:1348,85,0"
+      ],
+      "rs58255304_snpAD_window_lines": [
+        "16\t4256754\t.\tC\t.\t156\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:41:0,0:19,22:0,0:0,0:1846,0,1473,1469,163,1598,1609,162,158,1467:158",
+        "16\t4256755\t.\tT\t.\t156\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:41:0,0:0,0:0,0:18,23:1633,1234,1305,0,1375,1430,164,1284,157,164:157",
+        "16\t4256756\t.\tC\t.\t27\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:1:0,0:1,0:0,0:0,0:44,0,28,35,42,66,79,41,38,71:28",
+        "16\t4256757\t.\tC\t.\t153\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:40:0,0:17,23:0,0:0,0:1818,0,1460,1441,160,1583,1580,159,155,1446:155",
+        "16\t4256758\t.\tC\t.\t130\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:39:0,1:17,21:0,0:0,0:1731,0,1390,1385,130,1482,1482,154,152,1381:130",
+        "16\t4256759\t.\tC\t.\t159\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:42:0,0:17,25:0,0:0,0:1909,0,1550,1515,167,1678,1657,166,162,1528:162",
+        "16\t4256760\t.\tC\t.\t162\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:43:0,0:17,26:0,0:0,0:1950,0,1613,1550,169,1737,1695,168,164,1579:164",
+        "16\t4256761\t.\tT\t.\t168\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:45:0,0:0,0:0,0:18,27:1828,1395,1480,0,1546,1613,176,1451,169,176:169"
+      ],
+      "rs9924822_snpAD_line": "16\t4257286\t.\tT\tC\t138\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t1/1:35:0,0:17,18:0,0:0,0:1616,0,1280,1272,145,1395,1402,144,140,1275:140"
+    },
+    "Denisova3": {
+      "label": "Denisova 3 (Denisova Cave)",
+      "approximate_age": "~72 kya",
+      "assembly": "GRCh37/hg19",
+      "snpAD_vcf_url": "http://ftp.eva.mpg.de/neandertal/Vindija/VCF/Denisova/chr16_mq25_mapab100.vcf.gz",
+      "gatk_indel_vcf_url": "http://ftp.eva.mpg.de/neandertal/Vindija/VCF/indels/Denisova_chrALL_indels.vcf.gz",
+      "rs58255304_gatk_indel_lines": [
+        "16\t4256755\t.\tTC\tT\t1041.79\t.\tAC=2;AF=1.00;AN=2;DP=32;FS=0.000;HRun=5;HaplotypeScore=105.0808;MQ=37.35;MQ0=0;QD=32.56\tGT:AD:DP:GQ:PL\t1/1:0,32:32:96.27:1084,96,0"
+      ],
+      "rs58255304_snpAD_window_lines": [
+        "16\t4256754\t.\tC\t.\t128\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:32:0,0:18,14:0,0:0,0:1516,0,1311,1215,136,1407,1335,135,131,1287:131",
+        "16\t4256755\t.\tT\t.\t123\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:30:0,0:0,0:0,0:18,12:1283,925,1006,0,1046,1113,131,990,124,131:124",
+        "16\t4256757\t.\tC\t.\t119\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:29:0,0:17,12:0,0:0,0:1395,0,1180,1114,127,1278,1228,125,121,1176:121",
+        "16\t4256758\t.\tC\t.\t96\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:29:0,1:17,11:0,0:0,0:1346,0,1135,1086,97,1205,1160,122,122,1136:97",
+        "16\t4256759\t.\tC\t.\t122\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:30:0,0:18,12:0,0:0,0:1443,0,1215,1151,130,1317,1269,128,124,1212:124",
+        "16\t4256760\t.\tC\t.\t128\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:32:0,0:19,13:0,0:0,0:1519,0,1285,1218,136,1388,1339,135,131,1280:131",
+        "16\t4256761\t.\tT\t.\t135\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:34:0,0:0,0:0,0:20,14:1439,1029,1148,0,1159,1260,143,1100,136,143:136"
+      ],
+      "rs9924822_snpAD_line": "16\t4257286\t.\tT\tC\t86\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t1/1:18:0,0:9,9:0,0:0,0:867,0,739,691,94,812,778,92,88,748:88"
+    },
+    "Ust_Ishim": {
+      "label": "Ust'-Ishim anatomically modern human (Siberia)",
+      "approximate_age": "~45 kya",
+      "assembly": "GRCh37/hg19",
+      "snpAD_vcf_url": "http://ftp.eva.mpg.de/neandertal/Vindija/VCF/Ust_Ishim/chr16_mq25_mapab100.vcf.gz",
+      "gatk_indel_vcf_url": null,
+      "rs58255304_gatk_indel_lines": null,
+      "rs58255304_snpAD_window_lines": [
+        "16\t4256754\t.\tC\t.\t108\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:27:0,0:15,12:0,0:0,0:1170,0,983,991,116,1068,1086,114,110,1019:110",
+        "16\t4256755\t.\tT\t.\t113\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:28:0,0:0,0:0,0:16,12:1077,854,880,0,952,963,121,891,114,120:114",
+        "16\t4256757\t.\tC\t.\t111\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:28:0,0:16,12:0,0:0,0:1187,0,1002,1014,119,1086,1107,117,113,1040:113",
+        "16\t4256758\t.\tC\t.\t114\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:29:0,0:16,13:0,0:0,0:1213,0,1024,1034,122,1109,1129,120,116,1061:116",
+        "16\t4256759\t.\tC\t.\t120\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:31:0,0:16,15:0,0:0,0:1290,0,1092,1105,129,1181,1203,127,123,1131:123",
+        "16\t4256760\t.\tC\t.\t123\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:32:0,0:16,16:0,0:0,0:1330,0,1132,1143,131,1222,1241,129,125,1170:125",
+        "16\t4256761\t.\tT\t.\t122\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t0/0:31:0,0:0,0:0,0:16,15:1194,982,990,0,1082,1075,130,1016,123,129:123"
+      ],
+      "rs9924822_snpAD_line": "16\t4257286\t.\tT\tC\t144\t.\t.\tGT:DP:A:C:G:T:PP:GQ\t1/1:39:0,0:22,17:0,0:0,0:1697,0,1422,1435,152,1534,1556,151,146,1460:146"
+    },
+    "Chagyrskaya": {
+      "label": "Chagyrskaya Neanderthal (Siberia)",
+      "approximate_age": "~80 kya",
+      "assembly": "GRCh37/hg19",
+      "snpAD_vcf_url": "http://ftp.eva.mpg.de/neandertal/Chagyrskaya/VCF/chr16.noRB.vcf.gz",
+      "gatk_indel_vcf_url": null,
+      "status": "no_records_returned_in_chr16_4256750_4257292_tabix_window"
+    }
+  }
+}

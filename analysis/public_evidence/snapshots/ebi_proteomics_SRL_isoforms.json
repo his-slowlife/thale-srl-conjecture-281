@@ -1,0 +1,1803 @@
+{
+  "fetched_at_utc": "2026-12-23T15:34:48Z",
+  "source_url": "https://www.ebi.ac.uk/proteins/api/proteomics/{accession}",
+  "sha256_payload": "138ffc46b107c7f67ae48b04cf7874faafaf1d09e6905099aa51099a0af2204f",
+  "data": {
+    "Q86TD4": {
+      "status": 200,
+      "url": "https://www.ebi.ac.uk/proteins/api/proteomics/Q86TD4",
+      "sequence_length": 473,
+      "features": [
+        {
+          "begin": 63,
+          "end": 81,
+          "peptide": "IYHSSIKPLEQSYKYNELR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 415,
+          "end": 433,
+          "peptide": "LLSQQCSYMGGCFLEKIER",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 143,
+          "end": 157,
+          "peptide": "LKTIEGIVMAADSAR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 434,
+          "end": 450,
+          "peptide": "AITQELPGLLGSLGLGK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 77,
+          "end": 93,
+          "peptide": "YNELRQHEITDGEITSK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 451,
+          "end": 467,
+          "peptide": "NPGALNCDKTGCSETPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 342,
+          "end": 355,
+          "peptide": "IHALLVDRYLQTYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 394,
+          "end": 402,
+          "peptide": "DLPNREAYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 62,
+          "end": 81,
+          "peptide": "KIYHSSIKPLEQSYKYNELR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 218,
+          "end": 241,
+          "peptide": "ADLIFVVFDPTKLDVGLELEMLFR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 70,
+          "end": 81,
+          "peptide": "PLEQSYKYNELR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 403,
+          "end": 414,
+          "peptide": "DFFGINPISSFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 340,
+          "end": 349,
+          "peptide": "VRIHALLVDR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 342,
+          "end": 349,
+          "peptide": "IHALLVDR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 342,
+          "end": 357,
+          "peptide": "IHALLVDRYLQTYKDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 182,
+          "end": 198,
+          "peptide": "LLERVTFVDTPGIIENR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 145,
+          "end": 164,
+          "peptide": "TIEGIVMAADSARSFSPLEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 158,
+          "end": 172,
+          "peptide": "SFSPLEKFGQNFLEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 165,
+          "end": 172,
+          "peptide": "FGQNFLEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 252,
+          "end": 267,
+          "peptide": "IILNKADNLATQMLMR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 94,
+          "end": 106,
+          "peptide": "PMVLFLGPWSVGK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 41,
+          "end": 59,
+          "peptide": "TLMLNEDKPSDDYSAVLQR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 370,
+          "end": 377,
+          "peptide": "DIVEDPDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 173,
+          "end": 181,
+          "peptide": "LIGIEVPHK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 300,
+          "end": 325,
+          "peptide": "PDTHQELFLQEEISLLEDLNQVIENR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 182,
+          "end": 199,
+          "peptide": "LLERVTFVDTPGIIENRK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 350,
+          "end": 357,
+          "peptide": "YLQTYKDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 399,
+          "end": 414,
+          "peptide": "EAYKDFFGINPISSFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 230,
+          "end": 241,
+          "peptide": "LDVGLELEMLFR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 358,
+          "end": 382,
+          "peptide": "MTFFSDGELVFKDIVEDPDKFYIFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 402,
+          "end": 413,
+          "peptide": "KDFFGINPISSF",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 218,
+          "end": 229,
+          "peptide": "ADLIFVVFDPTK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 82,
+          "end": 106,
+          "peptide": "QHEITDGEITSKPMVLFLGPWSVGK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 49,
+          "end": 59,
+          "peptide": "PSDDYSAVLQR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 460,
+          "end": 469,
+          "peptide": "TGCSETPKNR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 268,
+          "end": 287,
+          "peptide": "VYGALFWSLAPLINVTEPPR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 370,
+          "end": 382,
+          "peptide": "DIVEDPDKFYIFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 356,
+          "end": 369,
+          "peptide": "DKMTFFSDGELVFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 451,
+          "end": 469,
+          "peptide": "NPGALNCDKTGCSETPKNR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 62,
+          "end": 76,
+          "peptide": "KIYHSSIKPLEQSYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 415,
+          "end": 430,
+          "peptide": "LLSQQCSYMGGCFLEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 358,
+          "end": 377,
+          "peptide": "MTFFSDGELVFKDIVEDPDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 121,
+          "end": 142,
+          "peptide": "YQLYTGAEPTTSEFTVLMHGPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 388,
+          "end": 398,
+          "peptide": "TNVSKFDLPNR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 460,
+          "end": 467,
+          "peptide": "TGCSETPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 393,
+          "end": 414,
+          "peptide": "FDLPNREAYKDFFGINPISSFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 158,
+          "end": 164,
+          "peptide": "SFSPLEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 43,
+          "end": 59,
+          "peptide": "MLNEDKPSDDYSAVLQR",
+          "unique": true,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 288,
+          "end": 325,
+          "peptide": "VYVSSFWPQEYKPDTHQELFLQEEISLLEDLNQVIENR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 107,
+          "end": 142,
+          "peptide": "STMINYLLGLENTRYQLYTGAEPTTSEFTVLMHGPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 186,
+          "end": 203,
+          "peptide": "VTFVDTPGIIENRKQQER",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 434,
+          "end": 459,
+          "peptide": "AITQELPGLLGSLGLGKNPGALNCDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 204,
+          "end": 229,
+          "peptide": "GYPFNDVCQWFIDRADLIFVVFDPTK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 145,
+          "end": 157,
+          "peptide": "TIEGIVMAADSAR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 186,
+          "end": 199,
+          "peptide": "VTFVDTPGIIENRK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 431,
+          "end": 450,
+          "peptide": "IERAITQELPGLLGSLGLGK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 186,
+          "end": 198,
+          "peptide": "VTFVDTPGIIENR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 358,
+          "end": 369,
+          "peptide": "MTFFSDGELVFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 173,
+          "end": 185,
+          "peptide": "LIGIEVPHKLLER",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 44,
+          "end": 59,
+          "peptide": "LNEDKPSDDYSAVLQR",
+          "unique": true,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 326,
+          "end": 334,
+          "peptide": "LENKIAFIR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 70,
+          "end": 76,
+          "peptide": "PLEQSYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 63,
+          "end": 76,
+          "peptide": "IYHSSIKPLEQSYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 434,
+          "end": 467,
+          "peptide": "AITQELPGLLGSLGLGKNPGALNCDKTGCSETPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 36,
+          "end": 59,
+          "peptide": "SHIEKTLMLNEDKPSDDYSAVLQR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 257,
+          "end": 267,
+          "peptide": "ADNLATQMLMR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 77,
+          "end": 106,
+          "peptide": "YNELRQHEITDGEITSKPMVLFLGPWSVGK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 82,
+          "end": 93,
+          "peptide": "QHEITDGEITSK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 107,
+          "end": 120,
+          "peptide": "STMINYLLGLENTR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 204,
+          "end": 217,
+          "peptide": "GYPFNDVCQWFIDR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 393,
+          "end": 402,
+          "peptide": "FDLPNREAYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 451,
+          "end": 459,
+          "peptide": "NPGALNCDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        }
+      ]
+    },
+    "Q86TD4-1": {
+      "status": 200,
+      "url": "https://www.ebi.ac.uk/proteins/api/proteomics/Q86TD4-1",
+      "sequence_length": 932,
+      "features": [
+        {
+          "begin": 472,
+          "end": 492,
+          "peptide": "ESPIIVAQEETEDANEEAPLR",
+          "unique": true,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 522,
+          "end": 540,
+          "peptide": "IYHSSIKPLEQSYKYNELR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 874,
+          "end": 892,
+          "peptide": "LLSQQCSYMGGCFLEKIER",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 602,
+          "end": 616,
+          "peptide": "LKTIEGIVMAADSAR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 893,
+          "end": 909,
+          "peptide": "AITQELPGLLGSLGLGK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 536,
+          "end": 552,
+          "peptide": "YNELRQHEITDGEITSK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 910,
+          "end": 926,
+          "peptide": "NPGALNCDKTGCSETPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 801,
+          "end": 814,
+          "peptide": "IHALLVDRYLQTYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 66,
+          "end": 81,
+          "peptide": "LLLHYPDGREAESPKK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 853,
+          "end": 861,
+          "peptide": "DLPNREAYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 439,
+          "end": 460,
+          "peptide": "GAQPGPEELNTESMGSETLDMK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 112,
+          "end": 138,
+          "peptide": "DDRDAAGPGEEKNGPPVASALPPGGAK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 521,
+          "end": 540,
+          "peptide": "KIYHSSIKPLEQSYKYNELR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 677,
+          "end": 700,
+          "peptide": "ADLIFVVFDPTKLDVGLELEMLFR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 529,
+          "end": 540,
+          "peptide": "PLEQSYKYNELR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 472,
+          "end": 494,
+          "peptide": "ESPIIVAQEETEDANEEAPLRDR",
+          "unique": true,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 439,
+          "end": 471,
+          "peptide": "GAQPGPEELNTESMGSETLDMKAEEPEEGHQGR",
+          "unique": true,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 862,
+          "end": 873,
+          "peptide": "DFFGINPISSFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 799,
+          "end": 808,
+          "peptide": "VRIHALLVDR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 801,
+          "end": 808,
+          "peptide": "IHALLVDR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 801,
+          "end": 816,
+          "peptide": "IHALLVDRYLQTYKDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 641,
+          "end": 657,
+          "peptide": "LLERVTFVDTPGIIENR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 604,
+          "end": 623,
+          "peptide": "TIEGIVMAADSARSFSPLEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 617,
+          "end": 631,
+          "peptide": "SFSPLEKFGQNFLEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 624,
+          "end": 631,
+          "peptide": "FGQNFLEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 711,
+          "end": 726,
+          "peptide": "IILNKADNLATQMLMR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 553,
+          "end": 565,
+          "peptide": "PMVLFLGPWSVGK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 52,
+          "end": 64,
+          "peptide": "ERALYADTAPQDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 65,
+          "end": 74,
+          "peptide": "KLLLHYPDGR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 66,
+          "end": 80,
+          "peptide": "LLLHYPDGREAESPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 500,
+          "end": 518,
+          "peptide": "TLMLNEDKPSDDYSAVLQR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 829,
+          "end": 836,
+          "peptide": "DIVEDPDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 632,
+          "end": 640,
+          "peptide": "LIGIEVPHK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 759,
+          "end": 784,
+          "peptide": "PDTHQELFLQEEISLLEDLNQVIENR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 641,
+          "end": 658,
+          "peptide": "LLERVTFVDTPGIIENRK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 54,
+          "end": 64,
+          "peptide": "ALYADTAPQDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 809,
+          "end": 816,
+          "peptide": "YLQTYKDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 858,
+          "end": 873,
+          "peptide": "EAYKDFFGINPISSFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 689,
+          "end": 700,
+          "peptide": "LDVGLELEMLFR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 817,
+          "end": 841,
+          "peptide": "MTFFSDGELVFKDIVEDPDKFYIFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 115,
+          "end": 123,
+          "peptide": "DAAGPGEEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 861,
+          "end": 872,
+          "peptide": "KDFFGINPISSF",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 461,
+          "end": 471,
+          "peptide": "AEEPEEGHQGR",
+          "unique": true,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 677,
+          "end": 688,
+          "peptide": "ADLIFVVFDPTK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 541,
+          "end": 565,
+          "peptide": "QHEITDGEITSKPMVLFLGPWSVGK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 508,
+          "end": 518,
+          "peptide": "PSDDYSAVLQR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 919,
+          "end": 928,
+          "peptide": "TGCSETPKNR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 727,
+          "end": 746,
+          "peptide": "VYGALFWSLAPLINVTEPPR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 829,
+          "end": 841,
+          "peptide": "DIVEDPDKFYIFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 815,
+          "end": 828,
+          "peptide": "DKMTFFSDGELVFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 910,
+          "end": 928,
+          "peptide": "NPGALNCDKTGCSETPKNR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 521,
+          "end": 535,
+          "peptide": "KIYHSSIKPLEQSYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 874,
+          "end": 889,
+          "peptide": "LLSQQCSYMGGCFLEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 817,
+          "end": 836,
+          "peptide": "MTFFSDGELVFKDIVEDPDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 580,
+          "end": 601,
+          "peptide": "YQLYTGAEPTTSEFTVLMHGPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 847,
+          "end": 857,
+          "peptide": "TNVSKFDLPNR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 919,
+          "end": 926,
+          "peptide": "TGCSETPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 112,
+          "end": 123,
+          "peptide": "DDRDAAGPGEEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 852,
+          "end": 873,
+          "peptide": "FDLPNREAYKDFFGINPISSFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 617,
+          "end": 623,
+          "peptide": "SFSPLEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 437,
+          "end": 460,
+          "peptide": "DRGAQPGPEELNTESMGSETLDMK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 502,
+          "end": 518,
+          "peptide": "MLNEDKPSDDYSAVLQR",
+          "unique": true,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 66,
+          "end": 74,
+          "peptide": "LLLHYPDGR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 747,
+          "end": 784,
+          "peptide": "VYVSSFWPQEYKPDTHQELFLQEEISLLEDLNQVIENR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 419,
+          "end": 436,
+          "peptide": "EPQEGAELPEATGTTSHR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 566,
+          "end": 601,
+          "peptide": "STMINYLLGLENTRYQLYTGAEPTTSEFTVLMHGPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 645,
+          "end": 662,
+          "peptide": "VTFVDTPGIIENRKQQER",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 893,
+          "end": 918,
+          "peptide": "AITQELPGLLGSLGLGKNPGALNCDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 663,
+          "end": 688,
+          "peptide": "GYPFNDVCQWFIDRADLIFVVFDPTK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 54,
+          "end": 65,
+          "peptide": "ALYADTAPQDKK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 604,
+          "end": 616,
+          "peptide": "TIEGIVMAADSAR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 645,
+          "end": 658,
+          "peptide": "VTFVDTPGIIENRK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 890,
+          "end": 909,
+          "peptide": "IERAITQELPGLLGSLGLGK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 419,
+          "end": 438,
+          "peptide": "EPQEGAELPEATGTTSHRDR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 645,
+          "end": 657,
+          "peptide": "VTFVDTPGIIENR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 413,
+          "end": 436,
+          "peptide": "EPQEAREPQEGAELPEATGTTSHR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 817,
+          "end": 828,
+          "peptide": "MTFFSDGELVFK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 632,
+          "end": 644,
+          "peptide": "LIGIEVPHKLLER",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 503,
+          "end": 518,
+          "peptide": "LNEDKPSDDYSAVLQR",
+          "unique": true,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 785,
+          "end": 793,
+          "peptide": "LENKIAFIR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 529,
+          "end": 535,
+          "peptide": "PLEQSYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 52,
+          "end": 65,
+          "peptide": "ERALYADTAPQDKK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 124,
+          "end": 138,
+          "peptide": "NGPPVASALPPGGAK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 522,
+          "end": 535,
+          "peptide": "IYHSSIKPLEQSYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 893,
+          "end": 926,
+          "peptide": "AITQELPGLLGSLGLGKNPGALNCDKTGCSETPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 495,
+          "end": 518,
+          "peptide": "SHIEKTLMLNEDKPSDDYSAVLQR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 716,
+          "end": 726,
+          "peptide": "ADNLATQMLMR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 461,
+          "end": 494,
+          "peptide": "AEEPEEGHQGRESPIIVAQEETEDANEEAPLRDR",
+          "unique": true,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 413,
+          "end": 438,
+          "peptide": "EPQEAREPQEGAELPEATGTTSHRDR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 536,
+          "end": 565,
+          "peptide": "YNELRQHEITDGEITSKPMVLFLGPWSVGK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 541,
+          "end": 552,
+          "peptide": "QHEITDGEITSK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 566,
+          "end": 579,
+          "peptide": "STMINYLLGLENTR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 663,
+          "end": 676,
+          "peptide": "GYPFNDVCQWFIDR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 852,
+          "end": 861,
+          "peptide": "FDLPNREAYK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 365,
+          "end": 412,
+          "peptide": "EPQEGGDLQEAEESQEGGDPQEAEEPQEGGAPQEGGEPQEGGDPQEAR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 910,
+          "end": 918,
+          "peptide": "NPGALNCDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        }
+      ]
+    },
+    "I3L4D6": {
+      "status": 200,
+      "url": "https://www.ebi.ac.uk/proteins/api/proteomics/I3L4D6",
+      "sequence_length": 486,
+      "features": [
+        {
+          "begin": 65,
+          "end": 74,
+          "peptide": "KLLLHYPDGR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 66,
+          "end": 80,
+          "peptide": "LLLHYPDGREAESPK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 413,
+          "end": 436,
+          "peptide": "EPQEAREPQEGAELPEATGTTSHR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 54,
+          "end": 64,
+          "peptide": "ALYADTAPQDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 52,
+          "end": 65,
+          "peptide": "ERALYADTAPQDKK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 112,
+          "end": 123,
+          "peptide": "DDRDAAGPGEEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 124,
+          "end": 138,
+          "peptide": "NGPPVASALPPGGAK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 66,
+          "end": 81,
+          "peptide": "LLLHYPDGREAESPKK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 115,
+          "end": 123,
+          "peptide": "DAAGPGEEK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 437,
+          "end": 460,
+          "peptide": "DRGAQPGPEELNTESMGSETLDMK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 66,
+          "end": 74,
+          "peptide": "LLLHYPDGR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 439,
+          "end": 460,
+          "peptide": "GAQPGPEELNTESMGSETLDMK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 413,
+          "end": 438,
+          "peptide": "EPQEAREPQEGAELPEATGTTSHRDR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 112,
+          "end": 138,
+          "peptide": "DDRDAAGPGEEKNGPPVASALPPGGAK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 419,
+          "end": 436,
+          "peptide": "EPQEGAELPEATGTTSHR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 54,
+          "end": 65,
+          "peptide": "ALYADTAPQDKK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas",
+            "ProteomicsDB"
+          ]
+        },
+        {
+          "begin": 365,
+          "end": 412,
+          "peptide": "EPQEGGDLQEAEESQEGGDPQEAEEPQEGGAPQEGGEPQEGGDPQEAR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 419,
+          "end": 438,
+          "peptide": "EPQEGAELPEATGTTSHRDR",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        },
+        {
+          "begin": 52,
+          "end": 64,
+          "peptide": "ERALYADTAPQDK",
+          "unique": false,
+          "databases": [
+            "PeptideAtlas"
+          ]
+        }
+      ]
+    },
+    "A0ACP2DBC1": {
+      "status": 404,
+      "url": "https://www.ebi.ac.uk/proteins/api/proteomics/A0ACP2DBC1",
+      "error": "HTTP Error 404: Not Found",
+      "features": []
+    },
+    "A0ACP2B1M9": {
+      "status": 404,
+      "url": "https://www.ebi.ac.uk/proteins/api/proteomics/A0ACP2B1M9",
+      "error": "HTTP Error 404: Not Found",
+      "features": []
+    }
+  }
+}

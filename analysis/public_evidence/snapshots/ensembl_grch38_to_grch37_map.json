@@ -1,0 +1,27 @@
+{
+  "fetched_at_utc": "2026-12-23T15:34:48Z",
+  "source_url": "https://rest.ensembl.org/map/human/GRCh38/16:4206750..4206765:1/GRCh37?content-type=application/json",
+  "sha256_payload": "028cada37d16354b86a2ca450b954b0027153ee9e085dc0c0d030df3df55536f",
+  "data": {
+    "mappings": [
+      {
+        "original": {
+          "coord_system": "chromosome",
+          "end": 4206765,
+          "seq_region_name": "16",
+          "start": 4206750,
+          "strand": 1,
+          "assembly": "GRCh38"
+        },
+        "mapped": {
+          "start": 4256751,
+          "strand": 1,
+          "assembly": "GRCh37",
+          "end": 4256766,
+          "coord_system": "chromosome",
+          "seq_region_name": "16"
+        }
+      }
+    ]
+  }
+}

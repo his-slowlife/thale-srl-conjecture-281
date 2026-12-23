@@ -1,0 +1,221 @@
+{
+  "fetched_at_utc": "2026-12-23T15:34:48Z",
+  "source_url": "https://www.proteinatlas.org/ENSG00000185739.json",
+  "sha256_payload": "c5c9e7f25c964625120ec9bd83465ff4e291fdf3d0d2a2e46a38ea893483fdc8",
+  "data": {
+    "Gene": "SRL",
+    "Gene synonym": [
+      "SAR"
+    ],
+    "Ensembl": "ENSG00000185739",
+    "Gene description": "Sarcalumenin",
+    "Uniprot": [
+      "Q86TD4"
+    ],
+    "Chromosome": "16",
+    "Position": "4189374-4242080",
+    "Protein class": [
+      "Predicted intracellular proteins"
+    ],
+    "Biological process": null,
+    "Molecular function": null,
+    "Disease involvement": null,
+    "Evidence": "Evidence at protein level",
+    "HPA evidence": "Evidence at protein level",
+    "UniProt evidence": "Evidence at protein level",
+    "NeXtProt evidence": "Evidence at protein level",
+    "RNA tissue specificity": "Group enriched",
+    "RNA tissue distribution": "Detected in many",
+    "RNA tissue specificity score": "24",
+    "RNA tissue specific nTPM": {
+      "heart muscle": "263.9",
+      "skeletal muscle": "478.1",
+      "tongue": "357.1"
+    },
+    "RNA single cell type specificity": "Cell type enhanced",
+    "RNA single cell type distribution": "Detected in many",
+    "RNA single cell type specificity score": null,
+    "RNA single cell type specific nCPM": {
+      "Cardiomyocytes": "340.8",
+      "Myonuclei": "641.7",
+      "Rod photoreceptor cells": "53.9",
+      "Thymic myoid cells": "130.3",
+      "Vascular smooth muscle cells": "111.9"
+    },
+    "RNA single cell type group specificity": "Cell type enriched",
+    "RNA single cell type group distribution": "Detected in many",
+    "RNA single cell type group specificity score": "4",
+    "RNA single cell type group specific nCPM": {
+      "Myocytes": "641.7"
+    },
+    "RNA single nuclei brain specificity": "Cell type enriched",
+    "RNA single nuclei brain distribution": "Detected in many",
+    "RNA single nuclei brain specificity score": "8",
+    "RNA single nuclei brain specific nCPM": {
+      "Vascular smooth muscle cells": "52.8"
+    },
+    "RNA single nuclei brain neurons specificity": "Low cell type specificity",
+    "RNA single nuclei brain neurons distribution": "Detected in some",
+    "RNA single nuclei brain neurons specificity score": null,
+    "RNA single nuclei brain neurons specific nCPM": null,
+    "RNA cancer specificity": "Cancer enhanced",
+    "RNA cancer distribution": "Detected in some",
+    "RNA cancer specificity score": null,
+    "RNA cancer specific pTPM": {
+      "Thyroid Carcinoma (TCGA)": "11.0"
+    },
+    "RNA brain regional specificity": "Low region specificity",
+    "RNA brain regional distribution": "Detected in all",
+    "RNA brain regional specificity score": null,
+    "RNA brain regional specific nTPM": null,
+    "RNA brain domain specificity": "Low domain specificity",
+    "RNA brain domain distribution": "Detected in all",
+    "RNA brain domain specificity score": null,
+    "RNA brain domain specific nTPM": null,
+    "RNA blood cell specificity": "Not detected in immune cells",
+    "RNA blood cell distribution": "Not detected",
+    "RNA blood cell specificity score": null,
+    "RNA blood cell specific nTPM": null,
+    "RNA blood lineage specificity": "Not detected",
+    "RNA blood lineage distribution": "Not detected",
+    "RNA blood lineage specificity score": null,
+    "RNA blood lineage specific nTPM": null,
+    "RNA cell line specificity": "Group enriched",
+    "RNA cell line distribution": "Detected in some",
+    "RNA cell line specificity score": "9",
+    "RNA cell line specific nTPM": {
+      "lung cancer": "1.4",
+      "lymphoma": "3.6",
+      "Sarcoma": "2.6"
+    },
+    "RNA tissue cell type enrichment": [
+      "Adipose subcutaneous - Smooth muscle cells",
+      "Adipose visceral - Smooth muscle cells",
+      "Breast - Endothelial cells",
+      "Heart muscle - Cardiomyocytes",
+      "Liver - Vascular endothelial cells",
+      "Prostate - Smooth muscle cells"
+    ],
+    "RNA macaque brain regional specificity": "Low region specificity",
+    "RNA macaque brain regional distribution": "Detected in all",
+    "RNA macaque brain regional specificity score": null,
+    "RNA macaque brain regional specific nTPM": null,
+    "RNA mouse brain regional specificity": "Low region specificity",
+    "RNA mouse brain regional distribution": "Detected in all",
+    "RNA mouse brain regional specificity score": null,
+    "RNA mouse brain regional specific nTPM": null,
+    "RNA pig brain regional specificity": "Region enhanced",
+    "RNA pig brain regional distribution": "Detected in many",
+    "RNA pig brain regional specificity score": null,
+    "RNA pig brain regional specific nTPM": {
+      "basal ganglia": "8.7"
+    },
+    "RNA rat brain regional specificity": "Low region specificity",
+    "RNA rat brain regional distribution": "Detected in single",
+    "RNA rat brain regional specificity score": null,
+    "RNA rat brain regional specific nTPM": null,
+    "Protein cell type specificity": "Group enriched",
+    "Protein cell type distribution": "Detected in many",
+    "Protein cell type specificity score": null,
+    "Protein cell type specific Intensity": {
+      "Capillaries": "278603813.5",
+      "Cardiomyocytes": "547459194.8",
+      "Skeletal myofibers": "664003562.8"
+    },
+    "Protein tissue specificity": "Group enriched",
+    "Protein tissue distribution": "Detected in some",
+    "Protein tissue specificity score": null,
+    "Protein tissue specific Intensity": {
+      "heart muscle": "176754705.4",
+      "skeletal muscle": "216926513.0"
+    },
+    "Spatial region specificity": "Broadly expressed",
+    "Antibody": [
+      "HPA041535",
+      "HPA045520"
+    ],
+    "Reliability (IH)": "Enhanced",
+    "Reliability (Mouse Brain)": null,
+    "Reliability (IF)": null,
+    "Subcellular location": null,
+    "Secretome location": "Intracellular and membrane",
+    "Secretome function": "No annotated function",
+    "CCD Protein": "NA",
+    "CCD Transcript": "NA",
+    "Blood concentration - Conc. blood IM [pg/L]": null,
+    "Blood concentration - Conc. blood MS [pg/L]": "37000",
+    "Blood expression cluster": null,
+    "Tissue expression cluster": "Cluster 62: Skeletal muscle - Muscle contraction",
+    "Brain expression cluster": "Cluster 44: Non-specific - Mixed function",
+    "Cell line expression cluster": "Cluster 24: Non-specific - Unknown function",
+    "Single cell expression cluster": "Cluster 17: Non-specific - Inflammatory stress response",
+    "Interactions": null,
+    "Subcellular main location": null,
+    "Subcellular additional location": null,
+    "Antibody RRID": {
+      "HPA041535": "AB_2677538",
+      "HPA045520": "AB_2679358"
+    },
+    "Cancer prognostics - Bladder Urothelial Carcinoma (TCGA)": null,
+    "Cancer prognostics - Breast Invasive Carcinoma (TCGA)": null,
+    "Cancer prognostics - Breast Invasive Carcinoma (validation)": {
+      "prognostic type": "",
+      "prognostic": "unprognostic",
+      "is_prognostic": false,
+      "p_val": "1.22e-1"
+    },
+    "Cancer prognostics - Cervical Squamous Cell Carcinoma and Endocervical Adenocarcinoma (TCGA)": null,
+    "Cancer prognostics - Colon Adenocarcinoma (TCGA)": null,
+    "Cancer prognostics - Colon Adenocarcinoma (validation)": null,
+    "Cancer prognostics - Glioblastoma Multiforme (TCGA)": null,
+    "Cancer prognostics - Glioblastoma Multiforme (validation)": null,
+    "Cancer prognostics - Head and Neck Squamous Cell Carcinoma (TCGA)": {
+      "prognostic type": "",
+      "prognostic": "unprognostic",
+      "is_prognostic": false,
+      "p_val": "8.22e-2"
+    },
+    "Cancer prognostics - Kidney Chromophobe (TCGA)": null,
+    "Cancer prognostics - Kidney Renal Clear Cell Carcinoma (TCGA)": null,
+    "Cancer prognostics - Kidney Renal Clear Cell Carcinoma (validation)": null,
+    "Cancer prognostics - Kidney Renal Papillary Cell Carcinoma (TCGA)": {
+      "prognostic type": "",
+      "prognostic": "unprognostic",
+      "is_prognostic": false,
+      "p_val": "1.07e-1"
+    },
+    "Cancer prognostics - Liver Hepatocellular Carcinoma (TCGA)": null,
+    "Cancer prognostics - Liver Hepatocellular Carcinoma (validation)": null,
+    "Cancer prognostics - Lung Adenocarcinoma (TCGA)": null,
+    "Cancer prognostics - Lung Adenocarcinoma (validation)": null,
+    "Cancer prognostics - Lung Squamous Cell Carcinoma (TCGA)": null,
+    "Cancer prognostics - Lung Squamous Cell Carcinoma (validation)": null,
+    "Cancer prognostics - Ovary Serous Cystadenocarcinoma (TCGA)": null,
+    "Cancer prognostics - Ovary Serous Cystadenocarcinoma (validation)": null,
+    "Cancer prognostics - Pancreatic Adenocarcinoma (TCGA)": null,
+    "Cancer prognostics - Pancreatic Adenocarcinoma (validation)": null,
+    "Cancer prognostics - Prostate Adenocarcinoma (TCGA)": {
+      "prognostic type": "",
+      "prognostic": "unprognostic",
+      "is_prognostic": false,
+      "p_val": "3.26e-2"
+    },
+    "Cancer prognostics - Rectum Adenocarcinoma (TCGA)": null,
+    "Cancer prognostics - Rectum Adenocarcinoma (validation)": null,
+    "Cancer prognostics - Skin Cutaneous Melanoma (TCGA)": null,
+    "Cancer prognostics - Stomach Adenocarcinoma (TCGA)": null,
+    "Cancer prognostics - Testicular Germ Cell Tumor (TCGA)": {
+      "prognostic type": "",
+      "prognostic": "unprognostic",
+      "is_prognostic": false,
+      "p_val": "1.74e-1"
+    },
+    "Cancer prognostics - Thyroid Carcinoma (TCGA)": {
+      "prognostic type": "",
+      "prognostic": "unprognostic",
+      "is_prognostic": false,
+      "p_val": "5.52e-3"
+    },
+    "Cancer prognostics - Uterine Corpus Endometrial Carcinoma (TCGA)": null
+  }
+}

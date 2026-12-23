@@ -1,0 +1,26 @@
+{
+  "fetched_at_utc": "2026-12-23T15:34:48Z",
+  "source_url": "https://www.ebi.ac.uk/pride/ws/archive/v2/search/projects?keyword=sarcalumenin&pageSize=20",
+  "sha256_payload": "faa27ee414752828cc438dd7e7005807929fa42cd1a73bcfd86bff907f6761dc",
+  "data": [
+    {
+      "accession": "PXD041837",
+      "title": "Involvement of extracellular vesicles in the progression, diagnosis, treatment, and prevention of whole-body ionizing radiation-induced immune dysfunction.",
+      "organisms": [
+        "Homo sapiens (human)",
+        "Mus musculus (mouse)"
+      ],
+      "tissues": null,
+      "publicationDate": "2023-06-30"
+    },
+    {
+      "accession": "PXD001527",
+      "title": "Proteomics of muscle chronological ageing in post-menopausal women",
+      "organisms": [
+        "Homo sapiens (human)"
+      ],
+      "tissues": null,
+      "publicationDate": "2015-02-19"
+    }
+  ]
+}

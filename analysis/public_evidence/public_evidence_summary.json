@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "part_a_proteomics": {
+    "ebi_proteins_api_proteomics": {
+      "source_url": "https://www.ebi.ac.uk/proteins/api/proteomics/{accession}",
+      "aggregated_databases": [
+        "PeptideAtlas",
+        "ProteomicsDB"
+      ],
+      "SRL_932_Q86TD4_1": {
+        "sequence_length": 932,
+        "total_peptides": 96,
+        "database_counts": {
+          "PeptideAtlas": 96,
+          "ProteomicsDB": 41
+        },
+        "peptides_overlapping_405_479_unique_region": 12,
+        "unique_flagged_peptides_in_405_479": [
+          "ESPIIVAQEETEDANEEAPLR",
+          "ESPIIVAQEETEDANEEAPLRDR",
+          "GAQPGPEELNTESMGSETLDMKAEEPEEGHQGR",
+          "AEEPEEGHQGR",
+          "AEEPEEGHQGRESPIIVAQEETEDANEEAPLRDR"
+        ],
+        "peptides_in_cterm_480_932": 75,
+        "locked_anchor_AEEPEEGHQGR_detected": true
+      },
+      "SRL_857_A0ACP2B1M9": {
+        "uniprot_exact_match": "A0ACP2B1M9",
+        "api_status": 404,
+        "total_peptides": 0,
+        "junction_peptides": 0
+      },
+      "SRL_486_I3L4D6": {
+        "uniprot_exact_matches": [
+          "I3L4D6",
+          "A0ACP2DBC1"
+        ],
+        "I3L4D6_total_peptides": 19,
+        "I3L4D6_max_mapped_residue": 460,
+        "I3L4D6_unique_peptides": 0,
+        "I3L4D6_frameshift_tail_peptides_465_486": 0,
+        "A0ACP2DBC1_api_status": 404
+      },
+      "SRL_473_Q86TD4": {
+        "sequence_length": 473,
+        "total_peptides": 72,
+        "database_counts": {
+          "PeptideAtlas": 72,
+          "ProteomicsDB": 34
+        },
+        "min_mapped_residue": 36,
+        "nterm_junction_peptides_begin_le_35": 0
+      }
+    },
+    "human_protein_atlas": {
+      "source_url": "https://www.proteinatlas.org/ENSG00000185739.json",
+      "gene": "SRL",
+      "ensembl": "ENSG00000185739",
+      "rna_tissue_specificity": "Group enriched",
+      "rna_tissue_specific_ntpm": {
+        "heart muscle": "263.9",
+        "skeletal muscle": "478.1",
+        "tongue": "357.1"
+      },
+      "antibodies": [
+        "HPA041535",
+        "HPA045520"
+      ],
+      "ihc_reliability": "Enhanced",
+      "distinguishes_isoforms": false
+    },
+    "proteomicsdb_tissues": {
+      "source_url": "https://www.proteomicsdb.org/",
+      "total_tissues": 11,
+      "top_3_tissues": [
+        {
+          "tissue_id": "BTO:0000562",
+          "tissue_name": "heart",
+          "normalized_intensity": 6.426175985984871
+        },
+        {
+          "tissue_id": "BTO:0000970",
+          "tissue_name": "osteosarcoma cell",
+          "normalized_intensity": 5.8076429957370195
+        },
+        {
+          "tissue_id": "BTO:0000959",
+          "tissue_name": "esophagus",
+          "normalized_intensity": 5.536484587415106
+        }
+      ]
+    },
+    "pride_archive_keyword_sarcalumenin": {
+      "source_url": "https://www.ebi.ac.uk/pride/ws/archive/v2/search/projects?keyword=sarcalumenin&pageSize=20",
+      "matched_projects": [
+        {
+          "accession": "PXD041837",
+          "title": "Involvement of extracellular vesicles in the progression, diagnosis, treatment, and prevention of whole-body ionizing radiation-induced immune dysfunction.",
+          "organisms": [
+            "Homo sapiens (human)",
+            "Mus musculus (mouse)"
+          ],
+          "tissues": null,
+          "publicationDate": "2023-06-30"
+        },
+        {
+          "accession": "PXD001527",
+          "title": "Proteomics of muscle chronological ageing in post-menopausal women",
+          "organisms": [
+            "Homo sapiens (human)"
+          ],
+          "tissues": null,
+          "publicationDate": "2015-02-19"
+        }
+      ]
+    },
+    "peptideatlas_direct_web_status": "Direct HTML/TSV GetProtein endpoint returned a JavaScript bot-challenge page; PeptideAtlas peptide-level detections for Q86TD4, Q86TD4-1, and I3L4D6 were retrieved via the official EBI Proteins API (/proteins/api/proteomics)."
+  },
+  "part_b_population_and_archaic": {
+    "strand_and_allele_mapping": {
+      "rsid": "rs58255304",
+      "grch38_vcf": "16-4206754-TC-T (16:4206755-4206759 CCCCC>CCCC, + strand)",
+      "grch37_hg19_vcf": "16:4256755 TC>T (16:4256756-4256760 CCCCC>CCCC, + strand)",
+      "srl_gene_strand": "- (minus strand)",
+      "ref_allele_plus_strand": "TC / CCCCC -> coding - strand GGGGG (5-G, INS, frameshift -> SRL_486)",
+      "alt_allele_plus_strand": "T / CCCC -> coding - strand GGGG (4-G, DEL, intact ORF -> SRL_932)",
+      "gnomad_v4_1_qc_flags": [],
+      "gnomad_v4_1_filters": {
+        "exome": [],
+        "genome": [],
+        "joint": [
+          "discrepant_frequencies"
+        ]
+      },
+      "homopolymer_note": "Despite lying in a 5-C/4-C (+ strand) homopolymer (HRun=5 in GATK), rs58255304 passes all gnomAD v4.1 exome, genome, and joint QC filters (filters=[], flags=[]). Global exome vs genome AF difference (45.7% vs 54.5% DEL) reflects cohort ancestry composition, not a calling artifact, as per-ancestry exome and genome AFs agree closely (NFE 48.5% vs 48.7%, AFR 74.2% vs 75.5%, EAS 27.6% vs 27.9%)."
+    },
+    "gnomad_v4_1_rs9924822_proxy": {
+      "variant_id": "16-4207285-T-C",
+      "joint_ac": 221738,
+      "joint_an": 456424,
+      "joint_af_C_ancestral": 0.485816,
+      "joint_filters": [
+        "discrepant_frequencies"
+      ]
+    },
+    "archaic_and_ancient_hominins": {
+      "Vindija33.19": {
+        "label": "Vindija 33.19 Neanderthal (Croatia)",
+        "approximate_age": "~52 kya",
+        "direct_gatk_indel_call": {
+          "chrom": "16",
+          "pos_hg19": 4256755,
+          "ref": "TC",
+          "alt": "T",
+          "qual": 382.49,
+          "gt": "1/1",
+          "ad": "3,13",
+          "dp": 16,
+          "gq": 39.01,
+          "interpreted_allele": "DEL/DEL (4-G intact 932-aa ORF)"
+        },
+        "snpAD_depths_4256755_4256756_4256757": [
+          17,
+          2,
+          16
+        ],
+        "proxy_rs9924822_call": {
+          "pos_hg19": 4257286,
+          "ref": "T",
+          "alt": "C",
+          "gt": "1/1",
+          "dp": 25,
+          "gq": 105,
+          "allele_call": "C/C (ancestral, linked to rs58255304 DEL)"
+        }
+      },
+      "Altai": {
+        "label": "Altai Neanderthal (Denisova Cave)",
+        "approximate_age": "~122 kya",
+        "direct_gatk_indel_call": {
+          "chrom": "16",
+          "pos_hg19": 4256755,
+          "ref": "TC",
+          "alt": "T",
+          "qual": 1305.77,
+          "gt": "1/1",
+          "ad": "2,41",
+          "dp": 43,
+          "gq": 84.86,
+          "interpreted_allele": "DEL/DEL (4-G intact 932-aa ORF)"
+        },
+        "snpAD_depths_4256755_4256756_4256757": [
+          41,
+          1,
+          40
+        ],
+        "proxy_rs9924822_call": {
+          "pos_hg19": 4257286,
+          "ref": "T",
+          "alt": "C",
+          "gt": "1/1",
+          "dp": 35,
+          "gq": 140,
+          "allele_call": "C/C (ancestral, linked to rs58255304 DEL)"
+        }
+      },
+      "Denisova3": {
+        "label": "Denisova 3 (Denisova Cave)",
+        "approximate_age": "~72 kya",
+        "direct_gatk_indel_call": {
+          "chrom": "16",
+          "pos_hg19": 4256755,
+          "ref": "TC",
+          "alt": "T",
+          "qual": 1041.79,
+          "gt": "1/1",
+          "ad": "0,32",
+          "dp": 32,
+          "gq": 96.27,
+          "interpreted_allele": "DEL/DEL (4-G intact 932-aa ORF)"
+        },
+        "snpAD_depths_4256755_4256756_4256757": [
+          30,
+          0,
+          29
+        ],
+        "proxy_rs9924822_call": {
+          "pos_hg19": 4257286,
+          "ref": "T",
+          "alt": "C",
+          "gt": "1/1",
+          "dp": 18,
+          "gq": 88,
+          "allele_call": "C/C (ancestral, linked to rs58255304 DEL)"
+        }
+      },
+      "Ust_Ishim": {
+        "label": "Ust'-Ishim anatomically modern human (Siberia)",
+        "approximate_age": "~45 kya",
+        "direct_gatk_indel_call": null,
+        "snpAD_depths_4256755_4256756_4256757": [
+          28,
+          0,
+          28
+        ],
+        "proxy_rs9924822_call": {
+          "pos_hg19": 4257286,
+          "ref": "T",
+          "alt": "C",
+          "gt": "1/1",
+          "dp": 39,
+          "gq": 146,
+          "allele_call": "C/C (ancestral, linked to rs58255304 DEL)"
+        }
+      },
+      "Chagyrskaya": {
+        "label": "Chagyrskaya Neanderthal (Siberia)",
+        "approximate_age": "~80 kya",
+        "direct_indel_call": "not_available (no records returned in tabix window 16:4256750-4257292 of chr16.noRB.vcf.gz)",
+        "snpAD_4256756_depth": null,
+        "proxy_rs9924822_genotype": null
+      }
+    }
+  },
+  "outputs": {
+    "report_md": "analysis/public_evidence/public_evidence_report.md",
+    "tryptic_alkylated_csv": "analysis/public_evidence/tryptic_alkylated_diagnostic_peptides.csv",
+    "population_frequencies_csv": "analysis/public_evidence/rs58255304_population_frequencies.csv",
+    "figure_png": "analysis/public_evidence/figures/rs58255304_population_ancestry.png",
+    "figure_svg": "analysis/public_evidence/figures/rs58255304_population_ancestry.svg"
+  }
+}

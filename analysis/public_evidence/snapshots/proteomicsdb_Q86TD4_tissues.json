@@ -1,0 +1,62 @@
+{
+  "fetched_at_utc": "2026-12-23T15:34:48Z",
+  "source_url": "https://www.proteomicsdb.org/proteomicsdb/logic/api/proteinexpression.xsodata/InputParams(PROTEINFILTER='Q86TD4',MS_LEVEL=1,TISSUE_ID_SELECTION='',TISSUE_CATEGORY_SELECTION='tissue',SCOPE_SELECTION=1,GROUP_BY_TISSUE=1,CALCULATION_METHOD=0,EXP_ID=-1)/Results?$format=json",
+  "sha256_payload": "ad02420b079569c3ca11c881131bd226b44aabd9c3278395db8ce182ae072bd5",
+  "data": [
+    {
+      "tissue_id": "BTO:0000084",
+      "tissue_name": "vermiform appendix",
+      "normalized_intensity": 2.9825350981797163
+    },
+    {
+      "tissue_id": "BTO:0000150",
+      "tissue_name": "breast cancer cell",
+      "normalized_intensity": 4.3784927204633215
+    },
+    {
+      "tissue_id": "BTO:0000365",
+      "tissue_name": "duodenum",
+      "normalized_intensity": 2.5785654843406443
+    },
+    {
+      "tissue_id": "BTO:0000562",
+      "tissue_name": "heart",
+      "normalized_intensity": 6.426175985984871
+    },
+    {
+      "tissue_id": "BTO:0000959",
+      "tissue_name": "esophagus",
+      "normalized_intensity": 5.536484587415106
+    },
+    {
+      "tissue_id": "BTO:0000970",
+      "tissue_name": "osteosarcoma cell",
+      "normalized_intensity": 5.8076429957370195
+    },
+    {
+      "tissue_id": "BTO:0001129",
+      "tissue_name": "prostate gland",
+      "normalized_intensity": 3.527832382674119
+    },
+    {
+      "tissue_id": "BTO:0001363",
+      "tissue_name": "testis",
+      "normalized_intensity": 3.778545051841076
+    },
+    {
+      "tissue_id": "BTO:0001387",
+      "tissue_name": "tonsil",
+      "normalized_intensity": 5.3567671737031315
+    },
+    {
+      "tissue_id": "BTO:0001422",
+      "tissue_name": "uterine endometrium",
+      "normalized_intensity": 2.774282253361765
+    },
+    {
+      "tissue_id": "BTO:0001775",
+      "tissue_name": "oral epithelium",
+      "normalized_intensity": 4.718932877863185
+    }
+  ]
+}

@@ -1,0 +1,902 @@
+{
+  "fetched_at_utc": "2026-12-23T15:34:48Z",
+  "source_url": "https://rest.ensembl.org/variation/human/rs9924822?pops=1&content-type=application/json",
+  "sha256_payload": "0d0ae39696f081722b0167b3f9c729852c625628b8fffebe6dc9c16cad5fd40a",
+  "data": {
+    "most_severe_consequence": "intron_variant",
+    "name": "rs9924822",
+    "var_class": "SNP",
+    "evidence": [
+      "Frequency",
+      "1000Genomes",
+      "ExAC",
+      "TOPMed",
+      "gnomAD"
+    ],
+    "populations": [
+      {
+        "population": "gnomADe:ALL",
+        "allele": "T",
+        "allele_count": 165345,
+        "frequency": 0.5429
+      },
+      {
+        "allele": "C",
+        "allele_count": 139219,
+        "frequency": 0.4571,
+        "population": "gnomADe:ALL"
+      },
+      {
+        "population": "gnomADe:eas",
+        "allele_count": 6662,
+        "allele": "T",
+        "frequency": 0.7233
+      },
+      {
+        "population": "gnomADe:eas",
+        "allele_count": 2548,
+        "allele": "C",
+        "frequency": 0.2767
+      },
+      {
+        "population": "gnomADe:remaining",
+        "frequency": 0.5129,
+        "allele_count": 7316,
+        "allele": "T"
+      },
+      {
+        "allele": "C",
+        "allele_count": 6948,
+        "frequency": 0.4871,
+        "population": "gnomADe:remaining"
+      },
+      {
+        "population": "gnomADe:asj",
+        "allele_count": 5702,
+        "allele": "T",
+        "frequency": 0.5285
+      },
+      {
+        "frequency": 0.4715,
+        "allele": "C",
+        "allele_count": 5088,
+        "population": "gnomADe:asj"
+      },
+      {
+        "population": "gnomADe:fin",
+        "frequency": 0.4586,
+        "allele": "C",
+        "allele_count": 5900
+      },
+      {
+        "allele": "T",
+        "allele_count": 6966,
+        "frequency": 0.5414,
+        "population": "gnomADe:fin"
+      },
+      {
+        "allele_count": 17092,
+        "allele": "T",
+        "frequency": 0.6264,
+        "population": "gnomADe:amr"
+      },
+      {
+        "population": "gnomADe:amr",
+        "frequency": 0.3736,
+        "allele_count": 10192,
+        "allele": "C"
+      },
+      {
+        "population": "gnomADe:nfe",
+        "frequency": 0.5153,
+        "allele": "T",
+        "allele_count": 81936
+      },
+      {
+        "population": "gnomADe:nfe",
+        "allele": "C",
+        "allele_count": 77060,
+        "frequency": 0.4847
+      },
+      {
+        "allele_count": 23432,
+        "allele": "C",
+        "frequency": 0.3922,
+        "population": "gnomADe:sas"
+      },
+      {
+        "population": "gnomADe:sas",
+        "allele_count": 36312,
+        "allele": "T",
+        "frequency": 0.6078
+      },
+      {
+        "allele": "T",
+        "allele_count": 1127,
+        "frequency": 0.4051,
+        "population": "gnomADe:mid"
+      },
+      {
+        "population": "gnomADe:mid",
+        "allele": "C",
+        "allele_count": 1655,
+        "frequency": 0.5949
+      },
+      {
+        "population": "gnomADe:afr",
+        "allele": "T",
+        "allele_count": 2232,
+        "frequency": 0.2587
+      },
+      {
+        "allele_count": 6396,
+        "allele": "C",
+        "frequency": 0.7413,
+        "population": "gnomADe:afr"
+      },
+      {
+        "frequency": 0.5142,
+        "allele": "T",
+        "allele_count": 34909,
+        "population": "gnomADg:nfe"
+      },
+      {
+        "allele": "C",
+        "allele_count": 32981,
+        "frequency": 0.4858,
+        "population": "gnomADg:nfe"
+      },
+      {
+        "allele_count": 340,
+        "allele": "T",
+        "frequency": 0.3728,
+        "population": "gnomADg:ami"
+      },
+      {
+        "allele_count": 572,
+        "allele": "C",
+        "frequency": 0.6272,
+        "population": "gnomADg:ami"
+      },
+      {
+        "population": "gnomADg:amr",
+        "allele_count": 8395,
+        "allele": "T",
+        "frequency": 0.5497
+      },
+      {
+        "frequency": 0.4503,
+        "allele_count": 6877,
+        "allele": "C",
+        "population": "gnomADg:amr"
+      },
+      {
+        "allele": "T",
+        "allele_count": 978,
+        "frequency": 0.4635,
+        "population": "gnomADg:remaining"
+      },
+      {
+        "population": "gnomADg:remaining",
+        "allele": "C",
+        "allele_count": 1132,
+        "frequency": 0.5365
+      },
+      {
+        "frequency": 0.5434,
+        "allele_count": 82519,
+        "allele": "C",
+        "population": "gnomADg:ALL"
+      },
+      {
+        "population": "gnomADg:ALL",
+        "allele_count": 69341,
+        "allele": "T",
+        "frequency": 0.4566
+      },
+      {
+        "allele": "C",
+        "allele_count": 4762,
+        "frequency": 0.4511,
+        "population": "gnomADg:fin"
+      },
+      {
+        "population": "gnomADg:fin",
+        "allele_count": 5794,
+        "allele": "T",
+        "frequency": 0.5489
+      },
+      {
+        "population": "gnomADg:asj",
+        "allele_count": 1893,
+        "allele": "T",
+        "frequency": 0.5458
+      },
+      {
+        "population": "gnomADg:asj",
+        "frequency": 0.4542,
+        "allele": "C",
+        "allele_count": 1575
+      },
+      {
+        "allele": "C",
+        "allele_count": 1443,
+        "frequency": 0.2798,
+        "population": "gnomADg:eas"
+      },
+      {
+        "population": "gnomADg:eas",
+        "frequency": 0.7202,
+        "allele": "T",
+        "allele_count": 3715
+      },
+      {
+        "allele_count": 204,
+        "allele": "C",
+        "frequency": 0.6939,
+        "population": "gnomADg:mid"
+      },
+      {
+        "population": "gnomADg:mid",
+        "frequency": 0.3061,
+        "allele": "T",
+        "allele_count": 90
+      },
+      {
+        "population": "gnomADg:sas",
+        "allele_count": 2997,
+        "allele": "T",
+        "frequency": 0.6202
+      },
+      {
+        "frequency": 0.3798,
+        "allele_count": 1835,
+        "allele": "C",
+        "population": "gnomADg:sas"
+      },
+      {
+        "population": "gnomADg:afr",
+        "frequency": 0.2473,
+        "allele_count": 10230,
+        "allele": "T"
+      },
+      {
+        "frequency": 0.7527,
+        "allele_count": 31138,
+        "allele": "C",
+        "population": "gnomADg:afr"
+      },
+      {
+        "population": "ALFA:SAMN10492701",
+        "frequency": 0.6429,
+        "allele_count": 36,
+        "allele": "T"
+      },
+      {
+        "frequency": 0.3571,
+        "allele_count": 20,
+        "allele": "C",
+        "population": "ALFA:SAMN10492701"
+      },
+      {
+        "population": "ALFA:SAMN10492699",
+        "allele_count": 57,
+        "allele": "T",
+        "frequency": 0.3904
+      },
+      {
+        "population": "ALFA:SAMN10492699",
+        "frequency": 0.6096,
+        "allele_count": 89,
+        "allele": "C"
+      },
+      {
+        "allele": "T",
+        "allele_count": 1495,
+        "frequency": 0.5037,
+        "population": "ALFA:SAMN11605645"
+      },
+      {
+        "population": "ALFA:SAMN11605645",
+        "allele_count": 1473,
+        "allele": "C",
+        "frequency": 0.4963
+      },
+      {
+        "population": "ALFA:SAMN10492703",
+        "allele": "C",
+        "allele_count": 2558,
+        "frequency": 0.7226
+      },
+      {
+        "allele_count": 982,
+        "allele": "T",
+        "frequency": 0.2774,
+        "population": "ALFA:SAMN10492703"
+      },
+      {
+        "population": "ALFA:SAMN10492697",
+        "frequency": 0.7054,
+        "allele": "T",
+        "allele_count": 79
+      },
+      {
+        "frequency": 0.2946,
+        "allele_count": 33,
+        "allele": "C",
+        "population": "ALFA:SAMN10492697"
+      },
+      {
+        "frequency": 0.4898,
+        "allele": "C",
+        "allele_count": 48,
+        "population": "ALFA:SAMN10492702"
+      },
+      {
+        "allele": "T",
+        "allele_count": 50,
+        "frequency": 0.5102,
+        "population": "ALFA:SAMN10492702"
+      },
+      {
+        "population": "ALFA:SAMN10492705",
+        "frequency": 0.5063,
+        "allele": "C",
+        "allele_count": 14115
+      },
+      {
+        "population": "ALFA:SAMN10492705",
+        "frequency": 0.4937,
+        "allele_count": 13763,
+        "allele": "T"
+      },
+      {
+        "frequency": 0.2809,
+        "allele_count": 960,
+        "allele": "T",
+        "population": "ALFA:SAMN10492698"
+      },
+      {
+        "allele": "C",
+        "allele_count": 2458,
+        "frequency": 0.7191,
+        "population": "ALFA:SAMN10492698"
+      },
+      {
+        "population": "ALFA:SAMN10492704",
+        "frequency": 0.6845,
+        "allele": "T",
+        "allele_count": 115
+      },
+      {
+        "allele_count": 53,
+        "allele": "C",
+        "frequency": 0.3155,
+        "population": "ALFA:SAMN10492704"
+      },
+      {
+        "frequency": 0.3918,
+        "allele_count": 239,
+        "allele": "C",
+        "population": "ALFA:SAMN10492700"
+      },
+      {
+        "population": "ALFA:SAMN10492700",
+        "frequency": 0.6082,
+        "allele_count": 371,
+        "allele": "T"
+      },
+      {
+        "frequency": 0.8197,
+        "allele": "C",
+        "allele_count": 100,
+        "population": "ALFA:SAMN10492696"
+      },
+      {
+        "population": "ALFA:SAMN10492696",
+        "allele_count": 22,
+        "allele": "T",
+        "frequency": 0.1803
+      },
+      {
+        "allele_count": 9655,
+        "allele": "C",
+        "frequency": 0.4745,
+        "population": "ALFA:SAMN10492695"
+      },
+      {
+        "frequency": 0.5255,
+        "allele": "T",
+        "allele_count": 10693,
+        "population": "ALFA:SAMN10492695"
+      },
+      {
+        "population": "GEM-J",
+        "allele": "C",
+        "allele_count": 2859,
+        "frequency": 0.1912
+      },
+      {
+        "frequency": 0.8088,
+        "allele_count": 12097,
+        "allele": "T",
+        "population": "GEM-J"
+      },
+      {
+        "population": "TOPMed",
+        "allele": "T",
+        "frequency": 0.451205721
+      },
+      {
+        "allele": "C",
+        "frequency": 0.548794279,
+        "population": "TOPMed"
+      },
+      {
+        "population": "1000GENOMES:phase_3:ACB",
+        "allele_count": 58,
+        "allele": "T",
+        "frequency": 0.302083333333333
+      },
+      {
+        "population": "1000GENOMES:phase_3:ACB",
+        "allele": "C",
+        "allele_count": 134,
+        "frequency": 0.697916666666667
+      },
+      {
+        "allele": "T",
+        "allele_count": 288,
+        "frequency": 0.2178517397882,
+        "population": "1000GENOMES:phase_3:AFR"
+      },
+      {
+        "frequency": 0.7821482602118,
+        "allele_count": 1034,
+        "allele": "C",
+        "population": "1000GENOMES:phase_3:AFR"
+      },
+      {
+        "population": "1000GENOMES:phase_3:ALL",
+        "allele_count": 2495,
+        "allele": "C",
+        "frequency": 0.498202875399361
+      },
+      {
+        "population": "1000GENOMES:phase_3:ALL",
+        "allele_count": 2513,
+        "allele": "T",
+        "frequency": 0.501797124600639
+      },
+      {
+        "population": "1000GENOMES:phase_3:AMR",
+        "allele_count": 264,
+        "allele": "C",
+        "frequency": 0.380403458213256
+      },
+      {
+        "population": "1000GENOMES:phase_3:AMR",
+        "frequency": 0.619596541786744,
+        "allele": "T",
+        "allele_count": 430
+      },
+      {
+        "allele": "C",
+        "allele_count": 92,
+        "frequency": 0.754098360655738,
+        "population": "1000GENOMES:phase_3:ASW"
+      },
+      {
+        "allele_count": 30,
+        "allele": "T",
+        "frequency": 0.245901639344262,
+        "population": "1000GENOMES:phase_3:ASW"
+      },
+      {
+        "population": "1000GENOMES:phase_3:BEB",
+        "allele_count": 106,
+        "allele": "T",
+        "frequency": 0.616279069767442
+      },
+      {
+        "allele": "C",
+        "allele_count": 66,
+        "frequency": 0.383720930232558,
+        "population": "1000GENOMES:phase_3:BEB"
+      },
+      {
+        "frequency": 0.553763440860215,
+        "allele": "T",
+        "allele_count": 103,
+        "population": "1000GENOMES:phase_3:CDX"
+      },
+      {
+        "frequency": 0.446236559139785,
+        "allele": "C",
+        "allele_count": 83,
+        "population": "1000GENOMES:phase_3:CDX"
+      },
+      {
+        "allele": "T",
+        "allele_count": 110,
+        "frequency": 0.555555555555556,
+        "population": "1000GENOMES:phase_3:CEU"
+      },
+      {
+        "frequency": 0.444444444444444,
+        "allele_count": 88,
+        "allele": "C",
+        "population": "1000GENOMES:phase_3:CEU"
+      },
+      {
+        "population": "1000GENOMES:phase_3:CHB",
+        "allele_count": 144,
+        "allele": "T",
+        "frequency": 0.699029126213592
+      },
+      {
+        "population": "1000GENOMES:phase_3:CHB",
+        "frequency": 0.300970873786408,
+        "allele_count": 62,
+        "allele": "C"
+      },
+      {
+        "frequency": 0.252380952380952,
+        "allele_count": 53,
+        "allele": "C",
+        "population": "1000GENOMES:phase_3:CHS"
+      },
+      {
+        "frequency": 0.747619047619048,
+        "allele_count": 157,
+        "allele": "T",
+        "population": "1000GENOMES:phase_3:CHS"
+      },
+      {
+        "frequency": 0.436170212765957,
+        "allele_count": 82,
+        "allele": "C",
+        "population": "1000GENOMES:phase_3:CLM"
+      },
+      {
+        "frequency": 0.563829787234043,
+        "allele": "T",
+        "allele_count": 106,
+        "population": "1000GENOMES:phase_3:CLM"
+      },
+      {
+        "frequency": 0.673611111111111,
+        "allele": "T",
+        "allele_count": 679,
+        "population": "1000GENOMES:phase_3:EAS"
+      },
+      {
+        "population": "1000GENOMES:phase_3:EAS",
+        "frequency": 0.326388888888889,
+        "allele_count": 329,
+        "allele": "C"
+      },
+      {
+        "allele": "C",
+        "allele_count": 148,
+        "frequency": 0.747474747474748,
+        "population": "1000GENOMES:phase_3:ESN"
+      },
+      {
+        "population": "1000GENOMES:phase_3:ESN",
+        "allele": "T",
+        "allele_count": 50,
+        "frequency": 0.252525252525253
+      },
+      {
+        "allele_count": 510,
+        "allele": "T",
+        "frequency": 0.506958250497018,
+        "population": "1000GENOMES:phase_3:EUR"
+      },
+      {
+        "frequency": 0.493041749502982,
+        "allele": "C",
+        "allele_count": 496,
+        "population": "1000GENOMES:phase_3:EUR"
+      },
+      {
+        "population": "1000GENOMES:phase_3:FIN",
+        "allele": "T",
+        "allele_count": 108,
+        "frequency": 0.545454545454545
+      },
+      {
+        "allele_count": 90,
+        "allele": "C",
+        "frequency": 0.454545454545455,
+        "population": "1000GENOMES:phase_3:FIN"
+      },
+      {
+        "population": "1000GENOMES:phase_3:GBR",
+        "allele_count": 88,
+        "allele": "C",
+        "frequency": 0.483516483516484
+      },
+      {
+        "allele": "T",
+        "allele_count": 94,
+        "frequency": 0.516483516483517,
+        "population": "1000GENOMES:phase_3:GBR"
+      },
+      {
+        "allele_count": 143,
+        "allele": "T",
+        "frequency": 0.694174757281553,
+        "population": "1000GENOMES:phase_3:GIH"
+      },
+      {
+        "allele": "C",
+        "allele_count": 63,
+        "frequency": 0.305825242718447,
+        "population": "1000GENOMES:phase_3:GIH"
+      },
+      {
+        "frequency": 0.761061946902655,
+        "allele_count": 172,
+        "allele": "C",
+        "population": "1000GENOMES:phase_3:GWD"
+      },
+      {
+        "population": "1000GENOMES:phase_3:GWD",
+        "frequency": 0.238938053097345,
+        "allele_count": 54,
+        "allele": "T"
+      },
+      {
+        "allele_count": 108,
+        "allele": "C",
+        "frequency": 0.504672897196262,
+        "population": "1000GENOMES:phase_3:IBS"
+      },
+      {
+        "population": "1000GENOMES:phase_3:IBS",
+        "allele": "T",
+        "allele_count": 106,
+        "frequency": 0.495327102803738
+      },
+      {
+        "frequency": 0.387254901960784,
+        "allele": "C",
+        "allele_count": 79,
+        "population": "1000GENOMES:phase_3:ITU"
+      },
+      {
+        "population": "1000GENOMES:phase_3:ITU",
+        "frequency": 0.612745098039216,
+        "allele_count": 125,
+        "allele": "T"
+      },
+      {
+        "population": "1000GENOMES:phase_3:JPT",
+        "frequency": 0.817307692307692,
+        "allele_count": 170,
+        "allele": "T"
+      },
+      {
+        "population": "1000GENOMES:phase_3:JPT",
+        "allele": "C",
+        "allele_count": 38,
+        "frequency": 0.182692307692308
+      },
+      {
+        "frequency": 0.46969696969697,
+        "allele": "C",
+        "allele_count": 93,
+        "population": "1000GENOMES:phase_3:KHV"
+      },
+      {
+        "allele": "T",
+        "allele_count": 105,
+        "frequency": 0.53030303030303,
+        "population": "1000GENOMES:phase_3:KHV"
+      },
+      {
+        "frequency": 0.111111111111111,
+        "allele": "T",
+        "allele_count": 22,
+        "population": "1000GENOMES:phase_3:LWK"
+      },
+      {
+        "allele": "C",
+        "allele_count": 176,
+        "frequency": 0.888888888888889,
+        "population": "1000GENOMES:phase_3:LWK"
+      },
+      {
+        "frequency": 0.164705882352941,
+        "allele_count": 28,
+        "allele": "T",
+        "population": "1000GENOMES:phase_3:MSL"
+      },
+      {
+        "population": "1000GENOMES:phase_3:MSL",
+        "frequency": 0.835294117647059,
+        "allele_count": 142,
+        "allele": "C"
+      },
+      {
+        "population": "1000GENOMES:phase_3:MXL",
+        "frequency": 0.6171875,
+        "allele": "T",
+        "allele_count": 79
+      },
+      {
+        "population": "1000GENOMES:phase_3:MXL",
+        "frequency": 0.3828125,
+        "allele": "C",
+        "allele_count": 49
+      },
+      {
+        "population": "1000GENOMES:phase_3:PEL",
+        "frequency": 0.764705882352941,
+        "allele": "T",
+        "allele_count": 130
+      },
+      {
+        "population": "1000GENOMES:phase_3:PEL",
+        "frequency": 0.235294117647059,
+        "allele_count": 40,
+        "allele": "C"
+      },
+      {
+        "population": "1000GENOMES:phase_3:PJL",
+        "allele": "T",
+        "allele_count": 118,
+        "frequency": 0.614583333333333
+      },
+      {
+        "population": "1000GENOMES:phase_3:PJL",
+        "allele": "C",
+        "allele_count": 74,
+        "frequency": 0.385416666666667
+      },
+      {
+        "allele_count": 93,
+        "allele": "C",
+        "frequency": 0.447115384615385,
+        "population": "1000GENOMES:phase_3:PUR"
+      },
+      {
+        "population": "1000GENOMES:phase_3:PUR",
+        "frequency": 0.552884615384615,
+        "allele_count": 115,
+        "allele": "T"
+      },
+      {
+        "allele_count": 606,
+        "allele": "T",
+        "frequency": 0.619631901840491,
+        "population": "1000GENOMES:phase_3:SAS"
+      },
+      {
+        "population": "1000GENOMES:phase_3:SAS",
+        "frequency": 0.380368098159509,
+        "allele_count": 372,
+        "allele": "C"
+      },
+      {
+        "population": "1000GENOMES:phase_3:STU",
+        "frequency": 0.558823529411765,
+        "allele_count": 114,
+        "allele": "T"
+      },
+      {
+        "population": "1000GENOMES:phase_3:STU",
+        "allele_count": 90,
+        "allele": "C",
+        "frequency": 0.441176470588235
+      },
+      {
+        "population": "1000GENOMES:phase_3:TSI",
+        "allele_count": 92,
+        "allele": "T",
+        "frequency": 0.429906542056075
+      },
+      {
+        "population": "1000GENOMES:phase_3:TSI",
+        "frequency": 0.570093457943925,
+        "allele_count": 122,
+        "allele": "C"
+      },
+      {
+        "allele": "T",
+        "allele_count": 46,
+        "frequency": 0.212962962962963,
+        "population": "1000GENOMES:phase_3:YRI"
+      },
+      {
+        "allele": "C",
+        "allele_count": 170,
+        "frequency": 0.787037037037037,
+        "population": "1000GENOMES:phase_3:YRI"
+      },
+      {
+        "allele": "C",
+        "allele_count": 136,
+        "frequency": 0.739130434782609,
+        "population": "GGVP:GWF"
+      },
+      {
+        "allele_count": 48,
+        "allele": "T",
+        "frequency": 0.260869565217391,
+        "population": "GGVP:GWF"
+      },
+      {
+        "population": "GGVP:GWD",
+        "allele": "T",
+        "allele_count": 92,
+        "frequency": 0.211981566820276
+      },
+      {
+        "allele_count": 342,
+        "allele": "C",
+        "frequency": 0.788018433179724,
+        "population": "GGVP:GWD"
+      },
+      {
+        "population": "GGVP:GWW",
+        "frequency": 0.23469387755102,
+        "allele": "T",
+        "allele_count": 46
+      },
+      {
+        "frequency": 0.76530612244898,
+        "allele_count": 150,
+        "allele": "C",
+        "population": "GGVP:GWW"
+      },
+      {
+        "allele_count": 52,
+        "allele": "T",
+        "frequency": 0.26530612244898,
+        "population": "GGVP:GWJ"
+      },
+      {
+        "allele": "C",
+        "allele_count": 144,
+        "frequency": 0.73469387755102,
+        "population": "GGVP:GWJ"
+      },
+      {
+        "allele": "C",
+        "allele_count": 772,
+        "frequency": 0.764356435643564,
+        "population": "GGVP:ALL"
+      },
+      {
+        "frequency": 0.235643564356436,
+        "allele_count": 238,
+        "allele": "T",
+        "population": "GGVP:ALL"
+      }
+    ],
+    "mappings": [
+      {
+        "end": 4207285,
+        "start": 4207285,
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "location": "16:4207285-4207285",
+        "ancestral_allele": "C",
+        "coord_system": "chromosome",
+        "allele_string": "T/A/C",
+        "seq_region_name": "16"
+      }
+    ],
+    "minor_allele": null,
+    "source": "Variants (including SNPs and indels) imported from dbSNP",
+    "ambiguity": "H",
+    "synonyms": [
+      "rs117915163",
+      "rs60094044"
+    ],
+    "MAF": null
+  }
+}

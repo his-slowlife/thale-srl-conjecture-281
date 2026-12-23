@@ -1,0 +1,186 @@
+{
+  "fetched_at_utc": "2026-12-23T15:34:48Z",
+  "source_url": "https://rest.uniprot.org/uniprotkb/Q86TD4.json",
+  "sha256_payload": "bf5baa6c8beb5c4c1d5027182cc6bc67010c8f37372426c627fbe8485ccbf645",
+  "data": {
+    "primaryAccession": "Q86TD4",
+    "uniProtkbId": "SRCA_HUMAN",
+    "entryType": "UniProtKB reviewed (Swiss-Prot)",
+    "sequence_length": 473,
+    "alternative_products": [
+      {
+        "commentType": "ALTERNATIVE PRODUCTS",
+        "events": [
+          "Alternative splicing"
+        ],
+        "isoforms": [
+          {
+            "name": {
+              "value": "1"
+            },
+            "isoformIds": [
+              "Q86TD4-2"
+            ],
+            "isoformSequenceStatus": "Displayed"
+          },
+          {
+            "name": {
+              "value": "2"
+            },
+            "isoformIds": [
+              "Q86TD4-1"
+            ],
+            "sequenceIds": [
+              "VSP_060763"
+            ],
+            "isoformSequenceStatus": "Described"
+          },
+          {
+            "name": {
+              "value": "3"
+            },
+            "isoformIds": [
+              "Q86TD4-3"
+            ],
+            "sequenceIds": [
+              "VSP_060762"
+            ],
+            "isoformSequenceStatus": "Described"
+          }
+        ]
+      }
+    ],
+    "proteomics_and_ensembl_xrefs": [
+      {
+        "database": "jPOST",
+        "id": "Q86TD4",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "MassIVE",
+        "id": "Q86TD4",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "PaxDb",
+        "id": "9606-ENSP00000382518",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "PeptideAtlas",
+        "id": "Q86TD4",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "ProteomicsDB",
+        "id": "5546",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ]
+      },
+      {
+        "database": "ProteomicsDB",
+        "id": "69686",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ],
+        "isoformId": "Q86TD4-1"
+      },
+      {
+        "database": "ProteomicsDB",
+        "id": "69687",
+        "properties": [
+          {
+            "key": "Description",
+            "value": "-"
+          }
+        ],
+        "isoformId": "Q86TD4-2"
+      },
+      {
+        "database": "Ensembl",
+        "id": "ENST00000399609.7",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "ENSP00000382518.3"
+          },
+          {
+            "key": "GeneId",
+            "value": "ENSG00000185739.14"
+          }
+        ],
+        "isoformId": "Q86TD4-2"
+      },
+      {
+        "database": "Ensembl",
+        "id": "ENST00000537996.1",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "ENSP00000440350.1"
+          },
+          {
+            "key": "GeneId",
+            "value": "ENSG00000185739.14"
+          }
+        ],
+        "isoformId": "Q86TD4-3"
+      },
+      {
+        "database": "MANE-Select",
+        "id": "ENST00000399609.7",
+        "properties": [
+          {
+            "key": "ProteinId",
+            "value": "ENSP00000382518.3"
+          },
+          {
+            "key": "RefSeqNucleotideId",
+            "value": "NM_001098814.2"
+          },
+          {
+            "key": "RefSeqProteinId",
+            "value": "NP_001092284.1"
+          }
+        ]
+      },
+      {
+        "database": "HPA",
+        "id": "ENSG00000185739",
+        "properties": [
+          {
+            "key": "ExpressionPatterns",
+            "value": "Group enriched (heart muscle, skeletal muscle, tongue)"
+          }
+        ]
+      }
+    ]
+  }
+}
