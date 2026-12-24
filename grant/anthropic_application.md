@@ -5,7 +5,7 @@
 **Active protocol:** Modular `2.0-pre-host`; final host-specific protocol to be externally timestamped before Stage 1 and confirmatory unblinding  
 **Archived baseline:** [PREREG v1.2](../paper/archive/preregistered_protocol_v1.2.md), 18 December 2026; historical, not the active execution plan  
 **Application status:** Scientific draft for adaptation with an eligible host laboratory; no host capability, empirical assay performance, or funding outcome is asserted.  
-**Partner overview:** [11-page PDF](../docs/project-overview.pdf).
+**Partner overview:** [14-page PDF](../docs/project-overview.pdf).
 
 ## Executive proposal
 

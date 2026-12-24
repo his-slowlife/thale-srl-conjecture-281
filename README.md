@@ -6,7 +6,7 @@
 
 **Goal:** a reciprocal isogenic test of SRL RNA processing and 932/857/486-aa proteoforms, followed by conditional SERCA2a/calcium analysis under chronic tachycardic stress.
 
-- **[Project overview](grant/project_overview.md)** — current partner-facing narrative; also available as an [11-page PDF](docs/project-overview.pdf).
+- **[Project overview](grant/project_overview.md)** — current partner-facing narrative; also available as an [14-page PDF](docs/project-overview.pdf).
 - **[Stage 0 public-RNA feasibility](analysis/stage0_feasibility/stage0_feasibility.md)**, **[assay plan](protocol/stage0_assay_plan_v1_0.md)** and **[Stage 0 RNA Pilot RFQ v1.0](grant/stage0_rna_pilot_RFQ_v1_0.md)** — exploratory public-data limits, junction-assay gates, and IVT/dPCR/UMI-RNA-seq quotation spec.
 - **[H2 proteoform-assay feasibility](protocol/proteoform_assay_feasibility_v1_0.md)**, **[proteomics facility brief](grant/proteomics_technical_brief.md)**, **[Proteomics Pilot RFQ v1.0](grant/proteomics_pilot_RFQ_v1_0.md)** and **[vendor comparison template](grant/proteomics_pilot_vendor_comparison.md)** — sequence-specific measurement limits, exact constructs, mass conventions, standards-first pilots, and quote-tracking rubric.
 - **[Pre-host computational design package](analysis/prehost_design/)** — executable RNA/proteomics design packs, transcriptome/genome BLAST specificity screens, matched-model and robustness LC-MS benchmarks, full-haplotype editing reconstruction, binder sequence triage, and the executed R fixture check.
@@ -164,7 +164,7 @@ The [Statistical Analysis Addendum v1.0](protocol/statistical_analysis_addendum_
 - [`grant/anthropic_application.md`](grant/anthropic_application.md) — scientific grant narrative and submission blockers.
 - [`grant/proteomics_technical_brief.md`](grant/proteomics_technical_brief.md), [`grant/proteomics_pilot_RFQ_v1_0.md`](grant/proteomics_pilot_RFQ_v1_0.md), and [`grant/proteomics_pilot_vendor_comparison.md`](grant/proteomics_pilot_vendor_comparison.md) ([CSV](grant/proteomics_pilot_vendor_comparison.csv)) — technical brief, quotation specification, and quote-comparison template for proteomics facilities.
 - [`grant/stage0_rna_pilot_RFQ_v1_0.md`](grant/stage0_rna_pilot_RFQ_v1_0.md) — quotation specification for full-length allele-matched IVT standards and Stage 0 RNA assay qualification (G1–G5).
-- [`docs/project-overview.pdf`](docs/project-overview.pdf) — 11-page partner-ready overview.
+- [`docs/project-overview.pdf`](docs/project-overview.pdf) — 14-page partner-ready overview.
 - [`data/datasets.yml`](data/datasets.yml) — data resources, audit statuses, and provenance rules.
 
 ## Consistency checks
