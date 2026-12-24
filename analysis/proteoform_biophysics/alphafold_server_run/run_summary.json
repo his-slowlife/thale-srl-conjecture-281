@@ -6,9 +6,9 @@
     "1"
   ],
   "diffusion_samples_per_job": 5,
-  "license_note": "AlphaFold Server output is subject to the AlphaFold Server Output Terms of Use (non-commercial research). See terms_of_use.md. Cite Abramson, J et al., Accurate structure prediction of biomolecular interactions with AlphaFold 3, Nature (2024).",
-  "interpretation_limit": "Exploratory in-silico structural context. Not evidence for Conjecture 281, not a binding affinity, and not proof that SRL does or does not interact with SERCA2a. The membrane plane is not modelled, so interface scores for SERCA2a are descriptive only.",
-  "archives_not_committed": "The eight result archives (~190 MB) are not in this repository. Their SHA-256 values are recorded below so a holder of the archives can confirm these files came from them.",
+  "license_note": "AlphaFold Server output is subject to the AlphaFold Server Output Terms of Use (non-commercial research) and is NOT covered by the repository MIT / CC BY 4.0 licenses. See terms_of_use.md. Cite Abramson, J et al., Accurate structure prediction of biomolecular interactions with AlphaFold 3, Nature (2024).",
+  "interpretation_limit": "Exploratory in-silico structural context. Not evidence for Conjecture 281, not a binding affinity, and not proof that SRL does or does not interact with SERCA2a. The membrane plane is not modelled; all 4 SRL + SERCA2a complexes make 0 luminal contacts and are topologically impossible in vivo, so interface scores for SERCA2a are descriptive only.",
+  "archives_not_committed": "The eight result archives (~190 MB) are not in this repository. Their SHA-256 values and byte sizes are recorded below so a holder of the archives can confirm these files came from them. External archival (e.g., Zenodo DOI) is pending (no DOI assigned yet).",
   "jobs": [
     {
       "name": "SRL_857_mature_monomer",
@@ -33,7 +33,34 @@
         ],
         "chain_iptm": [
           null
+        ],
+        "chain_pair_iptm": [
+          [
+            0.52
+          ]
+        ],
+        "chain_pair_pae_min": [
+          [
+            0.76
+          ]
         ]
+      },
+      "sample_spreads": {
+        "ptm_range": [
+          0.52,
+          0.52
+        ],
+        "iptm_range": null,
+        "ranking_score_range": [
+          0.77,
+          0.78
+        ],
+        "ranking_score_spread": 0.01,
+        "fraction_disordered_range": [
+          0.5,
+          0.5
+        ],
+        "fraction_disordered_spread": 0.0
       },
       "all_samples": [
         {
@@ -48,6 +75,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.52
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -62,6 +99,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.52
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -76,6 +123,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.52
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -90,6 +147,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.52
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -104,6 +171,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.52
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         }
       ],
@@ -116,12 +193,18 @@
       },
       "rank0_plddt_by_region": {
         "acidic_IDR_mature_1_384": {
+          "chain": "A",
           "n_residues": 384,
-          "mean_plddt": 23.59
+          "mean_plddt": 23.59,
+          "percent_below_50": 99.22,
+          "percent_ge_70": 0.0
         },
         "c_terminal_domain_mature_385_837": {
+          "chain": "A",
           "n_residues": 453,
-          "mean_plddt": 86.76
+          "mean_plddt": 86.76,
+          "percent_below_50": 6.62,
+          "percent_ge_70": 89.85
         }
       }
     },
@@ -148,7 +231,34 @@
         ],
         "chain_iptm": [
           null
+        ],
+        "chain_pair_iptm": [
+          [
+            0.11
+          ]
+        ],
+        "chain_pair_pae_min": [
+          [
+            0.76
+          ]
         ]
+      },
+      "sample_spreads": {
+        "ptm_range": [
+          0.11,
+          0.11
+        ],
+        "iptm_range": null,
+        "ranking_score_range": [
+          0.61,
+          0.61
+        ],
+        "ranking_score_spread": 0.0,
+        "fraction_disordered_range": [
+          1.0,
+          1.0
+        ],
+        "fraction_disordered_spread": 0.0
       },
       "all_samples": [
         {
@@ -163,6 +273,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.11
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -177,6 +297,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.11
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -191,6 +321,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.11
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -205,6 +345,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.11
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -219,6 +369,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.11
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         }
       ],
@@ -231,8 +391,25 @@
       },
       "rank0_plddt_by_region": {
         "whole_chain_mature_1_466": {
+          "chain": "A",
           "n_residues": 466,
-          "mean_plddt": 49.82
+          "mean_plddt": 49.82,
+          "percent_below_50": 61.59,
+          "percent_ge_70": 11.37
+        },
+        "n_terminal_ordered_window_mature_1_53": {
+          "chain": "A",
+          "n_residues": 53,
+          "mean_plddt": 79.39,
+          "percent_below_50": 0.0,
+          "percent_ge_70": 96.23
+        },
+        "frameshift_tail_mature_451_466": {
+          "chain": "A",
+          "n_residues": 16,
+          "mean_plddt": 46.19,
+          "percent_below_50": 62.5,
+          "percent_ge_70": 0.0
         }
       }
     },
@@ -259,7 +436,34 @@
         ],
         "chain_iptm": [
           null
+        ],
+        "chain_pair_iptm": [
+          [
+            0.49
+          ]
+        ],
+        "chain_pair_pae_min": [
+          [
+            0.76
+          ]
         ]
+      },
+      "sample_spreads": {
+        "ptm_range": [
+          0.49,
+          0.49
+        ],
+        "iptm_range": null,
+        "ranking_score_range": [
+          0.76,
+          0.77
+        ],
+        "ranking_score_spread": 0.01,
+        "fraction_disordered_range": [
+          0.54,
+          0.55
+        ],
+        "fraction_disordered_spread": 0.01
       },
       "all_samples": [
         {
@@ -274,6 +478,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.49
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -288,6 +502,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.49
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -302,6 +526,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.49
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -316,6 +550,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.49
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -330,6 +574,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.49
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         }
       ],
@@ -342,12 +596,18 @@
       },
       "rank0_plddt_by_region": {
         "acidic_IDR_mature_1_459": {
+          "chain": "A",
           "n_residues": 459,
-          "mean_plddt": 24.61
+          "mean_plddt": 24.61,
+          "percent_below_50": 99.35,
+          "percent_ge_70": 0.0
         },
         "c_terminal_domain_mature_460_912": {
+          "chain": "A",
           "n_residues": 453,
-          "mean_plddt": 86.45
+          "mean_plddt": 86.45,
+          "percent_below_50": 6.84,
+          "percent_ge_70": 89.85
         }
       }
     },
@@ -374,7 +634,34 @@
         ],
         "chain_iptm": [
           null
+        ],
+        "chain_pair_iptm": [
+          [
+            0.84
+          ]
+        ],
+        "chain_pair_pae_min": [
+          [
+            0.76
+          ]
         ]
+      },
+      "sample_spreads": {
+        "ptm_range": [
+          0.83,
+          0.84
+        ],
+        "iptm_range": null,
+        "ranking_score_range": [
+          0.87,
+          0.88
+        ],
+        "ranking_score_spread": 0.01,
+        "fraction_disordered_range": [
+          0.08,
+          0.09
+        ],
+        "fraction_disordered_spread": 0.01
       },
       "all_samples": [
         {
@@ -389,6 +676,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.84
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -403,6 +700,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.83
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -417,6 +724,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.84
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -431,6 +748,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.83
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         },
         {
@@ -445,6 +772,16 @@
           ],
           "chain_iptm": [
             null
+          ],
+          "chain_pair_iptm": [
+            [
+              0.83
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76
+            ]
           ]
         }
       ],
@@ -457,12 +794,18 @@
       },
       "rank0_plddt_by_region": {
         "whole_chain_mature_1_453": {
+          "chain": "A",
           "n_residues": 453,
-          "mean_plddt": 86.97
+          "mean_plddt": 86.97,
+          "percent_below_50": 6.4,
+          "percent_ge_70": 88.74
         },
         "dynamin_type_G_core_mature_70_311": {
+          "chain": "A",
           "n_residues": 242,
-          "mean_plddt": 90.63
+          "mean_plddt": 90.63,
+          "percent_below_50": 0.0,
+          "percent_ge_70": 95.87
         }
       }
     },
@@ -492,6 +835,58 @@
         "chain_iptm": [
           0.18,
           0.18
+        ],
+        "chain_pair_iptm": [
+          [
+            0.42,
+            0.18
+          ],
+          [
+            0.18,
+            0.66
+          ]
+        ],
+        "chain_pair_pae_min": [
+          [
+            0.76,
+            25.31
+          ],
+          [
+            26.33,
+            0.76
+          ]
+        ]
+      },
+      "sample_spreads": {
+        "ptm_range": [
+          0.45,
+          0.47
+        ],
+        "iptm_range": [
+          0.17,
+          0.18
+        ],
+        "ranking_score_range": [
+          0.23,
+          0.37
+        ],
+        "ranking_score_spread": 0.14,
+        "fraction_disordered_range": [
+          0.0,
+          0.26
+        ],
+        "fraction_disordered_spread": 0.26,
+        "chain_pair_iptm_AB_range": [
+          0.17,
+          0.18
+        ],
+        "chain_pair_pae_min_AB_range": [
+          25.31,
+          29.35
+        ],
+        "chain_pair_pae_min_BA_range": [
+          26.33,
+          29.16
         ]
       },
       "all_samples": [
@@ -509,6 +904,26 @@
           "chain_iptm": [
             0.18,
             0.18
+          ],
+          "chain_pair_iptm": [
+            [
+              0.42,
+              0.18
+            ],
+            [
+              0.18,
+              0.66
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              25.31
+            ],
+            [
+              26.33,
+              0.76
+            ]
           ]
         },
         {
@@ -525,6 +940,26 @@
           "chain_iptm": [
             0.17,
             0.17
+          ],
+          "chain_pair_iptm": [
+            [
+              0.41,
+              0.17
+            ],
+            [
+              0.17,
+              0.68
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              27.28
+            ],
+            [
+              28.06,
+              0.76
+            ]
           ]
         },
         {
@@ -541,6 +976,26 @@
           "chain_iptm": [
             0.18,
             0.18
+          ],
+          "chain_pair_iptm": [
+            [
+              0.42,
+              0.18
+            ],
+            [
+              0.18,
+              0.66
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              28.53
+            ],
+            [
+              27.31,
+              0.76
+            ]
           ]
         },
         {
@@ -557,6 +1012,26 @@
           "chain_iptm": [
             0.17,
             0.17
+          ],
+          "chain_pair_iptm": [
+            [
+              0.42,
+              0.17
+            ],
+            [
+              0.17,
+              0.65
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              26.82
+            ],
+            [
+              28.76,
+              0.76
+            ]
           ]
         },
         {
@@ -573,6 +1048,26 @@
           "chain_iptm": [
             0.17,
             0.17
+          ],
+          "chain_pair_iptm": [
+            [
+              0.42,
+              0.17
+            ],
+            [
+              0.17,
+              0.64
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              29.35
+            ],
+            [
+              29.16,
+              0.76
+            ]
           ]
         }
       ],
@@ -588,7 +1083,29 @@
           "percent_below_50": 1.4
         }
       },
-      "rank0_plddt_by_region": {}
+      "rank0_plddt_by_region": {
+        "SRL_acidic_IDR_mature_1_459": {
+          "chain": "A",
+          "n_residues": 459,
+          "mean_plddt": 24.74,
+          "percent_below_50": 100.0,
+          "percent_ge_70": 0.0
+        },
+        "SRL_c_terminal_domain_mature_460_912": {
+          "chain": "A",
+          "n_residues": 453,
+          "mean_plddt": 76.14,
+          "percent_below_50": 7.95,
+          "percent_ge_70": 82.34
+        },
+        "SERCA2a_whole_chain_1_997": {
+          "chain": "B",
+          "n_residues": 997,
+          "mean_plddt": 83.18,
+          "percent_below_50": 1.4,
+          "percent_ge_70": 92.08
+        }
+      }
     },
     {
       "name": "SRL_473_mature_plus_SERCA2a",
@@ -616,6 +1133,58 @@
         "chain_iptm": [
           0.15,
           0.15
+        ],
+        "chain_pair_iptm": [
+          [
+            0.66,
+            0.15
+          ],
+          [
+            0.15,
+            0.64
+          ]
+        ],
+        "chain_pair_pae_min": [
+          [
+            0.76,
+            29.26
+          ],
+          [
+            29.39,
+            0.76
+          ]
+        ]
+      },
+      "sample_spreads": {
+        "ptm_range": [
+          0.5,
+          0.52
+        ],
+        "iptm_range": [
+          0.15,
+          0.15
+        ],
+        "ranking_score_range": [
+          0.23,
+          0.23
+        ],
+        "ranking_score_spread": 0.0,
+        "fraction_disordered_range": [
+          0.02,
+          0.02
+        ],
+        "fraction_disordered_spread": 0.0,
+        "chain_pair_iptm_AB_range": [
+          0.15,
+          0.15
+        ],
+        "chain_pair_pae_min_AB_range": [
+          28.3,
+          29.26
+        ],
+        "chain_pair_pae_min_BA_range": [
+          28.12,
+          29.39
         ]
       },
       "all_samples": [
@@ -633,6 +1202,26 @@
           "chain_iptm": [
             0.15,
             0.15
+          ],
+          "chain_pair_iptm": [
+            [
+              0.66,
+              0.15
+            ],
+            [
+              0.15,
+              0.64
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              29.26
+            ],
+            [
+              29.39,
+              0.76
+            ]
           ]
         },
         {
@@ -649,6 +1238,26 @@
           "chain_iptm": [
             0.15,
             0.15
+          ],
+          "chain_pair_iptm": [
+            [
+              0.67,
+              0.15
+            ],
+            [
+              0.15,
+              0.63
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              28.87
+            ],
+            [
+              28.12,
+              0.76
+            ]
           ]
         },
         {
@@ -665,6 +1274,26 @@
           "chain_iptm": [
             0.15,
             0.15
+          ],
+          "chain_pair_iptm": [
+            [
+              0.67,
+              0.15
+            ],
+            [
+              0.15,
+              0.64
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              28.3
+            ],
+            [
+              28.48,
+              0.76
+            ]
           ]
         },
         {
@@ -681,6 +1310,26 @@
           "chain_iptm": [
             0.15,
             0.15
+          ],
+          "chain_pair_iptm": [
+            [
+              0.67,
+              0.15
+            ],
+            [
+              0.15,
+              0.63
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              29.03
+            ],
+            [
+              28.63,
+              0.76
+            ]
           ]
         },
         {
@@ -697,6 +1346,26 @@
           "chain_iptm": [
             0.15,
             0.15
+          ],
+          "chain_pair_iptm": [
+            [
+              0.67,
+              0.15
+            ],
+            [
+              0.15,
+              0.64
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              28.91
+            ],
+            [
+              28.29,
+              0.76
+            ]
           ]
         }
       ],
@@ -712,7 +1381,29 @@
           "percent_below_50": 1.71
         }
       },
-      "rank0_plddt_by_region": {}
+      "rank0_plddt_by_region": {
+        "SRL_whole_chain_mature_1_453": {
+          "chain": "A",
+          "n_residues": 453,
+          "mean_plddt": 75.51,
+          "percent_below_50": 8.17,
+          "percent_ge_70": 81.68
+        },
+        "SRL_dynamin_type_G_core_mature_70_311": {
+          "chain": "A",
+          "n_residues": 242,
+          "mean_plddt": 80.04,
+          "percent_below_50": 0.83,
+          "percent_ge_70": 90.91
+        },
+        "SERCA2a_whole_chain_1_997": {
+          "chain": "B",
+          "n_residues": 997,
+          "mean_plddt": 82.55,
+          "percent_below_50": 1.71,
+          "percent_ge_70": 90.47
+        }
+      }
     },
     {
       "name": "SRL_857_mature_plus_SERCA2a",
@@ -740,6 +1431,58 @@
         "chain_iptm": [
           0.18,
           0.18
+        ],
+        "chain_pair_iptm": [
+          [
+            0.44,
+            0.18
+          ],
+          [
+            0.18,
+            0.64
+          ]
+        ],
+        "chain_pair_pae_min": [
+          [
+            0.76,
+            28.73
+          ],
+          [
+            27.74,
+            0.76
+          ]
+        ]
+      },
+      "sample_spreads": {
+        "ptm_range": [
+          0.46,
+          0.48
+        ],
+        "iptm_range": [
+          0.17,
+          0.18
+        ],
+        "ranking_score_range": [
+          0.24,
+          0.35
+        ],
+        "ranking_score_spread": 0.11,
+        "fraction_disordered_range": [
+          0.01,
+          0.23
+        ],
+        "fraction_disordered_spread": 0.22,
+        "chain_pair_iptm_AB_range": [
+          0.17,
+          0.18
+        ],
+        "chain_pair_pae_min_AB_range": [
+          26.65,
+          29.02
+        ],
+        "chain_pair_pae_min_BA_range": [
+          26.3,
+          27.89
         ]
       },
       "all_samples": [
@@ -757,6 +1500,26 @@
           "chain_iptm": [
             0.18,
             0.18
+          ],
+          "chain_pair_iptm": [
+            [
+              0.44,
+              0.18
+            ],
+            [
+              0.18,
+              0.64
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              28.73
+            ],
+            [
+              27.74,
+              0.76
+            ]
           ]
         },
         {
@@ -773,6 +1536,26 @@
           "chain_iptm": [
             0.17,
             0.17
+          ],
+          "chain_pair_iptm": [
+            [
+              0.44,
+              0.17
+            ],
+            [
+              0.17,
+              0.65
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              28.8
+            ],
+            [
+              27.89,
+              0.76
+            ]
           ]
         },
         {
@@ -789,6 +1572,26 @@
           "chain_iptm": [
             0.18,
             0.18
+          ],
+          "chain_pair_iptm": [
+            [
+              0.45,
+              0.18
+            ],
+            [
+              0.18,
+              0.68
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              26.65
+            ],
+            [
+              26.3,
+              0.76
+            ]
           ]
         },
         {
@@ -805,6 +1608,26 @@
           "chain_iptm": [
             0.17,
             0.17
+          ],
+          "chain_pair_iptm": [
+            [
+              0.44,
+              0.17
+            ],
+            [
+              0.17,
+              0.66
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              29.02
+            ],
+            [
+              27.8,
+              0.76
+            ]
           ]
         },
         {
@@ -821,6 +1644,26 @@
           "chain_iptm": [
             0.18,
             0.18
+          ],
+          "chain_pair_iptm": [
+            [
+              0.44,
+              0.18
+            ],
+            [
+              0.18,
+              0.69
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              27.92
+            ],
+            [
+              27.55,
+              0.76
+            ]
           ]
         }
       ],
@@ -836,7 +1679,29 @@
           "percent_below_50": 1.5
         }
       },
-      "rank0_plddt_by_region": {}
+      "rank0_plddt_by_region": {
+        "SRL_acidic_IDR_mature_1_384": {
+          "chain": "A",
+          "n_residues": 384,
+          "mean_plddt": 24.23,
+          "percent_below_50": 100.0,
+          "percent_ge_70": 0.0
+        },
+        "SRL_c_terminal_domain_mature_385_837": {
+          "chain": "A",
+          "n_residues": 453,
+          "mean_plddt": 76.01,
+          "percent_below_50": 7.73,
+          "percent_ge_70": 81.68
+        },
+        "SERCA2a_whole_chain_1_997": {
+          "chain": "B",
+          "n_residues": 997,
+          "mean_plddt": 82.94,
+          "percent_below_50": 1.5,
+          "percent_ge_70": 91.07
+        }
+      }
     },
     {
       "name": "SRL_486_mature_plus_SERCA2a",
@@ -864,6 +1729,58 @@
         "chain_iptm": [
           0.18,
           0.18
+        ],
+        "chain_pair_iptm": [
+          [
+            0.1,
+            0.18
+          ],
+          [
+            0.18,
+            0.65
+          ]
+        ],
+        "chain_pair_pae_min": [
+          [
+            0.76,
+            19.34
+          ],
+          [
+            22.73,
+            0.76
+          ]
+        ]
+      },
+      "sample_spreads": {
+        "ptm_range": [
+          0.52,
+          0.52
+        ],
+        "iptm_range": [
+          0.16,
+          0.18
+        ],
+        "ranking_score_range": [
+          0.24,
+          0.41
+        ],
+        "ranking_score_spread": 0.17,
+        "fraction_disordered_range": [
+          0.01,
+          0.32
+        ],
+        "fraction_disordered_spread": 0.31,
+        "chain_pair_iptm_AB_range": [
+          0.16,
+          0.18
+        ],
+        "chain_pair_pae_min_AB_range": [
+          19.34,
+          24.34
+        ],
+        "chain_pair_pae_min_BA_range": [
+          21.46,
+          24.92
         ]
       },
       "all_samples": [
@@ -881,6 +1798,26 @@
           "chain_iptm": [
             0.18,
             0.18
+          ],
+          "chain_pair_iptm": [
+            [
+              0.1,
+              0.18
+            ],
+            [
+              0.18,
+              0.65
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              19.34
+            ],
+            [
+              22.73,
+              0.76
+            ]
           ]
         },
         {
@@ -897,6 +1834,26 @@
           "chain_iptm": [
             0.17,
             0.17
+          ],
+          "chain_pair_iptm": [
+            [
+              0.1,
+              0.17
+            ],
+            [
+              0.17,
+              0.66
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.76,
+              23.64
+            ],
+            [
+              21.46,
+              0.76
+            ]
           ]
         },
         {
@@ -913,6 +1870,26 @@
           "chain_iptm": [
             0.17,
             0.17
+          ],
+          "chain_pair_iptm": [
+            [
+              0.1,
+              0.17
+            ],
+            [
+              0.17,
+              0.64
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.77,
+              21.61
+            ],
+            [
+              24.52,
+              0.76
+            ]
           ]
         },
         {
@@ -929,6 +1906,26 @@
           "chain_iptm": [
             0.16,
             0.16
+          ],
+          "chain_pair_iptm": [
+            [
+              0.1,
+              0.16
+            ],
+            [
+              0.16,
+              0.66
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.77,
+              22.28
+            ],
+            [
+              23.99,
+              0.76
+            ]
           ]
         },
         {
@@ -945,6 +1942,26 @@
           "chain_iptm": [
             0.17,
             0.17
+          ],
+          "chain_pair_iptm": [
+            [
+              0.1,
+              0.17
+            ],
+            [
+              0.17,
+              0.65
+            ]
+          ],
+          "chain_pair_pae_min": [
+            [
+              0.77,
+              24.34
+            ],
+            [
+              24.92,
+              0.76
+            ]
           ]
         }
       ],
@@ -960,7 +1977,36 @@
           "percent_below_50": 2.21
         }
       },
-      "rank0_plddt_by_region": {}
+      "rank0_plddt_by_region": {
+        "SRL_whole_chain_mature_1_466": {
+          "chain": "A",
+          "n_residues": 466,
+          "mean_plddt": 23.36,
+          "percent_below_50": 100.0,
+          "percent_ge_70": 0.0
+        },
+        "SRL_n_terminal_window_mature_1_53": {
+          "chain": "A",
+          "n_residues": 53,
+          "mean_plddt": 33.63,
+          "percent_below_50": 100.0,
+          "percent_ge_70": 0.0
+        },
+        "SRL_frameshift_tail_mature_451_466": {
+          "chain": "A",
+          "n_residues": 16,
+          "mean_plddt": 19.88,
+          "percent_below_50": 100.0,
+          "percent_ge_70": 0.0
+        },
+        "SERCA2a_whole_chain_1_997": {
+          "chain": "B",
+          "n_residues": 997,
+          "mean_plddt": 83.74,
+          "percent_below_50": 2.21,
+          "percent_ge_70": 91.07
+        }
+      }
     }
   ]
 }

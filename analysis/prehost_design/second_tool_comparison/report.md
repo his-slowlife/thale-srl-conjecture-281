@@ -155,3 +155,29 @@ Positive correlation means higher-ranked repo candidates (smaller `algorithmic_s
 - `comparison_summary.json`, `spacer_level_comparison.csv`, `top_pegrna_consensus.csv`, `primedesign_lead_ngrnas.csv` — structured comparison outputs
 - `raw_outputs/primedesign/` & `raw_outputs/pridict2/` — unmodified raw CSV/log outputs from both tools
 - `report.md` — this report
+
+## 7. Short-RTT (13–24 nt) Inventory & Donor-Compatibility Checklist
+
+Compiled reproducibly from the committed PRIDICT2.0 raw outputs (`raw_outputs/pridict2/*.csv.gz`), exhaustive GRCh38 off-target table (`offtarget_new_candidates/candidate_offtarget_summary.csv`), and lead PrimeDesign ngRNAs via [`build_short_rtt_inventory.py`](build_short_rtt_inventory.py) → [`short_rtt_inventory.csv`](short_rtt_inventory.csv) (**495 rows**; PBS `{10, 12, 13, 14, 15}` nt, RTT `13–24` nt, top 3 consensus spacers, both directions plus left-aligned homopolymer sensitivity).
+
+| Direction | Genomic Spacer (5′→3′) | Rows (RTT range) | Best PRIDICT2.0 HEK293T (PBS, RTT) | Best PRIDICT2.0 K562 (PBS, RTT) | `rs76859811` Overlap (`chr16:4206753`) | Notable GRCh38 Off-Targets (NGG ≤2 mm or seed-exact 3 mm) |
+|---|---|---|---:|---:|---|---|
+| `INS→DEL` (right-aligned) | `AGCCCGAGGAGGGACATCAG` | 45 (`13–21`) | **67.669** (`10, 17`) | **17.645** (`15, 13`) | 45/45 (100%) | 0 NGG ≤2 mm; 1 seed-exact 3 mm: `chr13:59128596` (`ENSG00000288015`) |
+| `INS→DEL` (right-aligned) | `GGAGCCCGAGGAGGGACATC` | 55 (`13–23`) | **77.177** (`15, 19`) | **15.569** (`13, 18`) | 55/55 (100%) | 2 non-seed 2 mm: `chr3:123378569` (`ADCY5`), `chr4:10064132` (`SLC2A9-AS1`); 0 seed-exact |
+| `INS→DEL` (right-aligned) | `GAGCCCGAGGAGGGACATCA` | 50 (`13–22`) | **73.551** (`15, 18`) | **14.861** (`14, 17`) | 50/50 (100%) | 1 2-mm: `chr11:36114255` (`LDLRAD3`); 1 seed-exact 3 mm: `chr7:128240999` (`ENSG00000289434`) |
+| `INS→DEL` (left-aligned) | `AGCCCGAGGAGGGACATCAG` | 60 (`13–24`) | **68.371** (`10, 17`) | **13.483** (`15, 16`) | 60/60 (100%) | Same as above |
+| `INS→DEL` (left-aligned) | `GGAGCCCGAGGAGGGACATC` | 60 (`13–24`) | **76.203** (`14, 19`) | **12.059** (`13, 18`) | 60/60 (100%) | Same as above |
+| `INS→DEL` (left-aligned) | `GAGCCCGAGGAGGGACATCA` | 60 (`13–24`) | **71.801** (`15, 19`) | **11.184** (`14, 17`) | 60/60 (100%) | Same as above |
+| `DEL→INS` | `AGCCCGAGGAGGGACATCAG` | 50 (`13–22`) | **67.563** (`10, 17`) | **34.750** (`10, 14`) | 50/50 (100%) | Same as above |
+| `DEL→INS` | `GGAGCCCGAGGAGGGACATC` | 60 (`13–24`) | **74.505** (`15, 19`) | **32.567** (`12, 16`) | 60/60 (100%) | Same as above |
+| `DEL→INS` | `GAGCCCGAGGAGGGACATCA` | 55 (`13–23`) | **68.703** (`15, 18`) | **31.919** (`14, 15`) | 55/55 (100%) | Same as above |
+
+**Recommended paired PE3 / PE3b ngRNAs (all screened in `offtarget_new_candidates/`):**
+- `TCCCCCTGATGTCCCTCCTC` (PE3b; 0 NGG ≤2 mm, 0 seed-exact 3 mm)
+- `ACTCTGTATTCAATTCCTCC` (PE3 +56/+57; 0 NGG ≤2 mm, 1 seed-exact 3 mm at `chrX:12922423`, `TLR8`)
+- `CCCCTACACACAAGACTTCC` (PE3 −75/−76; 0 NGG ≤2 mm, 1 seed-exact 3 mm at `chr11:128039798`, intergenic)
+
+**Donor-compatibility checklist (UNRUN — mandatory before oligo synthesis):**
+1. **Every single short-RTT candidate (`495/495`) spans `rs76859811` (`chr16:4206753`, C/A, MAF 0.1574).** Genotyping and phasing donor hiPSC lines at `rs58255304` and `rs76859811` is **unrun** and mandatory before ordering RTTs.
+2. **Assay primer SNP screening is unrun on actual donor lines:** confirm reference-match (or redesign) at `rs2052326764` (`4206917`), `rs9932288` (`4207029`), `rs527672233` (`4207040`), and `rs146761878` (`4204549`) per [`../../donor_haplotype_screening/donor_haplotype_report.md`](../../donor_haplotype_screening/donor_haplotype_report.md).
+3. **No wet-lab editing or cellular off-target validation** (GUIDE-seq / CIRCLE-seq / targeted amplicon sequencing) has been run.

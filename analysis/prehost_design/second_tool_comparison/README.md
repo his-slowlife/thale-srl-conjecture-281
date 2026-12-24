@@ -36,6 +36,10 @@ Raw CSV/TSV outputs are committed gzip-compressed to keep files small. `environm
 
 Not committed: the compiled exhaustive_grch38_scan binary (source offtarget_new_candidates/exhaustive_grch38_scan.c is committed) and scratch inspection scripts.
 
+## Short-RTT (13–24 nt) inventory extension
+
+- [`short_rtt_inventory.csv`](short_rtt_inventory.csv) (rebuilt by [`build_short_rtt_inventory.py`](build_short_rtt_inventory.py)) compiles **495** PRIDICT2.0-scored short-RTT (`13–24` nt; PBS `{10, 12, 13, 14, 15}` nt) pegRNA designs for the top 3 consensus spacers (`AGCCCGAGGAGGGACATCAG`, `GGAGCCCGAGGAGGGACATC`, `GAGCCCGAGGAGGGACATCA`) across both directions and homopolymer alignments, annotated with `rs76859811` overlap (`495/495`), GRCh38 off-target summaries, and recommended paired ngRNAs. Real donor hiPSC genotyping/phasing remains **unrun**.
+
 ## Caveats that remain open
 
 - Donor hiPSC genotyping and phasing at `rs76859811` (and `rs58255304`) are mandatory before ordering RTTs: every top-ranked RTT spans `rs76859811`.

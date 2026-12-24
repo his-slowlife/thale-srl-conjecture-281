@@ -597,6 +597,76 @@ def main():
     assert not broken_links, f"Broken relative Markdown links: {broken_links}"
     print(f"PASS {checked_links} relative Markdown links resolve")
 
+    # AlphaFold Server run integrity (offline check of committed AF3 artifacts).
+    af3_dir = ROOT / "analysis" / "proteoform_biophysics" / "alphafold_server_run"
+    assert (af3_dir / "terms_of_use.md").is_file(), "Missing AF3 terms_of_use.md"
+    af3_summary = json.loads((af3_dir / "run_summary.json").read_text(encoding="utf-8"))
+    expected_af3_jobs = {
+        "SRL_857_mature_monomer": [837],
+        "SRL_486_mature_monomer": [466],
+        "SRL_932_mature_monomer": [912],
+        "SRL_473_mature_monomer": [453],
+        "SRL_932_mature_plus_SERCA2a": [912, 997],
+        "SRL_473_mature_plus_SERCA2a": [453, 997],
+        "SRL_857_mature_plus_SERCA2a": [837, 997],
+        "SRL_486_mature_plus_SERCA2a": [466, 997],
+    }
+    assert len(af3_summary["jobs"]) == 8
+    import gzip as _gzip
+    import csv as _csv
+    import io as _io
+    with _gzip.open(af3_dir / "per_residue_plddt_rank0.csv.gz", "rt", encoding="utf-8") as fh:
+        plddt_map = {
+            (row["job"], row["chain"], int(row["residue_index"])): float(row["plddt"])
+            for row in _csv.DictReader(fh)
+        }
+    assert len(plddt_map) == 9324, f"Expected 9324 AF3 C-alpha residues, got {len(plddt_map)}"
+    def _parse_mmcif_ca(cif_text: str) -> dict:
+        lines = cif_text.splitlines()
+        cols, in_loop, out = [], False, {}
+        i, n = 0, len(lines)
+        while i < n:
+            s = lines[i].strip()
+            if s == "loop_":
+                j, c = i + 1, []
+                while j < n and lines[j].strip().startswith("_"):
+                    c.append(lines[j].strip().split()[0])
+                    j += 1
+                if c and c[0].startswith("_atom_site."):
+                    cols, in_loop, i = c, True, j
+                    ig, ia = cols.index("_atom_site.group_PDB"), cols.index("_atom_site.label_atom_id")
+                    ic, iseq, ib = cols.index("_atom_site.label_asym_id"), cols.index("_atom_site.label_seq_id"), cols.index("_atom_site.B_iso_or_equiv")
+                    continue
+            if in_loop:
+                if not s or s.startswith(("#", "loop_", "_", "data_")):
+                    in_loop = False
+                    continue
+                p = s.split()
+                if len(p) >= len(cols) and p[ig] == "ATOM" and p[ia] == "CA":
+                    out[(p[ic], int(p[iseq]))] = float(p[ib])
+            i += 1
+        return out
+    for jentry in af3_summary["jobs"]:
+        jname = jentry["name"]
+        assert jname in expected_af3_jobs
+        assert jentry["chain_lengths"] == expected_af3_jobs[jname]
+        assert (af3_dir / "job_requests" / f"{jname}.json").is_file()
+        cif_path = af3_dir / "models_rank0" / f"{jname}_model_0.cif.gz"
+        assert cif_path.is_file()
+        for sidx in range(5):
+            sc_path = af3_dir / "summary_confidences" / f"{jname}_{sidx}.json"
+            assert sc_path.is_file()
+            sc = json.loads(sc_path.read_text(encoding="utf-8"))
+            m = jentry["all_samples"][sidx]
+            for key in ("ptm", "iptm", "ranking_score", "fraction_disordered", "has_clash", "chain_pair_iptm", "chain_pair_pae_min"):
+                assert m[key] == sc.get(key), f"AF3 mismatch {jname}_{sidx}.{key}"
+        with _gzip.open(cif_path, "rt", encoding="utf-8") as fh:
+            ca = _parse_mmcif_ca(fh.read())
+        assert len(ca) == sum(expected_af3_jobs[jname])
+        for (ch, ridx), bval in ca.items():
+            assert abs(plddt_map[(jname, ch, ridx)] - bval) < 1e-6, f"pLDDT mismatch {jname} {ch}:{ridx}"
+    print("PASS AlphaFold Server run integrity (8 jobs, 40 confidences, 9,324 mmCIF C-alpha pLDDTs)")
+
     print("\nAll consistency checks passed.")
 
 
