@@ -87,6 +87,22 @@ The generator writes both SVGs **and** `analysis/figures/provenance.json` in one
 
 The committed SVGs were produced with local static Cormorant Garamond 400/700 instances, recorded in the manifest's `font` field. **Those static instance files are not redistributed in this repository.** The variable TTF and WOFF2 subsets in `docs/assets/fonts/` serve the documentation track and are not the static Regular/Bold inputs expected by `--font-dir`. In the SVGs, `svg.fonttype: none` keeps text as text rather than paths, so the committed files reference the family by name. Without `--font-dir` the generator falls back to the Matplotlib serif family and produces different bytes and a different `font` field. Byte-identical regeneration therefore requires the same static font instances and the pinned Matplotlib version; the committed manifest remains verifiable by checksum regardless.
 
+## Pre-host design and audit packages
+
+Seven packages were added after the modular plan replaced the v1.2 narrative. The first four are rebuilt or hash-checked in CI; the last three are not, so a committed output that stops matching its code fails nothing.
+
+| Package | What it is | In CI |
+|---|---|---|
+| [`prehost_design/`](prehost_design/) | Executable RNA and proteomics design packs, transcriptome and genome BLAST specificity screens, synthetic LC-MS robustness benchmark, full-haplotype editing reconstruction, and the [genome-wide pegRNA off-target screen](prehost_design/editing/offtarget/editing_offtarget_report.md) | rebuilt, with BLAST and R outputs hash-checked only |
+| [`statistical_validation/`](statistical_validation/) | Executed R/lmerTest/pbkrtest checks: single-fixture baseline and [expanded Kenward–Roger calibration](statistical_validation/expanded_validation_report.md) | hash-checked; R is not rerun |
+| [`donor_haplotype_screening/`](donor_haplotype_screening/donor_haplotype_report.md) | Local haplotype, LD and primer/pegRNA variant-overlap screen, plus a genotyping checklist for public hiPSC lines. No donor line is genotyped here | hash-checked |
+| [`binder_structural_triage/`](binder_structural_triage/binder_structural_triage_report.md) | Optional AlphaFold DB accessibility triage of the 144 SRL-857 junction windows. No 857 structure or affinity claim | hash-checked |
+| [`public_evidence/`](public_evidence/public_evidence_report.md) | What open proteomics atlases, population frequencies and archaic hominin genomes already show for `rs58255304`. Not the same thing as [`evidence_audit/`](evidence_audit/), which audits the conjecture's own claims | no |
+| [`phenotype_qtl_audit/`](phenotype_qtl_audit/phenotype_qtl_report.md) | Phenotype and QTL audit of `rs58255304` and LD proxy `rs9924822` over GTEx v10, Open Targets, the GWAS Catalog, FinnGen R13, ClinVar and 1000 Genomes | no |
+| [`proteoform_biophysics/`](proteoform_biophysics/README.md) | Physicochemical and Ca²⁺-buffering profile of the four products, AlphaFold DB v6 context, disorder prediction, ortholog conservation, and the web export | no |
+
+Each of the three ungated packages ships its own committed snapshots and a rebuild script, so none of them needs the network. `phenotype_qtl_audit/` has been rerun from this repository: its tables, summary JSON and Markdown report reproduce exactly, while its PNG and SVG bytes depend on the local Matplotlib version and available fonts in the same way `analysis/figures/` does. `proteoform_biophysics/` additionally needs Biopython and `metapredict` v3.1.1, which pulls in PyTorch, so it carries heavier dependencies than `analysis/requirements.txt` and has not been rerun here.
+
 ## Consistency tests
 
 ```bash
@@ -96,7 +112,7 @@ python3 analysis/consistency_tests.py --word /path/to/protocol.docx
 
 These run in CI on every push and pull request via [`.github/workflows/consistency.yml`](../.github/workflows/consistency.yml).
 
-The tests cover checksum manifests, YAML/FASTA product lengths, design arithmetic, independent variant locks, diagnostic-peptide positions, original power summaries, completed calibration-v2 outputs, exploratory splice outputs, evidence-audit source checksums and causal-claim limits, the pre-host design outputs, the absence of git merge-conflict markers in tracked text files, resolution of relative links in Markdown files, and an actual hierarchical mixed-model fit. CI also rebuilds the pre-host design package with [`check_rebuild.py`](prehost_design/check_rebuild.py), which runs `run_all --skip-r` and requires every regenerated code, source and output hash to match the committed provenance. The committed reference-wide BLAST results and the committed R fixture output are reused by that rebuild, so BLAST and R/lmerTest are not rerun in CI and those outputs are hash-checked only. The optional DOCX mode checks the frozen document against its original key values, not later supplementary additions.
+The tests cover checksum manifests, YAML/FASTA product lengths, design arithmetic, independent variant locks, diagnostic-peptide positions, original power summaries, completed calibration-v2 outputs, exploratory splice outputs, evidence-audit source checksums and causal-claim limits, the pre-host design outputs, the absence of git merge-conflict markers in tracked text files, resolution of relative links in Markdown files, and an actual hierarchical mixed-model fit. CI also rebuilds the pre-host design package with [`check_rebuild.py`](prehost_design/check_rebuild.py), which runs `run_all --skip-r` and requires every regenerated code, source and output hash to match the committed provenance. The committed reference-wide BLAST results and the committed R fixture output are reused by that rebuild, so BLAST and R/lmerTest are not rerun in CI and those outputs are hash-checked only. The optional DOCX mode checks an external copy of the protocol against its original key values, not later supplementary additions; no DOCX is committed here, so it runs only when a path is supplied by hand.
 
 ## Public-data analysis rules
 
