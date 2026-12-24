@@ -162,7 +162,7 @@ A proteoform shift in a human cell is not a whole-gene knockout, not an aging mo
 
 ## Data and provenance
 
-Six public sources underpin the computational package: gnomAD v4.1.1, Open Targets Platform 26.09, the GWAS Catalog, the primary supplements of Young et al. 2022 and Suhre et al. 2025, SRA RunInfo, and the Snaptron `srav3h` junction index over public SRA. Every derived output carries a SHA-256 digest; every digest is enforced in continuous integration. Dynamic sources are dated, and a changed value becomes a new dated analysis rather than a silent replacement.
+The core evidence audit uses gnomAD v4.1.1, Open Targets Platform 26.09, the GWAS Catalog, the primary supplements of Young et al. 2022 and Suhre et al. 2025, SRA RunInfo, and the Snaptron `srav3h` junction index over public SRA. The pre-host design package separately locks Ensembl/NCBI sequence records, a reviewed UniProt proteome, GENCODE v47 transcripts and the Ensembl 113 GRCh38 primary assembly for design and specificity screens. Derived outputs carry SHA-256 digests and dynamic sources are dated; a changed value becomes a new dated analysis rather than a silent replacement.
 
 The repository is public: [`his-slowlife/thale-srl-conjecture-281`](https://github.com/his-slowlife/thale-srl-conjecture-281).
 

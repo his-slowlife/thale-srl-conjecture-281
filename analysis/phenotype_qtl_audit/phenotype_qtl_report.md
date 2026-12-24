@@ -1,6 +1,6 @@
 # SRL phenotype and QTL audit: rs58255304 and LD proxy rs9924822
 
-Offline, deterministic rebuild: `/workspace/.venv-thale-srl/bin/python analysis/phenotype_qtl_audit/run_phenotype_qtl_audit.py`. All numbers below are read from primary snapshots in [`snapshots/`](snapshots/) (URL, UTC fetch time and SHA-256 per file in [`snapshot_manifest.csv`](snapshot_manifest.csv)). This audit is isolated from `analysis/public_evidence/`, `analysis/prehost_design/` and PREREG v1.2.
+Offline, deterministic rebuild: `python3 analysis/phenotype_qtl_audit/run_phenotype_qtl_audit.py`. All numbers below are read from primary snapshots in [`snapshots/`](snapshots/) (URL, UTC fetch time and SHA-256 per file in [`snapshot_manifest.csv`](snapshot_manifest.csv)). This audit is isolated from `analysis/public_evidence/`, `analysis/prehost_design/` and PREREG v1.2.
 
 ## 0. Allele orientation (used for every effect below)
 
