@@ -254,6 +254,14 @@ def plddt_stats(arr: np.ndarray) -> dict:
     }
 
 
+# AlphaFold Server accepts at most ONE seed per job: a job carrying several is
+# rejected client-side before submission, whether the seeds are integers or
+# strings. Verified against the live service on 2026-12-24 by uploading six
+# variants of one job; only the two three-seed variants failed. The service
+# returns five diffusion samples per job, so five models, not fifteen.
+AF_SERVER_MODEL_SEEDS = ["1"]
+
+
 def write_alphafold_server_jobs(seqs: Dict[str, str], serca_seq: str) -> List[str]:
     AF_JOB_DIR.mkdir(parents=True, exist_ok=True)
     written: List[str] = []
@@ -264,7 +272,7 @@ def write_alphafold_server_jobs(seqs: Dict[str, str], serca_seq: str) -> List[st
         mature_seq = seqs[name][SIGNAL_PEPTIDE_END:]
         monomer_jobs.append({
             "name": f"{name}_mature_monomer",
-            "modelSeeds": [1, 2, 3],
+            "modelSeeds": AF_SERVER_MODEL_SEEDS,
             "sequences": [
                 {"proteinChain": {"sequence": mature_seq, "count": 1}}
             ],
@@ -281,7 +289,7 @@ def write_alphafold_server_jobs(seqs: Dict[str, str], serca_seq: str) -> List[st
         mature_seq = seqs[name][SIGNAL_PEPTIDE_END:]
         complex_jobs.append({
             "name": f"{name}_mature_plus_SERCA2a",
-            "modelSeeds": [1, 2, 3],
+            "modelSeeds": AF_SERVER_MODEL_SEEDS,
             "sequences": [
                 {"proteinChain": {"sequence": mature_seq, "count": 1}},
                 {"proteinChain": {"sequence": serca_seq, "count": 1}},

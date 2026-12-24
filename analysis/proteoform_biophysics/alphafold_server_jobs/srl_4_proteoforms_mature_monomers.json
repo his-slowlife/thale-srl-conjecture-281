@@ -2,9 +2,7 @@
   {
     "name": "SRL_932_mature_monomer",
     "modelSeeds": [
-      1,
-      2,
-      3
+      "1"
     ],
     "sequences": [
       {
@@ -20,9 +18,7 @@
   {
     "name": "SRL_857_mature_monomer",
     "modelSeeds": [
-      1,
-      2,
-      3
+      "1"
     ],
     "sequences": [
       {
@@ -38,9 +34,7 @@
   {
     "name": "SRL_486_mature_monomer",
     "modelSeeds": [
-      1,
-      2,
-      3
+      "1"
     ],
     "sequences": [
       {
@@ -56,9 +50,7 @@
   {
     "name": "SRL_473_mature_monomer",
     "modelSeeds": [
-      1,
-      2,
-      3
+      "1"
     ],
     "sequences": [
       {
