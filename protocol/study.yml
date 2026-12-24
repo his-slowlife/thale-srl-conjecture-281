@@ -54,7 +54,7 @@ products:
 
 hypotheses:
   H1: "INS/INS reduces full-exon long-form SRL RNA and increases upstream splice-site use relative to DEL/DEL"
-  H2: "INS/INS reduces orthogonally confirmed full-length long sarcalumenin and increases the directly detected shortened proteoform"
+  H2: "INS/INS reduces orthogonally confirmed full-length long sarcalumenin and increases the directly detected shortened proteoform (the directly detected 857-aa fraction in archived v1.2)"
   H3: "Chronic tachycardic stress reveals reduced SERCA2a stability and impaired SERCA-dependent calcium reuptake in INS/INS"
   H4: "Matched, SR-localized, stable full-length rescue exceeds shortened-proteoform rescue"
 
@@ -136,6 +136,7 @@ conditions:
 
 primary_endpoint:
   name: "Orthogonally confirmed full-length long SRL abundance normalized to total SRL"
+  name_provenance: "Historical label retained unchanged until prospective approval; present in protocol/study.yml since 678e4bc and in this wording since v1.1 (61190e5). The phrase normalized to total SRL does not appear in archived v1.2. The owner-selected prospective baseline readout is recorded under operational_clarifications."
   contrast: "INS/INS versus DEL/DEL under basal conditions using the equal-weight background estimand"
   sequence_evidence: "Two sequence-specific peptide readouts: AEEPEEGHQGR and ESPIIVAQEETEDANEEAPLR; two peptides from one digest are not independent methods"
   integrity_evidence: "Separate immunopurification and intact, top-down, middle-down, or equivalently validated size-resolved analysis"
@@ -168,6 +169,7 @@ analysis:
   multiplicity:
     primary: "single endpoint; no adjustment"
     molecular_secondary_family: "857 fraction, 486 product, and registered RNA outcomes; Holm procedure"
+    prospective_key_secondary_note: "Under the owner-selected prospective H2 baseline (operational_clarifications), the key secondary is the within-long-form ratio 932/(932+857), with 857/(932+857) reported alongside; pending PI and Stage 0 sign-off"
     mechanistic_family: "SERCA2a abundance, half-life, calcium decay, SR calcium, genotype-by-stress; Holm procedure"
     rescue_family: "registered molecular and functional rescue contrasts; Holm procedure"
   confidence_rule: "Refutation requires the interval to exclude the minimum effect; non-significance alone is insufficient"
@@ -237,7 +239,7 @@ prehost_design:
   status: "computational_design_and_synthetic_validation_no_laboratory_results"
   modules: ["two-route RNA assay candidates and reference-wide BLAST specificity", "proteomics RFQ specifications and mass manifest", "matched-model and model-mismatch LC-MS benchmarks", "GRCh38 editing inventory with full-haplotype reconstruction", "sequence-based binder triage"]
   r_validation: "analysis/statistical_validation/validation_summary.json"
-  limits: "Reference-wide RNA sequence screens are not laboratory specificity; a computational first-pass genome-wide GRCh38 BLAST off-target and ViennaRNA secondary-structure screen has been completed, but cellular off-target testing and comparison with an independent prime-editing design tool remain unrun; no structural model, binding claim or laboratory performance result"
+  limits: "Reference-wide RNA sequence screens are not laboratory specificity; a computational first-pass genome-wide GRCh38 BLAST off-target and ViennaRNA secondary-structure screen has been completed, and an independent second-tool comparison (PrimeDesign and PRIDICT2.0) plus a GRCh38 blastn-short and exhaustive off-target screen of the new PrimeDesign PE3/PE3b ngRNAs and four distant PrimeDesign spacers have since been completed in silico (analysis/prehost_design/second_tool_comparison/), but cellular off-target testing, laboratory editing efficiency, and donor hiPSC genotyping and phasing remain unrun; no structural model, binding claim or laboratory performance result"
   rule: "Design candidates and synthetic tests support preparation only and do not activate H1-H4 or replace pilot experiments"
 
 statistical_addendum:
@@ -265,6 +267,13 @@ grant_stage_gate:
 
 operational_clarifications:
   status: "proposed_not_active_pending_prospective_approval_no_prereg_change"
+  prospective_baseline_status: "proposed_owner_selected_pending_pi_and_stage0"
+  prospective_baseline_addendum: "protocol/h2_primary_estimand_addendum_v1_0.md"
+  prospective_baseline_selection: "On 2026-12-24 Sergio (project owner) selected the single-primary baseline below as the pre-host working baseline; pending host-lab PI, proteomics-facility and independent-biostatistician approval and Stage 0 932 LoQ and SR-enrichment recovery validation; not PI signed off and not a confirmatory lock"
+  prospective_baseline_primary: "Absolute intact SRL-932: fmol_SRL_932 / microgram total protein in the same assayed SR-enriched fraction, with haplotype-matched calibrators and a separate intact or size-resolved intactness check"
+  prospective_baseline_key_secondary: "Within-long-form 932/(932+857); 857/(932+857) reported alongside for continuity; full mechanistic H2 support under archived v1.2 line 130 still requires direct 857-aa evidence"
+  prospective_baseline_sensitivity: "932/(932+857+486+473) only if 473 and 486 are independently quantified; cTnT cardiomyocyte-abundance adjustment"
+  prospective_baseline_prohibited: "total SRL minus 932, and any post hoc choice among readouts"
   protein_denominator: "Absolute 932-aa normalization, within-long-form 932/(932+857), and 473-containing ratios are distinct; total SRL requires an approved operational definition before unblinding"
   proposed_primary_readout: "Absolute 932-aa amount in fmol per microgram total protein in the assayed SR-enriched fraction, using sequence-matched calibrators; within-long-form 932/(932+857) is key secondary"
   proposed_primary_normalization_formula: "fmol_SRL_932 / microgram_total_protein_in_the_same_assayed_SR_enriched_fraction"

@@ -89,7 +89,7 @@ Run in parallel with host-line onboarding and initial editing design:
 - Direct full-exon and upstream-junction RNA assays, allele-specific RNA analysis where informative, long-read isoform structure, and explicit mapping-bias controls.
 - Independent 932-aa peptide and intact/size-resolved evidence; direct 857-junction detection and 486-aa search. RNA cannot substitute for a failed protein-identity endpoint.
 
-**Protein denominator clarification before activation.** The archived v1.2 phrase “normalized to total SRL” will not be interpreted after seeing results. A prospective assay addendum must lock the operational denominator and any protocol amendment before unblinding. For planning, the panel distinguishes:
+**Protein denominator clarification before activation.** The phrase “normalized to total SRL” in the prior `protocol/study.yml` primary-endpoint name will not be interpreted after seeing results. It does not appear in archived v1.2, whose only use of “total SRL” refers to transcripts. A prospective assay addendum must lock the operational denominator and any protocol amendment before unblinding. For planning, the panel distinguishes:
 
 1. absolute 932-aa abundance normalized to cardiomyocyte/SR markers and total protein;
 2. the within-long-form ratio **932/(932+857)**, measured independently of RNA amount;

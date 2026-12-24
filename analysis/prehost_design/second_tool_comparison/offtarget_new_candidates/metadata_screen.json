@@ -1,0 +1,179 @@
+{
+ "generated_local": "2026-12-24T07:13:23+00:00",
+ "blast_rerun": false,
+ "blast_raw_reused": "/workspace/deliverables/srl_second_pe_tool/offtarget_new_candidates/raw/blastn_short_raw.tsv",
+ "blastn_version": "blastn: 2.16.0+",
+ "blast_parameters": "blastn-short, word_size 7, dust no, soft_masking false, evalue 1000, max_target_seqs 50000, perc_identity 75 (repo build_editing_offtarget.py)",
+ "exhaustive_scanner": {
+  "source": "/workspace/deliverables/srl_second_pe_tool/offtarget_new_candidates/exhaustive_grch38_scan.c",
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "flags": "-O3 -march=native -pthread",
+  "runtime": "wall 11962 ms",
+  "method": "2-bit packed rolling 64-bit windows; PAM (NGG/NAG) checked first; XOR + popcount mismatch count; windows with N in 23-nt protospacer+PAM skipped; both strands; all 195 sequences"
+ },
+ "python": "3.13.5",
+ "n_queries": 27,
+ "queries": [
+  {
+   "query_id": "sp_0_AAGGGACGGGGTTGCTGTTA",
+   "sequence": "AAGGGACGGGGTTGCTGTTA",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_1_AATGCAGCTGCCCAAGGGAC",
+   "sequence": "AATGCAGCTGCCCAAGGGAC",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_2_ACTCTGTATTCAATTCCTCC",
+   "sequence": "ACTCTGTATTCAATTCCTCC",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_3_AGCCCGAGGAGGGACATCAG",
+   "sequence": "AGCCCGAGGAGGGACATCAG",
+   "role": "control_repo_pegRNA_spacer"
+  },
+  {
+   "query_id": "sp_4_AGGGAATTAATTCCTACCCT",
+   "sequence": "AGGGAATTAATTCCTACCCT",
+   "role": "distant_PrimeDesign_spacer_new;lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_5_AGGGAGAATGCAGCTGCCCA",
+   "sequence": "AGGGAGAATGCAGCTGCCCA",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_6_ATCCAGGGTCTCACTGCCCA",
+   "sequence": "ATCCAGGGTCTCACTGCCCA",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_7_ATGCAGCTGCCCAAGGGACG",
+   "sequence": "ATGCAGCTGCCCAAGGGACG",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_8_CAAGGGACGGGGTTGCTGTT",
+   "sequence": "CAAGGGACGGGGTTGCTGTT",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_9_CAGTGAGACCCTGGATATGA",
+   "sequence": "CAGTGAGACCCTGGATATGA",
+   "role": "distant_PrimeDesign_spacer_new"
+  },
+  {
+   "query_id": "sp_10_CCCCTACACACAAGACTTCC",
+   "sequence": "CCCCTACACACAAGACTTCC",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_11_CCCTACACACAAGACTTCCA",
+   "sequence": "CCCTACACACAAGACTTCCA",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_12_CCTACCCTGGGCAACAATGA",
+   "sequence": "CCTACCCTGGGCAACAATGA",
+   "role": "lead_ngRNA_already_screened_in_repo"
+  },
+  {
+   "query_id": "sp_13_CCTCCCCTGATGTCCCTCCT",
+   "sequence": "CCTCCCCTGATGTCCCTCCT",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_14_CTACCCTGGGCAACAATGAT",
+   "sequence": "CTACCCTGGGCAACAATGAT",
+   "role": "lead_ngRNA_already_screened_in_repo"
+  },
+  {
+   "query_id": "sp_15_CTCCCCCTGATGTCCCTCCT",
+   "sequence": "CTCCCCCTGATGTCCCTCCT",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_16_CTCCCCTGATGTCCCTCCTC",
+   "sequence": "CTCCCCTGATGTCCCTCCTC",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_17_CTCCTCTGCCTTCATATCCA",
+   "sequence": "CTCCTCTGCCTTCATATCCA",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_18_GAATGCAGCTGCCCAAGGGA",
+   "sequence": "GAATGCAGCTGCCCAAGGGA",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_19_GACTCTGTATTCAATTCCTC",
+   "sequence": "GACTCTGTATTCAATTCCTC",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_20_GAGCCCGAGGAGGGACATCA",
+   "sequence": "GAGCCCGAGGAGGGACATCA",
+   "role": "control_repo_pegRNA_spacer"
+  },
+  {
+   "query_id": "sp_21_GCTCCTCTGCCTTCATATCC",
+   "sequence": "GCTCCTCTGCCTTCATATCC",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_22_GGAGCCCGAGGAGGGACATC",
+   "sequence": "GGAGCCCGAGGAGGGACATC",
+   "role": "control_repo_pegRNA_spacer"
+  },
+  {
+   "query_id": "sp_23_GGGAGAATGCAGCTGCCCAA",
+   "sequence": "GGGAGAATGCAGCTGCCCAA",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_24_GTCCATGGGCAGTGAGACCC",
+   "sequence": "GTCCATGGGCAGTGAGACCC",
+   "role": "distant_PrimeDesign_spacer_new"
+  },
+  {
+   "query_id": "sp_25_TAGGGAATTAATTCCTACCC",
+   "sequence": "TAGGGAATTAATTCCTACCC",
+   "role": "distant_PrimeDesign_spacer_new;lead_PE3_PE3b_ngRNA_new"
+  },
+  {
+   "query_id": "sp_26_TCCCCCTGATGTCCCTCCTC",
+   "sequence": "TCCCCCTGATGTCCCTCCTC",
+   "role": "lead_PE3_PE3b_ngRNA_new"
+  }
+ ],
+ "reference": {
+  "name": "NCBI GCA_000001405.15_GRCh38_no_alt_analysis_set",
+  "path": "/workspace/srl_grch38_ref/GRCh38_no_alt.fna",
+  "sequences": 195,
+  "fasta_sha256": "9cce8b926416dd96b152deea85188495b75f7ac8d634cc723a017067be8702b7",
+  "gz_sha256": "fb4243ebb014caf27111f24dd62b7ce42160f28581da6f8fcd6cba5977778d02",
+  "locus_chr16_4206300_4207200_matches_repo_fasta": true
+ },
+ "definitions": {
+  "seed": "12 nt PAM-proximal (positions 9-20 of the 20-nt spacer)",
+  "on_target_locus": "chr16:4206600-4206900",
+  "pos_1based": "1-based plus-strand start of the protospacer",
+  "hit_filter": "ungapped, <=3 mismatches, PAM NGG or NAG, no N"
+ },
+ "gene_annotation": "Ensembl REST GET /overlap/region/human/{region}?feature=gene for 95 regions (off-target NGG <=2 mm, NGG 3 mm seed-exact, NAG <=2 mm)",
+ "inputs_sha256": {
+  "/workspace/deliverables/srl_second_pe_tool/offtarget_new_candidates/raw/blastn_short_raw.tsv": "94bb8e3af01cd3fee1501e0422f4c71d6620ae303ec362379401f7a8e7f74348",
+  "/workspace/deliverables/srl_second_pe_tool/offtarget_new_candidates/raw/exhaustive_hits.tsv": "b7fdfcb50eb134f18f909aa37b8caec7f3babc038f8b79d39e61c38ecbbf7b73",
+  "/workspace/deliverables/srl_second_pe_tool/offtarget_new_candidates/exhaustive_grch38_scan.c": "438be85da25555d85cb8f36a3154c7ae8aad1b25d89cfcc83fea44c8b54ab492",
+  "/workspace/deliverables/srl_second_pe_tool/offtarget_new_candidates/summarize_offtarget_screen.py": "3360554d8faf4d833e11223d1cd5feea526a427db41ab3903dcd3f7dd33c6845",
+  "/workspace/deliverables/srl_second_pe_tool/primedesign_lead_ngrnas.csv": "fc7529683c480befe9799096599ec364292f6486eac9bc7f29bcbf42983d4e74",
+  "/workspace/thale-srl-conjecture-281/analysis/prehost_design/build_editing_offtarget.py": "5345537489bac98c8435b59e134918506513fc4ae0085489480584d45777fd82",
+  "/workspace/thale-srl-conjecture-281/analysis/prehost_design/editing/offtarget/editing_spacer_offtargets.csv": "1fd94d8f5a1ab0fe6f36af6145fc70776aca58baae1ed483e064220e1025e917",
+  "/workspace/thale-srl-conjecture-281/analysis/donor_haplotype_screening/overlapping_variants_all.csv": "729f343091581b99f89ce443c900b9e034da41c8b3c0b83f7e50834f74a4af57"
+ },
+ "summarize_runtime_s": 20.7
+}

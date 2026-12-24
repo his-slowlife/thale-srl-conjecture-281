@@ -1,0 +1,91 @@
+{
+  "generated_at_asia_saigon": "2026-12-24T13:26:29+07:00",
+  "purpose": "Independent second-tool comparison for SRL rs58255304 prime-editing pegRNA candidates (computational pre-host check; not wet-lab validation).",
+  "source_repo": {
+    "path": "/workspace/thale-srl-conjecture-281",
+    "git_head": "6cbdf93531a66c956e06c1d9d3137a6dbbe05cd4",
+    "read_only_verified": true,
+    "input_files_sha256": {
+      "grch38_chr16_4206300_4207200.fasta": "c45d4196f93da8f69fc2089755bfc56eb2b8e4155896b7912ed6c9965ad65768",
+      "pegrna_algorithmic_candidates.csv": "00f968ac8a5c7b772379c9da8cb407af3900c4a26cb4a910e8cedd19d5237e11",
+      "editing_spacer_offtargets.csv": "1fd94d8f5a1ab0fe6f36af6145fc70776aca58baae1ed483e064220e1025e917",
+      "editing_offtarget_and_structure.csv": "79993b9f45edd009854c0600d7440cc54bbd77e27d5c6d41bfc6ecf386b16094",
+      "donor_haplotype_summary.json": "36593717e6537cc6a2e07a670f55638c0f008a113678f38fb81ea04776feedc0"
+    }
+  },
+  "target_locus": {
+    "variant": "rs58255304",
+    "hgvs": "NC_000016.10:g.4206759del",
+    "genome_build": "GRCh38",
+    "fasta_region": "chr16:4206300-4207200 (+ strand, 901 nt)",
+    "homopolymer_context_4206754_4206759": "TCCCCC",
+    "flank_nt_each_side": 150,
+    "inputs": {
+      "primedesign_INS_reference_to_DEL": "GAAAAGGGCCTGCCACCCTCTGCCACCTTCTGTCCCTGCCTGTCCCCTACACACAAGACTTCCAGGGAGAATGCAGCTGCCCAAGGGACGGGGTTGCTGTTAGGGAATTAATTCCTACCCTGGGCAACAATGATGGGACTCTCCCTCCCC(-C)TGATGTCCCTCCTCGGGCTCCTCTGCCTTCATATCCAGGGTCTCACTGCCCATGGACTCTGTATTCAATTCCTCCGGGCCAGGCTGGGCCCCTCTGTCCCTGTGACTTGTGGTTCCTGTGGCTTCCGGAAGCTCTGCACCTTCCTGGGGT",
+      "primedesign_DEL_to_INS_reference": "GAAAAGGGCCTGCCACCCTCTGCCACCTTCTGTCCCTGCCTGTCCCCTACACACAAGACTTCCAGGGAGAATGCAGCTGCCCAAGGGACGGGGTTGCTGTTAGGGAATTAATTCCTACCCTGGGCAACAATGATGGGACTCTCCCTCCCC(+C)TGATGTCCCTCCTCGGGCTCCTCTGCCTTCATATCCAGGGTCTCACTGCCCATGGACTCTGTATTCAATTCCTCCGGGCCAGGCTGGGCCCCTCTGTCCCTGTGACTTGTGGTTCCTGTGGCTTCCGGAAGCTCTGCACCTTCCTGGGGT",
+      "pridict2_INS_reference_to_DEL": "GAAAAGGGCCTGCCACCCTCTGCCACCTTCTGTCCCTGCCTGTCCCCTACACACAAGACTTCCAGGGAGAATGCAGCTGCCCAAGGGACGGGGTTGCTGTTAGGGAATTAATTCCTACCCTGGGCAACAATGATGGGACTCTCCCTCCCC(C/-)TGATGTCCCTCCTCGGGCTCCTCTGCCTTCATATCCAGGGTCTCACTGCCCATGGACTCTGTATTCAATTCCTCCGGGCCAGGCTGGGCCCCTCTGTCCCTGTGACTTGTGGTTCCTGTGGCTTCCGGAAGCTCTGCACCTTCCTGGGGT",
+      "pridict2_DEL_to_INS_reference": "GAAAAGGGCCTGCCACCCTCTGCCACCTTCTGTCCCTGCCTGTCCCCTACACACAAGACTTCCAGGGAGAATGCAGCTGCCCAAGGGACGGGGTTGCTGTTAGGGAATTAATTCCTACCCTGGGCAACAATGATGGGACTCTCCCTCCCC(-/C)TGATGTCCCTCCTCGGGCTCCTCTGCCTTCATATCCAGGGTCTCACTGCCCATGGACTCTGTATTCAATTCCTCCGGGCCAGGCTGGGCCCCTCTGTCCCTGTGACTTGTGGTTCCTGTGGCTTCCGGAAGCTCTGCACCTTCCTGGGGT"
+    }
+  },
+  "independent_tools": [
+    {
+      "name": "PrimeDesign",
+      "citation": "Hsu JY, Gr\u00fcnewald J, Szalay R, Shih J, Anzalone AV, Lam KC, Shen MW, Petri K, Liu DR, Joung JK, Pinello L. PrimeDesign software for rapid and simplified design of prime editing guide RNAs. Nature Communications 12, 1034 (2021).",
+      "repo_url": "https://github.com/pinellolab/PrimeDesign",
+      "git_commit": "e4fdb31c81ccd2389dbada11d81101dd8a750b18",
+      "license": "Dual license: AGPL-3.0 free for academic/non-commercial researchers; commercial/for-profit use requires purchasing a license from MIT/MGH (jyhsu@mit.edu, lpinello@mgh.harvard.edu).",
+      "role": "Independent edit-centric pegRNA and PE3/PE3b nicking sgRNA (ngRNA) enumerator.",
+      "cli_modes_run": [
+        "default_run: PBS 10-16 nt, RTT 10-16 nt, ngRNA nicking distance 0-120 nt (defaults), -n_pegrnas 50 -n_ngrnas 20",
+        "matched_grid_run: -pbs 10 12 15 -rtt 10 12 15 20 25 30 40 50 -n_pegrnas 50 -n_ngrnas 20"
+      ],
+      "upstream_quirk_noted": "Passing -nick_dist_min/-nick_dist_max on CLI triggers a TypeError in upstream primedesign.py line 1359 due to nargs='+' returning a list; omitting those flags uses the built-in integer defaults (0 and 120). Also, CSV input requires a header row ('target_name,target_sequence')."
+    },
+    {
+      "name": "PRIDICT2.0",
+      "citation": "Mathis N, Allam A, Kissling L, Marquart KF, Schmidheini L, Solari C, Bal\u00e1zs Z, Krauthammer M, Schwank G. Predicting prime editing efficiency and product purity by deep learning (PRIDICT / PRIDICT2.0). Nature Biotechnology (2023/2024).",
+      "repo_url": "https://github.com/uzh-dqbm-cmi/PRIDICT2",
+      "git_commit": "c133c35e205062e766bf515d1766169167e993b9",
+      "license": "MIT License (Krauthammer Lab & Schwank Lab).",
+      "role": "Published deep-learning pegRNA editing efficiency predictor (5-fold ensemble models for HEK293T and K562).",
+      "cli_modes_run": [
+        "single --use_5folds (CPU, default PBS 7-15 nt, RT overhang 3-19 nt, windowsize_max=25) on SRL_INS_reference_to_DEL, SRL_DEL_to_INS_reference, and SRL_INS_reference_to_DEL_left_aligned (sensitivity check).",
+        "Note: --nicking (DeepSpCas9 TensorFlow module) was not enabled because PE3/PE3b ngRNAs were already enumerated by PrimeDesign and DeepSpCas9 requires legacy TensorFlow 2.13."
+      ],
+      "u6_spacer_convention_note": "PRIDICT2.0 replaces the 5'-most nucleotide of Spacer-Sequence with G for U6 Pol III promoter transcription (e.g., genomic AGCCCGAGGAGGGACATCAG -> U6 GGCCCGAGGAGGGACATCAG). True 20-nt genomic protospacers were extracted directly from wide_initial_target using protospacerlocation_only_initial and verified against Spacer-Sequence[1:]."
+    }
+  ],
+  "runtime_environment": {
+    "os": "Linux-6.12.115+-x86_64-with-glibc2.41",
+    "venv": "/workspace/.venv-pe2",
+    "python": "Python 3.10.22",
+    "packages": {
+      "torch": "2.2.2+cu121",
+      "pandas": "2.1.4",
+      "numpy": "1.26.4",
+      "scipy": "1.12.0",
+      "biopython": "1.81",
+      "primer3-py": "2.0.3",
+      "scikit-learn": "1.4.2"
+    }
+  },
+  "output_files_sha256": {
+    "analysis_stdout.txt": "2bbf4c4946e72a3ce093c3b64570e62952305d53a529e99675d60e9eaa809cf5",
+    "analyze_comparison.py": "17792ff85ee3187959c078d043b04410bcff157cd6f70f0ae561d9af16c75ac3",
+    "build_provenance.py": "af776dc244deee581f7d98a0fbc11c3607eddb903d7213f36fdf83876366c6bc",
+    "comparison_summary.json": "cd0f153532858585b8e63a05e1e66c3b224c1cc6eb1830605fb3928fdb05bf30",
+    "primedesign_lead_ngrnas.csv": "fc7529683c480befe9799096599ec364292f6486eac9bc7f29bcbf42983d4e74",
+    "raw_outputs/pridict2/SRL_DEL_to_INS_reference_pegRNA_Pridict_full.csv": "f0590e8c25e48269a23a255ec10f855193c1dd7cd52ef5fddbc293c0512b6801",
+    "raw_outputs/pridict2/SRL_INS_reference_to_DEL_left_aligned_pegRNA_Pridict_full.csv": "4d5f555519dc0cb1371fd0c3bdfd78d3f9d3cc00e599c406cd1f0798c82d489c",
+    "raw_outputs/pridict2/SRL_INS_reference_to_DEL_pegRNA_Pridict_full.csv": "c4527722fbb8da2e084f717cd90dda230847b2e9025ebee8646093c350c9cea4",
+    "raw_outputs/primedesign/default_run/20261224_06.23.46_PrimeDesign.csv": "6b31afe49341a6c8a3894652dcb280120f8c26e4cd43c03c3d6b1e246b6e63d4",
+    "raw_outputs/primedesign/default_run/PrimeDesign.log": "e296870e1d28cf6f127f7a476bd9ce43cc19da090d1d23d4bae0f00b1467dbc6",
+    "raw_outputs/primedesign/matched_grid_run/20261224_06.23.46_PrimeDesign.csv": "72766db5e40af4a81be98d4cc6d4872d40edaf5f9b0ec8e27fad07d77262a66c",
+    "raw_outputs/primedesign/matched_grid_run/PrimeDesign.log": "553ea7f882d23d73e9abd881a2f4a683a4c55a1fcc607b13f8c438bfac4c3fcd",
+    "raw_outputs/primedesign/srl_rs58255304_inputs.csv": "e432f316355cfc97cdc8be55f001a59fe63922ea85050ca316e78e431f8b95f8",
+    "report.md": "ded81d8f40785c78ff428a64e8a8b0ed3891abb606fa99a6e2cfe653b2b2cd5f",
+    "run_independent_tools.py": "07c87d1c4a8d19e0b3048cb3b7861cae326bca32f5f1b299ca8d7af3c87e24be",
+    "spacer_level_comparison.csv": "ec968817462af13d1515c66dd4e827d79d28ffe54badef580199c446da2213b4",
+    "top_pegrna_consensus.csv": "ba7afd254317f6f286765074baec19c778e05905e9233507b0a2ce170c2813c2"
+  }
+}

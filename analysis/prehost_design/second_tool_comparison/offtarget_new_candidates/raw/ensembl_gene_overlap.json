@@ -1,0 +1,252 @@
+{
+ "chr1|21901699|+": [
+  "HSPG2[protein_coding]"
+ ],
+ "chr1|25279085|+": [
+  "RHD[protein_coding]",
+  "RSRP1[protein_coding]"
+ ],
+ "chr1|25414239|-": [
+  "RHCE[protein_coding]"
+ ],
+ "chr1|73600670|-": [
+  "ENSG00000298086[lncRNA]"
+ ],
+ "chr1|200484773|-": [],
+ "chr1|206517024|-": [
+  "RASSF5[protein_coding]"
+ ],
+ "chr1|228146445|-": [
+  "GUK1[protein_coding]"
+ ],
+ "chr1|228475313|-": [],
+ "chr1|230696000|+": [
+  "AGT[protein_coding]"
+ ],
+ "chr10|31632591|+": [],
+ "chr10|121102718|+": [],
+ "chr10|132243112|-": [
+  "STK32C[protein_coding]"
+ ],
+ "chr11|31730571|+": [
+  "ELP4-AS1[lncRNA]",
+  "ELP4[protein_coding]"
+ ],
+ "chr11|36114255|-": [
+  "LDLRAD3[protein_coding]"
+ ],
+ "chr11|50080204|-": [],
+ "chr11|94043411|-": [
+  "HEPHL1[protein_coding]"
+ ],
+ "chr11|114773042|-": [],
+ "chr11|126592706|-": [
+  "KIRREL3-AS1[lncRNA]",
+  "KIRREL3[protein_coding]"
+ ],
+ "chr11|128039798|+": [],
+ "chr12|53270261|-": [
+  "ESPL1[protein_coding]"
+ ],
+ "chr12|78106787|+": [
+  "NAV3[protein_coding]"
+ ],
+ "chr13|59128596|+": [
+  "ENSG00000288015[lncRNA]"
+ ],
+ "chr14|76664708|+": [
+  "ENSG00000259124[lncRNA]"
+ ],
+ "chr14|85349159|-": [],
+ "chr15|90093051|-": [
+  "IDH2[protein_coding]"
+ ],
+ "chr15|90093052|-": [
+  "IDH2[protein_coding]"
+ ],
+ "chr16|50262173|-": [
+  "ADCY7[protein_coding]"
+ ],
+ "chr16|66258888|-": [
+  "ENSG00000305055[lncRNA]"
+ ],
+ "chr16|87849195|+": [
+  "SLC7A5[protein_coding]"
+ ],
+ "chr16|89571573|-": [],
+ "chr17|17697703|+": [
+  "ENSG00000294573[lncRNA]",
+  "RAI1[protein_coding]"
+ ],
+ "chr17|47702340|-": [
+  "TBKBP1[protein_coding]"
+ ],
+ "chr17|65292422|-": [],
+ "chr17|72115140|-": [
+  "ENSG00000288605[lncRNA]",
+  "SOX9-AS1[lncRNA]"
+ ],
+ "chr17|74858027|-": [
+  "GRIN2C[protein_coding]"
+ ],
+ "chr18|21943936|-": [],
+ "chr18|34745676|-": [
+  "DTNA-AS1[lncRNA]",
+  "DTNA[protein_coding]"
+ ],
+ "chr18|71797389|-": [
+  "ENSG00000299594[lncRNA]"
+ ],
+ "chr18|77443177|+": [
+  "ENSG00000264015[lncRNA]"
+ ],
+ "chr19|7983979|-": [
+  "ELAVL1[protein_coding]"
+ ],
+ "chr19|14102670|+": [
+  "ENSG00000295841[lncRNA]",
+  "PRKACA[protein_coding]"
+ ],
+ "chr2|11356946|-": [],
+ "chr2|20421772|+": [
+  "ENSG00000303360[lncRNA]"
+ ],
+ "chr2|29758484|+": [
+  "ALK[protein_coding]"
+ ],
+ "chr2|43034575|+": [
+  "LINC01819[lncRNA]",
+  "LINC02580[lncRNA]"
+ ],
+ "chr2|129263812|+": [
+  "LINC01854[lncRNA]"
+ ],
+ "chr20|36150824|+": [
+  "EPB41L1-AS1[lncRNA]",
+  "EPB41L1[protein_coding]"
+ ],
+ "chr20|46938950|+": [
+  "EYA2[protein_coding]"
+ ],
+ "chr3|6144937|-": [
+  "ENSG00000229642[lncRNA]"
+ ],
+ "chr3|13638863|-": [],
+ "chr3|43257515|+": [
+  "ENSG00000301412[lncRNA]"
+ ],
+ "chr3|59383593|-": [
+  "CFAP20DC-DT[lncRNA]",
+  "ENSG00000243903[lncRNA]"
+ ],
+ "chr3|115696863|-": [
+  "ENSG00000289153[lncRNA]",
+  "GAP43[protein_coding]"
+ ],
+ "chr3|123378569|-": [
+  "ADCY5[protein_coding]"
+ ],
+ "chr3|153091275|+": [],
+ "chr3|159794826|+": [
+  "IQCJ-SCHIP1[protein_coding]",
+  "SCHIP1[protein_coding]"
+ ],
+ "chr4|10064132|-": [
+  "SLC2A9-AS1[lncRNA]"
+ ],
+ "chr4|183297971|-": [
+  "WWC2[protein_coding]"
+ ],
+ "chr5|541840|+": [],
+ "chr5|85250063|-": [],
+ "chr5|95536085|+": [
+  "SKIC3[protein_coding]"
+ ],
+ "chr5|154823585|+": [
+  "FAXDC2[protein_coding]"
+ ],
+ "chr5|173550961|+": [],
+ "chr6|31640386|+": [
+  "BAG6[protein_coding]"
+ ],
+ "chr6|109443732|-": [
+  "SMPD2[protein_coding]"
+ ],
+ "chr6|136162921|-": [
+  "PDE7B-AS1[lncRNA]",
+  "PDE7B[protein_coding]"
+ ],
+ "chr6|146029819|-": [
+  "GRM1[protein_coding]"
+ ],
+ "chr6|148716246|-": [],
+ "chr6|152713596|-": [
+  "MYCT1[protein_coding]"
+ ],
+ "chr6|157700182|-": [],
+ "chr7|56834609|-": [
+  "ENSG00000279072[lncRNA]"
+ ],
+ "chr7|63742370|+": [],
+ "chr7|65836535|+": [],
+ "chr7|74435285|+": [],
+ "chr7|90866487|+": [
+  "CDK14[protein_coding]"
+ ],
+ "chr7|128240999|+": [
+  "ENSG00000289434[lncRNA]"
+ ],
+ "chr7|158375118|+": [
+  "PTPRN2[protein_coding]"
+ ],
+ "chr8|24731759|+": [
+  "ADAM7-AS1[lncRNA]"
+ ],
+ "chr8|29046783|+": [
+  "HMBOX1[protein_coding]"
+ ],
+ "chr8|58629982|-": [
+  "NSMAF[protein_coding]"
+ ],
+ "chr8|78844325|-": [
+  "MITA1[lncRNA]"
+ ],
+ "chr8|93877861|-": [
+  "PDP1[protein_coding]"
+ ],
+ "chr8|139745161|-": [
+  "TRAPPC9[protein_coding]"
+ ],
+ "chr8|142193928|-": [
+  "ENSG00000287332[lncRNA]",
+  "ENSG00000289338[lncRNA]"
+ ],
+ "chr8|143226174|+": [
+  "ENSG00000299497[lncRNA]"
+ ],
+ "chr9|114030585|-": [
+  "ZNF618[protein_coding]"
+ ],
+ "chr9|114030586|-": [
+  "ZNF618[protein_coding]"
+ ],
+ "chr9|116030927|+": [
+  "ENSG00000308189[lncRNA]",
+  "ENSG00000308256[lncRNA]"
+ ],
+ "chr9|128124414|-": [
+  "PTGES2[protein_coding]"
+ ],
+ "chrX|12922423|+": [
+  "TLR8[protein_coding]"
+ ],
+ "chrX|88006882|-": [],
+ "chrX|91600276|-": [],
+ "chrX|135545909|-": [
+  "INTS6L[protein_coding]"
+ ],
+ "chrY|4841516|-": [],
+ "chrY|20467487|+": [
+  "TTTY10[lncRNA]"
+ ]
+}
