@@ -1,3 +1,5 @@
+> **Superseded / archived draft (pre-PR #14 / v2.0-pre-host).** Do not publish directly; see root `README.md` and the latest website patch.
+
 # Update Draft for https://thale.health/experiment/
 
 *Tone: calm, plain, understated, zero hype — matching the existing page. All numbers are verified directly from `analysis/proteoform_biophysics/web_export/experiment_page_metrics.json`.*

@@ -2,7 +2,7 @@
 
 ## A pre-host experimental test of whether a common human frameshift reduces and shortens long-form sarcalumenin
 
-*Overview of completed work and remaining path · 20 December 2026*
+*Overview of completed work and remaining path · Snapshot `v2.2.0-pre-host` · 24 December 2026*
 *Object under test: [Conjecture 281, Genome Gazing](https://conjectures.claude.com/genome-gazing/281), published by Anthropic, 17 December 2026*
 
 ---
@@ -116,6 +116,8 @@ The 165 reconstructed pegRNA candidates reduce to 10 unique 20-nucleotide spacer
 
 That does not make it clean, and the report says so. Its single three-mismatch NGG hit is seed-exact, inside a lncRNA on chromosome 13, so every candidate built on that spacer carries the flag. **Of all 165 candidates, none has zero triage flags.** All 165 also show the primer binding site pairing back to the spacer in the unbound fold, which argues for epegRNA 3′ motifs and empirical PBS-length titration rather than for trusting a minimum-free-energy structure.
 
+An independent two-tool cross-check (**PRIDICT2.0** 5-fold ensemble, MIT; **PrimeDesign**, AGPL-3.0 academic / MIT-MGH commercial) reproduced 100% of spacer discovery, surfaced a strong second minus-strand spacer (`GGAGCCCGAGGAGGGACATC`, HEK293T #1 with 0 seed-exact NGG off-targets), and showed efficiency peaking at **short RTTs of 13–24 nt** (`short_rtt_inventory.csv`, 495 rows; 495/495 span `rs76859811`, making donor phasing mandatory). Exhaustive GRCh38 off-target screening of all newly proposed spacers and PE3/PE3b ngRNAs prioritized `TCCCCCTGATGTCCCTCCTC` (PE3b, DEL→INS), `ACTCTGTATTCAATTCCTCC` (+70), and `CCCCTACACACAAGACTTCC` (−92/−93), while catching an exhaustive-only 2-mm NGG hit (`chr9:114030585`, `ZNF618`) on `CCCTACACACAAGACTTCCA`. A one-page `oligo_order_summary.md` summarizes the panel and commercial-CRO licensing firewall (MIT PRIDICT2.0 is commercial-CRO-safe; AGPL-3.0 PrimeDesign outputs are not).
+
 *Limitation: computational triage, not cellular off-target measurement. Gapped bulge off-targets are not scored and nothing here predicts editing efficiency. GUIDE-seq or an equivalent assay remains the host's work.*
 
 ### 9. What a host must check in its own donor lines is itemised, and no public line qualifies yet.
@@ -130,7 +132,7 @@ Of the public reference lines a host would reach for first, KOLF2.1J, WTC-11, PG
 
 ### 10. One of the four products is already visible in public proteomics. The one the experiment turns on is not.
 
-PeptideAtlas and ProteomicsDB, queried through the EBI Proteins API, map **96 peptides** to the 932-residue product, including the anchor peptide this protocol had already locked, `AEEPEEGHQGR` at residues 461–471, flagged unique. Sarcalumenin itself is detected robustly: heart ranks **first** among the eleven tissues ProteomicsDB quantifies.
+PeptideAtlas and ProteomicsDB, queried through the EBI Proteins API, map **96 peptides** to the 932-residue product, including **5 unique peptides** across the deleted 405–479 block and the anchor peptide this protocol had already locked, `AEEPEEGHQGR` at residues 461–471. Sarcalumenin itself is detected robustly: heart ranks **first** among the eleven tissues ProteomicsDB quantifies.
 
 Across both atlases, **no peptide spans the 857 deletion junction**, and none spans the 486 frameshift tail: all nineteen peptides mapped to the 486-residue product stop at or before residue 460. The gap this project's own eight-protease screen predicted is the gap the accumulated public record actually has. That is independent corroboration of moving the protein endpoint to intact or middle-down mass spectrometry, reached from a different direction.
 
@@ -142,11 +144,19 @@ The proteomics request names the three gates, P0a detection, P0b digestion and P
 
 The RNA request specifies full-length allele-matched in-vitro transcripts built from the locked transcript payloads, the first of them **5,587 nucleotides**, and qualifies the two-route junction measurement against the five Stage 0 gates. A vendor comparison template accompanies both.
 
-Neither has been sent. Quotations supporting the nine-month plan are still a submission blocker, but they are now a form to fill rather than a thing to design.
+The proteomics RFQ covers Stage 0 recombinant standards (`P0a/P0b/P1`) only; downstream endogenous SR-enriched lysate quantification for the proposed H2 primary estimand (`fmol SRL-932 / µg total protein` in `protocol/h2_primary_estimand_addendum_v1_0.md`, pending PI and Stage 0 sign-off) is accompanied by a draft SR-enrichment SOP (`protocol/sr_enrichment_sop_DRAFT_v0_1.md`). Neither RFQ has been sent. Quotations supporting the nine-month plan are still a submission blocker, but they are now a form to fill rather than a thing to design.
 
 *Limitation: these are requests for quotation, not quotations, and not laboratory results. Every acquisition parameter they ask for is missing precisely because it has to come from the facility.*
 
-### 12. The computational package is self-verifying.
+### 12. In-silico AlphaFold 3 structural context is documented with explicit topological and licensing limits.
+
+An 8-job AlphaFold Server (AlphaFold 3) run on 24 December 2026 modeled all four mature SRL proteoforms as monomers and paired with `SERCA2a` (`P16615-2`, 997 aa; single `seed = 1`). The `SRL-473` control reproduces AlphaFold DB v6 (mean pLDDT **86.97** vs 86.12; G-core RMSD **0.71 Å**). `SRL-857` receives its first 3D model: the acidic tail remains disordered (mean pLDDT **23.59**), while the C-terminal domain stays tightly folded (**86.76**; Dynamin-type G-core Cα RMSD **0.22 Å** to `SRL-932`). `SRL-486` monomer predicts two confident N-terminal helices (mature residues 11–22 and 28–38; max pLDDT 91.63), which collapse below 50 in the `SERCA2a` complex.
+
+All four `SRL + SERCA2a` complexes fail confidence thresholds (**ipTM 0.15–0.18**, minimum inter-chain PAE **19–29 Å**, inter-chain overlaps <2.0 Å despite `has_clash = 0.0`) and make **0 luminal contacts** (13.4–32.3 Å from luminal loops; contacting only cytosolic/TM surfaces — topologically impossible *in vivo*). These complexes support no conclusion about binding or non-binding.
+
+*Limitation: in-silico predictions only, not experimental stability, Ca²⁺ affinity, or interaction data. AlphaFold Server outputs are governed by non-commercial Output Terms (Abramson et al., Nature 2024; not covered by MIT / CC BY 4.0 and must not be forwarded to commercial CROs).*
+
+### 13. The computational package is self-verifying.
 
 Continuous integration runs cross-artifact consistency tests on every change. They assert the archived baseline's immutable hash, every recorded checksum across figures, evidence files, and derived outputs, and that the dated Stage 0 snapshot reproduces. They deliberately assert no scientific conclusion: an earlier version of this gate required the Stage 0 rank test not to reject, which would have failed the build precisely when new data overturned a favourable reading. A figure regenerated without its manifest, or an audit document edited without resyncing its digest, fails the build rather than drifting silently. Both defect classes were found and closed during audit.
 
@@ -172,11 +182,14 @@ A formal request has been drafted for the 140-sample manifest, donor-level count
 
 ### The experiment itself
 
-| Stage | Months | Question | Gate |
+The proposed 3-layer confirmatory architecture (`protocol/confirmatory_validation_of_conjecture_281.md`) separates Anthropic's original Conjecture 281 replication from causal editing and Thale's exploratory functional discovery under one unified **Stage 0 / 1A / 1B / 2** sequence:
+
+| Stage (Layer) | Months | Question | Gate |
 |---|---|---|---|
-| **0** | 0–2 | Is the long exon measurable in the host's own lines, and is the editing route feasible? | Detectable above validated LoQ, ≥85% cTnT purity, workable pegRNA route |
-| **1** | RNA by 6, protein by 7–9 | Does the insertion allele reduce 932 and reroute to 857? | Clone-level inference across two donor backgrounds |
-| **2** | 5–9 | Does that change SERCA2a and calcium reuptake under chronic pacing? | Conditional on Stage 1; power-limited and explicitly gated |
+| **0** *(Assay gate)* | 0–2 | Is the long exon measurable in the host's own lines, and are RNA/SR-proteomics & editing routes feasible? | Detectable above validated LoQ, ≥85% cTnT purity, workable pegRNA route |
+| **1A** *(Layer 1)* | 2–4 | Does unedited `INS` vs `DEL` reproduce Conjecture 281 RNA junctions and baseline `SRL-932`/`857`? | Observational replication before committing full editing resources |
+| **1B** *(Layer 2)* | RNA by 6, protein by 7–9 | Does reciprocal editing of `rs58255304` causally reduce `SRL-932` and shift to `SRL-857`? | Clone-level inference across two donor backgrounds (separating `rs58255304` from linked LD variants) |
+| **2** *(Layer 3)* | 5–9 | Does the 75-aa acidic segment alter SERCA2a stability and Ca²⁺ handling under chronic pacing? | Conditional on Stage 1B; exploratory, power-limited, and explicitly gated |
 | **Stretch** | separately funded | Proteoform-matched rescue | Only on a confirmed, reproducible H3 defect |
 
 A no-go at Stage 0 is a publishable result, not a failure: the minigene answers the mechanism even when the native model cannot.

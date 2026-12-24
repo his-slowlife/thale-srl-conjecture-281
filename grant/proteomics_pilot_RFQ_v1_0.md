@@ -2,6 +2,8 @@
 
 **Status:** technical-review and quotation request; no laboratory results and no fixed SOP. The facility must return the missing production and acquisition parameters in writing. They are locked prospectively before acquisition. This pilot develops measurements; it does not test H2 and does not establish a geroprotector.
 
+> **Scope boundary (Stage 0 recombinant standards only):** This RFQ covers **Stage 0 recombinant standards (`P0a`, `P0b`, and `P1`) only**. Downstream endogenous hiPSC-CM SR-enriched lysate quantification for H2 (proposed primary estimand `fmol SRL-932 / µg total protein` in [`../protocol/h2_primary_estimand_addendum_v1_0.md`](../protocol/h2_primary_estimand_addendum_v1_0.md) and draft fractionation workflow in [`../protocol/sr_enrichment_sop_DRAFT_v0_1.md`](../protocol/sr_enrichment_sop_DRAFT_v0_1.md)), heavy (`AQUA`/isotopic) internal standards, and oxidation/deamidation monitoring are intentionally deferred to a follow-up addendum and quote after Stage 0 feasibility passes.
+
 ## 1. Required work
 
 1. **P0a — synthetic-peptide detection.** Evaluate the candidate 857-junction peptide `GGAPQEGGEPQEE`, its ionisation, chromatographic behaviour, experimentally selected PRM/SRM transitions, collision energies, blank response, carryover, LoD and LoQ. The 621 repository rows are theoretical fragments, not ready-made transitions.

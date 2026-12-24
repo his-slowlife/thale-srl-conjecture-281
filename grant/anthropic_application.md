@@ -5,7 +5,7 @@
 **Active protocol:** Modular `2.0-pre-host`; final host-specific protocol to be externally timestamped before Stage 1 and confirmatory unblinding  
 **Archived baseline:** [PREREG v1.2](../paper/archive/preregistered_protocol_v1.2.md), 18 December 2026; historical, not the active execution plan  
 **Application status:** Scientific draft for adaptation with an eligible host laboratory; no host capability, empirical assay performance, or funding outcome is asserted.  
-**Partner overview:** [14-page PDF](../docs/project-overview.pdf).
+**Partner overview:** [16-page PDF](../docs/project-overview.pdf).
 
 ## Executive proposal
 
@@ -81,7 +81,9 @@ Run in parallel with host-line onboarding and initial editing design:
 **Go to Stage 1:** the native long-exon/junction assays are detectable and sequence-confirmed, the cardiac maturation/purity criteria are met, and the editing/QC route is feasible.  
 **No-Go or redesign:** if the long exon is not measurable under the locked maturation conditions, report the minigene and feasibility result and do not claim a native-cardiomyocyte molecular test. A different model requires a prospective amendment.
 
-### Stage 1 — Causal molecular test of H1/H2 (initial RNA by month 6; full H2 by months 7–9)
+### Stage 1 (Unified Stage 1A / 1B) — Replication & causal molecular test of H1/H2 (initial RNA by month 6; full H2 by months 7–9)
+
+*Stage-numbering crosswalk with [`../protocol/confirmatory_validation_of_conjecture_281.md`](../protocol/confirmatory_validation_of_conjecture_281.md):* **Stage 1A (Layer 1)** measures baseline Conjecture 281 RNA and protein endpoints across unedited `INS`/`DEL` donor lines; **Stage 1B (Layer 2)** executes the reciprocal isogenic prime-editing causal test below; **Stage 2 (Layer 3)** tests conditional chronic-stress functional endpoints.
 
 - Reciprocal one-base editing in two donor backgrounds; at least three independently edited clones per background-genotype cell.
 - Two independent differentiations per clone and two technical measurements per batch; technical replicates are not independent genetic replication.
@@ -89,7 +91,7 @@ Run in parallel with host-line onboarding and initial editing design:
 - Direct full-exon and upstream-junction RNA assays, allele-specific RNA analysis where informative, long-read isoform structure, and explicit mapping-bias controls.
 - Independent 932-aa peptide and intact/size-resolved evidence; direct 857-junction detection and 486-aa search. RNA cannot substitute for a failed protein-identity endpoint.
 
-**Protein denominator clarification before activation.** The phrase “normalized to total SRL” in the prior `protocol/study.yml` primary-endpoint name will not be interpreted after seeing results. It does not appear in archived v1.2, whose only use of “total SRL” refers to transcripts. A prospective assay addendum must lock the operational denominator and any protocol amendment before unblinding. For planning, the panel distinguishes:
+**Protein denominator clarification before activation.** The phrase “normalized to total SRL” in the prior `protocol/study.yml` primary-endpoint name will not be interpreted after seeing results. It does not appear in archived v1.2, whose only use of “total SRL” refers to transcripts. A prospective assay addendum — now drafted in [`../protocol/h2_primary_estimand_addendum_v1_0.md`](../protocol/h2_primary_estimand_addendum_v1_0.md) (`status: proposed_owner_selected_pending_pi_and_stage0`, proposing `fmol SRL-932 / µg total protein` in the SR-enriched fraction, paired with [`../protocol/sr_enrichment_sop_DRAFT_v0_1.md`](../protocol/sr_enrichment_sop_DRAFT_v0_1.md)) — must be approved by the PI, proteomics facility, and Stage 0 gate before unblinding. For planning, the panel distinguishes:
 
 1. absolute 932-aa abundance normalized to cardiomyocyte/SR markers and total protein;
 2. the within-long-form ratio **932/(932+857)**, measured independently of RNA amount;
