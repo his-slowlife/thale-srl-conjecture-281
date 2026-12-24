@@ -5,7 +5,7 @@ A single-page overview of Project Thale for prospective host laboratories, in th
 | File | What it is |
 |---|---|
 | [`index.html`](index.html) | The document. Self-contained: the webfont is inlined, so it opens from disk and sends as one attachment with no external request. |
-| [`project-overview.pdf`](project-overview.pdf) | A4 print version, 11 pages, text selectable and searchable. |
+| [`project-overview.pdf`](project-overview.pdf) | A4 print version, 14 pages, text selectable and searchable. |
 | [`build.py`](build.py) | Inlines the font and renders the PDF. Idempotent. |
 | `assets/fonts/` | Cormorant Garamond under the SIL Open Font License 1.1, plus the subset ranges as `cormorant-garamond.css` for reference. |
 
