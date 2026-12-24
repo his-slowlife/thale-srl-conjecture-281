@@ -211,6 +211,7 @@ Conjecture 281 was published **17 December 2026** and carried an active applicat
 - [Pre-host computational design package](../analysis/prehost_design/): RNA assay candidates, proteomics execution specifications, synthetic LC-MS pipeline tests, GRCh38 editing inventory, and sequence-based binder triage; none is laboratory validation.
 - [Executed single-fixture R/lmerTest check](../analysis/statistical_validation/); final-layout calibration remains host-dependent.
 - Cross-artifact consistency tests and open-science release rules.
+- [Host review packet](host_review_packet.md) for a prospective Lead PI: reading paths by time budget, a per-claim status table, the entry/exit decision tree, [21 answered reviewer objections](reviewer_objections.md), a [capability questionnaire](host_capability_questionnaire.md) keyed to gates G1–G6 and P0a–P5, a non-binding [terms sheet](collaboration_terms_sheet.md) covering data, authorship, IP and exit, and a [regulatory checklist](regulatory_checklist.md) with approval owners and lead times. The packet asserts no laboratory capability and obtains no approval; it exists so that a host review starts from the open items rather than from an introduction.
 
 **Required from the host team before submission/activation**
 

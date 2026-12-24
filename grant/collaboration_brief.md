@@ -48,6 +48,11 @@ A first technical meeting can focus on two questions: whether the long SRL exon 
 
 ## Key links
 
+- [Host review packet](host_review_packet.md) — the full review set, with reading paths, a per-claim status table and a decision tree
+- [Objections and answers](reviewer_objections.md) — 21 anticipated reviewer objections, answered
+- [Host capability questionnaire](host_capability_questionnaire.md) — fillable, keyed to the Stage 0 and H2 gates
+- [Draft collaboration terms sheet](collaboration_terms_sheet.md) — non-binding: data, authorship, IP, exit
+- [Regulatory and compliance checklist](regulatory_checklist.md) — approvals, owners and lead times
 - [Stage-Gate grant narrative](anthropic_application.md)
 - [Stage 0 assay plan](../protocol/stage0_assay_plan_v1_0.md)
 - [H2 proteoform-assay plan](../protocol/proteoform_assay_feasibility_v1_0.md)
