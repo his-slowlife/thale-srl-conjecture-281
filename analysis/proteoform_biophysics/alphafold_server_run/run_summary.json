@@ -1,0 +1,966 @@
+{
+  "status": "alphafold_server_run_summary",
+  "service": "https://alphafoldserver.com/",
+  "run_date": "2026-12-24",
+  "model_seeds_per_job": [
+    "1"
+  ],
+  "diffusion_samples_per_job": 5,
+  "license_note": "AlphaFold Server output is subject to the AlphaFold Server Output Terms of Use (non-commercial research). See terms_of_use.md. Cite Abramson, J et al., Accurate structure prediction of biomolecular interactions with AlphaFold 3, Nature (2024).",
+  "interpretation_limit": "Exploratory in-silico structural context. Not evidence for Conjecture 281, not a binding affinity, and not proof that SRL does or does not interact with SERCA2a. The membrane plane is not modelled, so interface scores for SERCA2a are descriptive only.",
+  "archives_not_committed": "The eight result archives (~190 MB) are not in this repository. Their SHA-256 values are recorded below so a holder of the archives can confirm these files came from them.",
+  "jobs": [
+    {
+      "name": "SRL_857_mature_monomer",
+      "archive": "SRL_857_mature_monomer.zip",
+      "archive_sha256": "1b8a382c59cbd040f5de6b84664c59a2ac807d2705400051c6f1bc81b51f4de8",
+      "archive_bytes": 5336400,
+      "model_seeds": [
+        "1"
+      ],
+      "chain_lengths": [
+        837
+      ],
+      "rank0": {
+        "sample": 0,
+        "ptm": 0.52,
+        "iptm": null,
+        "ranking_score": 0.78,
+        "fraction_disordered": 0.5,
+        "has_clash": 0.0,
+        "chain_ptm": [
+          0.52
+        ],
+        "chain_iptm": [
+          null
+        ]
+      },
+      "all_samples": [
+        {
+          "sample": 0,
+          "ptm": 0.52,
+          "iptm": null,
+          "ranking_score": 0.78,
+          "fraction_disordered": 0.5,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.52
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 1,
+          "ptm": 0.52,
+          "iptm": null,
+          "ranking_score": 0.77,
+          "fraction_disordered": 0.5,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.52
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 2,
+          "ptm": 0.52,
+          "iptm": null,
+          "ranking_score": 0.77,
+          "fraction_disordered": 0.5,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.52
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 3,
+          "ptm": 0.52,
+          "iptm": null,
+          "ranking_score": 0.77,
+          "fraction_disordered": 0.5,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.52
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 4,
+          "ptm": 0.52,
+          "iptm": null,
+          "ranking_score": 0.77,
+          "fraction_disordered": 0.5,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.52
+          ],
+          "chain_iptm": [
+            null
+          ]
+        }
+      ],
+      "rank0_plddt_by_chain": {
+        "A": {
+          "n_residues": 837,
+          "mean_plddt": 57.78,
+          "percent_below_50": 49.1
+        }
+      },
+      "rank0_plddt_by_region": {
+        "acidic_IDR_mature_1_384": {
+          "n_residues": 384,
+          "mean_plddt": 23.59
+        },
+        "c_terminal_domain_mature_385_837": {
+          "n_residues": 453,
+          "mean_plddt": 86.76
+        }
+      }
+    },
+    {
+      "name": "SRL_486_mature_monomer",
+      "archive": "SRL_486_mature_monomer.zip",
+      "archive_sha256": "77fb6177f6d949e1aa93808beca5f4d08863ed8a4914ba6fccfd1b9ba5156657",
+      "archive_bytes": 967083,
+      "model_seeds": [
+        "1"
+      ],
+      "chain_lengths": [
+        466
+      ],
+      "rank0": {
+        "sample": 0,
+        "ptm": 0.11,
+        "iptm": null,
+        "ranking_score": 0.61,
+        "fraction_disordered": 1.0,
+        "has_clash": 0.0,
+        "chain_ptm": [
+          0.11
+        ],
+        "chain_iptm": [
+          null
+        ]
+      },
+      "all_samples": [
+        {
+          "sample": 0,
+          "ptm": 0.11,
+          "iptm": null,
+          "ranking_score": 0.61,
+          "fraction_disordered": 1.0,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.11
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 1,
+          "ptm": 0.11,
+          "iptm": null,
+          "ranking_score": 0.61,
+          "fraction_disordered": 1.0,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.11
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 2,
+          "ptm": 0.11,
+          "iptm": null,
+          "ranking_score": 0.61,
+          "fraction_disordered": 1.0,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.11
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 3,
+          "ptm": 0.11,
+          "iptm": null,
+          "ranking_score": 0.61,
+          "fraction_disordered": 1.0,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.11
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 4,
+          "ptm": 0.11,
+          "iptm": null,
+          "ranking_score": 0.61,
+          "fraction_disordered": 1.0,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.11
+          ],
+          "chain_iptm": [
+            null
+          ]
+        }
+      ],
+      "rank0_plddt_by_chain": {
+        "A": {
+          "n_residues": 466,
+          "mean_plddt": 49.82,
+          "percent_below_50": 61.59
+        }
+      },
+      "rank0_plddt_by_region": {
+        "whole_chain_mature_1_466": {
+          "n_residues": 466,
+          "mean_plddt": 49.82
+        }
+      }
+    },
+    {
+      "name": "SRL_932_mature_monomer",
+      "archive": "SRL_932_mature_monomer.zip",
+      "archive_sha256": "44d2aa4111a0382baf374a59729061e27d27c0be2a3bfbf4e49afa43cf0964a9",
+      "archive_bytes": 5708949,
+      "model_seeds": [
+        "1"
+      ],
+      "chain_lengths": [
+        912
+      ],
+      "rank0": {
+        "sample": 0,
+        "ptm": 0.49,
+        "iptm": null,
+        "ranking_score": 0.77,
+        "fraction_disordered": 0.55,
+        "has_clash": 0.0,
+        "chain_ptm": [
+          0.49
+        ],
+        "chain_iptm": [
+          null
+        ]
+      },
+      "all_samples": [
+        {
+          "sample": 0,
+          "ptm": 0.49,
+          "iptm": null,
+          "ranking_score": 0.77,
+          "fraction_disordered": 0.55,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.49
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 1,
+          "ptm": 0.49,
+          "iptm": null,
+          "ranking_score": 0.77,
+          "fraction_disordered": 0.54,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.49
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 2,
+          "ptm": 0.49,
+          "iptm": null,
+          "ranking_score": 0.76,
+          "fraction_disordered": 0.54,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.49
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 3,
+          "ptm": 0.49,
+          "iptm": null,
+          "ranking_score": 0.76,
+          "fraction_disordered": 0.54,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.49
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 4,
+          "ptm": 0.49,
+          "iptm": null,
+          "ranking_score": 0.76,
+          "fraction_disordered": 0.54,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.49
+          ],
+          "chain_iptm": [
+            null
+          ]
+        }
+      ],
+      "rank0_plddt_by_chain": {
+        "A": {
+          "n_residues": 912,
+          "mean_plddt": 55.32,
+          "percent_below_50": 53.4
+        }
+      },
+      "rank0_plddt_by_region": {
+        "acidic_IDR_mature_1_459": {
+          "n_residues": 459,
+          "mean_plddt": 24.61
+        },
+        "c_terminal_domain_mature_460_912": {
+          "n_residues": 453,
+          "mean_plddt": 86.45
+        }
+      }
+    },
+    {
+      "name": "SRL_473_mature_monomer",
+      "archive": "SRL_473_mature_monomer.zip",
+      "archive_sha256": "1fbac5f01b3d9b55ce5b67a8ab2e38967dcabf4ca70332f6d82353c3d9432163",
+      "archive_bytes": 3439062,
+      "model_seeds": [
+        "1"
+      ],
+      "chain_lengths": [
+        453
+      ],
+      "rank0": {
+        "sample": 0,
+        "ptm": 0.84,
+        "iptm": null,
+        "ranking_score": 0.88,
+        "fraction_disordered": 0.08,
+        "has_clash": 0.0,
+        "chain_ptm": [
+          0.84
+        ],
+        "chain_iptm": [
+          null
+        ]
+      },
+      "all_samples": [
+        {
+          "sample": 0,
+          "ptm": 0.84,
+          "iptm": null,
+          "ranking_score": 0.88,
+          "fraction_disordered": 0.08,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.84
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 1,
+          "ptm": 0.83,
+          "iptm": null,
+          "ranking_score": 0.88,
+          "fraction_disordered": 0.08,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.83
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 2,
+          "ptm": 0.84,
+          "iptm": null,
+          "ranking_score": 0.88,
+          "fraction_disordered": 0.08,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.84
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 3,
+          "ptm": 0.83,
+          "iptm": null,
+          "ranking_score": 0.87,
+          "fraction_disordered": 0.09,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.83
+          ],
+          "chain_iptm": [
+            null
+          ]
+        },
+        {
+          "sample": 4,
+          "ptm": 0.83,
+          "iptm": null,
+          "ranking_score": 0.87,
+          "fraction_disordered": 0.08,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.83
+          ],
+          "chain_iptm": [
+            null
+          ]
+        }
+      ],
+      "rank0_plddt_by_chain": {
+        "A": {
+          "n_residues": 453,
+          "mean_plddt": 86.97,
+          "percent_below_50": 6.4
+        }
+      },
+      "rank0_plddt_by_region": {
+        "whole_chain_mature_1_453": {
+          "n_residues": 453,
+          "mean_plddt": 86.97
+        },
+        "dynamin_type_G_core_mature_70_311": {
+          "n_residues": 242,
+          "mean_plddt": 90.63
+        }
+      }
+    },
+    {
+      "name": "SRL_932_mature_plus_SERCA2a",
+      "archive": "SRL_932_mature_plus_SERCA2a.zip",
+      "archive_sha256": "ec544ed840945911c239c32fbdd0ade627ebcf156a54f38437f11637c96471f1",
+      "archive_bytes": 33887374,
+      "model_seeds": [
+        "1"
+      ],
+      "chain_lengths": [
+        912,
+        997
+      ],
+      "rank0": {
+        "sample": 0,
+        "ptm": 0.46,
+        "iptm": 0.18,
+        "ranking_score": 0.37,
+        "fraction_disordered": 0.26,
+        "has_clash": 0.0,
+        "chain_ptm": [
+          0.42,
+          0.66
+        ],
+        "chain_iptm": [
+          0.18,
+          0.18
+        ]
+      },
+      "all_samples": [
+        {
+          "sample": 0,
+          "ptm": 0.46,
+          "iptm": 0.18,
+          "ranking_score": 0.37,
+          "fraction_disordered": 0.26,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.42,
+            0.66
+          ],
+          "chain_iptm": [
+            0.18,
+            0.18
+          ]
+        },
+        {
+          "sample": 1,
+          "ptm": 0.47,
+          "iptm": 0.17,
+          "ranking_score": 0.24,
+          "fraction_disordered": 0.01,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.41,
+            0.68
+          ],
+          "chain_iptm": [
+            0.17,
+            0.17
+          ]
+        },
+        {
+          "sample": 2,
+          "ptm": 0.46,
+          "iptm": 0.18,
+          "ranking_score": 0.24,
+          "fraction_disordered": 0.0,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.42,
+            0.66
+          ],
+          "chain_iptm": [
+            0.18,
+            0.18
+          ]
+        },
+        {
+          "sample": 3,
+          "ptm": 0.45,
+          "iptm": 0.17,
+          "ranking_score": 0.23,
+          "fraction_disordered": 0.01,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.42,
+            0.65
+          ],
+          "chain_iptm": [
+            0.17,
+            0.17
+          ]
+        },
+        {
+          "sample": 4,
+          "ptm": 0.45,
+          "iptm": 0.17,
+          "ranking_score": 0.23,
+          "fraction_disordered": 0.0,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.42,
+            0.64
+          ],
+          "chain_iptm": [
+            0.17,
+            0.17
+          ]
+        }
+      ],
+      "rank0_plddt_by_chain": {
+        "A": {
+          "n_residues": 912,
+          "mean_plddt": 50.27,
+          "percent_below_50": 54.28
+        },
+        "B": {
+          "n_residues": 997,
+          "mean_plddt": 83.18,
+          "percent_below_50": 1.4
+        }
+      },
+      "rank0_plddt_by_region": {}
+    },
+    {
+      "name": "SRL_473_mature_plus_SERCA2a",
+      "archive": "SRL_473_mature_plus_SERCA2a.zip",
+      "archive_sha256": "6c961472ff990add31c328e17e35d1fb19a3f86e3f86e04d797d83a3f6b64959",
+      "archive_bytes": 30034042,
+      "model_seeds": [
+        "1"
+      ],
+      "chain_lengths": [
+        453,
+        997
+      ],
+      "rank0": {
+        "sample": 0,
+        "ptm": 0.51,
+        "iptm": 0.15,
+        "ranking_score": 0.23,
+        "fraction_disordered": 0.02,
+        "has_clash": 0.0,
+        "chain_ptm": [
+          0.66,
+          0.64
+        ],
+        "chain_iptm": [
+          0.15,
+          0.15
+        ]
+      },
+      "all_samples": [
+        {
+          "sample": 0,
+          "ptm": 0.51,
+          "iptm": 0.15,
+          "ranking_score": 0.23,
+          "fraction_disordered": 0.02,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.66,
+            0.64
+          ],
+          "chain_iptm": [
+            0.15,
+            0.15
+          ]
+        },
+        {
+          "sample": 1,
+          "ptm": 0.5,
+          "iptm": 0.15,
+          "ranking_score": 0.23,
+          "fraction_disordered": 0.02,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.67,
+            0.63
+          ],
+          "chain_iptm": [
+            0.15,
+            0.15
+          ]
+        },
+        {
+          "sample": 2,
+          "ptm": 0.52,
+          "iptm": 0.15,
+          "ranking_score": 0.23,
+          "fraction_disordered": 0.02,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.67,
+            0.64
+          ],
+          "chain_iptm": [
+            0.15,
+            0.15
+          ]
+        },
+        {
+          "sample": 3,
+          "ptm": 0.51,
+          "iptm": 0.15,
+          "ranking_score": 0.23,
+          "fraction_disordered": 0.02,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.67,
+            0.63
+          ],
+          "chain_iptm": [
+            0.15,
+            0.15
+          ]
+        },
+        {
+          "sample": 4,
+          "ptm": 0.51,
+          "iptm": 0.15,
+          "ranking_score": 0.23,
+          "fraction_disordered": 0.02,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.67,
+            0.64
+          ],
+          "chain_iptm": [
+            0.15,
+            0.15
+          ]
+        }
+      ],
+      "rank0_plddt_by_chain": {
+        "A": {
+          "n_residues": 453,
+          "mean_plddt": 75.51,
+          "percent_below_50": 8.17
+        },
+        "B": {
+          "n_residues": 997,
+          "mean_plddt": 82.55,
+          "percent_below_50": 1.71
+        }
+      },
+      "rank0_plddt_by_region": {}
+    },
+    {
+      "name": "SRL_857_mature_plus_SERCA2a",
+      "archive": "SRL_857_mature_plus_SERCA2a.zip",
+      "archive_sha256": "5626c3a3c08526079548125ec8f7ee141ee3840f63f4182885f4de0955de0513",
+      "archive_bytes": 33501721,
+      "model_seeds": [
+        "1"
+      ],
+      "chain_lengths": [
+        837,
+        997
+      ],
+      "rank0": {
+        "sample": 0,
+        "ptm": 0.46,
+        "iptm": 0.18,
+        "ranking_score": 0.35,
+        "fraction_disordered": 0.23,
+        "has_clash": 0.0,
+        "chain_ptm": [
+          0.44,
+          0.64
+        ],
+        "chain_iptm": [
+          0.18,
+          0.18
+        ]
+      },
+      "all_samples": [
+        {
+          "sample": 0,
+          "ptm": 0.46,
+          "iptm": 0.18,
+          "ranking_score": 0.35,
+          "fraction_disordered": 0.23,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.44,
+            0.64
+          ],
+          "chain_iptm": [
+            0.18,
+            0.18
+          ]
+        },
+        {
+          "sample": 1,
+          "ptm": 0.46,
+          "iptm": 0.17,
+          "ranking_score": 0.35,
+          "fraction_disordered": 0.23,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.44,
+            0.65
+          ],
+          "chain_iptm": [
+            0.17,
+            0.17
+          ]
+        },
+        {
+          "sample": 2,
+          "ptm": 0.48,
+          "iptm": 0.18,
+          "ranking_score": 0.25,
+          "fraction_disordered": 0.02,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.45,
+            0.68
+          ],
+          "chain_iptm": [
+            0.18,
+            0.18
+          ]
+        },
+        {
+          "sample": 3,
+          "ptm": 0.47,
+          "iptm": 0.17,
+          "ranking_score": 0.25,
+          "fraction_disordered": 0.03,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.44,
+            0.66
+          ],
+          "chain_iptm": [
+            0.17,
+            0.17
+          ]
+        },
+        {
+          "sample": 4,
+          "ptm": 0.48,
+          "iptm": 0.18,
+          "ranking_score": 0.24,
+          "fraction_disordered": 0.01,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.44,
+            0.69
+          ],
+          "chain_iptm": [
+            0.18,
+            0.18
+          ]
+        }
+      ],
+      "rank0_plddt_by_chain": {
+        "A": {
+          "n_residues": 837,
+          "mean_plddt": 52.25,
+          "percent_below_50": 50.06
+        },
+        "B": {
+          "n_residues": 997,
+          "mean_plddt": 82.94,
+          "percent_below_50": 1.5
+        }
+      },
+      "rank0_plddt_by_region": {}
+    },
+    {
+      "name": "SRL_486_mature_plus_SERCA2a",
+      "archive": "SRL_486_mature_plus_SERCA2a.zip",
+      "archive_sha256": "4fda04ce78ce02b1fac227e1b18a3f3f341be1bb4dbd79ee1c9fd8d5f25cbc4b",
+      "archive_bytes": 27437353,
+      "model_seeds": [
+        "1"
+      ],
+      "chain_lengths": [
+        466,
+        997
+      ],
+      "rank0": {
+        "sample": 0,
+        "ptm": 0.52,
+        "iptm": 0.18,
+        "ranking_score": 0.41,
+        "fraction_disordered": 0.32,
+        "has_clash": 0.0,
+        "chain_ptm": [
+          0.1,
+          0.65
+        ],
+        "chain_iptm": [
+          0.18,
+          0.18
+        ]
+      },
+      "all_samples": [
+        {
+          "sample": 0,
+          "ptm": 0.52,
+          "iptm": 0.18,
+          "ranking_score": 0.41,
+          "fraction_disordered": 0.32,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.1,
+            0.65
+          ],
+          "chain_iptm": [
+            0.18,
+            0.18
+          ]
+        },
+        {
+          "sample": 1,
+          "ptm": 0.52,
+          "iptm": 0.17,
+          "ranking_score": 0.4,
+          "fraction_disordered": 0.32,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.1,
+            0.66
+          ],
+          "chain_iptm": [
+            0.17,
+            0.17
+          ]
+        },
+        {
+          "sample": 2,
+          "ptm": 0.52,
+          "iptm": 0.17,
+          "ranking_score": 0.25,
+          "fraction_disordered": 0.03,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.1,
+            0.64
+          ],
+          "chain_iptm": [
+            0.17,
+            0.17
+          ]
+        },
+        {
+          "sample": 3,
+          "ptm": 0.52,
+          "iptm": 0.16,
+          "ranking_score": 0.25,
+          "fraction_disordered": 0.02,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.1,
+            0.66
+          ],
+          "chain_iptm": [
+            0.16,
+            0.16
+          ]
+        },
+        {
+          "sample": 4,
+          "ptm": 0.52,
+          "iptm": 0.17,
+          "ranking_score": 0.24,
+          "fraction_disordered": 0.01,
+          "has_clash": 0.0,
+          "chain_ptm": [
+            0.1,
+            0.65
+          ],
+          "chain_iptm": [
+            0.17,
+            0.17
+          ]
+        }
+      ],
+      "rank0_plddt_by_chain": {
+        "A": {
+          "n_residues": 466,
+          "mean_plddt": 23.36,
+          "percent_below_50": 100.0
+        },
+        "B": {
+          "n_residues": 997,
+          "mean_plddt": 83.74,
+          "percent_below_50": 2.21
+        }
+      },
+      "rank0_plddt_by_region": {}
+    }
+  ]
+}

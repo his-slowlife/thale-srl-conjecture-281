@@ -60,4 +60,5 @@ python3 analysis/proteoform_biophysics/build_web_export.py
 - `ortholog_snapshots/` — SHA-256-verified UniProt REST and Ensembl REST snapshots for deterministic offline reproduction.
 - `figures/` — publication-grade PNG (300 dpi) and SVG figures (`proteoform_domain_charge_profile`, `proteoform_ca_buffer_summary`, `alphafold_pae_domain_map`, `srl_ortholog_conservation`).
 - `alphafold_server_jobs/` — 1-click JSON batch files for `alphafoldserver.com` (monomers + SERCA2a complexes, one seed per job) and ColabFold FASTA.
+- [`alphafold_server_run/`](alphafold_server_run/README.md) — the 24 December 2026 AlphaFold 3 run of those eight jobs: confidence metrics for all 40 models, the exact submitted inputs, rank-0 structures, per-residue pLDDT, and archive checksums. The ~190 MB result archives themselves are not committed.
 - `web_export/experiment_page_metrics.json` and `web_export/experiment_page_update_draft.md` — consolidated verified metrics JSON and copy-ready update draft for `https://thale.health/experiment/`.
