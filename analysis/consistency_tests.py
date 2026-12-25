@@ -5,6 +5,7 @@ import csv
 import hashlib
 import importlib.util
 import json
+import re
 import sys
 import zipfile
 from pathlib import Path
@@ -102,6 +103,32 @@ def main():
     assert "../analysis/figures/srl_locus_proteoforms.svg" in grant_text
     assert "../analysis/figures/power_sensitivity_v3_heatmap.svg" in grant_text
     assert "../docs/project-overview.pdf" in grant_text
+
+    # The built overview page is hand-maintained alongside its Markdown source, so
+    # its dateline and snapshot can silently fall behind the narrative and then be
+    # carried into the partner-facing PDF. On 24 December 2026 the page still read
+    # "Overview, 20 December 2026" four days after the content was refreshed.
+    # Lock the page's snapshot tag and dateline to the ones the source declares.
+    overview_md = (ROOT / "grant/project_overview.md").read_text()
+    overview_html = (ROOT / "docs/index.html").read_text()
+    dateline = re.search(
+        r"Snapshot `(?P<tag>[^`]+)` · (?P<date>\d{1,2} \w+ \d{4})", overview_md
+    )
+    assert dateline, "grant/project_overview.md has no 'Snapshot `tag` · date' line"
+    byline = re.search(r'<p class="byline">(.*?)</p>', overview_html, re.S)
+    assert byline, "docs/index.html has no byline paragraph"
+    byline_text = byline[1]
+    assert dateline["tag"] in byline_text, (
+        f"docs/index.html byline does not carry the snapshot {dateline['tag']} "
+        "declared by grant/project_overview.md"
+    )
+    assert dateline["date"] in byline_text, (
+        f"docs/index.html byline dateline differs from grant/project_overview.md "
+        f"({dateline['date']}); rebuild the page and the PDF"
+    )
+    assert 'class="eyebrow"' not in overview_html, (
+        "docs/index.html reintroduced the all-caps kicker above the headline"
+    )
     for relative in (
         "analysis/stage0_feasibility/", "analysis/proteoform_assay/",
         "protocol/stage0_assay_plan_v1_0.md",
@@ -552,7 +579,6 @@ def main():
 
     # Repository hygiene: no unresolved git merge-conflict markers in tracked text files.
     # Marker strings are built by repetition so this test file cannot match itself.
-    import re
     import subprocess
     tracked = subprocess.run(
         ["git", "ls-files", "-z"], cwd=ROOT, check=True, capture_output=True

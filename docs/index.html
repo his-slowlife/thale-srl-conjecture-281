@@ -63,11 +63,8 @@ nav.rail a{
 }
 nav.rail a:hover{background:var(--tint2); color:var(--ink)}
 nav.rail .num{color:var(--line3); font-variant-numeric:tabular-nums}
-nav.rail .tags{display:flex; flex-wrap:wrap; gap:6px}
-nav.rail .tags span{
-  border:1px solid var(--line2); border-radius:var(--radius);
-  padding:3px 9px; font-size:13px; color:var(--soft);
-}
+nav.rail .tags{font-size:13px; line-height:1.55; color:var(--soft)}
+nav.rail .tags span:not(:last-child)::after{content:", "}
 
 article{min-width:0}
 aside.meta{position:sticky; top:40px; font-size:15px; color:var(--soft)}
@@ -81,10 +78,6 @@ aside.meta p{margin:0 0 6px; line-height:1.45}
 aside.meta a{color:var(--ink)}
 
 /* ---------- type ---------- */
-.eyebrow{
-  font-size:12.5px; letter-spacing:var(--tracking); text-transform:uppercase;
-  color:var(--mute); font-weight:600; margin:0 0 20px;
-}
 h1{
   font-size:46px; line-height:1.14; font-weight:300; letter-spacing:-.005em;
   margin:0 0 10px; max-width:16em;
@@ -209,6 +202,7 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
 }
 @media (max-width:999px){
   .shell{grid-template-columns:minmax(0,1fr); gap:0; padding:40px 28px 72px}
+  .masthead{padding:14px 28px; flex-wrap:wrap; row-gap:4px}
   nav.rail{display:none}
   h1{font-size:38px}
 }
@@ -226,7 +220,7 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
   .byline{margin-bottom:20pt; padding-bottom:12pt}
   h2{font-size:18.5pt; margin:24pt 0 9pt; break-after:avoid}
   h3{font-size:13pt; break-after:avoid}
-  .eyebrow,.significance h2{font-size:9.5pt}
+  .significance h2{font-size:9.5pt}
   .limit{font-size:10.6pt}
   .ev .idx{font-size:17pt}
   .gates span,.closing{font-size:10.4pt}
@@ -271,8 +265,6 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
 
 <article>
 
-  <p class="eyebrow">Overview · 20 December 2026</p>
-
   <h1>A pre-host experimental test of whether a common human frameshift reduces and shortens long-form sarcalumenin</h1>
 
   <p class="deck">What has been established, what could not be reproduced, and what a host laboratory would need to do next.</p>
@@ -281,7 +273,8 @@ tbody tr:last-child td{border-bottom:1px solid var(--line2)}
     Object under test: <a href="https://conjectures.claude.com/genome-gazing/281">Conjecture 281, Genome Gazing</a>,
     published by Anthropic, 17 December 2026 · Active modular protocol <span class="mono">2.0-pre-host</span> ·
     archived v1.2 baseline <span class="mono">c7109b9</span> · Repository
-    <a href="https://github.com/his-slowlife/thale-srl-conjecture-281">his-slowlife/thale-srl-conjecture-281</a>
+    <a href="https://github.com/his-slowlife/thale-srl-conjecture-281">his-slowlife/thale-srl-conjecture-281</a> ·
+    Snapshot <span class="mono">v2.2.0-pre-host</span> · Overview of completed work and remaining path, 24 December 2026
   </p>
 
   <section class="significance">
