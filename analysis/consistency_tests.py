@@ -129,6 +129,54 @@ def main():
     assert 'class="eyebrow"' not in overview_html, (
         "docs/index.html reintroduced the all-caps kicker above the headline"
     )
+
+    # Allele direction. INS is the GRCh38 reference allele: it frameshifts the long
+    # exon to 486 aa and forces the upstream bypass that yields 857 aa. DEL is the
+    # 1-bp deletion that restores the intact 932-aa frame, and is the ancestral
+    # primate state. Stating this backwards inverts the whole hypothesis, and it is
+    # easy to do because the reference allele is the *insertion* of a base.
+    # grant/reviewer_objections.md shipped the inversion ("the human hypothesis is
+    # that DEL reduces intact 932-aa product") while every other document had it
+    # right, so a reader comparing two documents met the core claim contradicting
+    # itself. Flag the inversion wherever it appears.
+    #
+    # An allele named only as the comparison baseline ("INS, relative to DEL,
+    # reduces 932") is correct house phrasing, so a match counts only when the
+    # allele is not preceded by a comparative preposition.
+    COMPARATIVE = re.compile(
+        r"(?:relative to|compared (?:to|with)|versus|vs\.?|against|rather than|than)\s*[`\"']?\s*$",
+        re.I,
+    )
+    inversions = (
+        (r"\bDEL\b|deletion allele", r"(?:reduc|lower|shift away from)[^.]{0,40}?932",
+         "says the DEL allele reduces the 932-aa product"),
+        (r"\bINS\b|insertion allele", r"(?:restor|preserv)[^.]{0,40}?(?:932|frame)",
+         "says the INS allele restores the 932-aa frame"),
+    )
+    direction_sources = sorted(
+        q for d in ("grant", "protocol", "analysis", "docs")
+        for q in (ROOT / d).rglob("*.md")
+        if "archive" not in q.parts
+    ) + [ROOT / "docs/index.html"]  # the page partners actually read
+    for path in direction_sources:
+        body = path.read_text(encoding="utf-8")
+        for allele_pat, claim_pat, complaint in inversions:
+            for m in re.finditer(allele_pat, body):
+                tail = body[m.end():m.end() + 90]
+                claim = re.search(claim_pat, tail)
+                if not claim:
+                    continue
+                if COMPARATIVE.search(body[max(0, m.start() - 40):m.start()]):
+                    continue  # the allele is the baseline, not the subject
+                sys.exit(
+                    f"FAIL allele direction: {path.relative_to(ROOT)} {complaint}: "
+                    f"{body[m.start():m.end() + claim.end()][:120]!r}. "
+                    "INS frameshifts to 486 and routes to 857; DEL restores 932."
+                )
+    addendum = (ROOT / "protocol/h2_primary_estimand_addendum_v1_0.md").read_text()
+    assert "whether INS/INS shifts long-form protein from the full-length route" in addendum, (
+        "the canonical INS->857 direction statement is missing from the H2 addendum"
+    )
     for relative in (
         "analysis/stage0_feasibility/", "analysis/proteoform_assay/",
         "protocol/stage0_assay_plan_v1_0.md",

@@ -189,7 +189,7 @@ The proposed 3-layer confirmatory architecture (`protocol/confirmatory_validatio
 | **0** *(Assay gate)* | 0–2 | Is the long exon measurable in the host's own lines, and are RNA/SR-proteomics & editing routes feasible? | Detectable above validated LoQ, ≥85% cTnT purity, workable pegRNA route |
 | **1A** *(Layer 1)* | 2–4 | Does unedited `INS` vs `DEL` reproduce Conjecture 281 RNA junctions and baseline `SRL-932`/`857`? | Observational replication before committing full editing resources |
 | **1B** *(Layer 2)* | RNA by 6, protein by 7–9 | Does reciprocal editing of `rs58255304` causally reduce `SRL-932` and shift to `SRL-857`? | Clone-level inference across two donor backgrounds (separating `rs58255304` from linked LD variants) |
-| **2** *(Layer 3)* | 5–9 | Does the 75-aa acidic segment alter SERCA2a stability and Ca²⁺ handling under chronic pacing? | Conditional on Stage 1B; exploratory, power-limited, and explicitly gated |
+| **2** *(Layer 3)* | 6–9 | Does the 75-aa acidic segment alter SERCA2a stability and Ca²⁺ handling under chronic pacing? | Conditional on Stage 1B H1 support; exploratory, power-limited, and explicitly gated |
 | **Stretch** | separately funded | Proteoform-matched rescue | Only on a confirmed, reproducible H3 defect |
 
 A no-go at Stage 0 is a publishable result, not a failure: the minigene answers the mechanism even when the native model cannot.

@@ -79,11 +79,12 @@ Whole-gene knockout and a shift in the ratio of long-form proteoforms are differ
 perturbations, and the project does not treat the mouse literature as support.
 
 The evidence audit keeps the distinction explicit and adds Jiao et al. 2012 as the
-directly relevant aging-related SRL/SERCA2a work. The human hypothesis is that DEL
-reduces intact 932-aa product and increases a predicted 857-aa product with an altered
-acidic Ca²⁺-buffering region — a change in the composition of the long form, with the
-473-aa short form unaffected. A knockout removes all of it. Compensation to loss does
-not predict the consequence of substitution.
+directly relevant aging-related SRL/SERCA2a work. The human hypothesis is that the
+reference `INS` allele, relative to `DEL`, reduces intact 932-aa product and increases
+a predicted 857-aa product with an altered acidic Ca²⁺-buffering region — a change in
+the composition of the long form, with the 473-aa short form unaffected. A knockout
+removes all of it. Compensation to loss does not predict the consequence of
+substitution.
 
 This remains an argument for why the mouse data do not refute the hypothesis. It is not
 positive evidence, and nothing in this repository shows that the 857-aa product exists
