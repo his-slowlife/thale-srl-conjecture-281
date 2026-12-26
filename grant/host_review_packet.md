@@ -2,8 +2,8 @@
 
 **Everything a prospective Lead PI and laboratory need in order to say yes or no.**
 
-**Version 1.0, 24 December 2026.** Repository snapshot
-[`v2.2.0-pre-host`](https://github.com/his-slowlife/thale-srl-conjecture-281/releases/tag/v2.2.0-pre-host).
+**Version 1.0, 26 December 2026.** Repository snapshot
+[`v2.2.1-pre-host`](https://github.com/his-slowlife/thale-srl-conjecture-281/releases/tag/v2.2.1-pre-host).
 Conjecture: [Genome Gazing 281](https://conjectures.claude.com/genome-gazing/281).
 
 The repository behind this project is large and was written for auditors. This packet is
@@ -63,16 +63,16 @@ Add:
    — the three-layer separation of conjecture replication (Layer 1), causal editing
    (Layer 2) and exploratory function (Layer 3), and the unified Stage 0 / 1A / 1B / 2
    numbering used throughout this packet.
-9. **[Stage-Gate application](anthropic_application.md)** — scope, budget, risk register,
+10. **[Stage-Gate application](anthropic_application.md)** — scope, budget, risk register,
    timeline, readiness split.
-10. **[Evidence audit](../analysis/evidence_audit/conjecture_281_evidence_audit.md)** and its
+11. **[Evidence audit](../analysis/evidence_audit/conjecture_281_evidence_audit.md)** and its
     [35-row claim matrix](../analysis/evidence_audit/claim_evidence_matrix.csv) — which
     public claims verify and which do not.
-11. **[Stage 0 public-RNA feasibility](../analysis/stage0_feasibility/stage0_feasibility.md)**
+12. **[Stage 0 public-RNA feasibility](../analysis/stage0_feasibility/stage0_feasibility.md)**
     — whether the long exon is detectable at all.
-12. **[Power sensitivity v3](../analysis/power_sensitivity_v3/power_sensitivity_v3.md)** —
+13. **[Power sensitivity v3](../analysis/power_sensitivity_v3/power_sensitivity_v3.md)** —
     where the power collapses.
-13. The root **[README](../README.md)** — the complete technical record.
+14. The root **[README](../README.md)** — the complete technical record.
 
 ### 2.4 For specific readers
 
@@ -95,7 +95,7 @@ measures anything in a cell.**
 | Claim class | Status | Where |
 |---|---|---|
 | Four proteoform sequences (932/857/486/473 aa) | **Verified** against version-locked Ensembl/RefSeq records with SHA-256 manifests and independent HGVS checks | [sequence audit](../analysis/sequence_audit.md) |
-| Population frequency of the variant | **Recomputed** from public VCFs: 22.7653% DEL/DEL in gnomAD v4.1.1 genomes, 30.2478% in exomes | [evidence audit](../analysis/evidence_audit/conjecture_281_evidence_audit.md) |
+| Population frequency of the variant | **Recomputed** from public VCFs: 22.7653% INS/INS in gnomAD v4.1.1 genomes, 30.2478% in exomes | [evidence audit](../analysis/evidence_audit/conjecture_281_evidence_audit.md) |
 | QRS association | **Verified at source**: +0.0267 SD, +0.2097 ms, N = 142,414, p = 2.487×10⁻¹² | same |
 | Plasma peptide association (LD proxy rs9924822, r² = 0.9928) | **Verified at source**: −0.465252 SD, p = 1.894787×10⁻³², n = 1,187. Not a causal test of rs58255304 and not a 932-vs-857 measurement | same |
 | Colocalisation | **Verified**: H4 = 0.9963335, but rs58255304 PIP = 0.2400639, CLPP = 0.2037822 — colocalisation does not identify the causal variant | same |

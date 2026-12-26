@@ -104,7 +104,7 @@ The proposed operational primary readout is absolute 932-aa abundance with the w
 **Go to Stage 2:** a reproducible molecular change is supported by the locked RNA/protein assays and the chronic-pacing model passes calibration.  
 **Stop at a complete molecular publication:** if H1/H2 are refuted, materially heterogeneous, or analytically non-evaluable, report that result without escalating to an unsupported functional claim.
 
-### Stage 2 — Conditional chronic-stress test of H3 (months 5–9)
+### Stage 2 — Conditional chronic-stress test of H3 (months 6–9, gated on the Stage 1B H1 RNA readout)
 
 Each differentiation batch will be split into paired **1-Hz control** and **3-Hz chronic-stress** fractions wherever the host platform permits. The paired split is designed to isolate the genotype-by-stress interaction from between-differentiation noise; plate and batch layout will be frozen and included in final simulations.
 

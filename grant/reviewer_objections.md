@@ -19,7 +19,7 @@ the original conjecture rather than on something recomputed here, it is marked
 
 Partly right, and it constrains the claim rather than killing it.
 
-The recomputed genotype counts are **17,298/75,984 = 22.7653%** DEL/DEL in gnomAD v4.1.1
+The recomputed genotype counts are **17,298/75,984 = 22.7653%** INS/INS in gnomAD v4.1.1
 genomes and **46,065/152,292 = 30.2478%** in exomes
 ([evidence audit](../analysis/evidence_audit/conjecture_281_evidence_audit.md)). At that
 frequency a large effect on resting cardiac function is excluded by observation alone.
@@ -362,8 +362,8 @@ H2 assay is a legitimate outcome of the first call.
 Which is why the month-6 public deliverable deliberately does **not** promise completed
 H2 proteomics.
 
-Months 0–2 are Stage 0 feasibility and gates; 2–6 reciprocal editing, clone QC and initial
-H1 RNA/ASE; the month-6 package is Stage 0 results, validated assays, verified isogenic
+Months 0–2 are Stage 0 feasibility and gates; 2–6 are Stage 1A baseline replication in
+unedited lines, then Stage 1B reciprocal editing, clone QC and initial H1 RNA/ASE; the month-6 package is Stage 0 results, validated assays, verified isogenic
 clones and initial RNA/ASE data; 6–9 completes orthogonal H2 and the conditional paired
 H3. H4 sits outside the base award entirely.
 

@@ -144,7 +144,7 @@ govern what may be released, and the host's determination on that point is final
 5. Core-facility staff, students and technicians are credited according to actual
    contribution, not seniority.
 6. The pre-host design package is already public and citable at tag
-   [`v2.2.0-pre-host`](https://github.com/his-slowlife/thale-srl-conjecture-281/releases/tag/v2.2.0-pre-host);
+   [`v2.2.1-pre-host`](https://github.com/his-slowlife/thale-srl-conjecture-281/releases/tag/v2.2.1-pre-host);
    it may be cited rather than re-described.
 7. Preprint posting is expected and should be agreed at the outset rather than negotiated
    at submission.
@@ -257,8 +257,10 @@ These are deliberately unresolved and are the host's to settle.
    approval).
 2. Which office signs the program terms, and how long that takes.
 3. Whether a sponsor consultancy or subaward line is wanted at all.
-4. Whether the primary H2 denominator is absolute 932-aa normalisation or the within-
-   long-form ratio 932/(932+857); see the
+4. Confirmation of the primary H2 denominator. The project owner has already proposed
+   `fmol SRL-932 / µg total protein` in the assayed SR-enriched fraction as the primary
+   H2 readout, with the within-long-form ratio `932/(932+857)` as a key secondary; this
+   baseline is proposed, not active, and awaits PI and Stage 0 sign-off. See the
    [H2 primary-estimand addendum](../protocol/h2_primary_estimand_addendum_v1_0.md).
 5. Embargo and preprint policy.
 6. Whether Stage 2 (H3) is in scope at all for this laboratory.

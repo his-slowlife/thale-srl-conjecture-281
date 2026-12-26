@@ -143,26 +143,34 @@ def main():
     # An allele named only as the comparison baseline ("INS, relative to DEL,
     # reduces 932") is correct house phrasing, so a match counts only when the
     # allele is not preceded by a comparative preposition.
+    # The comparative phrase may be separated from the allele by a short noun
+    # phrase ("relative to the one-base deletion, reduces ..."), so allow up to
+    # three intervening words. Alleles are also named without the word
+    # "allele" ("the deletion", "the insertion"), and the inversion can be
+    # phrased as DEL decreasing 932 or increasing 857.
     COMPARATIVE = re.compile(
-        r"(?:relative to|compared (?:to|with)|versus|vs\.?|against|rather than|than)\s*[`\"']?\s*$",
+        r"(?:relative to|compared (?:to|with)|versus|vs\.?|against|rather than|than)"
+        r"(?:\s+[`\"']?[\w-]+[`\"']?,?){0,3}\s*[`\"']?\s*$",
         re.I,
     )
     inversions = (
-        (r"\bDEL\b|deletion allele", r"(?:reduc|lower|shift away from)[^.]{0,40}?932",
+        (r"\bDEL\b|\bdeletions?\b", r"(?:reduc|lower|decreas|shift away from)[^.]{0,60}?932",
          "says the DEL allele reduces the 932-aa product"),
-        (r"\bINS\b|insertion allele", r"(?:restor|preserv)[^.]{0,40}?(?:932|frame)",
+        (r"\bDEL\b|\bdeletions?\b", r"(?:increas|rais)[^.]{0,60}?857",
+         "says the DEL allele increases the 857-aa product"),
+        (r"\bINS\b|\binsertions?\b", r"(?:restor|preserv)[^.]{0,60}?(?:932|frame)",
          "says the INS allele restores the 932-aa frame"),
     )
     direction_sources = sorted(
         q for d in ("grant", "protocol", "analysis", "docs")
         for q in (ROOT / d).rglob("*.md")
         if "archive" not in q.parts
-    ) + [ROOT / "docs/index.html"]  # the page partners actually read
+    ) + [ROOT / "docs/index.html", ROOT / "README.md"]  # the page partners read, and the root README
     for path in direction_sources:
         body = path.read_text(encoding="utf-8")
         for allele_pat, claim_pat, complaint in inversions:
             for m in re.finditer(allele_pat, body):
-                tail = body[m.end():m.end() + 90]
+                tail = body[m.end():m.end() + 140]
                 claim = re.search(claim_pat, tail)
                 if not claim:
                     continue
@@ -172,6 +180,32 @@ def main():
                     f"FAIL allele direction: {path.relative_to(ROOT)} {complaint}: "
                     f"{body[m.start():m.end() + claim.end()][:120]!r}. "
                     "INS frameshifts to 486 and routes to 857; DEL restores 932."
+                )
+    # Genotype labels on the gnomAD v4.1.1 counts. The reference allele is the
+    # insertion, so the hom_reference counts (17,298/75,984 = 22.7653% in
+    # genomes, 46,065/152,292 = 30.2478% in exomes) are INS/INS, not DEL/DEL
+    # (genomes DEL/DEL is 24,102/75,984). grant/host_review_packet.md and
+    # grant/reviewer_objections.md shipped these figures labelled DEL/DEL.
+    # Flag a hom_reference figure whose nearest genotype label, within a short
+    # window on either side, is DEL/DEL.
+    HOM_REF = re.compile(r"22\.7653|30\.2478|\b17,?298\b|\b46,?065\b|\b22\.8 ?%|\b30\.2 ?%")
+    GENOTYPE = re.compile(r"\b(INS/INS|DEL/DEL)\b")
+    for path in direction_sources:
+        body = path.read_text(encoding="utf-8")
+        for m in HOM_REF.finditer(body):
+            after = GENOTYPE.search(body[m.end():m.end() + 60])
+            before = list(GENOTYPE.finditer(body[max(0, m.start() - 40):m.start()]))
+            nearest = []
+            if after:
+                nearest.append(after[1])
+            if before:
+                nearest.append(before[-1][1])
+            if "DEL/DEL" in nearest and "INS/INS" not in nearest:
+                sys.exit(
+                    f"FAIL genotype label: {path.relative_to(ROOT)} labels the gnomAD "
+                    f"hom_reference figure {m[0]!r} as DEL/DEL: "
+                    f"{body[max(0, m.start() - 40):m.end() + 60]!r}. "
+                    "hom_reference is INS/INS (the reference allele is the insertion)."
                 )
     addendum = (ROOT / "protocol/h2_primary_estimand_addendum_v1_0.md").read_text()
     assert "whether INS/INS shifts long-form protein from the full-length route" in addendum, (

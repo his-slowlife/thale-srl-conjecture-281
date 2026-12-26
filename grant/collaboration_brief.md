@@ -21,9 +21,10 @@ Test whether the common SRL one-base variant **rs58255304** causally changes lon
 
 | Stage | Scope | Decision/output |
 |---|---|---|
-| 0, months 0–2 | Native long-exon expression, maturation/purity, minigene mechanism, editing and proteoform-assay feasibility | Continue only if the native model and assays pass locked gates |
-| 1, months 2–9 | Reciprocal isogenic H1/H2; initial RNA/ASE by month 6, complete orthogonal H2 by months 7–9 | Causal molecular publication, including null or non-evaluable outcomes |
-| 2, months 5–9 | Conditional paired 1-Hz/3-Hz H3 | Functional claim only with valid capture, viability, and molecular support |
+| Stage 0, months 0–2 | Native long-exon expression, maturation/purity, minigene mechanism, editing and proteoform-assay feasibility | Continue only if the native model and assays pass locked gates |
+| Stage 1A, months 2–4 | Baseline replication of Conjecture 281 RNA junctions and `SRL-932`/`SRL-857` in unedited `INS`/`DEL` donor lines | Observational replication before committing editing resources |
+| Stage 1B, RNA by month 6; protein by months 7–9 | Reciprocal isogenic editing for causal H1/H2; initial RNA/ASE by month 6, complete orthogonal H2 by months 7–9 | Causal molecular publication, including null or non-evaluable outcomes |
+| Stage 2, months 6–9 | Conditional paired 1-Hz/3-Hz H3, gated on the Stage 1B H1 RNA readout | Functional claim only with valid capture, viability, and molecular support |
 | H4 stretch aim | Matched 932-versus-857 rescue | Separately resourced; outside the base critical path |
 
 The month-6 public package targets Stage 0 results, validated assays, verified isogenic clones, and initial RNA/ASE data. It does not promise completion of full H2 proteomics by that date.

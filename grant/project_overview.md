@@ -2,7 +2,7 @@
 
 ## A pre-host experimental test of whether a common human frameshift reduces and shortens long-form sarcalumenin
 
-*Overview of completed work and remaining path · Snapshot `v2.2.0-pre-host` · 24 December 2026*
+*Overview of completed work and remaining path · Snapshot `v2.2.1-pre-host` · 26 December 2026*
 *Object under test: [Conjecture 281, Genome Gazing](https://conjectures.claude.com/genome-gazing/281), published by Anthropic, 17 December 2026*
 
 ---
